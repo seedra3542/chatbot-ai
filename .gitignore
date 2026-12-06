@@ -9,3 +9,5 @@ tools/
 __pycache__/
 *.pyc
 bench_out/
+# OOC screenshots: reference only, other people's art (reference/OOC_REFERENCE.md)
+reference/ooc/
