@@ -275,3 +275,26 @@ The grammar's minimum forces it past that point, and the line checks cannot tell
 2. **Generate long story replies in beats:** the engine makes 3-5 separate calls of about 10-15 lines each, every one with its own short instruction ("now something happens: …", "now the characters react"). The model never has to plan 50 lines at once, and each call has room for an event. Still streams line by line. More engine work and about 20-30% slower; it needs testing before I can promise it fixes padding
 3. **Keep the targets and rely on training** (Phases 6-7, with 50-line scenes in the data). Mimir stays padded until then
 4. Combine 2 with 3. This is my recommendation if 50+ lines matters to you; otherwise option 1
+
+### Option 4, part 1: staged generation (tested, turned off)
+You chose option 4: write long story replies in stages, and rely on training later. Each story reply was split into 5 stages:
+1. react to the player
+2. the characters among themselves
+3. an event (picked from 10 kinds, avoiding recent ones)
+4. consequences
+5. hand-off
+
+Character replies were split into 2 stages (react, move forward). Each stage was a separate request with its own instruction at the very end of the prompt; the lines already written were part of the model turn, so the reply stayed one message and history stayed cached. Same retest, seeds and blind grading as the single-pass run:
+
+| Story mode | Single pass | Staged |
+|---|---|---|
+| Median lines | 50 | 56 |
+| Writes my character (blind) | 0 of 21 | **7 of 21 (33%)** |
+| Padding lines (blind) | 21% | **33%** |
+| Repetition (1-5) | 5, 5, 5 | 5, 5, 5 |
+| Planning notes shown | 103 lines | 0 (new filter) |
+| First line / total | 0.83 / 23.3 s | 0.77 / 23.8 s |
+
+Character mode: writes my character 2/29 single-pass vs 1/29 staged; padding 27% vs 30%; repetition 4-5 vs 5.
+
+**Staging made story replies worse.** The stage instructions themselves leaked into the text ("**Stage 5 complete.**", "**Writing stage 3 of 5…**"; now filtered). The hand-off stage pushed the model to move Hyun ("Hyun is left in the center of this charged tableau"). Each stage still filled its quota with mood lines ("The silence presses down."). So `staged = false` in `config.toml`; the code stays so it can be re-tested after fine-tuning. Long-reply quality now rests on option 4's other half, **training in Phases 6-7**: the targets are recorded in `phase_6_training_data.md`, and the base model's failures there are the examples to fix.

@@ -37,6 +37,14 @@ target = "10 to 15"
 min_lines = 10
 max_lines = 18
 max_reply_tokens = 800
+# Staged generation (option 4): the reply is written in stages, each with its own instruction and line range.
+# Tested before Phase 3 and turned OFF: with the untrained model it padded more and wrote the player more often than
+# a single pass (reports/phase_2.md). Kept for re-testing after fine-tuning.
+staged = false
+stages = [
+  {name = "react", min = 6, max = 8},
+  {name = "forward", min = 5, max = 7},
+]
 
 [length.character.short]
 target = "3 to 5"
@@ -49,6 +57,14 @@ target = "50 to 60"
 min_lines = 50
 max_lines = 66
 max_reply_tokens = 2200
+staged = false
+stages = [
+  {name = "react", min = 11, max = 14},
+  {name = "among", min = 11, max = 14},
+  {name = "event", min = 11, max = 14},
+  {name = "consequence", min = 11, max = 14},
+  {name = "handoff", min = 7, max = 9},
+]
 
 [length.story.short]
 target = "8 to 12"
@@ -93,3 +109,13 @@ use_grammar = true
 # A failing line is regenerated. Give up after this many failures in a row, or this many in one reply.
 max_consecutive_failures = 3
 max_failures_per_reply = 10
+
+[memory]
+# Background memory extraction after every story reply (slot 1). Chat always pauses it.
+extract = true
+max_job_attempts = 3
+
+[backup]
+# Automatic backups (SQLite backup API + JSON definitions): at start when the last one is older than this, and on exit.
+every_hours = 24
+keep = 10

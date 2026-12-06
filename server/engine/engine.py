@@ -45,10 +45,12 @@ class Session:
         self.rng = rng or random.Random()
         self.last_stats = {}
         self.keep_state = cfg["prompt"]["turn_state_in_history"] == "keep"
+        self._note_source = None
         self.q = cfg.get("quality", {})
         self.fresh_notes = set()              # notes not yet shown in a story reply
         self.focus = []                       # characters the player is currently talking to (story mode)
         self.length_profile = "normal"        # "normal" or "short" (Phase 4 adds the control)
+        self.recent_events = []               # event kinds used in recent staged replies
 
     # ------------------------------------------------------------------ helpers
     def speakers(self):
@@ -149,9 +151,39 @@ class Session:
                 new.append(n.text)
         return new, msgs
 
+    # ------------------------------------------------------------------ persistence hooks (no-ops here)
+    # server/memory/session.py overrides these to save every message and feed memories into part 4.
+    def _begin_turn(self):
+        pass
+
+    def _save_user(self, raw, newest, meta):
+        return None
+
+    def _context_lines(self, newest):
+        return []
+
+    def _start_reply(self, meta):
+        return None
+
+    def _reply_line(self, ref, blocks):
+        pass
+
+    def _finish_reply(self, ref, blocks, meta, complete=True):
+        pass
+
+    def _update_user_meta(self, ref, meta):
+        pass
+
+    def _log_side_note(self, texts, reply_blocks):
+        pass
+
+    def _summary_for(self, history_start):
+        return self.summary
+
     # ------------------------------------------------------------------ turns
     def turn(self, raw):
         """Process one player message. Yields Events."""
+        self._begin_turn()
         p = parse(raw)
         if p.too_long:
             yield Event("error", text=f"(Your message is too long. Please keep it under {MAX_INPUT_CHARS} characters.)")
@@ -174,6 +206,15 @@ class Session:
             yield Event("done")
             return
         questions = [n.text for n in p.side_notes if n.action == "ask"]
+        user_ref = None
+        if not p.side_note_only:
+            # Save the player's message BEFORE applying its side notes, so the notes belong to this message.
+            newest = self.builder.player_message(story_text)
+            if self.llm.count(newest) > MAX_MESSAGE_TOKENS:
+                yield Event("error", text="(Your message is too long for one turn. Please split it up.)")
+                return
+            user_ref = self._save_user(raw, newest, {})
+        self._note_source = user_ref
         new_notes, command_msgs = self._apply_notes(p.side_notes)
         if p.side_note_only:
             if not new_notes and not questions:
@@ -185,18 +226,17 @@ class Session:
             return
         for m in command_msgs:
             yield _note(m)
-        newest = self.builder.player_message(story_text)
-        if self.llm.count(newest) > MAX_MESSAGE_TOKENS:
-            yield Event("error", text="(Your message is too long for one turn. Please split it up.)")
-            return
         extra = [f"The user asks you (out of character): {q} Answer it in one short (round bracket) line at the end "
                  f"of your reply." for q in questions]
         meta = {"once": list(self.once_notes), "cut_off": p.cut_off, "extra": extra}
+        self._update_user_meta(user_ref, meta)
+        meta["user_ref"] = user_ref
         yield from self._story_reply(newest, meta)
 
     def regenerate(self):
         """Discard the last reply and write a new one for the same player message.
         Uses the current side notes, plus the one-time notes and cues that the original message had."""
+        self._begin_turn()
         if len(self.history) < 2 or self.history[-1].role != "model" or not self.history[-2].meta.get("player"):
             yield Event("error", text="(Nothing to regenerate.)")
             return
@@ -220,8 +260,9 @@ class Session:
         model_texts = [t.text for t in self.history if t.role == "model"]
         avoid = (variety.overused_phrases(model_texts, names=[c.short_name for c in self.chars.values()])
                  if q.get("avoid_phrases") else [])
+        context = self._context_lines(newest)
         part4 = self.builder.part4(present_ids=self.present, side_notes=self.side_notes, once_notes=meta["once"],
-                                   retrieved_lore=lore, cut_off=meta["cut_off"], extra=meta["extra"],
+                                   retrieved_lore=lore, cut_off=meta["cut_off"], extra=context + meta["extra"],
                                    fresh_notes=self.fresh_notes if q.get("note_reminder") else (),
                                    speakers=list(allowed) if restricted else None, leads=leads or None,
                                    avoid=avoid, shape_hint=variety.shape_hint(model_texts) if q.get("shape_hint") else "",
@@ -232,6 +273,13 @@ class Session:
         bp = self.builder.build(history=self.history, history_start=self.history_start, present_ids=self.present,
                                 part4=part4, newest=prompt_newest, summary=self.summary, keep_state=self.keep_state,
                                 reply_budget=length["max_reply_tokens"])
+        # If history was trimmed, swap in the summary that covers what was cut, in the same turn (one cache break).
+        new_summary = self._summary_for(bp.history_start)
+        if new_summary != self.summary:
+            self.summary = new_summary
+            bp = self.builder.build(history=self.history, history_start=bp.history_start, present_ids=self.present,
+                                    part4=part4, newest=prompt_newest, summary=self.summary,
+                                    keep_state=self.keep_state, reply_budget=length["max_reply_tokens"])
         validator = LineValidator(speakers=allowed, player_name=self.player.name,
                                   minors_present=self.minors_present(), recent_lines=self.recent_model_lines(),
                                   max_speakers=cap, no_short_runs=length.get("min_lines", 1) >= 8)
@@ -239,11 +287,26 @@ class Session:
         stats = {"parts": bp.parts, "trimmed": bp.trimmed, "warnings": bp.warnings, "avoid": avoid,
                  "allowed_speakers": sorted(validator.speakers), "leads": leads, "length": dict(length),
                  "history_budget": bp.history_budget}
-        for ev in self._generate(bp.text, validator, stats, length=length):
-            if ev.kind == "line":
-                blocks.append(ev.block)
-            if ev.kind != "noop":
-                yield ev
+        event = ""
+        if length.get("staged"):
+            event = variety.choose_event(self.recent_events, self.rng)
+            gen = self._staged(bp, part4, prompt_newest, validator, stats, length, event)
+        else:
+            gen = self._generate(bp.text, validator, stats, length=length)
+        reply_ref = self._start_reply(meta)
+        finished = False
+        try:
+            for ev in gen:
+                if ev.kind == "line":
+                    blocks.append(ev.block)
+                    self._reply_line(reply_ref, blocks)
+                if ev.kind != "noop":
+                    yield ev
+            finished = True
+        finally:
+            self._finish_reply(reply_ref, blocks, meta, complete=finished)
+        if blocks and event:
+            self.recent_events.append(event)
         if blocks:
             self.history_start = bp.history_start
             state = part4
@@ -251,7 +314,8 @@ class Session:
                 state = self.builder.part4(present_ids=self.present, side_notes=[], once_notes=[],
                                            retrieved_lore=lore, cut_off=meta["cut_off"])
             self.history.append(Turn("user", newest, state=state, meta={**meta, "player": True}))
-            self.history.append(Turn("model", blocks_to_text(blocks)))
+            ref_id = reply_ref.get("id") if isinstance(reply_ref, dict) else reply_ref
+            self.history.append(Turn("model", blocks_to_text(blocks), meta={"ref": ref_id}))
             self.once_notes = [n for n in self.once_notes if n not in meta["once"]]
             self.fresh_notes.clear()
         self.last_stats = stats
@@ -276,18 +340,69 @@ class Session:
         stats = {"parts": bp.parts, "side_note_only": True, "trimmed": False}
         for m in command_msgs:
             yield _note(m)
+        got = []
         for ev in self._generate(bp.text, validator, stats, side_note_only=True, length=self.length(side_note=True)):
+            if ev.kind == "line":
+                got.append(ev.block)
             if ev.kind != "noop":
                 yield ev
+        self._log_side_note(list(new_notes) + list(questions), got)
         self.last_stats = stats
         yield Event("done", stats=stats)
 
+    # ------------------------------------------------------------------ staged replies
+    def _staged(self, bp, part4, prompt_newest, validator, stats, length, event):
+        """Write one reply in stages (react, among themselves, event, consequences, hand-off). Each stage is a
+        separate request whose instruction sits at the very end of the prompt; the lines written so far are part of
+        the model turn, so the reply stays one continuous model turn. History stays cached between stages."""
+        stages = length["stages"]
+        written = []
+        budget = length["max_reply_tokens"]
+        t0 = time.perf_counter()
+        stats.update({"attempts": 0, "rejected": [], "requests": [], "tokens": 0, "stages": [], "event": event})
+        for i, stg in enumerate(stages, 1):
+            if budget <= 40:
+                stats["stopped"] = "token budget used up"
+                break
+            line = self.builder.stage_line(stg, i, len(stages), event)
+            sbp = self.builder.build(history=self.history, history_start=bp.history_start, present_ids=self.present,
+                                     part4=part4, newest=f"{prompt_newest}\n\n{line}", summary=self.summary,
+                                     keep_state=self.keep_state, reply_budget=length["max_reply_tokens"])
+            st = {}
+            stage_len = {"min_lines": stg["min"], "max_lines": stg["max"],
+                         "max_reply_tokens": min(budget, stg["max"] * 40)}
+            for ev in self._generate(sbp.text, validator, st, length=stage_len, prior=written,
+                                     allow_note=(i == len(stages)), quiet_empty=True):
+                if ev.kind == "line":
+                    written.append(blocks_to_text([ev.block]))
+                    stats.setdefault("first_line_s", time.perf_counter() - t0)
+                if ev.kind != "noop":
+                    yield ev
+            budget -= st.get("tokens", 0)
+            for k in ("attempts", "tokens"):
+                stats[k] += st.get(k, 0)
+            stats["rejected"] += st.get("rejected", [])
+            stats["requests"] += st.get("requests", [])
+            stats["stages"].append({"stage": stg["name"], "lines": st.get("lines", 0), "tokens": st.get("tokens", 0),
+                                    "seconds": round(st.get("total_s", 0), 2), "stopped": st.get("stopped")})
+            if not written:
+                break  # the first stage produced nothing: stop and report one error
+        stats["total_s"] = time.perf_counter() - t0
+        stats["lines"] = len(written)
+        if not written:
+            yield Event("error", text="(Mimir could not write a reply that follows the rules. Try /regen, or "
+                                      "rephrase your message.)")
+        yield Event("noop")
+
     # ------------------------------------------------------------------ generation with line checks
-    def _generate(self, prompt, validator, stats, side_note_only=False, length=None):
+    def _generate(self, prompt, validator, stats, side_note_only=False, length=None, prior=(), allow_note=True,
+                  quiet_empty=False):
+        """prior: lines already written earlier in this reply (staged replies); they are part of the prefix."""
         out = self.cfg["output"]
         length = length or self.length(side_note=side_note_only)
         max_lines, min_lines = length["max_lines"], length.get("min_lines", 1)
         sampling = dict(self.cfg["sampling"])
+        prompt = prompt + "".join(l + "\n" for l in prior)
         accepted = []
         failures, in_a_row = 0, 0
         budget = length["max_reply_tokens"]
@@ -300,7 +415,8 @@ class Session:
                 break
             prefix = prompt + "".join(l + "\n" for l in accepted)
             grammar = build_grammar(validator.speakers, max_lines - len(accepted), side_note_only,
-                                    min_lines=max(1, min_lines - len(accepted))) if out["use_grammar"] else None
+                                    min_lines=max(1, min_lines - len(accepted)),
+                                    allow_note=allow_note) if out["use_grammar"] else None
             stats["attempts"] += 1
             accepted_before = len(accepted)
             buf, pieces = "", 0
@@ -381,7 +497,7 @@ class Session:
                 if in_a_row >= out["max_consecutive_failures"] or failures >= out["max_failures_per_reply"]:
                     stats["stopped"] = "too many failed lines"
                     break
-        if not accepted:
+        if not accepted and not quiet_empty:
             error = error or ("(Mimir could not write a reply that follows the rules. Try /regen, or rephrase "
                               "your message.)")
         if error and not accepted:

@@ -128,3 +128,24 @@ def shape_hint(model_texts):
     if all(f and not f.startswith(("**", "(")) for f in firsts):
         return "Open this reply with a short action or detail in narration."
     return ""
+
+
+# Kinds of events for the "something happens" stage of a long story reply. The engine picks one that has not been
+# used recently, so scenes do not all get the same messenger with a scroll.
+EVENT_KINDS = [
+    "someone new arrives (a visitor, a servant, a rival, a messenger with a task)",
+    "news or a message changes the plan",
+    "a small accident or mishap",
+    "the weather or the surroundings change in a way that matters",
+    "an order or a task interrupts what they were doing",
+    "a disagreement between characters turns into a real argument",
+    "a sound, a sight or a discovery draws everyone's attention",
+    "someone's private worry slips out in a way that fits what they know",
+    "a challenge, a bet or a test is proposed",
+    "something is lost, broken or found",
+]
+
+
+def choose_event(recent, rng):
+    fresh = [e for e in EVENT_KINDS if e not in recent[-4:]]
+    return rng.choice(fresh or EVENT_KINDS)

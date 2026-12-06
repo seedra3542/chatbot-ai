@@ -62,6 +62,8 @@ A **line** is one direction (`**...**`) or one line of speech (`Name: "..."`); `
 
 Measured: about 16-20 tokens per line, so a 50-line story reply is about 800-1,000 tokens.
 
+Staged generation (one request per stage, `staged = true`) exists but is **off**: tested before Phase 3, it made the untrained model pad more and write the player more often (`reports/phase_2.md`).
+
 - The grammar sets the minimum and maximum line count. A `(note)` may only be the very last line, after the minimum, and only as a real question to the user. Mid-scene, the model must keep the story going instead of handing the turn back
 - The story-mode `Length:` line asks for scene beats:
   1. react to the player
@@ -146,6 +148,25 @@ After the player's message, when notes are active: `[Reminder: follow the side n
 - **Who speaks (short replies).** In story mode with the short length, the engine picks 1-2 speakers. Addressed characters come first (by short name, full name or role word: teacher means "master", elder means "elder"). If nobody is addressed, the conversation focus from the last turn carries over. Otherwise the characters who spoke least recently are picked. A second speaker is added sometimes (30%, or always for "everyone"). The grammar and the line checks only allow the chosen names, with at most 2 distinct speakers per reply
 - With `emotion_hint` on, the Emotion rules in part 1 are replaced by the stronger version (`EMOTION_RULES` in `prompt.py`), and `VARIETY_RULE` is added
 - Training data (Phase 6) must use the same part 4 lines, so the model learns to follow them
+
+## 5c. Memory lines in part 4 (Phase 3)
+From mimir.db, added to `[Now]` each turn (training data must include the same lines):
+```
+Scene: location: the training yard; time: dusk; weather: rain.
+Current moods: Soha anxious, Jinyun irritated.
+Relationships: Soha toward Hyun: grateful (he gave her water).
+Memories (from earlier in the story):
+- Hyun has a younger sister named Mirae who lives in Hefei.
+- Hyun told Jinyun the east gate password changed to iron moon. (known only to Jinyun)
+```
+- **Who is present** comes from the `present` state (the extraction updates it after each reply; `/present` sets it by hand)
+- **Memories** come from SQLite full-text search over the newest message and the last reply, scored by relevance, importance, recency and pins (at most 6, about 450 tokens). Only these memories are shown:
+  - on the active branch, and not replaced by a newer one
+  - known by at least one character who is present (a memory nobody present knows is never shown)
+  - not from a message still in the prompt history (unless it is pinned, or it replaced an older fact: models tend to miss changes)
+- `(known only to X)` marks memories that the other characters present must not use
+- **Summary:** part 2 gets `# Earlier events (summary)` once history has been trimmed past it. It is prepared in the background before the trim and swapped in on the same turn as the trim (one cache break, not two)
+- Moods: `mood:<Name>` state. Relationships: the latest per pair, only among characters present (and toward the player)
 
 ## 6. Part 4 in history: drop or keep (Phase 2 experiment)
 

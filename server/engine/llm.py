@@ -97,13 +97,16 @@ class LlamaServer:
     def count(self, text):
         return len(self.tokenize(text))
 
-    def stream(self, prompt, *, slot, n_predict, sampling, grammar=None, seed=-1, stop=None):
+    def stream(self, prompt, *, slot, n_predict, sampling, grammar=None, seed=-1, stop=None, json_schema=None,
+               on_open=None):
         """Yield (text_piece, final_dict_or_None). Closing the generator closes the HTTP connection,
         which makes llama-server cancel the task."""
         body = {"prompt": prompt, "stream": True, "n_predict": n_predict, "cache_prompt": True,
                 "id_slot": slot, "seed": seed, **sampling}
         if grammar:
             body["grammar"] = grammar
+        if json_schema is not None:
+            body["json_schema"] = json_schema
         if stop:
             body["stop"] = stop
         req = urllib.request.Request(self.base + "/completion", data=json.dumps(body).encode(),
@@ -112,6 +115,8 @@ class LlamaServer:
             resp = urllib.request.urlopen(req, timeout=600)
         except urllib.error.URLError as e:
             raise _http_error(e) from e
+        if on_open:
+            on_open(resp)      # lets another thread close the connection at once (background job cancel)
         try:
             for raw in resp:
                 line = raw.decode("utf-8", "replace").strip()

@@ -1,0 +1,13 @@
+ex   1              lines  9 first 0.93s total 3.9s jobs 4.2s trimmed False
+ex   2 sister       lines  8 first 0.60s total 3.8s jobs 5.2s trimmed False
+ex   3              lines  7 first 0.61s total 2.9s jobs 5.2s trimmed False
+ex   4              lines  8 first 0.48s total 3.0s jobs 5.0s trimmed False
+ex   5 password     lines  9 first 0.83s total 3.6s jobs 4.8s trimmed False
+ex   6              lines  8 first 0.73s total 3.3s jobs 5.2s trimmed False
+ex   7              lines  8 first 0.48s total 2.8s jobs 5.2s trimmed False
+ex   8 pendant      lines  8 first 0.46s total 3.1s jobs 5.6s trimmed False
+ex   9              lines  8 first 0.65s total 3.1s jobs 5.4s trimmed False
+ex  10              lines  8 first 0.58s total 2.9s jobs 5.0s trimmed False
+ex  11              lines  8 first 0.81s total 3.6s jobs 4.8s trimmed False
+ex  12 key          lines 10 first 0.93s total 4.3s jobs 4.6s trimmed False
+ex  13              lines  9 first 1.09s total 4.5s jobs 5.6s trimmed False

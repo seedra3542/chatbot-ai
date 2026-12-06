@@ -214,9 +214,38 @@ class PromptBuilder:
         lines += list(extra)
         return neutralise("\n".join(lines))
 
+    def stage_line(self, stage, index, total, event=""):
+        """Instruction for one stage of a staged reply. It goes at the very end of the prompt (after the player's
+        message), so changing it between stages only reprocesses this line and the lines written so far."""
+        pn = self.player.name
+        n = f"about {stage['min']} to {stage['max']} lines"
+        what = {
+            "react": (f"the characters react to exactly what {pn} just did and said. Whatever {pn} did really "
+                      f"happens (if {pn} took or touched something, it is taken or touched); show how each "
+                      f"character responds to it. Do not add new actions for {pn}."),
+            "among": ("the characters talk and act among themselves: their own opinions, side conversations, "
+                      f"plans, teasing or worries. This part does not need {pn}."),
+            "event": (f"something new happens: {event}. Show it concretely through narration and dialogue."),
+            "consequence": ("the characters deal with what just happened, each in their own way, and the "
+                            "situation changes because of it."),
+            "handoff": (f"bring the scene to a moment where {pn} can respond: a question, a choice, a challenge or "
+                        f"an open moment aimed at {pn}. End there. Do not write what {pn} does or says."),
+            "forward": (f"move the moment forward: a new action, detail or development, then end at a point where "
+                        f"{pn} can respond. Do not write what {pn} does or says."),
+        }[stage["name"]]
+        last = index == total
+        return (f"[Writing stage {index} of {total}, {n}: {what} Continue straight on from the lines already "
+                f"written; do not repeat them, do not summarise." + ("" if last else " Do not end the scene yet.") +
+                "]")
+
     def length_line(self, length, story):
         pn = self.player.name
         lines = length["target"]
+        if length.get("staged"):
+            return (f"Length: this reply is about {lines} lines, written in stages. Follow the stage instruction "
+                    f"at the end. Every line must add something new: actions, surroundings, emotion, dialogue, "
+                    f"events. No padding, no repeated phrases, no notes about the writing. Never write {pn}'s "
+                    f"words, actions, thoughts or decisions.")
         if story and length.get("min_lines", 0) >= 20:
             return (f"Length: write a full scene of about {lines} lines, in this order:\n"
                     f"1. The characters react to what {pn} just did or said.\n"
@@ -254,6 +283,19 @@ class PromptBuilder:
             return f"{t.state}\n\n{t.text}"
         return t.text
 
+    def trim_start(self, history, history_start, history_budget, keep_state=False):
+        """Where history starts in the prompt. When it is over budget, whole exchanges are cut from the oldest end
+        down to history_trim_to of the budget, in one go (keeps the prefix stable for many turns)."""
+        sizes = [self.count(self.history_text(t, keep_state)) + 5 for t in history]
+        total = sum(sizes[history_start:])
+        start = history_start
+        if total > history_budget:
+            target = history_budget * self.cfg["prompt"]["history_trim_to"]
+            while start < len(history) and total > target:
+                total -= sum(sizes[start:start + 2])
+                start += 2  # whole exchanges (user + model)
+        return start
+
     def build(self, *, history, history_start, present_ids, part4, newest, summary="", keep_state=False,
               reply_budget=600):
         """history: list[Turn] (complete user/model pairs). Returns BuiltPrompt with a possibly new history_start.
@@ -264,15 +306,10 @@ class PromptBuilder:
         fixed = self.count(p1) + self.count(p2) + self.count(part4 or "") + self.count(newest) + 30
         history_budget = max(500, b["context"] - fixed - reply_budget - b["margin"])
         bp.history_budget = history_budget
-        # Trim history in one large block when it is over budget (keeps the prefix stable for many turns).
         def hist_tokens(start):
             return sum(self.count(self.history_text(t, keep_state)) + 5 for t in history[start:])
-        start = history_start
-        if hist_tokens(start) > history_budget:
-            target = history_budget * b["history_trim_to"]
-            while start < len(history) and hist_tokens(start) > target:
-                start += 2  # whole exchanges (user + model)
-            bp.trimmed = True
+        start = self.trim_start(history, history_start, history_budget, keep_state)
+        bp.trimmed = start != history_start
         bp.history_start = start
         turns = [Turn(t.role, self.history_text(t, keep_state)) for t in history[start:]]
         final = neutralise(f"{part4}\n\n{newest}" if part4 else newest)

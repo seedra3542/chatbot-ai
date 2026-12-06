@@ -91,7 +91,7 @@ Entries: `id`, `keywords`, `text`, `always_on`, `known_by` (character IDs or "ev
 | Table | Columns |
 |---|---|
 | `chats` | id, story_id, player_id, title, active_message_id, created, updated |
-| `messages` | id, chat_id, parent_id, client_message_id, role, raw_text, blocks_json, model_version, status, created |
+| `messages` | id, chat_id, parent_id, client_message_id, role, raw_text, **prompt_text**, blocks_json, **meta_json**, model_version, status, created |
 | `message_versions` | message_id, old_text, replaced_at |
 | `memories` | id, chat_id, source_message_id, text, known_by, importance, pinned, supersedes_id |
 | `state_changes` | id, chat_id, source_message_id, key, value |
@@ -102,6 +102,16 @@ Entries: `id`, `keywords`, `text`, `always_on`, `known_by` (character IDs or "ev
 | `ratings` | message_id, score, note |
 
 - `present` (which characters are in the scene) is a state key. Knowledge tracking depends on it
+- **Added in Phase 3** (schema version 1), and why:
+  - `messages.prompt_text`: the exact text the message has in the prompt history. History is append-only and never reformatted, which is what keeps the prompt cache valid. `raw_text` keeps what the player actually typed (with side notes)
+  - `messages.meta_json`: what regenerate needs for a player message (one-time notes, cut-off flag, out-of-character questions)
+  - `messages.role` values: `user`, `model`, plus `note_user` / `note_reply` for side-note-only exchanges. Those are saved permanently but never made active, so they are never story events
+  - `messages.status`: `complete`, `pending` (being written), `partial` (the program stopped mid-reply)
+  - `memories.created`, `jobs.created` (ordering). `memories.known_by` is JSON: a list of character ids, or `"everyone"`
+  - `memories_fts`: an FTS5 index over memory text, kept in sync by triggers
+  - `meta(key, value)` holds `schema_version`. Migrations live in `server/memory/db.py` and are never edited, only appended
+  - Extraction stores memories, state and relationships on the **reply** message (they come from the whole exchange). Editing an older player message clears what was derived from the reply that followed it
+  - For finished jobs, `jobs.error` holds the extraction's rejected items and timings (JSON); for failed jobs, the error
 - `parent_id` gives branching. Derived data counts only if its source message is on the active branch. A null source means I made it by hand
 - A changed fact adds a new memory with `supersedes_id`, so undoing it restores the old one
 - Regenerate: new sibling message

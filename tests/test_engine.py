@@ -36,12 +36,16 @@ def ok_reply(text='Jinyun: "Again. From the first stance."'):
     return [(text, EOS)]
 
 
-def session(scripts, story="sty_jinyun01"):
+def session(scripts, story="sty_jinyun01", staged=False):
+    """staged=False tests the single-pass generation loop; staged=True the stage-by-stage replies."""
     lib = Library(FIX)
     st = lib.story(story)
     chars = {c: lib.character(c) for c in st.character_ids}
     llm = FakeLLM(scripts)
-    s = Session(llm, load_config(), st, chars, lib.player("ply_hyun0001"), rng=random.Random(1))
+    cfg = load_config()
+    for mode in ("character", "story"):
+        cfg["length"][mode]["normal"]["staged"] = staged
+    s = Session(llm, cfg, st, chars, lib.player("ply_hyun0001"), rng=random.Random(1))
     s.add_opening(st.opening_scene)
     return s, llm
 
@@ -288,6 +292,43 @@ class TestLongReplies(unittest.TestCase):
         self.assertFalse(errs)
         self.assertEqual(len(llm.prompts), 3)      # 3 failures in a row
         self.assertEqual(s.last_stats["stopped"], "too many failed lines")
+
+
+class TestStaged(unittest.TestCase):
+    def test_story_reply_written_in_five_stages(self):
+        def stage(k, n):
+            return [("".join(f"**Part {k} detail number {i} adds something new to the yard.**\n" for i in range(n)), EOS)]
+        s, llm = session([stage(k, 11) for k in range(1, 6)], story="sty_namgung1", staged=True)
+        lines, errs, _ = run(s.turn("*I take the letter from Soha's hands*"))
+        self.assertFalse(errs)
+        self.assertEqual(len(llm.prompts), 5)
+        for k in range(1, 6):
+            self.assertIn(f"[Writing stage {k} of 5", llm.prompts[k - 1])
+        # later stages continue the same model turn after the lines already written
+        self.assertTrue(llm.prompts[2].endswith("**Part 2 detail number 10 adds something new to the yard.**\n"))
+        self.assertEqual(len(lines), 53)                       # 4 x 11 + the hand-off stage capped at 9
+        self.assertEqual(s.history[-1].text.count("\n"), 52)     # stored as ONE model turn
+        self.assertIn("is taken or touched", llm.prompts[0])     # the player's action really happens
+        self.assertEqual(len(s.recent_events), 1)
+
+    def test_character_reply_two_stages(self):
+        s, llm = session([[("".join(f"**Jinyun detail {i} of the cold morning yard.**\n" for i in range(7)), EOS)],
+                          [("".join(f"**Jinyun later detail {i} of the morning drill.**\n" for i in range(6)), EOS)]], staged=True)
+        lines, errs, _ = run(s.turn("*I bow*"))
+        self.assertEqual(len(llm.prompts), 2)
+        self.assertEqual(len(lines), 13)
+        self.assertEqual(s.last_stats["stages"][1]["stage"], "forward")
+
+    def test_staged_first_stage_failure_one_error(self):
+        s, llm = session([[("", EOS)]] * 20, story="sty_namgung1", staged=True)
+        lines, errs, _ = run(s.turn("*I look around*"))
+        self.assertEqual(len(errs), 1)
+        self.assertEqual(lines, [])
+
+    def test_grammar_no_note_mid_scene(self):
+        from server.engine.output import build_grammar
+        self.assertNotIn("note)?", build_grammar(["Jinyun"], 14, min_lines=11, allow_note=False))
+        self.assertIn("note)?", build_grammar(["Jinyun"], 9, min_lines=7, allow_note=True))
 
 
 if __name__ == "__main__":

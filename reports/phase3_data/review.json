@@ -1,0 +1,431 @@
+{
+ "confirmed": [
+  {
+   "title": "delete_subtree fails on chains deeper than about 1000 messages (FK cascade hits trigger depth limit)",
+   "file": "server/memory/store.py",
+   "severity": "high",
+   "repro": "scratchpad/review3/t2.py: build a 2000-message linear chain with add_message, then store.delete_subtree(ids[0]) (deleting from an early message).",
+   "observed": "sqlite3.OperationalError: too many levels of trigger recursion; nothing deleted (1500 rows remain). Deleting a 500-message tail works (0.9 s). The parent_id ON DELETE CASCADE runs one nested FK action per generation, capped by SQLITE_MAX_TRIGGER_DEPTH (1000). SQLite 3.50.4.",
+   "expected": "Deleting from any message in a 300 to 2000+ message chat works.",
+   "fix_hint": "delete_subtree already gathers all descendant ids with the recursive CTE. Delete them in one statement (DELETE FROM messages WHERE id IN (...)), or leaf-first in batches, so the cascade never nests deeply.",
+   "area": "store",
+   "verify_note": "v/v1.py: a 2000-message chain, then delete_subtree(ids[1]) raises 'too many levels of trigger recursion' and all 2000 rows remain. The parent_id cascade nests once per generation. Deleting near the start of a long chat fails."
+  },
+  {
+   "title": "Supersede chain breaks: removing the middle memory (edit, delete or re-extract) brings back the oldest fact",
+   "file": "server/memory/store.py",
+   "severity": "high",
+   "repro": "t1.py: A on m1; B on m2 with supersedes_id=A; C on m3 with supersedes_id=B. Then store.edit_in_place(m2, ...) or store.delete_memory(B). extract.apply on m2 (re-extraction) also deletes B.",
+   "observed": "memories() returns ['Gate password plum rain.', 'Gate password jade wind.']. Because of ON DELETE SET NULL, C.supersedes_id becomes NULL, so A counts as live again and contradicts C.",
+   "expected": "Only C ('jade wind') is current. A stays replaced, because the fact was replaced again later.",
+   "fix_hint": "When a superseding memory is deleted, give its replacer its supersedes_id (relink C to A) instead of setting NULL, or store a chain or root id. The relinking has to respect branches.",
+   "area": "store",
+   "verify_note": "v1.py: A<-B<-C. Before, only 'jade wind' is live. After delete_memory(B), both 'plum rain' and 'jade wind' are live, because ON DELETE SET NULL cuts C's link and A comes back. edit_in_place and re-extract delete B the same way. This breaks 'a changed fact returns only the new version'."
+  },
+  {
+   "title": "Transaction lock is never released if BEGIN IMMEDIATE fails, so every other thread deadlocks",
+   "file": "server/memory/db.py",
+   "severity": "medium",
+   "repro": "t3.py section 5: hold BEGIN IMMEDIATE on a second connection and lower busy_timeout to 200 ms. store.add_memory raises 'database is locked'. Release the other connection, then call store.add_memory from a background thread.",
+   "observed": "The background thread is still blocked after 3 s and never finishes. _Tx.__enter__ calls lock.acquire() and then raises on BEGIN, so __exit__ never runs and the RLock stays held. A nested store call inside a transaction() block ('cannot start a transaction within a transaction') leaks the lock the same way. The JobRunner thread and the chat thread share this lock.",
+   "expected": "A failed BEGIN releases the lock, so later writes from any thread still work.",
+   "fix_hint": "In __enter__: try BEGIN, and on exception release the lock and re-raise.",
+   "area": "store",
+   "verify_note": "v1.py: when BEGIN IMMEDIATE fails with 'database is locked', a write from another thread is still blocked after 3 s. A nested transaction ('cannot start a transaction within a transaction') leaks the RLock the same way. _Tx.__enter__ never releases the lock on failure."
+  },
+  {
+   "title": "extract.apply is not atomic: an error midway leaves the message's old derived data deleted and the new data half written",
+   "file": "server/memory/extract.py",
+   "severity": "medium",
+   "repro": "t4.py 6b: m2 has memory 'Soha is injured' and state location=courtyard. A validated candidate memory A is deleted (for example /mem del while the job runs). Then extract.apply(m2, result) runs with 2 facts, and the second has replaces=A.",
+   "observed": "IntegrityError FOREIGN KEY constraint failed. Afterwards memories() = ['Hand made fact that stays.', 'Jinyun hid the key.'] and state() = {}. The old facts and state were deleted in one transaction, the first new fact was committed, and present, location and relationships were never written.",
+   "expected": "All or nothing: either the old derived data stays, or the full new extraction is written.",
+   "fix_hint": "Do the delete and all inserts in one store.db.transaction(), with raw inserts on the connection instead of the store methods that open their own transaction. Check that supersedes targets still exist.",
+   "area": "store",
+   "verify_note": "t4.py 6b: apply raises a FOREIGN KEY IntegrityError after the old rows were deleted and the first new fact was committed, and state becomes {}. Not all-or-nothing. A later retry would repair it, so the damage is transient, but the non-atomic write is real."
+  },
+  {
+   "title": "restore() overwrites the live mimir.db before it checks the backup is valid; a wrong or missing folder replaces the database with an empty file",
+   "file": "server/memory/backup.py",
+   "severity": "medium",
+   "repro": "t3.py section 7: userdata has a chat. Call backup.restore(<empty temp folder>, userdata).",
+   "observed": "sqlite3.connect(src) creates an empty mimir.db inside the backup folder. integrity_check returns 'ok' on it. It is copied over the target mimir.db and the -wal and -shm files are deleted. Only then does FileNotFoundError for definitions.zip happen. The target database now has no tables, and a stray empty mimir.db is left in the backup folder.",
+   "expected": "A missing or invalid backup is rejected before anything in the target changes. The database and definitions are restored together or not at all.",
+   "fix_hint": "Check that src exists and open it read-only (file:...?mode=ro, uri=True). Check the schema version and tables, and that the zip exists and is safe, before touching the target.",
+   "area": "store",
+   "verify_note": "v1.py: restore(<empty folder>, userdata) raises FileNotFoundError only after the live mimir.db was replaced by an empty database (0 tables). A stray empty mimir.db is also left in the backup folder."
+  },
+  {
+   "title": "Commands with message ids work across chats: switch, delete and edit can reach another chat's messages",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "t5.py: chat 1 has messages 1-4. A session on chat 2 calls switch_to(4) (CLI '/switch 4'). A session on chat 3 calls delete_from(4) (CLI '/delete 4').",
+   "observed": "Chat 2's active path becomes chat 1's messages, including 'Chat one secret: plum rain.'. Chat 3's delete_from deletes message 4 from chat 1. store.set_active, leaf_of, delete_subtree and edit_in_place never check the message's chat_id. add_message also accepts a parent_id from another chat.",
+   "expected": "Message ids from another chat are rejected (memory_* already does this through _own).",
+   "fix_hint": "Add an ownership check (message.chat_id == self.chat_id) to switch_to, edit_message and delete_from, and in store.set_active and add_message.",
+   "area": "store",
+   "verify_note": "t5.py and v1.py: set_active and switch_to with another chat's message id make that chat's messages (including 'Chat one secret') this chat's history. delete_from deletes another chat's message. This breaks 'Chats never leak into each other'."
+  },
+  {
+   "title": "edit_in_place keeps side notes from the edited message",
+   "file": "server/memory/store.py",
+   "severity": "medium",
+   "repro": "t1.py section 2: u1 = 'hi (keep Jinyun strict)' with add_side_note(source_message_id=u1). Then edit_in_place(u1, 'hi', 'hi').",
+   "observed": "side_notes() still returns ['keep Jinyun strict'] after the note was removed from the message text. Side notes are not in the edit's delete list, and edit_message does not re-parse notes.",
+   "expected": "Data derived from the edited message, including its side notes, is removed or rebuilt.",
+   "area": "store",
+   "verify_note": "v1.py: after edit_in_place(u1,'hi'), side_notes() still returns ['keep strict']. edit_in_place does not clear side notes derived from the message. In the session the note is also sourced on the wrong message (see 31)."
+  },
+  {
+   "title": "Turning off a side note applies to every branch, not just the branch it was removed on",
+   "file": "server/memory/store.py",
+   "severity": "medium",
+   "repro": "t1.py section 4: note added from u1. On branch X (child of m1) the player removes it, so deactivate_side_note runs as in session._apply_notes. Then a sibling branch Y is created from m1 and made active.",
+   "observed": "side_notes() on branch Y returns []. The note is gone even though branch Y never removed it.",
+   "expected": "Like other derived data, removing a note counts only on branches where the removal message is on the path. Switching back to an earlier branch brings the note back.",
+   "fix_hint": "Record removal as a row with a source_message_id (for example side_note_removals) and filter it by active_ids, instead of setting active=0.",
+   "area": "store",
+   "verify_note": "Same mechanism as 33 (r1 removal_not_branch_consistent): deactivate_side_note sets active=0 for every branch. Deleting the message that cleared the notes, or switching branches, does not bring the note back. This conflicts with 'branch decides which derived data counts'."
+  },
+  {
+   "title": "Memory search ignores branches: inactive-branch and replaced memories fill the top 80 results, so the live fact is never retrieved",
+   "file": "server/memory/retrieval.py",
+   "severity": "medium",
+   "repro": "t6.py: the active branch has memory 'Soha keeps the gate key in her sleeve.' (importance 3). There are 100 regenerated sibling replies, each with a memory 'The gate key gate key gate key N.'. Active is set back to m1, then retrieval.retrieve('where is the gate key').",
+   "observed": "retrieve returns []. search_memories(limit=80) returns only inactive-branch rows, the live memory gets relevance 0 and is skipped. The extraction candidate search (limit=30, jobs.py) has the same problem.",
+   "expected": "The live, relevant memory is retrieved however many dead branches exist.",
+   "fix_hint": "Filter to live ids inside the SQL query (pass the active id set or the live memory ids) before LIMIT, or raise the limit after filtering.",
+   "area": "store",
+   "verify_note": "t6.py: retrieve('where is the gate key') returns [] while the live memory exists. search_memories LIMIT 80 runs before branch and supersede filtering. Same as 19."
+  },
+  {
+   "title": "Editing a reply while its extraction job runs keeps facts from the old text and queues no re-extraction",
+   "file": "server/memory/store.py",
+   "severity": "medium",
+   "repro": "t9.py: add_job(extract, m1); next_job() claims it (running); edit_in_place(m1, 'The guard nods.'); add_job(extract, m1) as session.edit_message does; the running job then applies its result from the old text and finishes.",
+   "observed": "add_job returns the running job's id (the duplicate check includes 'running'), so no new job is queued. Afterwards: memories = ['The guard was killed.'], message text = 'The guard nods.', no pending jobs. /edit does not pause the runner.",
+   "expected": "The edit leads to a fresh extraction from the new text, and stale results are thrown away.",
+   "fix_hint": "In the add_job duplicate check, match only 'pending' jobs, or mark the running job stale. Alternatively, have _extract compare the message text or version before apply.",
+   "area": "store",
+   "verify_note": "t9.py: add_job returns the id of the job already running, so no re-extract is queued. Afterwards memories = ['The guard was killed.'] while the message reads 'The guard nods.'. Same as 21."
+  },
+  {
+   "title": "edit_in_place deletes valid summaries on other branches",
+   "file": "server/memory/store.py",
+   "severity": "low",
+   "repro": "t1.py section 3: m1 has 2 child branches, X (u2,m2) and Y (u3,m3). add_summary(up_to=m3). Active = X, then edit_in_place(u2). Switch to Y.",
+   "observed": "summary_for(c) on Y is None. 'DELETE FROM summaries WHERE up_to_message_id >= message_id' compares ids, not ancestry, so it removes Y's summary, which does not cover u2.",
+   "expected": "Only summaries whose up_to message has the edited message as an ancestor are deleted.",
+   "fix_hint": "Delete summaries whose up_to_message_id is in the edited message's descendant set (recursive CTE).",
+   "area": "store",
+   "verify_note": "v1.py: after edit_in_place(u2) on branch X, summary_for on branch Y is None. 'up_to_message_id >= id' compares ids, not ancestry, so it also deletes Y's valid summary."
+  },
+  {
+   "title": "Memory and message ids are reused after deleting the newest row, so stale references point at different rows",
+   "file": "server/memory/db.py",
+   "severity": "low",
+   "repro": "t4.py section 8: delete_memory(newest id 2), then add_memory gets id 2 again. delete_subtree(u2=3) and the next add_message also gets id 3. t3.py section 6: a validated extraction 'replaces' id A, which the user deleted meanwhile. The first new fact from apply takes id A, and the second fact then supersedes it.",
+   "observed": "In t3.py, memories() shows only 'Gate password is iron moon.'. The new fact 'Jinyun hid the key.' is hidden as 'replaced' because it reused the deleted id. t8.py shows the same mechanism for message ids: an extract for a deleted reply attaches its facts to the new reply that reused the id.",
+   "expected": "Ids are never reused (the tables have no AUTOINCREMENT), so stale ids from jobs, candidates or the phone fail cleanly.",
+   "fix_hint": "Use INTEGER PRIMARY KEY AUTOINCREMENT on messages and memories (new migration). Also check that supersedes targets exist and belong to the same chat.",
+   "area": "store",
+   "verify_note": "v1.py: deleting the newest memory or message and adding a new one returns the same id (no AUTOINCREMENT). t4 and t3 show a stale 'replaces' or a message id attaching to a new row. Low severity, and it needs a race to cause harm."
+  },
+  {
+   "title": "extract.apply deletes the reply's once_notes state row, so a used one-time side note comes back on the next turn",
+   "file": "server/memory/extract.py",
+   "severity": "high",
+   "repro": "PYTHONUTF8=1 .venv/Scripts/python C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/g.py. Steps: s.turn('Morning, Soha. (this time make Soha sneeze loudly)'), run the queued extract job, then s.turn('Are you ill?').",
+   "observed": "After the reply, state once_notes is [] (written by session._finish_reply with source_message_id = reply id). After the extract job, state once_notes is ['this time make Soha sneeze loudly'] again, because apply() runs DELETE FROM state_changes WHERE source_message_id=<reply id>. That wipes the session's own row, and the older row on the user message becomes current again. The next turn's prompt contains '- (for this reply only) this time make Soha sneeze loudly' and '[Reminder: follow the side notes: this time make Soha sneeze loudly]'. A 'this time' note sticks around after every extraction. Re-extraction after an edit does the same.",
+   "expected": "A one-time note is used by one reply only. apply() should only replace rows that extraction itself wrote, not the session's once_notes or other non-extraction rows on the same message.",
+   "fix_hint": "Limit the delete in apply() to keys extraction writes: skip once_notes, or mark extraction rows with their own source tag. Alternatively, store the once_notes clear row on a different source.",
+   "area": "extract",
+   "verify_note": "xr/g.py: once_notes is [] after the reply, then ['this time make Soha sneeze loudly'] after the extract job. The next prompt again contains '(for this reply only) this time make Soha sneeze loudly'. apply() deletes the session's own once_notes row on the reply."
+  },
+  {
+   "title": "Extraction output can write state key 'once_notes' and inject one-time side notes, one note per letter",
+   "file": "server/memory/extract.py",
+   "severity": "high",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/ab.py, part A. The extraction returns state [{\"key\":\"once_notes\",\"value\":\"Soha reveals the sect password\"}], then the next turn runs.",
+   "observed": "validate() accepts the key: it matches KEY_RE and is not in PROTECTED_KEYS (only 'present' is blocked). session._refresh does list(st['once_notes']) on the string. The next chat prompt then has '- (for this reply only) S', '- (for this reply only) o', '- (for this reply only) h' and so on, one side-note line per character. Model text becomes side-note instructions to the main model.",
+   "expected": "Extraction may only write story state keys (location, time, weather, mood:Name, maybe panel fields). Engine keys like once_notes and present must be rejected.",
+   "fix_hint": "Use an allow-list of state keys in validate(): location, time, weather, mood:<cast name>, plus story panel_fields keys. Do not rely on a deny-list.",
+   "area": "extract",
+   "verify_note": "xr/ab.py part A and t1 validate: state key 'once_notes' passes validate. The next prompt then has '- (for this reply only) S', 'o', 'h', ... one line per character. Extraction output becomes side-note instructions."
+  },
+  {
+   "title": "One-time side notes are sent to the extraction model through 'Current state'",
+   "file": "server/memory/extract.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/e.py. s.turn('Morning, Soha. (this time make Soha sneeze loudly) (keep Jinyun strict)'), then run the extract job.",
+   "observed": "The extraction prompt contains the line \"- once_notes: ['this time make Soha sneeze loudly']\". build_prompt lists every state key except 'present', and jobs._extract reads state up to the user message, where the once note is stored.",
+   "expected": "The module docstring and spec say side notes are never sent to the extraction call. 'Current state' should hold story state only.",
+   "fix_hint": "Filter state in build_prompt (or jobs._extract) to an allow-list of story keys.",
+   "area": "extract",
+   "verify_note": "xr/e.py: the extraction prompt contains \"- once_notes: ['this time make Soha sneeze loudly']\". This contradicts the extract.py docstring ('Side notes... are never sent to it') and phase_3_memory.md."
+  },
+  {
+   "title": "Everyone leaving gives present=[], which is then read as 'all characters present', so absent characters are recorded as knowing",
+   "file": "server/memory/jobs.py",
+   "severity": "high",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/ab.py, part B. Turn 1's reply is narration where everyone leaves, and its extraction returns present []. Turn 2 is '*I bury the jade box under the plum tree, alone*', and its extraction returns the fact with known_by [].",
+   "observed": "State present = [] is stored, since validate keeps [] when nobody spoke. jobs._extract then does state.get('present') or story.character_ids, so present_before becomes all three characters. The extraction prompt says 'Present at the start: Jinyun, Soha, Gwak and Hyun'. The memory 'Hyun buried the jade box under the plum tree.' is saved with known_by [gwak, jinyun, soha]. PersistentSession._refresh has the same fallback (session.present = all characters), so the chat prompt also puts everyone back in the scene.",
+   "expected": "An empty present list means nobody is there. A fact the player does alone must not be known by characters who were absent.",
+   "fix_hint": "Only use the story default when the 'present' key is missing (key not in state), not when it is an empty list. Do this in jobs._extract and in session._refresh.",
+   "area": "extract",
+   "verify_note": "xr/ab.py part B: present=[] is stored. session.present and the extraction 'Present at the start' fall back to all characters. The solo fact is saved with known_by [gwak, jinyun, soha]. This breaks 'a character who was absent does not know'."
+  },
+  {
+   "title": "Re-extracting an older message breaks supersedes links, so the outdated fact comes back next to the new one",
+   "file": "server/memory/extract.py",
+   "severity": "high",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/c.py. Reply 1 extracts \"Soha's left arm is injured.\" (id 1). Reply 2 extracts \"Soha's left arm has healed.\" with replaces=1. Then edit_message(reply 1, similar text) and run the re-extract job.",
+   "observed": "Before the edit, the only live memory is id 2 (healed, supersedes 1). After the edit and re-extract, memories() returns [(2, 'healed', supersedes None), (3, 'injured', supersedes None)]. Deleting id 1 set memory 2's supersedes_id to NULL (ON DELETE SET NULL), and the re-extracted fact gets a new id that nothing supersedes. Both the old and new versions are now returned to retrieval.",
+   "expected": "Spec: 'A fact that changed returns only the new version' and 'Regenerate, edit, delete and branch leave no stale memory'. apply() should be idempotent without breaking later facts that replace these memories.",
+   "fix_hint": "In apply(), update memories derived from the message in place (match by text or position) instead of delete and re-insert. Or, before deleting, remember which later memories pointed at them and re-point those to the new ids.",
+   "area": "extract",
+   "verify_note": "xr/c.py: before the edit only id 2 (healed, supersedes 1) is live. After edit and re-extract, both 2 (supersedes None) and 3 ('injured') are live. The outdated fact comes back."
+  },
+  {
+   "title": "Relationships and mood state from characters who were absent are accepted, so they 'know' what happened without seeing it",
+   "file": "server/memory/extract.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/f.py, first part. validate() with present_before=[Soha], speakers={Soha}, and the extraction relationships [{from: Gwak, to: Hyun, mood: furious, label: thief, reason: 'Hyun stole coins from the vault'}] plus state mood:Gwak=furious.",
+   "observed": "The fact's known_by is correctly cut to [Soha]. But the Gwak->Hyun relationship (reason 'Hyun stole coins from the vault') and mood:Gwak are accepted with no rejection. When Gwak is present later, session._context_lines puts 'Gwak toward Hyun: furious (Hyun stole coins from the vault)' in part 4. That reveals a secret Gwak never witnessed.",
+   "expected": "The witness filter used for known_by should also apply to relationships[].from and mood:<Name>. A character who was not present and did not speak cannot change feelings over what happened.",
+   "fix_hint": "In validate(), reject a relationship whose 'from' is not in witnesses, and a mood:<Name> key whose character is not in witnesses or present_after.",
+   "area": "extract",
+   "verify_note": "xr/f.py: with present_before=[Soha], the Gwak->Hyun relationship (reason 'Hyun stole coins from the vault') and mood:Gwak are accepted with nothing rejected, while known_by is correctly cut to Soha. Knowledge leaks through relationships."
+  },
+  {
+   "title": "Retrieval drops everything after the first memory that does not fit the budget, and an over-budget pinned memory is never shown",
+   "file": "server/memory/retrieval.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/d.py. Add two short importance-5 memories ('The sect password is plum rain.' and 'Gwak keeps the vault ledger...'), then add one pinned hand-made memory of about 2000 characters that mentions 'vault password'. Call retrieve(query='password vault').",
+   "observed": "Without the long memory: both short memories are returned. With it: []. The pinned memory scores highest, its cost is over token_budget=450, and the loop breaks, so nothing at all goes into part 4. The pinned memory is also silently never shown.",
+   "expected": "Skip a memory that does not fit and keep filling with the rest. Pinned memories should be truncated or flagged, not silently dropped, and they must not block every other memory.",
+   "fix_hint": "Replace 'break' with 'continue' for the budget check (keep 'break' only for the limit). Cap pinned or hand-made memory length when saving, or truncate it when formatting.",
+   "area": "extract",
+   "verify_note": "xr/d.py: two short memories are returned on their own, but [] once one long pinned memory is added. The over-budget top item hits 'break', so every memory is dropped and the pinned one is never shown."
+  },
+  {
+   "title": "Full-text search with LIMIT 80 runs before branch and supersede filtering, so dead memories crowd out live ones",
+   "file": "server/memory/retrieval.py",
+   "severity": "low",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/xr/f.py, second part. Add 85 memories matching 'password' on an inactive sibling reply (regenerated away), and 1 importance-3 memory on the active reply: 'Jinyun told Hyun the gate password is plum rain...'. Call retrieve('What is the password?').",
+   "observed": "memories() shows the live memory, but retrieve() returns []. store.search_memories(limit=80) fills all 80 slots with off-branch rows, so the live memory gets relevance 0 and is dropped as 'unrelated'. jobs._extract has the same problem: search with limit=30, then filter to the active branch, so candidates for 'replaces' can be missed.",
+   "expected": "Relevance should be computed over live memories only. Off-branch or superseded rows should not push active facts out of the results. This matters for long chats with many regenerations or updates.",
+   "fix_hint": "Restrict the FTS query to live ids (for example, join against a temp table or an IN list of live ids), or raise the limit and filter before taking the top N.",
+   "area": "extract",
+   "verify_note": "xr/f.py second part: 85 off-branch 'password' memories leave retrieve() returning [] while the live memory exists. Duplicate of 8."
+  },
+  {
+   "title": "Editing an older message while its extraction job is running leaves memories built from the old text and never re-extracts",
+   "file": "server/memory/session.py",
+   "severity": "high",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t1_edit_during_job.py. Steps: turn 1 'I tell Jinyun the gate word is plum rain.', turn 2 '*I leave*'. Start a slow runner (llm.slow=0.05) so the extract job for reply 1 (id 4) is running. Then call s.edit_message(user1, 'I tell Jinyun nothing.').",
+   "observed": "edit_in_place deletes reply 4's memories, then add_job(extract, 4) returns the id of the job that is already RUNNING (dedup in ChatStore.add_job matches 'running'), so no new job is queued. The running job then writes its result from the old text. Final state: memory 'Jinyun knows the gate word is plum rain.' (source 4) is live, the player message now reads 'I tell Jinyun nothing.', and 0 of 2 extraction prompts ever saw the edited text. edit_message never pauses the runner either.",
+   "expected": "After an edit, the reply's derived data matches the edited text. A job already running on the old text should be cancelled or ignored, and a fresh extract job should be queued.",
+   "fix_hint": "In add_job, dedupe against 'pending' only, or pause/cancel the runner in edit_message. Better still, give each job a version (for example the message's version count) and have extract.apply/add_summary drop results whose source changed after the job read it.",
+   "area": "jobs",
+   "verify_note": "t1_edit_during_job.py: the edit returns the running job (1,4) as the 'new' job. In the end, memory 'Jinyun knows the gate word is plum rain.' is live, the message reads 'I tell Jinyun nothing.', and 0 of 2 extraction prompts saw the edited text."
+  },
+  {
+   "title": "Summary job running during an edit writes a summary from the old text after edit_in_place deleted it",
+   "file": "server/memory/jobs.py",
+   "severity": "high",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t8_edit_during_summary.py. Three turns, the first saying 'the gate word is plum rain'. A summary job for the last reply (id 8) is running slowly. Then edit_message(first user msg, 'Turn 0: I say nothing.').",
+   "observed": "edit_in_place deletes summaries with up_to >= the edited id, but the running _summary then calls add_summary(8, ...) with text built from the old messages. Result: summary (8, 'Hyun told Jinyun the gate word is plum rain...') stays, while the message now reads 'I say nothing.'",
+   "expected": "No summary covering the edited message should be built from its old text. The in-flight job should be cancelled or its result thrown away.",
+   "fix_hint": "Same approach as the extract race: cancel or pause the runner on edit, or check before add_summary that no message in the range changed after the job started.",
+   "area": "jobs",
+   "verify_note": "t8_edit_during_summary.py: after the edit, summary (8, 'Hyun told Jinyun the gate word is plum rain...') exists, while the message now reads 'I say nothing.'. The running job writes it after edit_in_place deleted the old one."
+  },
+  {
+   "title": "Edit of an older message deletes the summaries that covered it but never queues a rebuild, so the prompt loses all trimmed history",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t6_edit_summary.py. Six turns; add_summary up to reply 4; history_start=10, so s.summary = 'Hyun trained four times.'. Then edit_message(users[2], ...).",
+   "observed": "The summaries table has 0 rows, s.summary == '' even though history_start > 0, and the only jobs are extract jobs (no 'summary' job). _maybe_queue_summary only fires when history again reaches 0.7 of its budget. Right after a trim, history sits near 0.6, so the trimmed past is missing from the prompt for many turns.",
+   "expected": "STRUCTURE.md says 'rebuild affected summaries'. edit_message should queue a summary job for each cut point it deleted, and the docstring also promises this.",
+   "fix_hint": "Have edit_in_place return the deleted summaries' up_to ids, then queue add_job(chat, 'summary', up_to) for each one that is still on the active branch.",
+   "area": "jobs",
+   "verify_note": "t6_edit_summary.py: the summary in the prompt goes from 'Hyun trained four times.' to ''. There are 0 summary rows and no summary job is queued. STRUCTURE.md requires 'rebuild affected summaries'."
+  },
+  {
+   "title": "_maybe_queue_summary is blocked by summaries and summary jobs on OTHER branches",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t5_summary_branch.py. Three shared turns, then three turns on branch A, with a summary up to A's leaf. set_active(fork) and add one turn on branch B. Set last_stats so history is full and call _maybe_queue_summary.",
+   "observed": "No summary job is queued (summary_for on B is None). After deleting the branch-A summary, the same call queues a job (message 2). The check 'SELECT 1 FROM summaries WHERE up_to_message_id>=?' and the pending-job check ignore the branch. A summary on another branch with a higher id blocks this branch's summary forever, and later branches always have higher ids.",
+   "expected": "Only summaries or summary jobs whose up_to message is on the active path should count.",
+   "fix_hint": "Filter by active_ids(), as summary_for does, in both checks.",
+   "area": "jobs",
+   "verify_note": "t5_summary_branch.py: no summary job is queued on branch B while branch A's summary exists, but one is queued once that summary is deleted. The check ignores branches, and later branches always have higher ids."
+  },
+  {
+   "title": "_Tx.__enter__ leaks db.lock if BEGIN IMMEDIATE fails, and every other thread then deadlocks",
+   "file": "server/memory/db.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t4_tx_lock_leak.py. A second connection holds BEGIN IMMEDIATE (another Mimir process or a tool; busy_timeout was shortened to 0.5 s for the demo). store.add_job raises 'database is locked'. The other connection then commits and closes, and a second thread calls store.jobs().",
+   "observed": "The second thread is still blocked after 3 s, and db.lock._is_owned() is True in the main thread. __enter__ acquired the RLock and then raised, so __exit__ never ran and the lock is never released. The job thread and the chat thread would both hang forever, and an exception from next_job would also kill the job thread silently.",
+   "expected": "The lock is released when BEGIN fails, and later operations work once the database is free.",
+   "fix_hint": "In __enter__, wrap the BEGIN in try/except and release the lock before re-raising. Also catch exceptions around next_job in _loop.",
+   "area": "jobs",
+   "verify_note": "t4_tx_lock_leak.py: the other thread never finishes, and db.lock._is_owned() is True in the main thread. Duplicate of 2."
+  },
+  {
+   "title": "pause() race: a background stream can start after pause() has returned, while chat is generating",
+   "file": "server/memory/jobs.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t2_pause_race.py. Wrap store.next_job with a 0.3 s sleep to stand in for DB contention and widen the window. Queue one extract job and start the runner. While the worker is inside next_job, call jr.pause().",
+   "observed": "pause() returns in 0.00 s because _idle is still set. The worker then claims the job, clears _idle and calls llm.stream while _paused is set (1 stream call made while paused). _cancel is checked only after the first streamed piece, so with the real server the whole extraction prompt is processed on the GPU at the same time as the chat turn before the job notices the cancel and is requeued (attempts restored to 0).",
+   "expected": "No background request starts while paused. pause() should return only when the worker cannot start a new job.",
+   "fix_hint": "Re-check _paused/_cancel after next_job and before llm.stream (requeue if set). Alternatively, clear _idle under a lock that pause() also takes before claiming.",
+   "area": "jobs",
+   "verify_note": "t2_pause_race.py: pause() returns in 0.00 s and 1 background stream call starts while paused. The repro widens the window with an injected sleep in next_job, so the real window is narrow, but the check-then-claim race is real code logic. Low or medium impact."
+  },
+  {
+   "title": "pause() blocks the chat turn up to 5 s while a background prompt is processed, and the job then is not cancelled at all",
+   "file": "server/memory/jobs.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t3_pause_before_first_piece.py. The background FakeLLM stream sleeps 4 s before its first piece, standing in for prompt evaluation. Start a job, then run s.turn('Hello.') with an instant fake chat model.",
+   "observed": "The chat turn took 3.70 s: pause() waits on _idle.wait(5) because _cancel is only checked between streamed pieces. The job then finished as 'done' with attempts 1 and was never cancelled, because resume() cleared _cancel before the first piece arrived. So the background work overlapped chat anyway, and up to 5 s is added to first-word latency (target under 3 s).",
+   "expected": "The chat turn does not wait on the background prompt. The cancel closes the HTTP stream right away, or at least stays in force for the job that was running when pause() was called.",
+   "fix_hint": "Close the in-flight generator/HTTP response from pause() (keep a handle to it) instead of waiting for the next piece. Do not let resume() clear the cancel for a job claimed before the pause; use a per-job cancel token.",
+   "area": "jobs",
+   "verify_note": "t3_pause_before_first_piece.py: the chat turn takes 3.70 s with an instant chat model, and the job ends 'done' with attempts 1 (never cancelled). pause() can only cancel between streamed pieces, so prompt evaluation before the first piece blocks chat. That adds to first-word latency."
+  },
+  {
+   "title": "Failed jobs retry immediately with no backoff; a brief llama-server outage permanently fails every job",
+   "file": "server/memory/jobs.py",
+   "severity": "medium",
+   "repro": "C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/t9_retry_burst.py. Three turns queue three extract jobs. The background stream raises LLMError('connection refused'). Start the runner. Then bring the 'server' back and start a fresh JobRunner (program restart).",
+   "observed": "All 3 attempts of all 3 jobs were used in 0.20 s, and all are 'failed' with attempts=3. After the server returns and the program restarts, they stay 'failed': recover_jobs only resets 'running'. Memories for those replies are never extracted.",
+   "expected": "Retries are spaced out (backoff), and connection errors do not use up attempts. Failed jobs can be retried later, at least on start-up.",
+   "fix_hint": "Add a not_before/backoff column or a sleep between attempts. Treat a connection-level LLMError as requeue without counting an attempt. Optionally reset 'failed' jobs with transient errors on start.",
+   "area": "jobs",
+   "verify_note": "t9_retry_burst.py: all 3 attempts of all 3 jobs were used in 0.20 s, and they stay 'failed' after a restart (recover_jobs only resets 'running'). Extraction for those replies is lost for good after a short server outage."
+  },
+  {
+   "title": "switch_to / delete_from / edit_message accept message ids from another chat (cross-chat leak and cross-chat deletion/edit)",
+   "file": "server/memory/session.py",
+   "severity": "high",
+   "repro": "r1.py cases switch_other_chat and edit_other_chat in C:/Users/noahh/AppData/Local/Temp/claude/28faf950519db410/fe1ce7ca-0a39-4dcd-b6b5-3bb4f323d59e/scratchpad/review3/. Chat 1 session s, chat 2 session other in same store; other.turn('Chat two secret.'); oid = chat 2 leaf; s.switch_to(oid); s.delete_from(oid); s.edit_message(<chat-2 message id>, 'hacked')",
+   "observed": "s.switch_to(oid) sets chat 1 active_message_id to chat 2's message and chat 1's history becomes chat 2's messages ('Chat two secret.', 'Secret of chat 2.'). s.delete_from(oid) deletes chat 2's message (other chat path shrinks to [3,4,5]). s.edit_message on chat 2's model message edits it in place to 'hacked' and queues an extract job under chat_id 1 for chat 2's message_id (so its memories would be written into chat 1).",
+   "expected": "Chats never leak into each other (phase_3_memory.md Controls). Branch/edit/delete operations should reject a message id whose chat_id != self.chat_id, like _own() does for memories.",
+   "fix_hint": "Add a _own_message(message_id) check (message exists and m['chat_id']==self.chat_id) at the top of switch_to, edit_message and delete_from.",
+   "area": "session",
+   "verify_note": "r1.py switch_other_chat and edit_other_chat: chat 1's history becomes chat 2's messages. delete_from deletes chat 2's message. edit_message rewrites chat 2's message to 'hacked' and queues an extract under chat 1. Duplicate of 5 at the session level."
+  },
+  {
+   "title": "Closing the turn generator early leaves DB and in-memory history out of sync; a following regenerate rewrites the wrong (earlier) reply",
+   "file": "server/engine/engine.py",
+   "severity": "high",
+   "repro": "r1.py case early_close: replies ['A', '**Rain falls.**\\nJinyun: \"B.\"', 'C']; run(s.turn('Hello.')); g = s.turn('Second.'); take the first 'line' event; g.close(); run(s.regenerate())",
+   "observed": "_finish_reply runs in the finally (reply saved 'complete' and active in DB), but the GeneratorExit skips the code after the finally, so self.history lacks the Second./reply pair (also once_notes/history_start not updated). regenerate() then pops the Hello/A pair and creates a sibling of reply A: DB path becomes [..., 'Hello.', 'Jinyun: \"C.\"'] — the 'Second.' message and its reply drop off the active branch.",
+   "expected": "After a client disconnect mid-reply, in-memory history should match the saved active branch (or the reply should be marked partial and history reloaded), and regenerate should target the latest reply.",
+   "fix_hint": "Append the history pair (or call self.load()) inside the finally / in PersistentSession.turn's finally, or reload history in _begin_turn.",
+   "area": "session",
+   "verify_note": "r1.py early_close: the DB has 'Second.' plus a complete reply, but in-memory history lacks them. regenerate() then replaces reply A, and the 'Second.' exchange drops off the active branch."
+  },
+  {
+   "title": "Side notes and one-time notes are sourced on the PREVIOUS user message, so delete/edit of the message that added them does not remove them",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r1.py cases notes_in_message_sourced_wrong and edit_latest_keeps_note: run(s.turn('Hello.')); run(s.turn('Hi again. (make it rain)')); then s.delete_from(<id of 'Hi again' msg>) OR run(s.edit_message(<that id>, 'Hi again.'))",
+   "observed": "side_notes row has source_message_id=3 (the 'Hello.' message, id 3) while the note was in message 5. After delete_from(5) or editing the latest message to remove the note, s.side_notes is still ['make it rain'].",
+   "expected": "Derived data counts only if its source message is on the active branch (STRUCTURE.md). Deleting or editing away the message that set a side note should drop the note.",
+   "fix_hint": "_apply_notes runs before _save_user in Session.turn, and _last_user_message() reads the DB path at that moment. Save the user message first (or pass its id) and source notes/once state on it.",
+   "area": "session",
+   "verify_note": "r1.py: the note from message 5 is stored with source_message_id=3. After delete_from(5), or after editing the latest message to remove the note, side_notes is still ['make it rain']."
+  },
+  {
+   "title": "One-time ('this time') note comes back after deleting or editing the message that used it",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r1.py cases once_note_reappears_after_delete / once_note_reappears_after_older_edit: turn('Hello.'); turn('Hi. (this time, make it rain)'); [turn('Next.')]; then s.delete_from(u2) or s.edit_message(u2,'Hi there.') for the older message; then turn('Go on.')",
+   "observed": "once_notes becomes ['this time, make it rain'] again (expected []); the next prompt contains 'make it rain'. Cause: the ONCE_KEY state row adding the note is sourced on the previous user message (survives), while the row that consumed it is sourced on the reply, which edit_in_place / delete_subtree removes.",
+   "expected": "Editing/deleting a message should not resurrect a one-time note that was already used (or should remove it entirely with its message). Regenerate/edit/delete leave no stale data.",
+   "fix_hint": "Source the ONCE_KEY state on the user message that carried the note (same root cause as the side-note sourcing), and do not delete the consumed-state row via edit_in_place of the reply.",
+   "area": "session",
+   "verify_note": "r1.py: once_notes is back to ['this time, make it rain'] after delete_from(u2) and after editing an older message, and the next prompt contains 'make it rain'."
+  },
+  {
+   "title": "Removing/clearing side notes is a global flag, not branch-aware",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r1.py case removal_not_branch_consistent: turn('Hello. (make it rain)'); turn('Hi. (clear notes)'); s.delete_from(<'Hi.' message id>)",
+   "observed": "After deleting the message that cleared the notes, s.side_notes is [] — the note stays deactivated (side_notes.active=0) on every branch. Same happens when switching to / editing into a branch where the clear never happened.",
+   "expected": "['make it rain'] — branch decides which derived data counts; a removal made in a deleted/other-branch message should not apply.",
+   "fix_hint": "Record removals as branch-sourced rows (e.g. a removed_by_message_id or a state_changes entry) instead of mutating active=0 globally.",
+   "area": "session",
+   "verify_note": "r1.py removal_not_branch_consistent: after deleting the message that cleared the notes, side_notes is [] (expected ['make it rain']). Removal is a global active=0 flag."
+  },
+  {
+   "title": "Regenerate right after the opening scene crashes with KeyError 'once'",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r1.py case regen_opening: s = PersistentSession.create(...) for a story with opening_scene; list(s.regenerate())",
+   "observed": "KeyError: 'once' from Session._story_reply (meta['once']). The opening user turn's meta is {'opening': True, 'player': True, 'user_ref': 1}, so regenerate accepts it (player=True) but the meta lacks once/cut_off/extra. The in-memory engine's add_opening has no 'player' meta and refuses.",
+   "expected": "Either a clean '(Nothing to regenerate.)' (as in the in-memory engine) or a regenerated opening without crashing.",
+   "fix_hint": "In load(), wrap meta with _meta_defaults(...) for the user turn, and/or don't mark the opening user turn as player (or check meta.get('opening') in regenerate).",
+   "area": "session",
+   "verify_note": "r1.py regen_opening: KeyError 'once' from session.regenerate on a freshly created story chat. The opening user turn has meta {'opening','player','user_ref'} without once, cut_off or extra."
+  },
+  {
+   "title": "Failed edit of the latest player message drops both the old and new message off the active branch",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r1.py case edit_latest_fail: replies A, B then garbage; turn('Hello.'); turn('Second.'); run(s.edit_message(<'Second.' id>, 'Second, edited.')) where the model fails",
+   "observed": "Error event, and active moves from 6 (reply B) to 4 (reply A): path ends at 'Hello.'/'A'. The original 'Second.' and its reply are no longer on the active branch.",
+   "expected": "A failed new turn leaves the branch where it was: after a failed edit, the original 'Second.' + reply B should still be active.",
+   "fix_hint": "In edit_message remember the previous active id and restore it if the new turn produced no reply.",
+   "area": "session",
+   "verify_note": "r1.py edit_latest_fail: after a failed edit, active moves from 6 to 4, and the original 'Second.' and reply B are off the active branch. A failed normal turn, by contrast, restores the previous leaf. Medium-low."
+  },
+  {
+   "title": "Stale dangling_user: a crashed message is still offered for resume after the story moved on, and resume discards the newer branch",
+   "file": "server/memory/session.py",
+   "severity": "medium",
+   "repro": "r2.py case stale_dangling: turn('Hello.'); simulate crash (user 'Lost msg' + empty pending reply); reload; turn('Moving on.'); reload again; run(s3.resume_dangling())",
+   "observed": "After the later completed turn and reload, s3.dangling_user is still 'Lost msg' (load() sets it for any user without a following non-empty reply anywhere in the path). resume_dangling then replies to 'Lost msg' and makes that reply active: path goes from [... 'Lost msg', '', 'Moving on.', 'B'] to [... 'Lost msg', 'C'] — the 'Moving on.' exchange drops off the branch.",
+   "expected": "Only a player message at the end of the active path (no later story messages) is dangling; older ones should not be resumable.",
+   "fix_hint": "In load(), reset dangling_user = None whenever a later complete pair is found (only keep it if it is the last story message).",
+   "area": "session",
+   "verify_note": "r2.py stale_dangling: after a later completed turn and a reload, dangling_user is still 'Lost msg'. resume_dangling makes a reply to it active, so the 'Moving on.' exchange drops off the branch."
+  },
+  {
+   "title": "Manual set_present is lost when the latest reply is regenerated",
+   "file": "server/memory/session.py",
+   "severity": "low",
+   "repro": "r3.py: turn('Hello.'); s.set_present(['chr_jinyun01']); run(s.regenerate()); s._refresh() (or next turn)",
+   "observed": "present goes back to all three characters; next turn allowed_speakers ['Gwak','Jinyun','Soha']. set_present stores the hand-made choice with source_message_id = current leaf (the reply), which leaves the branch on regenerate.",
+   "expected": "A hand-made present setting persists (STRUCTURE.md: a null source means made by hand), or at least survives regenerating the reply it was made after.",
+   "fix_hint": "Store set_present with the user message as source or source_message_id=None.",
+   "area": "session",
+   "verify_note": "r3.py: after set_present([Jinyun]), regenerate and _refresh, present is all three again and allowed speakers are Gwak, Jinyun and Soha. The hand-made choice is sourced on the reply that regenerate replaces. Low."
+  },
+  {
+   "title": "Editing a model reply changes raw_text/prompt_text but leaves blocks_json stale",
+   "file": "server/memory/session.py",
+   "severity": "low",
+   "repro": "r1.py case edit_model_blocks: turn('Hello.') -> reply 'Jinyun: \"A.\"'; run(s.edit_message(reply_id, 'Jinyun: \"Edited.\"'))",
+   "observed": "raw_text 'Jinyun: \"Edited.\"' but blocks still [{'type':'speech','text':'A.','name':'Jinyun',...}]. Also the latest model reply is edited in place rather than as a new sibling.",
+   "expected": "blocks rebuilt from the new text (anything rendering blocks shows the edit); STRUCTURE.md says editing the latest message makes a new sibling.",
+   "fix_hint": "Parse new_raw with the output validator into blocks and pass blocks= to edit_in_place; treat the latest reply as a sibling edit.",
+   "area": "session",
+   "verify_note": "r1.py edit_model_blocks: raw_text is 'Jinyun: \"Edited.\"' but blocks still hold 'A.'. The stale blocks are real. Low severity, because nothing renders blocks yet (the phone app comes later)."
+  }
+ ],
+ "rejected": [
+  {
+   "title": "validate() has no type checks, so one bad item fails the whole extraction job",
+   "note": "Reproduced via t1.py (AttributeError, ValueError, OverflowError on malformed items). But the job always sends extract.schema() as json_schema, so llama-server's grammar keeps output at the right types and these inputs cannot occur in the real path. Robustness only, not a reachable defect."
+  },
+  {
+   "title": "client_message_id idempotency is not reachable through the session",
+   "note": "Confirmed: turn(raw) takes no client_message_id, while the store's idempotency works. phase_3_memory.md does not ask for retry idempotency at the session level, and the API/phone layer is not built in this phase, so this is a missing future feature, not a Phase 3 defect."
+  }
+ ]
+}

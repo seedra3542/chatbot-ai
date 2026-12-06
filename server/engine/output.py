@@ -17,7 +17,8 @@ NOTE_RE = re.compile(r"^\(([^()\n]+)\)$")
 META_RE = re.compile(r"\b(?:the user|user's|as an ai|this (?:scene|reply|response)|the (?:scene|reply) (?:is|needs|requires)|"
                      r"i (?:need|will|must|should) (?:to )?(?:know|continue|wait|write|make sure|ensure)|"
                      r"(?:hit|meet|follow) (?:all )?the requirements|word count|line count|self-correction|"
-                     r"the scene is (?:set|ready|locked|suspended)|ready for (?:the user|\w+'s next))", re.I)
+                     r"the scene is (?:set|ready|locked|suspended)|ready for (?:the user|\w+'s next)|"
+                     r"(?:writing )?stage \d+(?: of \d+)?\b|stage (?:complete|done))", re.I)
 
 
 # ---------------------------------------------------------------------- grammar
@@ -25,7 +26,7 @@ def _gbnf_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def build_grammar(speaker_names, max_lines=8, side_note_only=False, min_lines=1):
+def build_grammar(speaker_names, max_lines=8, side_note_only=False, min_lines=1, allow_note=True):
     """GBNF for llama.cpp. Speakers are limited to the given names (the player's name is never included).
     The model cannot end the reply before min_lines lines, nor write more than max_lines."""
     if side_note_only:
@@ -41,7 +42,8 @@ def build_grammar(speaker_names, max_lines=8, side_note_only=False, min_lines=1)
     # A (note) to the user may only be the very last line, after the minimum: mid-scene the model must keep the
     # story going instead of handing the turn back ("(What does Hyun do?)").
     return (
-        f'root ::= line ("\\n" "\\n"? line){{{least},{max(least, rest - 1)}}} ("\\n" "\\n"? note)?\n'
+        (f'root ::= line ("\\n" "\\n"? line){{{least},{max(least, rest - 1)}}} ("\\n" "\\n"? note)?\n'
+         if allow_note else f'root ::= line ("\\n" "\\n"? line){{{least},{rest}}}\n') +
         'line ::= dir | speech\n'
         'dir ::= "**" [^*\\n ] [^*\\n]{1,600} "**"\n'
         f'speech ::= name ": \\"" [^"\\n ] [^"\\n]{{0,600}} "\\""\n'
