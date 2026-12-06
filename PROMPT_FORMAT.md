@@ -39,7 +39,7 @@ Order matters for prompt-cache reuse: anything that changes often goes late.
 | 1 | system turn | Rules, content rules, story (title, setting, tone, rules), one-line cast, player profile | Never during a chat | rules 600 + profile 300 |
 | 2 | system turn, after part 1 | Full cards of characters in the scene, always-on lore, summary of older events | When the cast present changes or the summary is rebuilt | story and cards 1800, summary 700 |
 | 3 | user/model turns | Recent messages, append only, never reformatted | Grows every turn, trimmed in large blocks | 3000 |
-| 4 | final user turn, before the message | `[Now]` block: who is present, retrieved lore (with `known only to:` tags), active side notes, cut-off cue, out-of-character questions | Every turn | 800 |
+| 4 | final user turn, before the message | `[Now]` block: who is present, who speaks this reply, retrieved lore (with `known only to:` tags), active side notes (new ones marked), overused phrases to avoid, opening hint, emotion cue, cut-off cue, out-of-character questions | Every turn | 800 |
 | 5 | final user turn | `[Player]` and the player's message | Every turn | (inside part 4's 800) |
 | reply | model turn | Mimir's reply | | 600 |
 
@@ -108,6 +108,21 @@ The engine parses the raw message (`server/engine/parser.py`) and shows only the
 - Notice the emotion in the player's words and actions, and respond to it
 - Don't overdo it: use these only when they fit the character and the moment
 
+## 5b. Variety and emotion steering (config `[quality]`, all on by default)
+Lines the engine may add to part 4:
+```
+Speaking in this reply: Soha. Jinyun, Gwak may act in narration or stay silent, but do not speak.
+- make it start raining (NEW: make it clearly visible in this reply)
+Overused lately, do not use in this reply: "hohoho", "little one".
+Open this reply with a spoken line or a very short action, not a scene description.
+The character Hyun is talking to reacts to the feeling behind Hyun's words and actions, in their own voice. Never describe Hyun's feelings yourself: show only the characters' responses. Harsh characters stay harsh but are never cruel to someone genuinely hurting; let any hidden warmth from their card show in one small word or action.
+```
+After the player's message, when notes are active: `[Reminder: follow the side notes: ...]`. This text is part of the prompt only and is not stored in history.
+
+- **Who speaks.** In story mode the engine picks 1-2 speakers. Addressed characters come first (by short name, full name or role word: teacher means "master", elder means "elder"). If nobody is addressed, the conversation focus from the last turn carries over. Otherwise the characters who spoke least recently are picked. A second speaker is added sometimes (30%, or always for "everyone"). The grammar and the line checks only allow the chosen names, with at most 2 distinct speakers per reply
+- With `emotion_hint` on, the Emotion rules in part 1 are replaced by the stronger version (`EMOTION_RULES` in `prompt.py`), and `VARIETY_RULE` is added
+- Training data (Phase 6) must use the same part 4 lines, so the model learns to follow them
+
 ## 6. Part 4 in history: drop or keep (Phase 2 experiment)
 
 See `reports/phase_2.md`, section "Part 4 experiment". Decision: **drop**. The engine stores part 4 with each user turn (`Turn.state`) so a regenerate reuses it, but past user turns in the prompt contain only part 5.
@@ -131,4 +146,5 @@ Jinyun: "Again. From the first stance."
 
 ## 9. Known limits
 - The check for writing the player is a keyword and clause heuristic. It catches the common cases ("You nod", "Hyun steps back", "your heart pounds"), but not every possible phrasing. Its measured false-positive and false-negative rates are in the Phase 2 report
-- In story mode the base model tends to give every present character a line in a fixed order. Phase 6-7 training should fix this
+- Narration lines must end like a finished sentence (`.`, `!`, `?`, `…`, a closing quote or bracket, or a dash), otherwise they are regenerated
+- Sampler: temperature 0.8, top_p 0.95, min_p 0.05, DRY (0.8 / 1.75 / 2 / last 8192 tokens). XTC was tested and rejected

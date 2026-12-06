@@ -10,7 +10,21 @@ from .config import ROOT
 
 
 class LLMError(Exception):
-    pass
+    """fatal=True: the server refused the request itself (HTTP 4xx), so retrying cannot help."""
+
+    def __init__(self, message, fatal=False):
+        super().__init__(message)
+        self.fatal = fatal
+
+
+def _http_error(e):
+    if isinstance(e, urllib.error.HTTPError):
+        try:
+            msg = json.loads(e.read()).get("error", {}).get("message", str(e))
+        except Exception:
+            msg = str(e)
+        return LLMError(f"llama-server refused the request ({e.code}): {msg}", fatal=400 <= e.code < 500)
+    return LLMError(f"llama-server request failed: {e}")
 
 
 class LlamaServer:
@@ -74,7 +88,7 @@ class LlamaServer:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read())
         except urllib.error.URLError as e:
-            raise LLMError(f"llama-server request failed: {e}") from e
+            raise _http_error(e) from e
 
     def tokenize(self, text, special=True):
         """Token ids for text. special=True parses control tokens like <|turn>."""
@@ -97,7 +111,7 @@ class LlamaServer:
         try:
             resp = urllib.request.urlopen(req, timeout=600)
         except urllib.error.URLError as e:
-            raise LLMError(f"llama-server request failed: {e}") from e
+            raise _http_error(e) from e
         try:
             for raw in resp:
                 line = raw.decode("utf-8", "replace").strip()

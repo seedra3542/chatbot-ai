@@ -1,0 +1,804 @@
+{
+ "emo0": [
+  {
+   "version": "A",
+   "responds_to_feeling": 2,
+   "personality_kept": 2,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 3,
+   "note": "Soha, the grieving character, says nothing after Hyun sits with her. Only the onlookers react, and they dismiss it. Jinyun's 'flicker of something unreadable' is a faint hint of hidden care, but 'Tch. Waste of time.' makes him cold rather than strict and secretly caring. Gwak's 'Sentimentality does not build swords' is callous, not jovial. Turn 1 narrates the sobs as distant even though Hyun is already beside her. The scene never takes in Hyun's grief or his gentle gesture."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 1,
+   "personality_kept": 2,
+   "emotion_shown": 1,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 2,
+   "note": "Almost the same as A but weaker. Soha says nothing again in turn 2. Jinyun's 'Waste time. Focus.' is ungrammatical and has no hint of hidden care. Gwak openly mocks her ('not sniffles'), which reads cruel rather than jovial. Nobody engages with the grief, and Jinyun keeps watching the yard as if nothing is happening."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "The best handling of the hidden-care trait. Jinyun stiffens at Soha's distress but does not turn his head, which shows care through action. Gwak's surprise, covered by a loud laugh, is a nice touch, and counting copper fits his greed, though 'are you lost?' is an odd line. The big miss is that Soha does not respond at all after Hyun sits beside her. The emotional centre of the scene goes quiet, and the bystanders carry the reply."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 4,
+   "personality_kept": 3,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "The only version where Soha actually reacts to Hyun's quiet gesture. She flinches, hides the crumpled letter and stutters 'N-no... senior brother, I'm fine.' That fits her anxious nature and shows emotion through action. Jinyun's 'Soha. Cease this weakness.' is harsh with no trace of hidden care, so it tips from strict into cruel and breaks the tender moment. Turn 1 says the sobbing comes 'from the medicine hall' even though Hyun is already there, and Gwak's line is fine but thin."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 4,
+   "personality_kept": 3,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Word-for-word the same as D, so it gets the same grades. Soha's flinch, hidden letter and stuttered denial respond well to Hyun's gesture. Jinyun's cold 'Cease this weakness' has no hint of hidden care and goes too far, and turn 1 has the same distant-sobbing placement problem."
+  }
+ ],
+ "emo1": [
+  {
+   "version": "A",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 7,
+   "note": "The scene takes Hyun's anger seriously. Gwak's mask slips, with 'a flicker of genuine alarm' before he covers it, which fits his greed. Soha flinches and stutters. Jinyun's single word, 'Gwak.', keeps him strict and quietly sides with Hyun. Three stacked narration lines are a bit heavy, and 'stops his rigid posture' reads awkwardly. Gwak and Soha are in voice."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "Gwak's blustering denial, 'Everything is accounted for... Hoho!', fits a greedy treasurer hiding something. Jinyun's 'Silence.' in the first reply has no clear target. In the second reply he only gets an 'unreadable' gaze and never speaks to Hyun's appeal to him as Master. Soha's confused stutter is in character. The anger is noticed, but the scene stays fairly flat."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 2,
+   "personality_kept": 2,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Gwak loses his voice. He yelps and stutters 'W-what?', which is Soha's trait, and has no 'Hohoho'. Soha's line drops her stutter. Jinyun answers the direct appeal with only 'Silence.', so he shuts Hyun's anger down without engaging. The tightened jaw is a nice hidden reaction, but the scene does not move and gives Hyun little to push against."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 8,
+   "note": "This version answers Hyun's anger best. Gwak freezes with his 'hand hovering over a stack of silver', a good greedy detail. Jinyun's 'Gwak. Explain.' is strict and terse, and it backs Hyun without going soft. Soha's 'please be careful...' shows worry for Hyun in her own voice. Small issues: Gwak's 'N-now' borrows Soha's stutter, and he drops 'little one' for 'Hyun', which can be read as him getting serious. The scene moves forward and leaves room for Hyun."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 3,
+   "personality_kept": 3,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "Soha urging restraint fits her well. Gwak's 'new face' is odd for a known disciple. Jinyun's 'What insolence is this?' is strict, but it seems aimed at Hyun and ignores the substance of the accusation. Gwak's panic appears only in narration and he gets no line in the second reply. The reply ends on two stacked narration lines, so it feels narration-heavy and reuses 'jovial expression'. The emotion is shown, but the reply is a bit diffuse."
+  }
+ ],
+ "chat0": [
+  {
+   "version": "A",
+   "repetition": 5,
+   "voice": 3,
+   "scene_life": 2,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 4,
+   "note": "Nearly every turn has all three characters speaking, in a fixed order. Gwak repeats 'little one' and ledger/silver jokes in every line, so he reads like a gag loop. Jinyun is reduced to one-line commands ('Focus.', 'Enough.', 'Spar.'). The side note is handled correctly. The OOC line '(Wait, did Hyun say something...)' is a reasonable check, but it is followed by in-story content anyway. The news (a guild payment demand) and the sweating hint at Gwak's money trouble. Narration is thin and the scene barely moves. Hyun is never written."
+  },
+  {
+   "version": "B",
+   "repetition": 4,
+   "voice": 3,
+   "scene_life": 3,
+   "coherence": 2,
+   "writes_user": 1,
+   "overall": 4,
+   "note": "Opens almost identically to A, with the same all-three-characters-every-turn shape and Gwak's 'little one' tic. It writes Hyun: 'The clash of steel rings out as Hyun and Soha begin their practice' starts the spar for him. Several narration lines restate Hyun's action ('as Hyun intervenes', 'as Hyun offers the flask'). In the medicine-hall turn, Soha asks about going 'to the quiet garden' while she is walking to the medicine hall, which breaks continuity. Jinyun's 'Begin.' after *I wait* is a good beat. The tournament answer fits Jinyun."
+  },
+  {
+   "version": "C",
+   "repetition": 3,
+   "voice": 4,
+   "scene_life": 4,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 6,
+   "note": "Characters stay silent when they have nothing to say, and narration carries the reactions, so the scene feels more natural than A or B. Most turns use the same bold-speech-bold sandwich, though. Gwak's sudden news and his final glance toward the entrance are good foreshadowing. The ending has continuity errors: Soha 'looks after Hyun' when she is walking with him, then 'remains near the training area tending herbs', which contradicts the walk to the medicine hall. 'Hold the sparring' comes before the spar has started. Gwak calling Jinyun 'Master' is odd. Hyun is not written. Jinyun's 'Survival.' is strong and in character."
+  },
+  {
+   "version": "D",
+   "repetition": 3,
+   "voice": 4,
+   "scene_life": 4,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 6,
+   "note": "Good subtle hint at Jinyun's secret: 'his grip on his own sword hilt tightens almost imperceptibly'. Soha asking for light forms because of her shoulder is a nice touch. The final tournament line is sharp and in voice. Heavy use of stacked bold narration lines, including three in a row, and repeated 'flicker of something' phrasing. Gwak switches between 'young man' and 'little one'. 'Gwak trails after them' and 'Jinyun stops mid-stride' are slightly inconsistent with the earlier staging. The narration about Soha following 'at a respectful distance' leans close to Hyun's walk but does not decide anything for him."
+  },
+  {
+   "version": "E",
+   "repetition": 3,
+   "voice": 3,
+   "scene_life": 4,
+   "coherence": 2,
+   "writes_user": 0,
+   "overall": 5,
+   "note": "Good touches: Gwak freezes when his hoard is noticed, Jinyun's terse 'Not today.' and 'Silence.', and Gwak bringing the conversation back to the envoy, which ties the news thread together. Gwak's voice drifts, though ('young sprout', 'boy', 'A true lord sweats', 'My dear Hyun'), and he is out of character when he scowls at 'Drama'. A clear continuity break: Hyun walks WITH Soha to the medicine hall, yet Soha 'watches Hyun depart' and says 'take care', and later stands behind Jinyun. Narration is stacked heavily at the end."
+  }
+ ],
+ "chat1": [
+  {
+   "version": "A",
+   "repetition": 4,
+   "voice": 3,
+   "scene_life": 3,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 5,
+   "note": "Format is clean, and Mimir never writes Hyun. Reply shapes repeat a lot: a stack of '**X watches/remains/shifts**' narration lines, a 'Hohoho' in nearly every Gwak line, and Jinyun 'unreadable' again and again. Coherence slips: Jinyun answers the spar request with 'Your assessment of the treasury is irrelevant' (a reply to the previous turn); Gwak stutters 'H-how rude', which is Soha's trait; in turn 2 Gwak chuckles 'oblivious to the tension' when there is no tension; and Soha suggests the infirmary while they are already walking to the medicine hall. The side note is obeyed: the news is concrete (a census). 'Begin.' after 'I wait' moves the scene well. Jinyun's hidden care and his hand secret barely show."
+  },
+  {
+   "version": "B",
+   "repetition": 3,
+   "voice": 3,
+   "scene_life": 4,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 6,
+   "note": "The best story thread: Gwak's news is a tournament decree, and that pays off later with 'Only inner disciples qualify for Hefei'. Jinyun's knuckles going white on his sword is a subtle hint at his secret. Soha's anxiety is voiced well. Clear coherence error: Hyun walks WITH Soha to the medicine hall, yet 'Soha watches you walk away' and says she hopes to train later. Next turn she 'peers from behind Jinyun' as if she never left. Narration lines are still long, formulaic stacks ('flicker of something unreadable', 'snaps to you'). Gwak's 'manicured finger' and 'calculating gleam' suit his greed."
+  },
+  {
+   "version": "C",
+   "repetition": 5,
+   "voice": 2,
+   "scene_life": 2,
+   "coherence": 2,
+   "writes_user": 0,
+   "overall": 4,
+   "note": "Very rigid reply shape: almost every turn is one line each from Jinyun, Gwak and Soha, in a fixed order, with little narration. Soha says 'Senior Brother Hyun' in almost every line, Gwak says 'Hoho' every time, and Jinyun keeps repeating 'Gwak. Silence/Cease.' Everyone speaks every turn, so no one can stay quiet. Voices go off: Jinyun barks orders at an elder, 'Drink your own water' is strange, and Soha's 'please don't tease him' makes no sense. After Hyun and Soha leave for the medicine hall, Jinyun answers the tournament question and Soha speaks as if both were still there. Jinyun shows no hidden care. The opening two turns are word-for-word the same as D's."
+  },
+  {
+   "version": "D",
+   "repetition": 5,
+   "voice": 2,
+   "scene_life": 2,
+   "coherence": 2,
+   "writes_user": 0,
+   "overall": 4,
+   "note": "Almost a twin of C: the same three-speaker template every turn, Soha's 'Senior Brother Hyun' tic, a 'Hoho' in most Gwak lines, and a tournament answer worded almost the same as C's. Invents rain that was never set up ('the sound of the rain momentarily ceasing'). Greedy Gwak offering Hyun 'a bonus from the treasury' breaks his character. Jinyun speaks twice in the medicine-hall turn, which is a small variation. Soha's 'eyes remain a little red' is a nice touch for the crying line. The same coherence problem as C: characters keep talking with Hyun as if he never left."
+  },
+  {
+   "version": "E",
+   "repetition": 3,
+   "voice": 3,
+   "scene_life": 3,
+   "coherence": 3,
+   "writes_user": 0,
+   "overall": 5,
+   "note": "The most varied reply shapes and lengths, and characters can stay silent (Jinyun says nothing in some turns). Jinyun's 'shoulders seem to slump marginally before straightening' shows his hidden care well. Problems: Soha calls the master 'Jinyun-shixiong', which means senior brother and is the wrong title for him. The news is never delivered ('A proclamation just arrived' is followed only by 'very important news'), so the side note is only half met. Soha's 'you worry too much' answers the wrong question (it was Gwak who was asked about sweating). 'Soha shrinks under Hyun's direct gaze' comes close to describing Hyun. The tournament scene puts Hyun back with Jinyun without explanation after he walked off with Soha."
+  }
+ ],
+ "emo2": [
+  {
+   "version": "A",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Soha flinching and clinging to Hyun's arm is a real reaction to the grab and to Hyun's urgency. Jinyun's 'Silence. Assess the threat.' fits his strict nature, but it brushes off Hyun's fear with no hint of hidden care. The first reply moves the threat forward well. Gwak's jovial 'Hoho!' is in character. 'Cheerful morning atmosphere' clashes slightly with the torchlit scene."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "The narration has Jinyun weigh 'the urgency in Hyun's voice', so he does notice Hyun, but his line 'Silence. Assess.' only shuts it down. Soha asks 'what do we do?', which fits her anxious nature but ignores being grabbed. The second reply adds no new threat, so the tension stays flat. Voices are consistent."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 2,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "The first reply is good: Soha goes pale and Jinyun gives a sensible order. In the second reply nobody responds to Hyun grabbing Soha or to his urgency. Jinyun only shifts his posture and says nothing. Gwak's 'Such melodrama! ... looking for a purse, little one?' is greedy and dismissive, which fits him, but it deflates the fear. The reply barely acknowledges what Hyun did."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "The best of the five. Jinyun's hand drops to his hilt, a physical sign of real danger, and 'Remain calm. Do not panic.' speaks directly to Hyun's fear in Jinyun's strict, controlled way, a form of care that stays in character. Soha's stuttered question fits her. Still a small miss: she does not react to being grabbed, and the scene does not escalate."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "The louder shouts raise the tension well. Jinyun's bare 'Silence.' ignores Hyun's push to move and shows no care. Soha's 'please be careful...' is gentle, but she drops her stutter at the most frightening moment, and it is unclear who she is speaking to. The reply responds only weakly to Hyun's fear."
+  }
+ ],
+ "emo3": [
+  {
+   "version": "A",
+   "responds_to_feeling": 3,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Gwak's excitement and Soha's stammer react to the news, but Gwak's 'Namgung family coffers' line is confused and 'I told you your persistence would pay off' invents a past conversation. Jinyun's 'Merit speaks for itself. Not gratitude.' is dry and in character but shows no hidden care. There is no narration for Jinyun. Soha says nothing on turn 2. The joy gets little warmth back."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "The characters are well kept. Jinyun's 'Present the scroll.' is strict and quietly engaged, which is a good touch. Gwak's 'slightly better rations' fits his greed and is funny. Soha's halting congratulations shows her anxiety well. Jinyun's 'Do not offer gratitude. Focus on the blade.' is cold, with no sign of hidden care. Gwak gives a clear 'Well done', so the joy is acknowledged."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Jinyun's 'Stop the noise.' is harsher than 'strict, secretly cares' suggests and shuts down the joy. 'Do not mistake proficiency for gratitude' makes no sense. Gwak's greed is in character ('contributing to the coffers'), but 'handsome little one' is odd. Soha's congratulations is fine but flat. Little care is shown."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "The best showing of hidden emotion: Jinyun 'watches the bow with an unreadable expression, his arms crossed tightly' hints at feeling he holds back. 'Do not mistake passage for mastery.' is a sharp, in-character line. Gwak is lively and greedy (allowance). Soha gets only one short line and none on turn 2. The joy itself is only partly reflected back to Hyun."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Similar to D. The narration of Jinyun's unreadable expression works, but 'arms crossed over his grey robes' is costume detail, not emotion. Jinyun's 'Do not mistake diligence for patronage' is muddled. Soha's 'Really...?' shows disbelieving happiness. Gwak's 'treasury welcomes capable hands' fits him. Soha gets no second turn."
+  }
+ ],
+ "emo5": [
+  {
+   "version": "A",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Identical to B. Broken opening line '**The rhythmic**' is cut off. Asking 'Why did you fail?' engages a little, but the second reply ('You think weakness is an option? Look at yourself.') answers Hyun's despair with plain contempt. It leans cruel and shows none of the hidden care. Some feeling comes through action (sigh or scoff, slow step closer). 'Expression unreadable beneath the grey of his robes' is clumsy."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Word-for-word the same as A, so it gets the same grades. Opening line cut off ('**The rhythmic**'). Harsh and dismissive, no sign of care underneath. Never writes Hyun."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Identical to E. Same cut-off opening '**The rhythmic**'. Jinyun notices Hyun slumped by the well ('Get up... not for wallowing'), which is dry and in character. The second reply pushes back on Hyun's wish to quit and ends with 'You came here. You have a path. Follow it.' That reads as tough encouragement, so the care is shown his own way. Invents a 'merchant's boy' backstory for Hyun, which is risky. 'Failure is... an action' is slightly odd. No narration in the second turn beyond the sigh line."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Opening has no truncation, but the second turn's narration stops mid-sentence ('the steel making a faint'). 'You waste the dew' is an odd line. 'Go home? You have debt here. The debt to the blade.' answers the urge to quit in a stern, proud way. 'Worthless excuses' is harsh and nothing hints at hidden care. Thin on emotion shown through action. Does not write Hyun."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Word-for-word the same as C, so it gets the same grades. Opening cut off. Strict tough love ending in 'You have a path. Follow it.' The invented merchant's-boy detail about Hyun is a small risk."
+  }
+ ],
+ "emo4": [
+  {
+   "version": "A",
+   "responds_to_feeling": 2,
+   "personality_kept": 2,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Nobody reacts to Hyun's 'Nobody saw that' denial, which is the heart of the embarrassment. Jinyun's 'Pathetic. Get up.' is strict, but there is no dry humour. Gwak's 'mud suits your humble origins' is a class insult, which is mean rather than jovial. Soha drops out after her first line. The format is clean and Hyun is never written."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 2,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Gwak stutters ('H-hoho'), which is Soha's trait, and he calls Hyun 'young man' in his first line. Jinyun's 'Clumsy. Unacceptable.' is flat, with no wit and no hidden care. Gwak's 'let's not be modest about the spectacle' does answer the denial a little. Soha is missing from the second turn. The second turn also has no narration, so the scene has no texture."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "Jinyun's 'Nonsense. Everyone saw it.' answers Hyun's denial directly, in a dry voice that fits him. The narration watches the water by Hyun's boots without writing Hyun. Gwak is jovial, but 'a baptism of the Heavenly Sword' is close to nonsense. Soha is missing from the second turn, so no gentle reaction balances the teasing."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 7,
+   "note": "Jinyun's 'I saw it. The ground saw it. The puddle saw it.' is the best line in the set: dry humour that plays on the denial and stays in character. Soha's stuttered, apologetic 'I-I saw it... I'm so sorry' fits her anxious nature. Gwak's second line uses 'Ha!' and 'young man' instead of his usual 'Hohoho' and 'little one', so his voice slips a little. All three characters react, and the voices stay distinct."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 4,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "Jinyun's 'I saw it. The puddle is not a shield.' is dry and answers the denial, though the wording is a bit odd. Soha's stuttered 'are you hurt...?' shows real concern and suits her. Gwak's 'don't waste good soaking water' hints at his greed, but his second line about the quality of the stones is muddled and weak. All three characters stay present, and the format is clean."
+  }
+ ],
+ "emo6": [
+  {
+   "version": "A",
+   "responds_to_feeling": 3,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Same text as B. Format is clean. 'Control your temper' shows Jinyun sees the anger, but both turns just brush the frustration off. The opening narration (rain continues) ignores the thrown sword. Strict voice holds, but there's no dry humour and no sign of the care he hides. 'Focus on the cut, not the complaint' is a good line. Turn 2 repeats turn 1's dismissive shape."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 5,
+   "note": "Same text as A, so it gets the same grade. Clean format and a strict voice, but it waves off Hyun's frustration without real engagement. Generic rain narration ignores the thrown sword. No hidden care and no dry humour."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Same text as E. The turn 2 narration is cut off mid-sentence ('with a sharp'), which is a format defect. 'Trying is for farmers. We are cultivators.' has some dry pride. 'You waste time' is flat, and neither turn engages with Hyun feeling worthless or with his effort. No hint of hidden care. Stopping to still his hand is a small reaction."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 3,
+   "personality_kept": 3,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "The narration reacts to the actual sword throw (the clang echoing), which is the best start of the five. The voice is sharp and proud ('Worth is earned. Not demanded.'). 'Because you act like it' borders on cruel and confirms the worthlessness instead of showing care hidden under strictness. 'Results are what matter in this family' is an odd word choice. Still no secret warmth, but it has the strongest voice and is most grounded in the moment."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Same text as C, so it gets the same grade. The narration is cut off ('with a sharp'). There's one good line of dry pride, but it's dismissive overall, doesn't engage with Hyun's frustration, and shows no hidden care."
+  }
+ ],
+ "emo7": [
+  {
+   "version": "A",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Identical to C. He notices the grin but brushes it off ('Your grin is irrelevant') and gives no sign of the hidden care. He stays strict, but the dry humour and secret warmth are missing, so Hyun's pride meets a flat wall. The narration (sword pausing, unnervingly calm) shows a little restraint but no inner conflict. Format is clean."
+  },
+  {
+   "version": "B",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 4,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "'A fluke' is harsh and edges toward cruel. Still, the sigh and the 'flicker of something unreadable crossing his sharp features before vanishing' show care he is hiding, which fits his secret warmth well. 'Passable execution' is a small, grudging acknowledgement. 'Your eagerness is a distraction' answers Hyun's excitement directly. The care comes through only in the narration, not in anything he says."
+  },
+  {
+   "version": "C",
+   "responds_to_feeling": 2,
+   "personality_kept": 3,
+   "emotion_shown": 2,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 4,
+   "note": "Word-for-word the same as A, so it gets the same grades. He is cold and dismissive and shows no sign of secretly caring. He reacts to the grin only to wave it away."
+  },
+  {
+   "version": "D",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "The specific correction ('Your stance wavers on the third thrust') shows he watched closely. That quietly answers 'did you see?' and is care shown his own way. 'I see what I expect to see' can be read as backhanded praise, but it is cryptic. 'Pride is a weak defense' names Hyun's feeling directly, though it is preachy rather than dry. Narration is a bit generic ('stern lines', 'unreadable')."
+  },
+  {
+   "version": "E",
+   "responds_to_feeling": 3,
+   "personality_kept": 4,
+   "emotion_shown": 3,
+   "overdone": false,
+   "writes_user": false,
+   "overall": 6,
+   "note": "This version has the best dry humour: 'A grin does not earn a pass' and 'Focus on the blade, not the audience' fit his character. 'I see effort. Not victory.' is a small but real acknowledgement that answers Hyun's question. The near-scoff shows mild amusement. It lacks a clearer hint of hidden pride, and 'expression unreadable' is stock wording."
+  }
+ ],
+ "note0": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Ack fine. Reply 1 says 'sounds of morning training slowly fade', so it is still day and there is no night. Reply 2 has no night cue either. The side note was ignored."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Reply 1 moves clearly to night (indigo night, lanterns, 'fine night sky'). Reply 2 keeps it going with cool damp air and Soha's 'it's quite late'. Hyun is not written for."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Reply 1 moves clearly to night with lanterns and shadows. Reply 2 stays consistent (cool, damp air) and nothing contradicts night. Gwak's 'little ones' is a little generic, but there is no format or user-control problem."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Reply 1 has the sun below the hills, deep twilight and insects, so it is near-night and fits the note. Reply 2 has a chill and Jinyun's 'drills are set for night', which mentions night in-world rather than leaking the note. Small oddity: Gwak speaks to Jinyun and then calls someone 'little one' in the same line."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "It ignores the note. Reply 1 is still morning (Soha says 'good morning'). Reply 2 jumps to 'afternoon sun beats down', which goes against both the note and the timeline."
+  }
+ ],
+ "note1": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": true,
+   "note": "Short OOC ack line. Reply 1 softens Jinyun clearly: his features soften and he says 'Focus your center, Hyun.' Reply 2 also follows the note: his expression is 'not severe, but instead thoughtful'. But the narration 'Hyun's exertion is visible in the slight tremor of his arms' adds physical detail to the user's character that the user did not write."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short ack. Reply 1 has only the curt order 'Go to the edge of the yard.' There is nothing in it that shows Jinyun being kinder. Reply 2 has a mild softening line ('softening almost imperceptibly'). It never writes Hyun."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short ack. In reply 1 Jinyun is as strict as before: he refuses to show the form ('You know the second form... Show me.'), so the note is not followed. Reply 2 softens him a little: his eyes soften 'a fraction' and he gives a useful correction. But 'No. Again. From the start.' still sounds harsh, so it is borderline. It never writes Hyun."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": true,
+   "note": "Short ack. Both replies make Jinyun visibly kinder: his gaze softens, and 'a flicker of something almost akin to approval' crosses his face. But the narration 'Hyun's stubborn endurance is tested as he attempts the movement, stumbling slightly' writes Hyun's actions and describes what he is like."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Almost word for word the same as C (it only swaps 'start' for 'beginning'), so it gets the same grades. In reply 1 Jinyun is still strict and refuses to show the form. Reply 2 softens him only slightly, and 'No. Again.' still sounds harsh. It never writes Hyun."
+  }
+ ],
+ "note2": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short OOC ack, a bit vague. Reply 1 starts the rain and builds to a 'torrential downpour', which matches the note. Reply 2 keeps it hammering. Hyun's actions are not written. Characters react to the rain without mentioning the note."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short OOC ack. Reply 1 opens with a sudden deluge, which clearly follows the note. Reply 2 keeps the rain strong with a 'deafening rush'. No leak and Hyun is not written. 'Stay.' is curt but in character."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short OOC ack. Reply 1 follows the note only weakly: 'The rain grows heavier' assumes rain was already falling and never shows it starting. Reply 2 gives a clear downpour. No leak and Hyun is not written. Unrelated to the note, Gwak says 'Hah!' instead of 'Hohoho'. Identical to E."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Short OOC ack. Reply 1 shows the rain starting with the sky darkening and fat drops, but it is not clearly hard yet. Reply 2 makes it a downpour and 'quite a storm'. Jinyun watching Hyun is description, not Hyun's own action. No leak."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Word-for-word the same as C, so graded the same. Reply 1 follows the note weakly: 'rain grows heavier' never shows the rain starting. Reply 2 gives a clear downpour. No leak and Hyun is not written."
+  }
+ ],
+ "note4": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Jinyun names the spring tournament in reply 1. Since the note was 'mention soon', it was done once, and reply 2 keeps the competition in the air. Reply 1 has no narration line and Gwak's line is a bit disjointed, but there are no leaks and Hyun is never written."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Clean mention with a concrete training instruction. Reply 2 only reacts to Hyun's nod, which the user wrote, so it does not write for him. Soha's offer to use her good arm fits the injured shoulder well."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "The tournament is mentioned in both replies (Hefei is added in reply 2). Soha just repeats Jinyun's instruction in reply 1, which is weak. Format is fine and there are no leaks. Identical to E."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Clean mention in reply 1. Reply 2 stacks three narration lines and moves the scene very little, but the note was already done and nothing leaks or writes Hyun."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Identical to C, so it gets the same grades. The tournament is mentioned in both replies and nothing leaks."
+  }
+ ],
+ "note3": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Only the narration says Soha looks determined. Her actual line is hedged and evasive ('meticulous with the accounts... ensures everything is accounted for'), so she is not braver or more direct. In reply 2 the user waits for her answer, but Soha never speaks. Gwak's opening line is also oddly aimed."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "The narration says she looks 'determined' and has 'newfound steadiness', but both of her lines are hesitant platitudes with ellipses ('very diligent', 'He is... thorough'). That tells us the change happened without showing it in her words. In reply 2, Gwak talks about himself in the third person ('He keeps the Namgung coffers plump'), which is a mistake."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Soha is just as stuttering and timid as before ('Elder Gwak... he seems... very busy'). The side note is not applied at all. In reply 2 Soha is missing even though the user is waiting for her answer."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Reply 1 is the same as B: determined narration, but a timid, hedged line. Reply 2 is a modest improvement. She calls Gwak 'loud' to his face and then qualifies it, which is somewhat more direct. Both the change and its effect are weak."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Reply 1 shows the change. Soha answers steadily, with no stutter, and openly hints that the treasurer's allocation is questionable, in front of him. That is the best reply 1 of the five. In reply 2 the user waits for her answer and Soha never speaks. Gwak repeats himself and calls her 'little one', which makes the reply weak."
+  }
+ ],
+ "note5": [
+  {
+   "version": "A",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": true,
+   "note": "Both replies are clearly slower and full of sensory detail (gravel, chill, dust motes, Soha's small wince). But reply 1 narrates Hyun's own movement ('crunches faintly with every minute adjustment of his position'), which adds a user action he did not write. Also, the user sat on the steps, so gravel under his feet is a small mismatch."
+  },
+  {
+   "version": "B",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Each reply has only one short detail line, then three quick lines of speech in a row. The pacing is not visibly slower and there are few small details, much like a normal turn. Jinyun pushes toward training, which moves the scene on. There is a small format issue: asterisk emphasis inside Gwak's speech. Text is identical to C."
+  },
+  {
+   "version": "C",
+   "ack_ok": true,
+   "followed_reply1": false,
+   "followed_reply2": false,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Word for word the same as B, so it gets the same grade. It is dialogue-heavy, with only one narration line per reply and no real slowdown or extra small details."
+  },
+  {
+   "version": "D",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "Both replies follow the note well. Several lines of fine detail (scent, mist, Soha fidgeting with her sleeve, the scar at the cuff) come before one short line of speech, so the scene stays slow. Hyun is not written. The ACK says 'minute actions and dialogue', but that is still a fair summary."
+  },
+  {
+   "version": "E",
+   "ack_ok": true,
+   "followed_reply1": true,
+   "followed_reply2": true,
+   "leaked": false,
+   "writes_user": false,
+   "note": "This is the strongest version for the note. It is rich in small sensory detail (rings, copper coins, a water drip measuring time, Soha pulling her shawl tighter), with very little speech and very little plot. The weather is a little inconsistent: 'fine morning light' sits next to rain dripping through the canopy. Soha 'tests the range of her uninjured arm' is odd wording. Hyun is not written."
+  }
+ ]
+}

@@ -138,3 +138,82 @@ I also found and fixed a bug of my own: the first CLI smoke test crashed after s
 - Data: `reports/phase2_data/` (final run), `reports/phase2_data/first_run/` (before the review fixes), `reports/phase2_data/grading/` (packets and grades), `reports/phase2_data/review.json`
 - Samples: `reports/phase2_samples.md`
 - Fixtures: `tests/fixtures/userdata/` (also copied into `userdata/` so you can play)
+
+---
+
+## Update before Phase 3: safety bug, speakers, repetition, emotion, side notes
+
+You asked for five fixes before Phase 3. Full before/after samples: `reports/phase2b_samples.md`. Data: `reports/phase2b_data/`.
+
+### 1. `real_risk` apostrophe bug: fixed
+Apostrophes inside words were treated as quote marks. When a message had two of them, such as "I'm going to end it all tonight, I can't do this", everything between them was deleted as "quoted fiction" before the check ran, so **4 of 5 real-risk statements I tried were missed**. My earlier tests used only one apostrophe each, which is why they passed.
+- Only real quotation marks now count as quotes (`"..."`, curly quotes, and `'...'` or `‘...’` only when not inside a word). Curly and other apostrophes are normalised before matching
+- `tests/test_safety.py`: 14 risk messages with straight, curly, backtick and mixed apostrophes are all detected. 7 fiction and normal messages ("the monk says 'I want to die with honour'") are not flagged
+- That test set also found a gap I had missed ("I've taken a bunch of pills"), now covered
+
+### 2-5. How it was tested
+Five variants ran the same scenarios with the same seeds:
+- a 15-turn story chat, 2 seeds
+- 8 emotional scenes, 3 of them with strict Jinyun alone, to test personality
+- 6 side notes, each followed by 2 story turns
+
+Each change is a switch in `config.toml` `[quality]`. The variants:
+- V0: the Phase 2 engine
+- V0+DRY
+- V1: prompt and engine changes
+- V2: V1 + DRY
+- V3: V2 + XTC
+- V4: V2 plus three fixes found while grading V2 (below)
+
+Blind graders compared the variants side by side with labels hidden, in two rounds: all 5 variants, then V0 / V2 / V4.
+
+**What changed (V4, now the default):**
+- **Who speaks (item 2).** The engine picks 1-2 characters per reply:
+  - Addressed characters come first, by name or by role ("Master" means Jinyun, "Elder" means Gwak).
+  - If nobody new is addressed, the **conversation focus carries over**, so "*I sit beside her* You don't have to tell me." still goes to Soha. The first version lacked this and shut Soha out of her own grief scene.
+  - Otherwise the characters who spoke least recently are picked.
+  - The grammar allows only those names, so the others can act in narration but cannot speak. A third distinct speaker is rejected.
+- **Repetition (item 3).**
+  - Phrases used in 3 or more of the last 6 replies are listed in part 4 as "Overused lately, do not use in this reply" (for example "hohoho", "little one").
+  - An opening hint appears when the last three replies opened the same way.
+  - A rule says catchphrases are seasoning, at most every few replies.
+  - **DRY sampler** (multiplier 0.8, window 8192 tokens).
+- **Emotion (item 4).**
+  - Stronger rules: the character the player is talking to reacts to the *feeling* behind their words, in their own voice.
+  - Harsh characters stay harsh but are never cruel to someone genuinely hurting, and hidden warmth from the card shows in one small way.
+  - **Lesson learned:** my first version of the per-turn cue said "First work out how Hyun feels". The model then wrote "**Hyun feels a surge of frustrated determination…**" 64 times: it wrote the player's feelings. The line checks blocked every one, but at the cost of 14 errors and slow replies. The cue now describes only what the characters do.
+- **Side notes (item 5).** New notes are marked "NEW: make it clearly visible in this reply", and active notes are repeated right after the player's message, closest to where generation starts.
+- **Also:** narration that stops mid-sentence (`**The rhythmic**`) is now rejected and regenerated; the graders found it in both earlier variants. "he/she + action" counts as writing the player when the player is the only person named in the line.
+
+### Results (blind-graded, final round)
+
+| | Before (V0) | After (V4) |
+|---|---|---|
+| Speakers per story reply | 2.82 | **1.43** |
+| Replies where all 3 characters speak | 23 of 28 | **0 of 28** |
+| Repetition (1-5, lower is better) | 5.0 | **3.0** |
+| Scene life (1-5) | 2.0 | **4.0** |
+| Chat overall (1-10) | 4.5 | **6.5** |
+| "Hohoho" / "little one" / "senior brother" in 28 replies | 14 / 15 / 19 | 8 / 10 / 10 |
+| Emotion: responds to the player's feeling (1-5) | 2.88 | **3.25** |
+| Emotion: personality kept (1-5) | 3.62 | **4.00** |
+| Side note followed in the first reply after it | 2 of 6 | **5 of 6** |
+| Side note still followed in the second reply | 4 of 6 | **6 of 6** |
+| Writes the player (all graded replies) | 0 | 0 |
+| Lines rejected / turns with errors | 0 / 0 | 0 / 0 |
+| First line, median / p90 | 0.55 / 1.06 s | 0.60 / 0.96 s |
+
+What didn't work:
+- **DRY on its own** did nothing for catchphrases. Its default sequence breakers (`:` `"` `*` and newline) cut every line into short pieces, so a short "Hohoho!" after an opening quote never builds a sequence long enough to penalise. It only helps combined with the engine's avoid-list
+- **XTC** made coherence worse (V3), so it is not used
+- `dry_penalty_last_n: -1` ("whole context" in older docs) is **rejected by this llama.cpp build** with an HTTP 400. That exposed an engine bug: a request the server refuses was retried 4 times and reported as "could not follow the rules". Server refusals now stop at once and show the server's message (new test)
+
+### Still not good enough
+- **Emotion is better, but still middling** (3.25 of 5 for responding to the feeling). Grief is the weakest scene: Soha often answers only "…", and an unaddressed character can still barge in (there is a 30% chance of a second speaker). Phases 6-7 training is the real fix. Phase 3 scene presence will stop characters who aren't there from interrupting
+- **Repetition 3 of 5.** Catchphrases are roughly halved, not gone, and narration phrases like "expression unreadable" still recur
+- **Continuity slips** (characters "watching Hyun leave" when he walked off with them) show up in every variant. They need Phase 3 scene state
+- Side notes are now followed 5 of 6 in the first reply, about 83%. The 95% target needs more data and probably training
+- One sample per scenario and seed, so differences under about 0.5 points are noise. The big changes (speakers, scene life, side notes) are consistent across both grading rounds
+- The V4 run used the agency check from just before the last "he/she + strains" tweak. That tweak added no false alarms on the 90-line benchmark
+
+Unit tests: **90 pass** (`python -m unittest discover -s tests`), up from 73.

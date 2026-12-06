@@ -34,6 +34,25 @@ top_p = 0.95
 min_p = 0.05
 top_k = 0
 repeat_penalty = 1.0
+# DRY anti-repetition (chosen in the pre-Phase-3 tests). This llama.cpp build rejects -1 for the window, so use the
+# full prompt budget. XTC was tested and left out (worse coherence).
+dry_multiplier = 0.8
+dry_base = 1.75
+dry_allowed_length = 2
+dry_penalty_last_n = 8192
+
+[quality]
+# Story mode: the engine picks who speaks each reply (addressed characters first, then the least recent).
+speaker_select = true
+max_speakers = 2
+# List phrases used in 3+ of the last 6 replies in part 4 as "do not use this reply".
+avoid_phrases = true
+# Vary how replies open when the last three opened the same way.
+shape_hint = true
+# A short per-turn cue to respond to the player's feelings, each character in their own way.
+emotion_hint = true
+# Mark new side notes and repeat active ones right after the player's message.
+note_reminder = true
 
 [output]
 use_grammar = true

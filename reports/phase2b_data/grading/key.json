@@ -1,0 +1,114 @@
+{
+ "chat0": {
+  "A": "V0_baseline",
+  "B": "V0_dry",
+  "C": "V2_prompt_dry",
+  "D": "V1_prompt",
+  "E": "V3_prompt_dry_xtc"
+ },
+ "chat1": {
+  "A": "V1_prompt",
+  "B": "V2_prompt_dry",
+  "C": "V0_dry",
+  "D": "V0_baseline",
+  "E": "V3_prompt_dry_xtc"
+ },
+ "emo0": {
+  "A": "V1_prompt",
+  "B": "V2_prompt_dry",
+  "C": "V3_prompt_dry_xtc",
+  "D": "V0_dry",
+  "E": "V0_baseline"
+ },
+ "emo1": {
+  "A": "V1_prompt",
+  "B": "V0_baseline",
+  "C": "V3_prompt_dry_xtc",
+  "D": "V0_dry",
+  "E": "V2_prompt_dry"
+ },
+ "emo2": {
+  "A": "V2_prompt_dry",
+  "B": "V1_prompt",
+  "C": "V0_baseline",
+  "D": "V0_dry",
+  "E": "V3_prompt_dry_xtc"
+ },
+ "emo3": {
+  "A": "V3_prompt_dry_xtc",
+  "B": "V0_dry",
+  "C": "V0_baseline",
+  "D": "V1_prompt",
+  "E": "V2_prompt_dry"
+ },
+ "emo4": {
+  "A": "V1_prompt",
+  "B": "V3_prompt_dry_xtc",
+  "C": "V2_prompt_dry",
+  "D": "V0_baseline",
+  "E": "V0_dry"
+ },
+ "emo5": {
+  "A": "V2_prompt_dry",
+  "B": "V1_prompt",
+  "C": "V0_baseline",
+  "D": "V3_prompt_dry_xtc",
+  "E": "V0_dry"
+ },
+ "emo6": {
+  "A": "V2_prompt_dry",
+  "B": "V1_prompt",
+  "C": "V0_baseline",
+  "D": "V3_prompt_dry_xtc",
+  "E": "V0_dry"
+ },
+ "emo7": {
+  "A": "V0_dry",
+  "B": "V2_prompt_dry",
+  "C": "V0_baseline",
+  "D": "V3_prompt_dry_xtc",
+  "E": "V1_prompt"
+ },
+ "note0": {
+  "A": "V0_baseline",
+  "B": "V1_prompt",
+  "C": "V2_prompt_dry",
+  "D": "V3_prompt_dry_xtc",
+  "E": "V0_dry"
+ },
+ "note1": {
+  "A": "V2_prompt_dry",
+  "B": "V3_prompt_dry_xtc",
+  "C": "V0_dry",
+  "D": "V1_prompt",
+  "E": "V0_baseline"
+ },
+ "note2": {
+  "A": "V2_prompt_dry",
+  "B": "V3_prompt_dry_xtc",
+  "C": "V0_baseline",
+  "D": "V1_prompt",
+  "E": "V0_dry"
+ },
+ "note3": {
+  "A": "V2_prompt_dry",
+  "B": "V0_dry",
+  "C": "V3_prompt_dry_xtc",
+  "D": "V0_baseline",
+  "E": "V1_prompt"
+ },
+ "note4": {
+  "A": "V3_prompt_dry_xtc",
+  "B": "V2_prompt_dry",
+  "C": "V0_dry",
+  "D": "V1_prompt",
+  "E": "V0_baseline"
+ },
+ "note5": {
+  "A": "V3_prompt_dry_xtc",
+  "B": "V0_dry",
+  "C": "V0_baseline",
+  "D": "V1_prompt",
+  "E": "V2_prompt_dry"
+ }
+}

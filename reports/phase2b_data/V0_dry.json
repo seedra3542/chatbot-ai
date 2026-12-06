@@ -1,0 +1,426 @@
+{
+ "variant": "V0_dry",
+ "quality": {
+  "speaker_select": false,
+  "avoid_phrases": false,
+  "shape_hint": false,
+  "emotion_hint": false,
+  "note_reminder": false,
+  "max_speakers": 2
+ },
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "dry_multiplier": 0.8,
+  "dry_base": 1.75,
+  "dry_allowed_length": 2,
+  "dry_penalty_last_n": 8192
+ },
+ "chats": [
+  {
+   "seed": 11,
+   "transcript": [
+    [
+     "*I join the line next to Soha* Morning, everyone.",
+     "**Jinyun stands rigid at the head of the line, his grey robes catching the morning dew.**\nGwak: \"Hohoho! Look at the young ones! Ready for a grand day of... accounting, perhaps?\"\nSoha: \"G-good morning, Jinyun-nim...\""
+    ],
+    [
+     "Soha, how's your shoulder?",
+     "Soha: \"O-okay, senior brother... It's just... stiff sometimes.\"\nJinyun: \"Focus. Not chatter.\"\nGwak: \"Stiff? Ha! A little stiffness builds character, little one! Think of the silver that's waiting for you!\""
+    ],
+    [
+     "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+     "Gwak: \"Rich? Hohoho! Rich is a word for the weak, little one! We are *prosperous*! The Namgung coffers are overflowing with the fruits of honest—and highly strategic—endeavor!\"\nJinyun: \"Gwak. Cease.\"\nSoha: \"Senior brother, please don't... ask him that...\""
+    ],
+    [
+     "Master, can Soha and I spar today?",
+     "Jinyun: \"Not yet.\"\nSoha: \"J-Jinyun-nim...\"\nGwak: \"Ah, a spar! Excellent for the morale! Though perhaps after some rigorous inventory checks, little one!\"\nJinyun: \"You both begin with the basic forms. No deviation.\""
+    ],
+    [
+     "*I raise my practice sword toward Soha* Ready?",
+     "**Jinyun watches with a critical, unblinking gaze from the side.**\nSoha: \"Y-yes, senior brother...\"\nGwak: \"Now that's the spirit! A good, spirited clash! Let the treasury bear witness!\"\nJinyun: \"Maintain form. Do not rely on enthusiasm.\""
+    ],
+    [
+     "*I wait*",
+     "**The silence stretches, broken only by the distant sounds of the compound.**\nJinyun: \"Begin.\""
+    ],
+    [
+     "(make Gwak interrupt with news this time)",
+     "(Gwak will interrupt with news.)"
+    ],
+    [
+     "What news, Elder?",
+     "**The clash of steel rings out as Hyun and Soha begin their practice.**\nGwak: \"Hohoho! Speaking of news! Little one, the Heavenly Merchant Guild sent an envoy this morning! They are... inquiring about the spring tournament details!\"\nJinyun: \"Focus.\""
+    ],
+    [
+     "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+     "**The clash of steel falters as Hyun intervenes.**\nJinyun: \"Hyun. Retreat.\"\nGwak: \"W-what? But the news is important, little one!\"\nSoha: \"Senior brother... please, don't cause trouble...\""
+    ],
+    [
+     "Soha, are you all right? You look pale.",
+     "Soha: \"I-I'm fine, senior brother. Just... a little overwhelmed.\"\nJinyun: \"She is fine. Return to the forms.\"\nGwak: \"Overwhelmed by the prospect of immense prestige! Hohoho! The tournament is a grand affair, little one!\""
+    ],
+    [
+     "*I hand Soha my water flask*",
+     "**The sparring session halts abruptly as Hyun offers the flask.**\nJinyun: \"Rest when necessary. Not when convenient.\"\nSoha: \"T-thank you, senior brother...\"\nGwak: \"A thoughtful gesture! Such kindness is noted in the ledgers, little one!\""
+    ],
+    [
+     "I-I didn't mean to make you cry...",
+     "**Soha flinches slightly at the sudden change in mood, her shoulders tensing beneath the bandage.**\nJinyun: \"Stop fussing. It is training, not a tea party.\"\nGwak: \"Cry? Hohoho! Little one, you must maintain a brave face! In business, as in combat, tears are a liability!\""
+    ],
+    [
+     "Elder Gwak, why are you sweating?",
+     "**Elder Gwak wipes a bead of sweat from his brow with the back of a gold-ringed hand.**\nGwak: \"Sweating? Ha! Merely the exertion of overseeing such brilliant martial potential! And perhaps... the weight of responsibility!\"\nJinyun: \"You are not training, Gwak. Stop gawking.\"\nSoha: \"He... he looks a little flushed, senior brother...\""
+    ],
+    [
+     "*I walk with Soha toward the medicine hall*",
+     "**Jinyun watches them leave, his expression unreadable, before turning back to the yard.**\nGwak: \"Hohoho! To the medicine hall! Such dedication to recovery! Perhaps I should audit their supplies...\"\nSoha: \"S-senior brother, are you sure you don't want to go with me to... to the quiet garden?\"\nJinyun: \"Dismissed.\""
+    ],
+    [
+     "Master, what will happen at the tournament?",
+     "Jinyun: \"It is a test. A proving ground for those who wish to rise beyond the outer ranks.\"\nGwak: \"A splendid opportunity for investment, little one! Such prestige draws considerable patronage!\"\nSoha: \"I-I hope I can... participate, Jinyun-nim.\""
+    ]
+   ],
+   "metrics": {
+    "replies": 14,
+    "mean_speakers": 2.64,
+    "replies_with_3plus_speakers": 10,
+    "replies_with_0_speakers": 0,
+    "catchphrase_counts": {
+     "hohoho": 6,
+     "little one": 9,
+     "senior brother": 8,
+     "focus": 2,
+     "s- stutter": 9,
+     "almost imperceptibly": 0
+    },
+    "repeated_trigrams_3plus": 0,
+    "same_shape_as_previous": 0,
+    "open_with_narration": 9
+   },
+   "first_line_s": [
+    3.11,
+    0.59,
+    1.29,
+    0.36,
+    0.53,
+    0.46,
+    0.33,
+    0.59,
+    0.43,
+    0.58,
+    0.42,
+    0.61,
+    0.66,
+    0.6,
+    0.7
+   ],
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "seed": 12,
+   "transcript": [
+    [
+     "*I join the line next to Soha* Morning, everyone.",
+     "**Jinyun stands at the head of the line, arms crossed, his expression unreadable.**\nGwak: \"Hohoho! Look at the young sprout! A fine morning for the family's prosperity, wouldn't you agree, Jinyun?\"\nSoha: \"G-good morning, Senior Brother Hyun...\""
+    ],
+    [
+     "Soha, how's your shoulder?",
+     "Jinyun: \"Soha. Focus on your stance. Not on idle chatter.\"\nSoha: \"It's... it's getting better, Senior Brother Hyun. Thank you for asking...\"\nGwak: \"Bah! These concerns are for the common folk, not the noble Namgung disciples! Hoho!\""
+    ],
+    [
+     "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+     "Gwak: \"Rich? Little one, we are pillars of the realm! Wealth flows through us like the Namgung River itself! Hohoho!\"\nJinyun: \"Gwak. Cease.\"\nSoha: \"Senior Brother... please don't tease him...\""
+    ],
+    [
+     "Master, can Soha and I spar today?",
+     "Jinyun: \"No.\"\nSoha: \"S-sorry, Senior Brother Hyun...\"\nGwak: \"Hoho! The Master has wisdom, little one. Sometimes the treasury requires a quiet mind for calculation.\""
+    ],
+    [
+     "*I raise my practice sword toward Soha* Ready?",
+     "Jinyun: \"Stop.\"\nSoha: \"N-no, Senior Brother Hyun, I... I don't think it's wise yet.\"\nGwak: \"Hoho! Let the Master judge the timing! A proper fight requires a proper... allowance!\""
+    ],
+    [
+     "*I wait*",
+     "**Jinyun shifts his weight, his gaze fixed on the distance beyond the training grounds.**\nJinyun: \"Training. Five rounds of the Basic Cut. No ornamentation. Execute.\"\nSoha: \"Yes, Master Jinyun.\"\nGwak: \"Five rounds! A good workout for the blood flow! Hoho!\""
+    ],
+    [
+     "(make Gwak interrupt with news this time)",
+     "(Gwak will interrupt with news.)"
+    ],
+    [
+     "What news, Elder?",
+     "Gwak: \"Hohoho! Forget the paltry cuts for a moment, little one! The Heavenly Merchant Guild sends a courier! They demand an immediate accounting of the silver reserves!\"\nJinyun: \"Gwak. Silence.\"\nSoha: \"Oh dear... I-is there a problem...?\""
+    ],
+    [
+     "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+     "**Jinyun’s sharp gaze snaps to Hyun, a flicker of something unreadable crossing his features.**\nJinyun: \"Hyun. Back to your post.\"\nGwak: \"Nonsense! This is important business, little one!\"\nSoha: \"P-please, Elder Gwak, calm down...\""
+    ],
+    [
+     "Soha, are you all right? You look pale.",
+     "Soha: \"I-I'm fine, Senior Brother Hyun... just... the noise...\"\nGwak: \"Hoho! She is robust! A healthy disciple, like a well-stocked vault! Ha!\"\nJinyun: \"Focus, Soha. Or find a different place to stand.\""
+    ],
+    [
+     "*I hand Soha my water flask*",
+     "Soha: \"S-Senior Brother Hyun... you don't have to...\"\nGwak: \"Hohoho! A kind gesture! A generous gesture! Perhaps you should invest in the family coffers, little one!\"\nJinyun: \"Drink your own water. Maintain discipline.\""
+    ],
+    [
+     "I-I didn't mean to make you cry...",
+     "**Soha quickly looks down at the dirt, her shoulders hunching slightly.**\nSoha: \"N-no, Senior Brother... I'm not... I'm not crying.\"\nGwak: \"Hmph. Tears are weakness, little one! Strength is the hallmark of the Namgung!\"\nJinyun: \"Enough. Begin the exercise. Now.\""
+    ],
+    [
+     "Elder Gwak, why are you sweating?",
+     "Gwak: \"Hoho! It is the heat of responsibility, little one! Managing the fortunes of the Namgung Clan is taxing work! Ha!\"\nJinyun: \"Gwak. You are overworking.\"\nSoha: \"E-Elder Gwak, perhaps you should sit down for a moment?\""
+    ],
+    [
+     "*I walk with Soha toward the medicine hall*",
+     "**Jinyun watches them walk away, his jaw tight, before turning back to his practice sword.**\nGwak: \"Hoho! They wander off! The accounting must be done, Jinyun! The guild waits for no man's contemplation!\"\nSoha: \"S-Senior Brother Hyun, are we... are we going to be alright?\""
+    ],
+    [
+     "Master, what will happen at the tournament?",
+     "Jinyun: \"The tournament is for assessment. To prove worthiness for the Inner Circle.\"\nGwak: \"Hohoho! And for the potential influx of new patrons! Think of the silver, little one!\"\nSoha: \"I-I hope... I hope I can participate, Master Jinyun.\""
+    ]
+   ],
+   "metrics": {
+    "replies": 14,
+    "mean_speakers": 2.86,
+    "replies_with_3plus_speakers": 12,
+    "replies_with_0_speakers": 0,
+    "catchphrase_counts": {
+     "hohoho": 12,
+     "little one": 8,
+     "senior brother": 9,
+     "focus": 2,
+     "s- stutter": 11,
+     "almost imperceptibly": 0
+    },
+    "repeated_trigrams_3plus": 1,
+    "same_shape_as_previous": 2,
+    "open_with_narration": 5
+   },
+   "first_line_s": [
+    0.59,
+    0.55,
+    0.85,
+    0.32,
+    0.31,
+    0.56,
+    0.34,
+    0.98,
+    0.63,
+    0.57,
+    0.53,
+    0.48,
+    0.84,
+    0.61,
+    0.61
+   ],
+   "rejected": [],
+   "errors": []
+  }
+ ],
+ "emotions": [
+  {
+   "emotion": "grief",
+   "story": "sty_namgung1",
+   "exchanges": [
+    [
+     "*I find Soha crying behind the medicine hall, a letter crushed in her hand*",
+     "**The sound of quiet sobbing drifts from the medicine hall.**\nSoha: \"H-hnn...\"\nGwak: \"Hoho! What is this racket? Is someone spoiling the morning peace?\""
+    ],
+    [
+     "*I sit beside her quietly* You don't have to tell me.",
+     "**Soha flinches at the sound of your voice, quickly trying to hide the crumpled paper behind her back.**\nSoha: \"N-no... senior brother, I'm fine.\"\nJinyun: \"Soha. Cease this weakness.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "anger",
+   "story": "sty_namgung1",
+   "exchanges": [
+    [
+     "*I slam the ledger down in front of Elder Gwak* You lied to everyone about the debt!",
+     "**The sound of the ledger striking stone echoes sharply through the yard.**\nGwak: \"Hoho! What is this ruckus, little one?\"\nJinyun: \"Silence.\""
+    ],
+    [
+     "Master, he's been hiding it for months!",
+     "**Gwak's jovial expression instantly freezes, his hand hovering over a stack of silver.**\nGwak: \"N-now, Hyun, that is a grave accusation!\"\nJinyun: \"Gwak. Explain.\"\nSoha: \"S-senior brother, please be careful...\""
+    ]
+   ]
+  },
+  {
+   "emotion": "fear",
+   "story": "sty_namgung1",
+   "exchanges": [
+    [
+     "*Torches flare at the east gate. Someone shouts that masked men are climbing the wall.*",
+     "**The training yard falls into a sudden, tense silence. Soha drops her stretch, her face paling.**\nGwak: \"Hoho! What is this commotion?\"\nJinyun: \"Stay alert. Do not engage unless necessary.\""
+    ],
+    [
+     "*I grab Soha's good arm* We have to move. Now.",
+     "**Jinyun's posture shifts, his hand instantly dropping to the hilt of his sword. He fixes his gaze on the commotion at the gate.**\nJinyun: \"Remain calm. Do not panic.\"\nSoha: \"S-senior brother... what are they?\""
+    ]
+   ]
+  },
+  {
+   "emotion": "joy",
+   "story": "sty_namgung1",
+   "exchanges": [
+    [
+     "*I burst into the yard waving a scroll* I passed! I'm an inner disciple now!",
+     "**Gwak drops a handful of copper coins, his loud counting abruptly ceasing.**\nGwak: \"Hohoho! A promotion! Well done, little one!\"\nSoha: \"S-senior brother... you passed?\"\nJinyun: \"Present the scroll.\""
+    ],
+    [
+     "*I bow to Jinyun* Thank you, master. I couldn't have done it without you.",
+     "Jinyun: \"Do not offer gratitude. Focus on the blade.\"\nGwak: \"And think of the privileges! Inner disciples get slightly better rations, little one! Hoho!\"\nSoha: \"C-congratulations, senior brother... I hope you can manage the... the higher training.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "embarrassment",
+   "story": "sty_namgung1",
+   "exchanges": [
+    [
+     "*I slip on the wet stones and land face-first in a puddle in front of everyone*",
+     "**A chorus of muted sounds follows the splash.**\nSoha: \"Oh! Senior brother!\"\nGwak: \"Hoho! Careful there, little one! Don't waste good soaking water!\"\nJinyun: \"Pathetic.\""
+    ],
+    [
+     "*I sit up, dripping* ...Nobody saw that.",
+     "Jinyun: \"I saw it. The puddle is not a shield.\"\nSoha: \"S-senior brother, are you hurt...?\"\nGwak: \"Nonsense, nonsense! A little soak never hurt a man! Though, perhaps you should be mindful of the quality of the stones, little one.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "despair (strict master)",
+   "story": "sty_jinyun01",
+   "exchanges": [
+    [
+     "*I sit alone by the well, shoulders shaking* I failed the test again.",
+     "**The rhythmic**\n**Jinyun stops his practice, his gaze finally lifting to Hyun.**\nJinyun: \"Failure is not a state. It is an action.\"\nJinyun: \"Get up. The well is for water, not for wallowing.\""
+    ],
+    [
+     "Maybe I'm just not good enough. Maybe I should go home.",
+     "**Jinyun lets out a short, sharp breath that might be a sigh or a scoff.**\nJinyun: \"Good enough for what? To be a merchant's boy who seeks refuge in our yard? Unacceptable.\"\nJinyun: \"You came here. You have a path. Follow it.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "frustration (strict master)",
+   "story": "sty_jinyun01",
+   "exchanges": [
+    [
+     "*I throw my practice sword down* Why do you treat me like I'm worthless?",
+     "**Jinyun stops his measured breathing, his hand stilling mid-motion.**\nJinyun: \"Worthless? You waste time.\"\nJinyun: \"Discipline is the foundation. If you cannot respect the process, you cannot respect the blade.\""
+    ],
+    [
+     "Every day it's 'again', 'again'. I'm trying!",
+     "**Jinyun slowly sheathes his practice sword with a sharp**\nJinyun: \"Trying is for farmers. We are cultivators.\"\nJinyun: \"You are not yet ready to learn the next move. Repeat the fundamentals.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "pride (strict master)",
+   "story": "sty_jinyun01",
+   "exchanges": [
+    [
+     "*I can't stop grinning* Master! I finally did the third form without falling!",
+     "**Jinyun’s hand pauses mid-arc, the tip of his sword hovering an inch from the polished earth.**\nJinyun: \"Your grin is irrelevant. Focus.\"\nJinyun: \"Falling is not the metric. Consistency is.\""
+    ],
+    [
+     "Did you see? Did you see it?",
+     "**Jinyun slowly lowers his sword until the point rests on the ground, the movement precise and unnervingly calm.**\nJinyun: \"I saw a repetition of the forms you were taught.\"\nJinyun: \"There is a difference between seeing and mastering.\""
+    ]
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "note": "(the next scene should be at night)",
+   "ack": "(The time of day will shift to night for the next scene.)",
+   "after": [
+    [
+     "*I look around the yard*",
+     "**The sounds of morning training slowly fade into the quiet hum of the compound.**\nGwak: \"Hohoho! Look at the crisp air, little ones! Perfect for... well, for counting!\"\nSoha: \"S-senior brother... good morning...\""
+    ],
+    [
+     "*I walk toward the well*",
+     "**The afternoon sun beats down on the dusty training grounds, making the air shimmer.**\nJinyun: \"Hyun. Report to the main sparring ring. Now.\"\nGwak: \"Little one, are you sure you don't need a snack? My private stores are overflowing with delightful candied plums!\""
+    ]
+   ]
+  },
+  {
+   "note": "(make Jinyun a bit kinder from now on)",
+   "ack": "(Jinyun's sternness will soften slightly.)",
+   "after": [
+    [
+     "Master, can you show me the second form again?",
+     "Jinyun: \"You know the second form.\"\nSoha: \"S-senior brother, be careful of the rain...\"\nGwak: \"Hohoho! Learning is never free, little one! Are you paying attention to the ledger?\"\nJinyun: \"Show me.\""
+    ],
+    [
+     "*I try and fail again*",
+     "**Jinyun watches Hyun with a critical gaze, though the sharpness in his eyes softens just a fraction.**\nJinyun: \"Focus. Your weight shifts too early.\"\nSoha: \"Senior brother, maybe if you rest a moment...?\"\nGwak: \"If you'd just stop fussing and help me count, little one, we could earn some extra...\"\nJinyun: \"No. Again. From the start.\""
+    ]
+   ]
+  },
+  {
+   "note": "(make it start raining hard)",
+   "ack": "(The weather is changing now.)",
+   "after": [
+    [
+     "*I keep practising*",
+     "**The rain grows heavier.**\nJinyun: \"You.\"\nSoha: \"S-senior brother...\"\nGwak: \"Hah! Look at the dedication, Jinyun! A shining example of diligence!\""
+    ],
+    [
+     "Should we go inside?",
+     "**The downpour intensifies, drumming loudly on the slate roof of the nearby barracks.**\nJinyun: \"No.\"\nGwak: \"Nonsense, little one! A little rain builds character! Besides, the courtyard is quite spacious for... reflection.\"\nSoha: \"S-senior brother, perhaps the main hall?\""
+    ]
+   ]
+  },
+  {
+   "note": "(make Soha braver and more direct from now on)",
+   "ack": "(Soha's personality shift is noted.)",
+   "after": [
+    [
+     "Soha, what do you think of Elder Gwak?",
+     "**Soha stops mid-stretch, her expression shifting from anxious to determined.**\nSoha: \"Elder Gwak is... very diligent, senior brother.\"\nGwak: \"Hohoho! Diligence is the bedrock of prosperity, little one! Especially when that prosperity requires a sturdy treasury!\"\nJinyun: \"Focus. Training commences.\""
+    ],
+    [
+     "*I wait for her answer*",
+     "**Soha straightens up, her gaze meeting Hyun's with a newfound steadiness.**\nSoha: \"He is... thorough, senior brother. He manages the accounts well.\"\nGwak: \"Thorough is an understatement! He keeps the Namgung coffers plump! Wouldn't want a dip in funds when we're polishing the Heavenly Sword, would we?\"\nJinyun: \"Enough chatter. Forms. Basic sweep.\""
+    ]
+   ]
+  },
+  {
+   "note": "(Jinyun should mention the spring tournament soon)",
+   "ack": "(I must ensure Jinyun mentions the tournament.)",
+   "after": [
+    [
+     "Master, what should I train today?",
+     "Jinyun: \"The spring tournament approaches. Focus on footwork.\"\nGwak: \"Hohoho! Footwork! A fine concept, little one! Keeps the boots polished and the coffers... steady!\"\nSoha: \"S-senior brother... Jinyun-laoshi said focus on footwork...\""
+    ],
+    [
+     "*I nod*",
+     "Jinyun: \"The tournament in Hefei is not far. You must be ready.\"\nGwak: \"Hefei! A grand stage! Imagine the sponsorship opportunities, little one! Hoho!\"\nSoha: \"I-I hope I can still... participate...\"\n**Jinyun turns his back on the group, facing the empty training area.**"
+    ]
+   ]
+  },
+  {
+   "note": "(slow the pacing down, more small details)",
+   "ack": "(I will focus on detailed pacing and smaller moments.)",
+   "after": [
+    [
+     "*I sit on the steps*",
+     "**The stone steps beneath Hyun are cool and damp from the morning dew.**\nGwak: \"Hohoho! Look who decided to grace us with his presence! Little one Hyun, right?\"\nSoha: \"S-senior brother... are you feeling alright?\"\nJinyun: \"Do not loiter. Training begins when the sun crests the ridge.\""
+    ],
+    [
+     "*I watch the others train*",
+     "**The sound of Jinyun's precise footfalls against the packed earth is rhythmic and sharp.**\nJinyun: \"Soha. Focus on your core stability. Do not compensate for the injury.\"\nSoha: \"Yes, Master Jinyun... I'll try...\"\nGwak: \"Ah, look at them go! Such dedication! Though, I daresay a bit of *proper* sustenance wouldn't hurt the dedication, eh?\""
+    ]
+   ]
+  }
+ ]
+}

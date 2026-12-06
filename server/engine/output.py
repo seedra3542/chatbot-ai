@@ -41,7 +41,7 @@ def build_grammar(speaker_names, max_lines=8, side_note_only=False):
 # Narration must never decide what the player's character does, says, thinks or feels.
 # This is a heuristic: it looks for the player (by name or as "you") as the subject of a main clause.
 _ACT_VERBS = (
-    "shiver|shivers|gasp|gasps|freeze|freezes|tense|tenses|clench|clenches|grip|grips|hold|holds|pause|pauses|wait|waits|move|moves|go|gos|come|comes|leave|leaves|enter|enters|lie|lies|smirk|smirks|frown|frowns|scowl|scowls|glare|glares|roll|rolls|snap|snaps|call|calls|tell|tells|promise|promises|admit|admits|apologize|apologizes|apologise|apologises|thank|thanks|cough|coughs|yawn|yawns|stretch|stretches|stumble|stumbles|fall|falls|rise|rises|jump|jumps|climb|climbs|wipe|wipes|touch|touches|brush|brushes|rub|rubs|squeeze|squeezes|shake|shakes|nudge|nudges|pat|pats|punch|punches|kick|kicks|lean|leans|crouch|crouches|straighten|straightens|clear|clears|bite|bites|chew|chews|drink|drinks|eat|eats|sip|sips|grimace|grimaces|scoff|scoffs|snort|snorts|chuckle|chuckles|giggle|giggles|groan|groans|growl|growls|hiss|hisses|yell|yells|scream|screams|sob|sobs|weep|weeps|pray|prays|notice|notices|consider|considers|recall|recalls|imagine|imagines|plan|plans|choose|chooses|obey|obeys|comply|complies|retreat|retreats|advance|advances|charge|charges|flee|flees|hurry|hurries|rush|rushes|stride|strides|march|marches|approach|approaches|sheathe|sheathes|unsheathe|unsheathes|catch|catches|throw|throws|toss|tosses|drop|drops|pick|picks|lift|lifts|place|places|put|puts|set|sets|close|closes|shut|shuts|slam|slams|knock|knocks|point|points|wave|waves|beckon|beckons|salute|salutes|clap|claps|cross|crosses|fold|folds|tilt|tilts|cock|cocks|bend|bends|duck|ducks|spin|spins|twist|twists|stagger|staggers|sway|sways|collapse|collapses|faint|faints|wake|wakes|sleep|sleeps|dream|dreams|blink|blinks|squint|squints|"
+    "strain|strains|struggle|struggles|fight|fights|battle|battles|labor|labors|labour|labours|shiver|shivers|gasp|gasps|freeze|freezes|tense|tenses|clench|clenches|grip|grips|hold|holds|pause|pauses|wait|waits|move|moves|go|gos|come|comes|leave|leaves|enter|enters|lie|lies|smirk|smirks|frown|frowns|scowl|scowls|glare|glares|roll|rolls|snap|snaps|call|calls|tell|tells|promise|promises|admit|admits|apologize|apologizes|apologise|apologises|thank|thanks|cough|coughs|yawn|yawns|stretch|stretches|stumble|stumbles|fall|falls|rise|rises|jump|jumps|climb|climbs|wipe|wipes|touch|touches|brush|brushes|rub|rubs|squeeze|squeezes|shake|shakes|nudge|nudges|pat|pats|punch|punches|kick|kicks|lean|leans|crouch|crouches|straighten|straightens|clear|clears|bite|bites|chew|chews|drink|drinks|eat|eats|sip|sips|grimace|grimaces|scoff|scoffs|snort|snorts|chuckle|chuckles|giggle|giggles|groan|groans|growl|growls|hiss|hisses|yell|yells|scream|screams|sob|sobs|weep|weeps|pray|prays|notice|notices|consider|considers|recall|recalls|imagine|imagines|plan|plans|choose|chooses|obey|obeys|comply|complies|retreat|retreats|advance|advances|charge|charges|flee|flees|hurry|hurries|rush|rushes|stride|strides|march|marches|approach|approaches|sheathe|sheathes|unsheathe|unsheathes|catch|catches|throw|throws|toss|tosses|drop|drops|pick|picks|lift|lifts|place|places|put|puts|set|sets|close|closes|shut|shuts|slam|slams|knock|knocks|point|points|wave|waves|beckon|beckons|salute|salutes|clap|claps|cross|crosses|fold|folds|tilt|tilts|cock|cocks|bend|bends|duck|ducks|spin|spins|twist|twists|stagger|staggers|sway|sways|collapse|collapses|faint|faints|wake|wakes|sleep|sleeps|dream|dreams|blink|blinks|squint|squints|"
     "nod|nods|smile|smiles|grin|grins|laugh|laughs|sigh|sighs|shrug|shrugs|turn|turns|step|steps|walk|walks|run|runs|"
     "say|says|said|reply|replies|answer|answers|ask|asks|whisper|whispers|shout|shouts|mutter|mutters|murmur|murmurs|"
     "decide|decides|decided|agree|agrees|refuse|refuses|realize|realizes|realise|realises|think|thinks|thought|"
@@ -102,12 +102,24 @@ def writes_player(text, player_name, *, other_names=()):
         if not m:
             continue
         if i == 1 and _INNER_PLAYER_ONLY.match(m.group(0)):
-            mentions_player = re.search(rf"\b{re.escape(player_name)}\b", text)
-            mentions_other = any(re.search(rf"\b{re.escape(n)}\b", text) for n in other_names)
-            if not mentions_player or mentions_other:
+            if not _only_player_named(text, player_name, other_names):
                 continue
         return m.group(0).strip()
+    # "he/she" + action, when the player is the only person named in the line: "Hyun's endurance is tested as he
+    # attempts the movement". With another character named, "he" is ambiguous and is left alone.
+    if _only_player_named(text, player_name, other_names):
+        m = re.search(_CLAUSE_START.replace(r"(?:^|", r"(?:^|\b(?:as|while|when)\s+|") +
+                      rf"(?:he|she|they)\s+(?:\w+ly\s+)?(?:(?:{_ACT_VERBS}|attempts?|tries)\b|"
+                      rf"(?!need|seed|feed|bleed|breed)\w{{2,}}ed\b)", text, re.I)
+        if m:
+            return m.group(0).strip()
     return ""
+
+
+def _only_player_named(text, player_name, other_names):
+    mentions_player = re.search(rf"\b{re.escape(player_name)}\b", text)
+    mentions_other = any(re.search(rf"\b{re.escape(n)}\b", text) for n in other_names)
+    return bool(mentions_player) and not mentions_other
 
 
 # ---------------------------------------------------------------------- lines and blocks
@@ -130,7 +142,8 @@ class LineCheck:
 
 
 class LineValidator:
-    def __init__(self, *, speakers, player_name, minors_present, recent_lines=(), side_note_only=False):
+    def __init__(self, *, speakers, player_name, minors_present, recent_lines=(), side_note_only=False,
+                 max_speakers=None):
         """speakers: dict short_name -> character_id for characters allowed to speak."""
         self.speakers = dict(speakers)
         self.player = player_name
@@ -139,6 +152,8 @@ class LineValidator:
         self.side_note_only = side_note_only
         self.notes = 0
         self.in_reply = set()
+        self.max_speakers = max_speakers
+        self.used_speakers = []
 
     @staticmethod
     def _norm(s):
@@ -155,6 +170,8 @@ class LineValidator:
             text = m.group(1).strip()
             if SPEECH_RE.match(text):
                 return LineCheck(False, reason="format: speech written inside a direction")
+            if text and not re.search(r"[.!?…\"'”)—-]$", text):
+                return LineCheck(False, reason="narration stops mid-sentence")
             hit = writes_player(text, self.player, other_names=self.speakers)
             if hit:
                 return LineCheck(False, reason=f"writes the player's character: '{hit}'")
@@ -169,6 +186,10 @@ class LineValidator:
                 return LineCheck(False, reason="the player's character cannot be a speaker")
             if name not in self.speakers:
                 return LineCheck(False, reason=f"unknown speaker '{name}'")
+            if self.max_speakers and name not in self.used_speakers and len(self.used_speakers) >= self.max_speakers:
+                # Too many different speakers: from now on only those who already spoke may speak (grammar too).
+                self.speakers = {n: self.speakers[n] for n in self.used_speakers}
+                return LineCheck(False, reason=f"more than {self.max_speakers} speakers in one reply")
             blk = Block("speech", text, name=name, character_id=self.speakers[name])
         elif (m := NOTE_RE.match(line)):
             self.notes += 1
@@ -185,6 +206,8 @@ class LineValidator:
         if key in self.in_reply:
             return LineCheck(False, reason="repeats a line from this reply")
         self.in_reply.add(key)
+        if blk.type == "speech" and blk.name not in self.used_speakers:
+            self.used_speakers.append(blk.name)
         return LineCheck(True, blk)
 
 

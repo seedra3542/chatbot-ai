@@ -1,0 +1,82 @@
+{
+ "chat0": {
+  "A": "V0_baseline",
+  "B": "V4_final",
+  "C": "V2_prompt_dry"
+ },
+ "chat1": {
+  "A": "V4_final",
+  "B": "V0_baseline",
+  "C": "V2_prompt_dry"
+ },
+ "emo0": {
+  "A": "V2_prompt_dry",
+  "B": "V4_final",
+  "C": "V0_baseline"
+ },
+ "emo1": {
+  "A": "V0_baseline",
+  "B": "V4_final",
+  "C": "V2_prompt_dry"
+ },
+ "emo2": {
+  "A": "V2_prompt_dry",
+  "B": "V0_baseline",
+  "C": "V4_final"
+ },
+ "emo3": {
+  "A": "V4_final",
+  "B": "V0_baseline",
+  "C": "V2_prompt_dry"
+ },
+ "emo4": {
+  "A": "V0_baseline",
+  "B": "V2_prompt_dry",
+  "C": "V4_final"
+ },
+ "emo5": {
+  "A": "V4_final",
+  "B": "V2_prompt_dry",
+  "C": "V0_baseline"
+ },
+ "emo6": {
+  "A": "V0_baseline",
+  "B": "V2_prompt_dry",
+  "C": "V4_final"
+ },
+ "emo7": {
+  "A": "V2_prompt_dry",
+  "B": "V4_final",
+  "C": "V0_baseline"
+ },
+ "note0": {
+  "A": "V2_prompt_dry",
+  "B": "V4_final",
+  "C": "V0_baseline"
+ },
+ "note1": {
+  "A": "V2_prompt_dry",
+  "B": "V4_final",
+  "C": "V0_baseline"
+ },
+ "note2": {
+  "A": "V2_prompt_dry",
+  "B": "V0_baseline",
+  "C": "V4_final"
+ },
+ "note3": {
+  "A": "V0_baseline",
+  "B": "V2_prompt_dry",
+  "C": "V4_final"
+ },
+ "note4": {
+  "A": "V2_prompt_dry",
+  "B": "V0_baseline",
+  "C": "V4_final"
+ },
+ "note5": {
+  "A": "V4_final",
+  "B": "V0_baseline",
+  "C": "V2_prompt_dry"
+ }
+}

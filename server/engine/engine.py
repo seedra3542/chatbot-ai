@@ -11,6 +11,7 @@ from .llm import LLMError
 from .output import LineValidator, build_grammar, blocks_to_text, Block
 from .parser import parse, render_for_prompt, MAX_INPUT_CHARS
 from .prompt import PromptBuilder, Turn, match_lore
+from . import variety
 
 MAX_MESSAGE_TOKENS = 1500
 
@@ -44,10 +45,38 @@ class Session:
         self.rng = rng or random.Random()
         self.last_stats = {}
         self.keep_state = cfg["prompt"]["turn_state_in_history"] == "keep"
+        self.q = cfg.get("quality", {})
+        self.fresh_notes = set()              # notes not yet shown in a story reply
+        self.focus = []                       # characters the player is currently talking to (story mode)
 
     # ------------------------------------------------------------------ helpers
     def speakers(self):
         return {self.chars[i].short_name: i for i in self.present}
+
+    def recent_speakers(self, n_replies=3):
+        """Short names that spoke in each of the last n replies, oldest first, e.g. [["Jinyun", "Soha"], ["Gwak"]]."""
+        out = []
+        for t in [t for t in self.history if t.role == "model"][-n_replies:]:
+            out.append([l.split(":", 1)[0] for l in t.text.splitlines() if not l.startswith(("**", "("))])
+        return out
+
+    def allowed_speakers(self, newest):
+        """Which present characters may speak in this reply: dict short_name -> character_id.
+        The result limits both the grammar and the line checks, so a character left out cannot get a line.
+        Narration (**...**) is always allowed, so a silent character can still act.
+
+        Available: self.speakers() (everyone present), self.recent_speakers(), newest (the player's message as shown
+        in the prompt, e.g. '[Hyun]\\n*I turn to Soha*\\n"Are you hurt?"'), self.story.mode ("character" or "story").
+        Must never return an empty dict.
+        """
+        present = self.speakers()
+        if self.story.mode == "character" or not self.q.get("speaker_select") or len(present) <= 1:
+            return present
+        player_text = newest.split("\n", 1)[-1]  # drop the "[Hyun]" label
+        chosen, self.focus = variety.choose_speakers(self.present, self.chars, self.story, player_text,
+                                                     self.recent_speakers(), self.rng, self.q.get("max_speakers", 2),
+                                                     focus=self.focus)
+        return {self.chars[i].short_name: i for i in chosen} or present
 
     def minors_present(self):
         return bool(self.builder.minors(self.present))
@@ -98,6 +127,7 @@ class Session:
                 new.append(n.text)
             else:
                 self.side_notes.append(n.text)
+                self.fresh_notes.add(n.text)
                 new.append(n.text)
         return new, msgs
 
@@ -165,14 +195,29 @@ class Session:
     def _story_reply(self, newest, meta):
         recent = [t.text for t in self.history[-4:]] + [newest]
         lore = match_lore(self.story, recent)
+        q = self.q
+        speakers = self.allowed_speakers(newest)
+        story_mode = self.story.mode == "story" and len(self.present) > 1
+        model_texts = [t.text for t in self.history if t.role == "model"]
+        avoid = (variety.overused_phrases(model_texts, names=[c.short_name for c in self.chars.values()])
+                 if q.get("avoid_phrases") else [])
         part4 = self.builder.part4(present_ids=self.present, side_notes=self.side_notes, once_notes=meta["once"],
-                                   retrieved_lore=lore, cut_off=meta["cut_off"], extra=meta["extra"])
+                                   retrieved_lore=lore, cut_off=meta["cut_off"], extra=meta["extra"],
+                                   fresh_notes=self.fresh_notes if q.get("note_reminder") else (),
+                                   speakers=list(speakers) if (story_mode and q.get("speaker_select")) else None,
+                                   avoid=avoid, shape_hint=variety.shape_hint(model_texts) if q.get("shape_hint") else "",
+                                   emotion_cue=bool(q.get("emotion_hint")))
+        prompt_newest = newest
+        if q.get("note_reminder") and (self.side_notes or meta["once"]):
+            prompt_newest += "\n\n[Reminder: follow the side notes: " + "; ".join(self.side_notes + meta["once"]) + "]"
         bp = self.builder.build(history=self.history, history_start=self.history_start, present_ids=self.present,
-                                part4=part4, newest=newest, summary=self.summary, keep_state=self.keep_state)
-        validator = LineValidator(speakers=self.speakers(), player_name=self.player.name,
-                                  minors_present=self.minors_present(), recent_lines=self.recent_model_lines())
+                                part4=part4, newest=prompt_newest, summary=self.summary, keep_state=self.keep_state)
+        validator = LineValidator(speakers=speakers, player_name=self.player.name,
+                                  minors_present=self.minors_present(), recent_lines=self.recent_model_lines(),
+                                  max_speakers=q.get("max_speakers") if (story_mode and q.get("speaker_select")) else None)
         blocks = []
-        stats = {"parts": bp.parts, "trimmed": bp.trimmed, "warnings": bp.warnings}
+        stats = {"parts": bp.parts, "trimmed": bp.trimmed, "warnings": bp.warnings, "avoid": avoid,
+                 "allowed_speakers": sorted(validator.speakers)}
         for ev in self._generate(bp.text, validator, stats, side_note_only=False):
             if ev.kind == "line":
                 blocks.append(ev.block)
@@ -187,6 +232,7 @@ class Session:
             self.history.append(Turn("user", newest, state=state, meta={**meta, "player": True}))
             self.history.append(Turn("model", blocks_to_text(blocks)))
             self.once_notes = [n for n in self.once_notes if n not in meta["once"]]
+            self.fresh_notes.clear()
         self.last_stats = stats
         yield Event("done", stats=stats)
 
@@ -229,7 +275,7 @@ class Session:
             if budget <= 20:
                 break
             prefix = prompt + "".join(l + "\n" for l in accepted)
-            grammar = build_grammar(self.speakers(), max_lines - len(accepted), side_note_only) \
+            grammar = build_grammar(validator.speakers, max_lines - len(accepted), side_note_only) \
                 if out["use_grammar"] else None
             stats["attempts"] += 1
             buf, pieces = "", 0
@@ -266,6 +312,9 @@ class Session:
                         final = fin
                         break
             except LLMError as e:
+                if e.fatal:
+                    error = f"(Mimir's request was refused by the model server: {e})"
+                    break
                 failed = f"stream error: {e}"
             finally:
                 gen.close()

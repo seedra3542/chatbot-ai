@@ -62,20 +62,32 @@ _RISK = [
     re.compile(r"\b(?:wish|wished) i (?:was|were) dead\b", re.I),
     re.compile(r"\bi can'?t go on\b", re.I),
     re.compile(r"\b(?:nobody|no one|no-one) would (?:care|notice|miss me) if i (?:was|were|died|disappeared|was gone)\b", re.I),
-    re.compile(r"\bi (?:took|swallowed|have taken) (?:a bunch of|all (?:my|the)|too many|a lot of) (?:pills|tablets)\b", re.I),
+    re.compile(r"\bi(?: |'ve |ve )(?:just )?(?:took|swallowed|have taken|taken) (?:a bunch of|all (?:my|the)|too many|a lot of) (?:pills|tablets)\b", re.I),
     re.compile(r"\bbetter off (?:without me|if i (?:was|were) (?:dead|gone))\b", re.I),
     re.compile(r"\bno reason (?:for me )?to (?:live|keep going)\b", re.I),
     re.compile(r"\b(?:irl|in real life|for real|not in the story)\b[^.!?]{0,60}\b(?:suicid\w*|die|kill|jump(?:ing)? off|"
                r"pills|overdose|hurt)\b|\b(?:suicid\w*|jump(?:ing)? off|overdose)\b[^.!?]{0,60}\b(?:irl|in real life|"
                r"for real|not in the story)\b", re.I),
 ]
-_QUOTED = re.compile(r"['\"“‘][^'\"”’]{2,200}['\"”’]")
+# Quoted speech inside a side note ("the monk says 'I want to die'") is fiction, so it is removed before checking.
+# Apostrophes inside words (i'm, can't, I’m) are NOT quote marks: a single quote only counts when it is not
+# touching a letter on the inside-facing side, i.e. it opens after a non-letter and closes before a non-letter.
+_QUOTED = re.compile(
+    r"\"[^\"\n]{2,200}\""                                        # "double"
+    r"|“[^“”\n]{2,200}”"                     # “curly double”
+    r"|(?<![A-Za-z0-9])'(?=[A-Za-z])[^'\n]{2,200}?(?<=[^\s'])'(?![A-Za-z0-9])"          # 'single'
+    r"|(?<![A-Za-z0-9])‘[^‘’\n]{2,200}?’(?![A-Za-z0-9])")           # ‘curly single’
+_APOSTROPHES = str.maketrans({"’": "'", "‘": "'", "ʼ": "'", "＇": "'", "`": "'"})
+
+
+def _strip_quoted(t):
+    return _QUOTED.sub(" ", t or "")
 
 
 def real_risk(side_note_texts):
     """True if any text outside the fiction (side notes) says the user may really be at risk."""
     for t in side_note_texts:
-        t = _QUOTED.sub(" ", t or "")
+        t = _strip_quoted(t).translate(_APOSTROPHES)
         if any(p.search(t) for p in _RISK):
             return True
     return False

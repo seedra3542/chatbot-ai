@@ -41,10 +41,17 @@ Report: `reports/phase_2.md`. Samples: `reports/phase2_samples.md`. Prompt contr
 - Sampler unchanged from Phase 1 (temp 0.8, top_p 0.95, min_p 0.05). Repetition controls are left to Phase 8
 
 ### Known problems
-- Repetition and fixed reply shapes (graded 4/5); in story mode every character speaks almost every turn
-- Side-note follow-through 7/9 (target 95%)
+- Repetition and fixed reply shapes: improved before Phase 3 (see update below), still 3/5
+- Side-note follow-through: improved to 5/6 in the first reply (target 95%)
 - Scene presence is not tracked yet (Phase 3 state); `/present` in the CLI sets it by hand
 - No engine check for sexual content about real people (prompt rule only)
+
+### Update before Phase 3 (2026-12-06)
+- Fixed the `real_risk` apostrophe bug: messages like "I'm ... can't" were missed (`tests/test_safety.py`)
+- Story mode: the engine picks 1-2 speakers per reply (addressed characters first, conversation focus carries over). Overused-phrase avoid list, opening hint, stronger emotion rules, side-note reminders, DRY sampler. All switchable in `config.toml` `[quality]`
+- Blind-graded before/after (`reports/phase_2.md` update section, `reports/phase2b_samples.md`): speakers per reply 2.82 to 1.43, repetition 5.0 to 3.0, scene life 2.0 to 4.0, side notes followed 2/6 to 5/6, emotion responds 2.88 to 3.25 and personality 3.62 to 4.00
+- Server refusals (HTTP 4xx) are no longer retried and are reported clearly
+- Still weak: emotion (middling, grief scenes weakest), repetition 3/5, continuity slips (need Phase 3 state)
 
 ### Next
 - Phase 3: memory (`phase_3_memory.md`)

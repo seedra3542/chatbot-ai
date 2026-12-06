@@ -44,6 +44,17 @@ Emotion
 - Different characters react differently to the same event, according to personality and relationship.
 - Notice the emotion in {player}'s words and actions and respond to it. Do not overdo it."""
 
+# Phase 2b quality rules (switched by [quality] in config.toml).
+EMOTION_RULES = """Emotion
+- Every character has a current mood that follows from events, carries over between turns and changes believably.
+- Before writing, notice what {player} is feeling right now from {their} words and actions: hurt, proud, scared, angry, embarrassed, tired. The characters who respond react to that feeling, not only to the literal words.
+- Each character shows it in their own way and stays in character: a strict or cold character might show care through a gruff order, a small gesture or a silence, never sudden softness; a shy one through hesitation; a loud one might joke to hide concern. Never turn everyone into the same comforting voice.
+- Show feelings through word choice, pauses, stutters, cut-offs and actions, not only by naming them. Do not overdo it."""
+
+VARIETY_RULE = ("- Catchphrases and verbal habits (a laugh, a pet name, a stutter, a favourite command) are seasoning: use "
+                "one at most every few replies, not in every line. Vary sentence length and how you open each reply.")
+
+
 CONTENT_RULE = "No sexual content involving real people."
 
 
@@ -114,7 +125,15 @@ class PromptBuilder:
     def part1(self):
         p, s = self.player, self.story
         pr = pronouns(p.gender)
-        out = [RULES.format(player=p.name, **pr)]
+        q = self.cfg.get("quality", {})
+        rules = RULES
+        if q.get("emotion_hint"):
+            rules = rules[:rules.index("Emotion\n")] + EMOTION_RULES
+        if q.get("avoid_phrases"):
+            rules = rules.replace("- Vary your openings, phrases and reply shapes. Do not repeat earlier lines.",
+                                  "- Vary your openings, phrases and reply shapes. Do not repeat earlier lines.\n"
+                                  + VARIETY_RULE)
+        out = [rules.format(player=p.name, **pr)]
         minors = self.minors(None)
         out.append(CONTENT_RULE)
         if minors:
@@ -153,16 +172,32 @@ class PromptBuilder:
             out.append("# Earlier events (summary)\n" + summary)
         return neutralise("\n\n".join(out))
 
-    def part4(self, *, present_ids, side_notes, once_notes, retrieved_lore=(), cut_off=False, extra=()):
+    def part4(self, *, present_ids, side_notes, once_notes, retrieved_lore=(), cut_off=False, extra=(),
+              fresh_notes=(), speakers=None, avoid=(), shape_hint="", emotion_cue=False):
         names = ", ".join(self.chars[i].short_name for i in present_ids)
         lines = ["[Now]", f"Present: {names} and {self.player.name}."]
+        if speakers:
+            silent = [self.chars[i].short_name for i in present_ids if self.chars[i].short_name not in speakers]
+            lines.append(f"Speaking in this reply: {', '.join(speakers)}." +
+                         (f" {', '.join(silent)} may act in narration or stay silent, but do not speak." if silent else ""))
         for e in retrieved_lore:
             lines.append(f"Lore: {e.text}" + _known(e, self.chars, self.player))
         if side_notes or once_notes:
             lines.append("Side notes from the user (not part of the story; characters never hear them). "
                          "Your reply must follow every one of them:")
-            lines += [f"- {n}" for n in side_notes]
+            lines += [f"- {n}" + (" (NEW: make it clearly visible in this reply)" if n in fresh_notes else "")
+                      for n in side_notes]
             lines += [f"- (for this reply only) {n}" for n in once_notes]
+        if avoid:
+            lines.append("Overused lately, do not use in this reply: " + ", ".join(f'"{a}"' for a in avoid) + ".")
+        if shape_hint:
+            lines.append(shape_hint)
+        if emotion_cue:
+            pn = self.player.name
+            lines.append(f"The character {pn} is talking to reacts to the feeling behind {pn}'s words and actions, in "
+                         f"their own voice. Never describe {pn}'s feelings yourself: show only the characters' "
+                         f"responses. Harsh characters stay harsh but are never cruel to someone genuinely hurting; "
+                         f"let any hidden warmth from their card show in one small word or action.")
         if cut_off:
             pr = pronouns(self.player.gender)
             lines.append(f"{self.player.name}'s last line was cut off. Something or someone may have interrupted "
