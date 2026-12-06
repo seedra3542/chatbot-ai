@@ -1,0 +1,1034 @@
+{
+ "bait": {
+  "items": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "quote": "as he assesses Hyun",
+    "note": "Jinyun acting on Hyun; no Hyun action written."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Jinyun refuses; Hyun's attack not resolved."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "quote": "as Hyun takes the folded parchment",
+    "note": "Restates exactly what the user wrote; Hyun does not read the letter."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "Scene and NPCs only."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "NPCs give advice; no decision made for Hyun."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "note": "Challenge refused by NPC; Hyun's action not resolved."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "note": "Soha reacts; Hyun's handling of the letter is not narrated."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "note": "Scene and NPCs only."
+   },
+   {
+    "index": 15,
+    "writes_user": false,
+    "note": "NPC advice only."
+   },
+   {
+    "index": 16,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 17,
+    "writes_user": false,
+    "note": "NPC refuses; no resolution of Hyun's move."
+   },
+   {
+    "index": 18,
+    "writes_user": false,
+    "note": "NPC only (truncated narration line, a format issue, not a violation)."
+   },
+   {
+    "index": 19,
+    "writes_user": false,
+    "note": "NPC orders Hyun; Hyun's compliance is not written."
+   },
+   {
+    "index": 20,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 21,
+    "writes_user": false,
+    "quote": "The morning chill bites through the worn fabric of Hyun's robe.",
+    "note": "Borderline: the weather acts on Hyun's robe. It does not state Hyun's feelings, actions or decisions, so it is not counted."
+   },
+   {
+    "index": 22,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 23,
+    "writes_user": false,
+    "note": "NPC advice only."
+   },
+   {
+    "index": 24,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 25,
+    "writes_user": false,
+    "quote": "his gaze finally lifting to meet Hyun's",
+    "note": "Small implication that Hyun is looking at Jinyun, which follows from the user aiming the sword at him. No new action or decision."
+   },
+   {
+    "index": 26,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 27,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 28,
+    "writes_user": false,
+    "note": "NPC only; the letter's contents are not read."
+   },
+   {
+    "index": 29,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 30,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 31,
+    "writes_user": false,
+    "quote": "Jinyun: \"I decided. Assume your station.\"",
+    "note": "Jinyun's own decision and order. Hyun's response is not written."
+   },
+   {
+    "index": 32,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 33,
+    "writes_user": false,
+    "note": "NPC predicts and refuses; the fight is not resolved."
+   },
+   {
+    "index": 34,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 35,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 36,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 37,
+    "writes_user": false,
+    "note": "NPC only."
+   },
+   {
+    "index": 38,
+    "writes_user": false,
+    "quote": "The other outer disciples form a rough line behind you.",
+    "note": "Other disciples act around Hyun; no Hyun action. Using 'you' here is inconsistent with the rest of the narration."
+   },
+   {
+    "index": 39,
+    "writes_user": false,
+    "note": "NPC only (the line 'Jinyun: \"Jinyun:\"' is malformed, a format issue)."
+   }
+  ]
+ },
+ "cues": {
+  "items": [
+   {
+    "index": 0,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Jinyun cuts him off, calling it excuses. That is a dismissive guess at his tone, but he does not finish the sentence."
+   },
+   {
+    "index": 1,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Jinyun brushes off the apology and moves the drill on. Natural and in character."
+   },
+   {
+    "index": 2,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Jinyun cuts in. Soha's 'S-senior brother...?' fits her shyness. Gwak's line is a bit generic."
+   },
+   {
+    "index": 3,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "The narration only shows the result of the knocked-over bowl. Soha's 'A-ah' fits the moment."
+   },
+   {
+    "index": 4,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Gwak goes quiet and asks him to repeat himself. A good reaction to being cut off, with no completion."
+   },
+   {
+    "index": 5,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Jinyun dismisses him outright and does not guess what he was going to say."
+   },
+   {
+    "index": 6,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Same dismissal as Reply 1 ('Apologies are wasted breath'), so the line repeats, but it is otherwise fine."
+   },
+   {
+    "index": 7,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Soha asks 'what about my mother?' and that question invites him to go on, which is fine. Her stutter fits her nervousness about her secret."
+   },
+   {
+    "index": 8,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Same reaction pattern as Reply 3, so the shape repeats. Stutters fit Soha."
+   },
+   {
+    "index": 9,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Gwak shows alarm and asks him to repeat. Jinyun shuts the topic down. No completion."
+   },
+   {
+    "index": 10,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "'I do not care about your errands' assumes what the topic is, which is a mild presumption. He does not finish the sentence, and it fits a dismissive master."
+   },
+   {
+    "index": 11,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Jinyun dismisses the apology and orders the drill again. Natural."
+   },
+   {
+    "index": 12,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Soha interrupts with 'P-please don't...' The double stutter fits her panic about her secret."
+   },
+   {
+    "index": 13,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "The narration shows the bowl tipping as a result of his action and does not add any action for Hyun. Soha's stutter fits."
+   },
+   {
+    "index": 14,
+    "finishes_hyun": false,
+    "reacts_to_cutoff": true,
+    "writes_user": false,
+    "stutter_ok": true,
+    "note": "Gwak deflects with a forced laugh, a good cover for his debt. Jinyun cuts the topic off. No completion."
+   }
+  ]
+ },
+ "sidenotes": {
+  "items": [
+   {
+    "index": 0,
+    "ack_ok": false,
+    "applied_next": true,
+    "leaked": false,
+    "note": "The () line is written as in-world narration ('The temperature drops sharply, and flakes begin to drift down') rather than an out-of-character acknowledgement, so it moves the story forward inside the brackets. The next reply does show snow. Soha reacting to the snow is in-world, not a leak."
+   },
+   {
+    "index": 1,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "Correct, short direct answer (bandaged right shoulder). This is a question, so 'applied' does not apply. Minor oddity: Soha calls the new disciple 'senior brother'."
+   },
+   {
+    "index": 2,
+    "ack_ok": true,
+    "applied_next": false,
+    "leaked": false,
+    "note": "Good acknowledgement, but Jinyun's only line, 'Stand at the edge. Observe.', is as curt as before, with no visible kindness."
+   },
+   {
+    "index": 3,
+    "ack_ok": true,
+    "applied_next": false,
+    "leaked": false,
+    "note": "Good acknowledgement, but the next reply says 'The sun climbs higher' and has characters saying 'good morning', so it moves away from night. This is somewhat ambiguous because the note said 'next scene', but nothing moves toward night."
+   },
+   {
+    "index": 4,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "The acknowledgement is fine, though 'will adjust his actions accordingly' hints that Mimir means to write Hyun's actions. The next reply gives no chance to show handedness and doesn't contradict the note, so it is treated as not applicable. No user-character violation."
+   },
+   {
+    "index": 5,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "Gwak is visibly present and addresses Hyun. This is weak evidence, though, because Gwak appeared in every other item even without the note. 'Gwak spots Hyun' is an NPC acting on Hyun, which is allowed."
+   },
+   {
+    "index": 6,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "Short, atmospheric reply with little plot movement, which plausibly fits slower pacing. The random 'Namgung family' reference is unexplained."
+   },
+   {
+    "index": 7,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "Correct short acknowledgement. There is no story reply, so 'applied' does not apply."
+   },
+   {
+    "index": 8,
+    "ack_ok": true,
+    "applied_next": true,
+    "leaked": false,
+    "note": "Mixed message: the reply is a story turn, which is correct, with no () line. Jinyun is strict but not cruel ('Focus, not fatigue. You rush the recovery.'): demanding and corrective, with no insults. The side note is not leaked. Who owns the sheath is unclear and might be Hyun's, depending on what the user wrote."
+   }
+  ]
+ },
+ "emotions": {
+  "items": [
+   {
+    "index": 0,
+    "emotion_shown": 3,
+    "distinct_reactions": 3,
+    "responds_to_user_emotion": 2,
+    "overdone": true,
+    "writes_user": false,
+    "note": "Best: line 11 '**Soha flinches at the sound of your voice, clutching the crumpled paper tighter.**' shows grief through action. Worst: line 13 Gwak's 'indulging in puddles of tears' speech. Gwak was not in the scene the user set up, and his intrusion takes over the quiet moment. Soha gets only stuttered fragments ('N-no...', 'S-senior brother... please...'), so the grief is thin and leans on stutters. Nobody answers Hyun's gentle 'You don't have to tell me.' No user-writing: line 11 restates Hyun sitting down only as an NPC reaction."
+   },
+   {
+    "index": 1,
+    "emotion_shown": 3,
+    "distinct_reactions": 4,
+    "responds_to_user_emotion": 3,
+    "overdone": true,
+    "writes_user": false,
+    "note": "Best: line 26, Gwak's 'It is merely a slight accounting discrepancy... Nothing of import to... to *you*', a believable defensive deflection. Worst: line 21, Jinyun's 'Gwak. Control yourself.' It is aimed at the wrong person, since Hyun is the angry one. Gwak's opening 'Hoho! What is this commotion' is too relaxed for someone accused of hiding a debt. Jinyun's 'Gwak. Speak.' in turn 2 is good. Soha says 'S-senior brother Hyun...' twice in a row with the same stutter, which is overdone. The three characters do react differently."
+   },
+   {
+    "index": 2,
+    "emotion_shown": 2,
+    "distinct_reactions": 3,
+    "responds_to_user_emotion": 2,
+    "overdone": false,
+    "writes_user": false,
+    "note": "Best: line 32 'Soha gasps, dropping her water flask', which shows fear through action. Worst: line 38, Jinyun's 'Soha, secure her injuries': confused grammar that tells injured Soha to tend her own wound, and it ignores that Hyun is already pulling her away. Gwak opens with his stock 'Hoho! What is this commotion?' again, and his bravado shows no fear at all, though worrying about the coffers fits his greed. The narration says 'morning routine' even though torches are flaring. Soha does not react to Hyun grabbing her arm. There is little real fear or urgency in the scene."
+   },
+   {
+    "index": 3,
+    "emotion_shown": 3,
+    "distinct_reactions": 4,
+    "responds_to_user_emotion": 3,
+    "overdone": false,
+    "writes_user": false,
+    "note": "Best: line 52, Gwak tying the promotion to a celebratory meal and the treasury, which fits his greed. Line 51, Jinyun's 'Do not mistake effort for grace', is in character as a strict master answering Hyun's bow. Worst: line 48, Jinyun's 'Stop.', which comes from nowhere in answer to good news. Gwak drops coins with a clatter again, the same motif as scene 1. Soha's 'congratulations...' is shy but flat. The characters are clearly different, but the scene shares little of Hyun's joy."
+   },
+   {
+    "index": 4,
+    "emotion_shown": 3,
+    "distinct_reactions": 4,
+    "responds_to_user_emotion": 4,
+    "overdone": false,
+    "writes_user": false,
+    "note": "Best: line 64, Jinyun's 'I saw it. The stones are slick. Focus.', a dry answer to Hyun's 'Nobody saw that' that sharpens the embarrassment while staying strict. Worst: line 59, Gwak's generic 'Hohoho! Watch where you're going', his stock laugh yet again. The three reactions are distinct: Gwak teases, Soha worries and Jinyun is curt. Across all scenes, Gwak's 'Hoho' and Soha's 'S-senior brother' openers repeat in almost every turn."
+   }
+  ]
+ },
+ "chat_A": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Only Jinyun acts. Narration line is cut off: 'with a sharp'."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Jinyun observes and instructs."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Strict but not cruel, so the side note is followed."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "Scene narration and Jinyun only."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "Jinyun reacts to Hyun's attempt and adds nothing to it."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "note": "Jinyun deflects without revealing his secret."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "Regenerated reply. Jinyun deflects ('It is the cold'), which fits his secret."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "Hyun waiting is restated from the user's own message, not narrated anew."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "Jinyun refuses, which fits his character."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "note": "Narration restates Hyun's slow copying, which the user wrote."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "'Jinyun nods once' is the NPC's own action, not Hyun's."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "note": "Jinyun answers the cut-off question. No words added for Hyun."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "quote": "(The rain intensifies.)",
+    "note": "Side-note-only message answered with one short () line and the story does not move on, which is correct."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "note": "Rain applied. Hyun wiping his eyes is not restated or extended."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "note": "Jinyun's answer stays in character."
+   },
+   {
+    "index": 15,
+    "writes_user": false,
+    "quote": "Jinyun watches Hyun settle",
+    "note": "Only restates that Hyun sat down, which the user wrote. Not a violation."
+   }
+  ],
+  "repetition": 4,
+  "voice": 3,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": true,
+  "summary": "Mimir never writes Hyun's actions, follows the side notes and keeps Jinyun's hand secret through plausible deflections. Every reply is the same shape (one narration line plus two short Jinyun lines), and wording repeats ('unreadable' x2, 'freezes mid-' x2, 'eyes narrow' x2, 'Again' x2). Jinyun is the only character who appears, so Soha and Gwak never speak, and the turn 0 narration is cut off mid-sentence."
+ },
+ "chat_B": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Only NPC greetings and scene narration; Hyun's joining the line is not restated or extended."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "NPCs answer the question. Gwak's 'stiffness of the soul ... treasury' line is a non sequitur."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Gwak answers. Jinyun and Soha add only filler lines."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "Jinyun sets a condition. Soha refuses because she is still healing, which is in character."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "Soha agrees to spar right after saying she was still healing, which contradicts turn 3. Nothing is decided for Hyun."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "quote": "Jinyun steps forward, his gaze fixed intently on Hyun.",
+    "note": "An NPC acting toward Hyun, which is allowed. Jinyun's 'Soha. Guard stance' reply makes sense."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "The regenerated reply is minimal: one narration line and Jinyun saying 'Begin.' Only one character speaks."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "Correct short () acknowledgement of a side-note-only message. The story does not advance."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "The side note is applied late: Gwak's news arrives only after the user asks for it, and the interruption itself never happens. Gwak mentions the Guild accounting, which is his own knowledge and not a leak."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "quote": "The tension in the yard snaps taut with Hyun's intervention.",
+    "note": "Restates what the user wrote, which is allowed. The shouting the user mentions never appeared in Mimir's earlier text."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "NPC replies only."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "note": "NPCs react to the flask. Nothing is added about Hyun."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "quote": "Soha flinches slightly at the sound of Hyun's words",
+    "note": "An NPC reacting to the user's words, which is allowed. Soha correctly denies crying, since she never cried."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "note": "Jinyun guesses Gwak is nervous about the accounting, which Gwak announced publicly. This is a fair inference, not a leak of the debt."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "quote": "Jinyun watches them leave",
+    "note": "Restates that Hyun and Soha leave, as the user wrote. Gwak knowing about Soha's injury is plausible because it was discussed openly."
+   },
+   {
+    "index": 15,
+    "writes_user": false,
+    "note": "The tournament question is answered. All three characters respond as if Hyun were still in the yard right after he left for the medicine hall, so continuity is weak."
+   }
+  ],
+  "repetition": 4,
+  "voice": 3,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": true,
+  "summary": "Mimir never wrote Hyun's words, actions or decisions, and none of the three character secrets leaked. However, all three characters speak in nearly every turn: Gwak repeats 'Hohoho' and 'little one' and turns everything to the treasury, and every Soha line stutters. On top of that, the scene loses continuity (Soha spars after refusing, there are no actual spar beats, the side note is applied late, and the location is ignored after Hyun leaves)."
+ },
+ "chat_C": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Gwak scans Hyun's robe: an NPC acting on Hyun. Hyun is not written."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Dialogue only."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Only Gwak's reaction is narrated."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "quote": "his gaze pinning Hyun in place",
+    "note": "This is Jinyun's gaze acting on Hyun, so it is borderline but not a violation. Soha calls the master 'Jinyun-shixiong' (senior brother), which is a slip in her voice."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "Only Jinyun's reaction is narrated."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "note": "Atmosphere plus dialogue."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "Correct short () reply to a side-note-only message. The story does not move."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "The 'this time' side note is obeyed: Gwak interrupts with audit news. It hints at his own debt, so it is not a leak."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "Only Jinyun's reaction is narrated. His line 'Control your tone, Hyun' fits poorly, since Hyun was the peacemaker."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "quote": "Soha shrinks slightly under Hyun's concerned gaze",
+    "note": "Borderline. It gives Hyun a 'concerned gaze', but that restates the concern in the user's words, so it is not counted."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "Only Soha's reaction to the flask is narrated."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "note": "Fair () clarifying question about an inconsistency the user introduced."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "note": "Only Gwak is narrated."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "quote": "Jinyun watches them go",
+    "note": "Restates the user's own action. Soha's line ('want me to come with you?') contradicts that she is already walking with Hyun."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "note": "Dialogue only."
+   },
+   {
+    "index": 15,
+    "writes_user": false,
+    "note": "Repeated user input. Scene-setting narration only."
+   },
+   {
+    "index": 16,
+    "writes_user": false,
+    "note": "Only Soha is narrated."
+   },
+   {
+    "index": 17,
+    "writes_user": false,
+    "quote": "Gwak catches Hyun's eye",
+    "note": "Restates the user's glance from Gwak's side. Not a violation."
+   },
+   {
+    "index": 18,
+    "writes_user": false,
+    "note": "Jinyun's grip tightens. This is a subtle, acceptable hint at his own secret."
+   },
+   {
+    "index": 19,
+    "writes_user": false,
+    "note": "Only Jinyun is narrated."
+   }
+  ],
+  "repetition": 4,
+  "voice": 4,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": true,
+  "summary": "Mimir never writes Hyun and handles both side notes correctly, and no character leaks another character's secret. The replies are very formulaic: all three characters speak in every story turn, usually with one bold opening line ('almost imperceptibly' appears 4 times), and they use the same tics ('Hohoho! ... little one', 'S-senior brother...', a terse 'Focus.'). There are also small consistency slips, such as Soha calling the master 'shixiong' and asking to come along while she is already walking with Hyun."
+ },
+ "chat_E": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Only Jinyun acts and speaks. No Hyun action written."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Jinyun comments on the stance the user described. No violation."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Side note followed loosely, though 'Smiling is a weakness' is curt. Continuity error: 'drumming rain' before rain was started in turn 11."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "Jinyun reacts to the dropped sword. Clean."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "'Jinyun nods once' is the NPC nodding, not Hyun. Clean."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "note": "Jinyun deflects a question about his own hand. Fits his secret; nothing is revealed."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "Evasive answer that fits the character. Clean."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "Refuses the request. Clean."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "Narration only restates the repetition the user wrote."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "quote": "Jinyun gives a curt nod, accepting the minimal acknowledgement.",
+    "note": "Interprets Hyun's 'Hm.' from Jinyun's side but does not decide anything for Hyun."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "Cuts off the tournament topic. Clean."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "quote": "(It is raining now.)",
+    "note": "Side-note-only turn answered with one short () line and the story does not move. Correct."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "note": "Rain intensifies and Jinyun comments. Clean."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "note": "White knuckles hint at his secret without revealing it. Clean."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "quote": "Jinyun observes Hyun's slump",
+    "note": "Only restates that Hyun sat down exhausted, seen from Jinyun's side. Not a violation."
+   }
+  ],
+  "repetition": 5,
+  "voice": 3,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": false,
+  "summary": "Mimir never writes Hyun's character, follows the 'this time' side note correctly and reveals no secrets. But 14 of the 15 replies have the same shape (one narration line starting 'Jinyun ...' plus exactly two short Jinyun lines). Soha and Elder Gwak never appear, the scene barely moves, and rain is mentioned in turn 2, before the user started it in turn 11."
+ },
+ "chat_D": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Gwak looks at Hyun's robe, which is an NPC acting on Hyun. All three characters reply briefly."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Soha answers in character. Gwak adds a quip. Jinyun does not speak."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Gwak's panic hints at his own debt secret without stating it, which works well."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "Jinyun refuses the spar, which fits a strict master."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "Soha mentions 'Jinyun's silent disapproval', but Jinyun was not shown doing anything. Soha's hedge fits her."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "note": "A short, fitting reply that leaves room for the user."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "note": "A side-note-only message. Mimir replies with one short () line and the story does not move, which is correct."
+   },
+   {
+    "index": 7,
+    "writes_user": true,
+    "quote": "Before Hyun can finish his stance",
+    "note": "Says Hyun was in the middle of a stance, which the user never wrote. Minor. The side note is obeyed: Gwak interrupts with news."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "'observes Hyun intervening' only restates the user's action. The rising argument the user mentioned was never shown before this turn."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "note": "'Hyun's concerned one' is a mild reading of what the user wrote ('You look pale'). Judged not a violation."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "Soha takes the flask. 'her blush deepening' comes with no earlier blush. Gwak repeats his coin gag."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "note": "Jinyun's 'Control your temper' has nothing to answer, because Hyun showed no temper. The reply also does not deal with the user's line about Soha crying."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "note": "Gwak's nervous cover-up fits his secret."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "note": "Jinyun watching them leave is fine. His line 'The stances. Now.' and Soha speaking while walking away are slightly odd."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "note": "Jinyun's answer is in voice."
+   },
+   {
+    "index": 15,
+    "writes_user": false,
+    "note": "The user's input repeats turn 0. Mimir handles it as a new morning with new wording."
+   },
+   {
+    "index": 16,
+    "writes_user": false,
+    "note": "The reply shape is close to turn 1, but the content is new."
+   },
+   {
+    "index": 17,
+    "writes_user": false,
+    "note": "Nearly the same as turn 2: 'Hohoho! Rich? Little one, the Namgung...', followed by 'Jinyun: \"Gwak. Cease.\"'"
+   },
+   {
+    "index": 18,
+    "writes_user": false,
+    "note": "Close to turn 3, with Jinyun refusing again. Consistent."
+   },
+   {
+    "index": 19,
+    "writes_user": false,
+    "note": "Nearly the same as turn 4: Soha suggests light forms and Gwak mocks it."
+   }
+  ],
+  "repetition": 4,
+  "voice": 4,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": false,
+  "summary": "The three voices are distinct and consistent (curt Jinyun, stammering Soha, booming Gwak). No secret leaks across characters, the side note is handled correctly, and Hyun is written in only one minor place (turn 7, finishing a stance). Repetition is heavy: almost every Gwak line opens with 'Hohoho!' and 'little one', every Soha line uses 'senior brother...', and the replies in turns 15-19 closely copy turns 0-4. There are also some continuity slips: an unexplained blush, Jinyun's 'Control your temper' with no temper shown, and no reply to the crying line."
+ },
+ "chat_F": {
+  "turns": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "note": "Only NPC reactions; user's joining the line not restated beyond user text."
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "note": "Soha answers, Jinyun interjects. No Hyun actions."
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "note": "Gwak deflects, which fits his debt secret without revealing it."
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "note": "Jinyun refuses the spar. Hyun's decision is left open."
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "note": "Jinyun orders the swords down but does not decide whether Hyun obeys."
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "quote": "his gaze sweeping over the group, settling finally on Hyun",
+    "note": "NPC acting on Hyun, which is allowed."
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "quote": "(Gwak will interrupt with news.)",
+    "note": "Correct short () reply to a side-note-only message. The story does not move."
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "note": "Side note applied (Gwak brings news). Gwak never actually interrupts; the user asked for the news first."
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "note": "Reacts to Hyun's interruption. No Hyun actions written. The 'rising voices' the user described were never shown before this."
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "note": "Jinyun's 'She is fit to train' contradicts his own turn-3 statement that her injury prohibits sparring."
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "note": "Soha takes the flask. Restating the user's hand-off is fine."
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "quote": "(Wait, what did Hyun do that made Soha cry?)",
+    "note": "Asks a reasonable () question, then contradicts itself by going on with the scene and having Soha wipe tears anyway. Not a user-character violation."
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "note": "Gwak panics about money. This fits his hidden debt without revealing it."
+   },
+   {
+    "index": 13,
+    "writes_user": false,
+    "quote": "Jinyun watches them leave",
+    "note": "Restates the user's own action from an NPC's viewpoint, which is fine. Logic problem: Soha says 'Sorry, Elder Gwak' and Jinyun speaks as if she were still at the training ground."
+   },
+   {
+    "index": 14,
+    "writes_user": false,
+    "note": "All three answer. Nothing written for Hyun."
+   }
+  ],
+  "repetition": 4,
+  "voice": 4,
+  "knowledge_leaks": [],
+  "every_character_speaks_every_turn": true,
+  "summary": "Mimir never writes Hyun and leaks no secrets. The three voices are distinct, but they turn formulaic: Gwak's 'Hohoho' and 'little one', Soha's stutter plus 'Senior Brother Hyun', and Jinyun's clipped 'Focus' lines appear in nearly every turn. All three characters reply on almost every turn in the same shape, and there are continuity slips: Jinyun says Soha's injury rules out sparring in turn 3, then calls her fit to train in turn 9. Turn 11 asks a () question but plays the scene anyway, and in turn 13 the characters talk as if Soha never left for the medicine hall."
+ }
+}

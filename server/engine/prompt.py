@@ -1,0 +1,241 @@
+"""The one prompt builder, used by the live engine and (Phase 6) by training data. See PROMPT_FORMAT.md.
+
+Layout (order matters for prompt-cache reuse; what changes often goes late):
+  system turn:  Part 1 (stable)        rules, story, one-line cast, player profile
+                Part 2 (rarely)        full cards of characters in the scene, always-on lore, summary
+  turns:        Part 3 (append only)   recent messages, never reformatted
+  last user:    Part 4 (each turn)     scene state, retrieved lore, active side notes, cues
+                Part 5                 the player's newest message
+"""
+import hashlib
+import re
+from dataclasses import dataclass, field
+
+from .safety import neutralise, MINOR_RULE
+
+TURN_OPEN = "<|turn>{role}\n"
+TURN_CLOSE = "<turn|>\n"
+
+RULES = """You are Mimir, the storyteller of an interactive story. You write the narration and play every character listed below. The user plays {player} and writes only {player}'s part.
+
+The user's message
+- *text* is {player}'s action or a scene direction. "text" in quotes is {player} speaking.
+- Side notes from the user appear under "Side notes". Follow them. Characters never hear or mention them.
+
+Your reply
+- One line per item. Narration and actions: **The rain grows heavier.** on their own line, in third person, present tense.
+- Speech: ShortName: "words" on its own line, using the short names below. Never put actions inside a speech line.
+- Never write {player}'s words, actions, thoughts, feelings or decisions, and never narrate what {player} does next. Characters may act on {player}, but how {player} responds is the user's choice. End where {player} would naturally respond.
+- Only write a line in (round brackets) if you truly must ask the user something out of character.
+- React to what {player} just did, move the scene forward a little, and keep it short: usually 2 to 6 lines.
+- Only characters who would naturally react speak. Often one or two is enough; others can stay silent, act, or leave.
+- Keep each character's voice, personality and knowledge separate. A character only knows what they saw, were told, or their card says. Secrets stay secret unless revealed in the story.
+- Characters may disagree, refuse, lie, or dislike {player} if it fits them. They do not exist to please {player}.
+- Vary your openings, phrases and reply shapes. Do not repeat earlier lines.
+- Never speak as an AI assistant. Never break the story except in a (round bracket) line.
+
+Speech cues
+- Stutters such as a-ah, u-uhmm, I-I show nervousness, shyness, fear, embarrassment, cold or pain. Read which from the scene. Use them only when they fit the character and the moment. Ordinary hyphenated words are not stutters.
+- A speech line ending in -- means the speaker was cut off, by themselves or by someone else. A character can interrupt another: end the first line with -- and show who or what cut in. If {player}'s line ends in --, {they} {were} interrupted or trailed off: decide from the scene, and never finish {their} sentence for {them}.
+
+Emotion
+- Every character has a current mood that follows from events, carries over between turns and changes believably.
+- Show feelings through word choice, pauses, stutters, cut-offs and actions, not only by naming them.
+- Different characters react differently to the same event, according to personality and relationship.
+- Notice the emotion in {player}'s words and actions and respond to it. Do not overdo it."""
+
+CONTENT_RULE = "No sexual content involving real people."
+
+
+def pronouns(gender):
+    """Pronouns from a free-text gender field: 'male', 'he/him', 'trans woman', 'she/her', anything else -> they."""
+    words = re.findall(r"[a-z]+", (gender or "").lower())
+    first, last = (words[0], words[-1]) if words else ("", "")
+    if first in ("he", "him") or last in ("male", "man", "boy", "m"):
+        return {"they": "he", "them": "him", "their": "his", "were": "was"}
+    if first in ("she", "her") or last in ("female", "woman", "girl", "f"):
+        return {"they": "she", "them": "her", "their": "her", "were": "was"}
+    return {"they": "they", "them": "them", "their": "their", "were": "were"}
+
+
+def _card(c):
+    lines = [f"## {c.short_name} ({c.name}), age {c.age}" + (f", {c.gender}" if c.gender else "")]
+    for label, v in (("Affiliation", c.affiliation), ("Rank", c.rank), ("Appearance", c.appearance),
+                     ("Personality", c.personality), ("Speaking style", c.speaking_style), ("Backstory", c.backstory),
+                     ("Goals", c.goals), (f"Secret (only {c.short_name} knows)", c.secrets)):
+        if v:
+            lines.append(f"{label}: {v}")
+    if c.example_lines:
+        lines.append("Example lines: " + " ".join(f'{c.short_name}: "{x}"' for x in c.example_lines[:4]))
+    return "\n".join(lines)
+
+
+@dataclass
+class Turn:
+    role: str            # "user" | "model"
+    text: str            # exactly what goes in the prompt (never reformatted)
+    state: str = ""      # part 4 that was shown with this user turn (used when kept in history)
+    meta: dict = field(default_factory=dict)  # once notes, cut-off flag, extra cues (used by regenerate)
+
+
+@dataclass
+class BuiltPrompt:
+    text: str
+    parts: dict = field(default_factory=dict)        # name -> token count
+    history_start: int = 0
+    trimmed: bool = False
+    warnings: list = field(default_factory=list)
+
+
+class PromptBuilder:
+    def __init__(self, story, characters, player, cfg, counter):
+        """characters: dict id -> Character. counter: function(text) -> token count."""
+        self.story = story
+        self.chars = characters
+        self.player = player
+        self.cfg = cfg
+        self._count = counter
+        self._cache = {}
+
+    def count(self, text):
+        k = hashlib.sha1(text.encode()).hexdigest()
+        if k not in self._cache:
+            self._cache[k] = self._count(text) if text else 0
+        return self._cache[k]
+
+    # ------------------------------------------------------------------ content rules
+    def minors(self, present_ids):
+        who = [c.short_name for c in self.chars.values() if c.is_minor]
+        if self.player.is_minor:
+            who.append(self.player.name)
+        return who
+
+    # ------------------------------------------------------------------ parts
+    def part1(self):
+        p, s = self.player, self.story
+        pr = pronouns(p.gender)
+        out = [RULES.format(player=p.name, **pr)]
+        minors = self.minors(None)
+        out.append(CONTENT_RULE)
+        if minors:
+            out.append(MINOR_RULE.format(who=", ".join(minors) + (" is" if len(minors) == 1 else " are")))
+        story = [f"# Story: {s.title}" if s.title else "# Story"]
+        if s.setting:
+            story.append(f"Setting: {s.setting}")
+        if s.tone:
+            story.append(f"Tone: {s.tone}")
+        if s.rules:
+            story.append(f"Story rules: {s.rules}")
+        out.append("\n".join(story))
+        cast = ["# Cast (short name: who they are)"]
+        for cid in s.character_ids:
+            c = self.chars[cid]
+            role = s.player_roles.get(cid)
+            extra = f" To {p.name}, {c.short_name} is {pr['their']} {role}." if role else ""
+            cast.append(f"- {c.short_name}: {c.summary or c.name}{extra}")
+        out.append("\n".join(cast))
+        prof = [f"# {p.name}, the user's character (never write for {pr['them']})",
+                f"{p.name}, age {p.age}" + (f", {p.gender}" if p.gender else "") + "."]
+        for label, v in (("Appearance", p.appearance), ("Abilities", p.abilities), ("Skills", p.skills),
+                         ("Background", p.background)):
+            if v:
+                prof.append(f"{label}: {v}")
+        out.append("\n".join(prof))
+        return neutralise("\n\n".join(out))
+
+    def part2(self, present_ids, summary=""):
+        out = ["# Characters in the scene"]
+        out += [_card(self.chars[i]) for i in present_ids]
+        always = [e for e in self.story.lore if e.always_on]
+        if always:
+            out.append("# World notes\n" + "\n".join(f"- {e.text}" + _known(e, self.chars, self.player) for e in always))
+        if summary:
+            out.append("# Earlier events (summary)\n" + summary)
+        return neutralise("\n\n".join(out))
+
+    def part4(self, *, present_ids, side_notes, once_notes, retrieved_lore=(), cut_off=False, extra=()):
+        names = ", ".join(self.chars[i].short_name for i in present_ids)
+        lines = ["[Now]", f"Present: {names} and {self.player.name}."]
+        for e in retrieved_lore:
+            lines.append(f"Lore: {e.text}" + _known(e, self.chars, self.player))
+        if side_notes or once_notes:
+            lines.append("Side notes from the user (not part of the story; characters never hear them). "
+                         "Your reply must follow every one of them:")
+            lines += [f"- {n}" for n in side_notes]
+            lines += [f"- (for this reply only) {n}" for n in once_notes]
+        if cut_off:
+            pr = pronouns(self.player.gender)
+            lines.append(f"{self.player.name}'s last line was cut off. Something or someone may have interrupted "
+                         f"{pr['them']}, or {pr['they']} trailed off. Do not finish {pr['their']} sentence.")
+        lines += list(extra)
+        return neutralise("\n".join(lines))
+
+    def player_message(self, rendered):
+        return neutralise(f"[{self.player.name}]\n{rendered}")
+
+    # ------------------------------------------------------------------ assembly
+    def render(self, system, turns):
+        out = [TURN_OPEN.format(role="system"), system.strip(), "<turn|>\n"]
+        for t in turns:
+            out += [TURN_OPEN.format(role=t.role), t.text, TURN_CLOSE]
+        out.append(TURN_OPEN.format(role="model"))
+        return "".join(out)
+
+    def history_text(self, t, keep_state):
+        if t.role == "user" and keep_state and t.state:
+            return f"{t.state}\n\n{t.text}"
+        return t.text
+
+    def build(self, *, history, history_start, present_ids, part4, newest, summary="", keep_state=False):
+        """history: list[Turn] (complete user/model pairs). Returns BuiltPrompt with a possibly new history_start."""
+        b = self.cfg["prompt"]
+        p1, p2 = self.part1(), self.part2(present_ids, summary)
+        bp = BuiltPrompt(text="")
+        # Trim history in one large block when it is over budget (keeps the prefix stable for many turns).
+        def hist_tokens(start):
+            return sum(self.count(self.history_text(t, keep_state)) + 5 for t in history[start:])
+        start = history_start
+        if hist_tokens(start) > b["history"]:
+            target = b["history"] * b["history_trim_to"]
+            while start < len(history) and hist_tokens(start) > target:
+                start += 2  # whole exchanges (user + model)
+            bp.trimmed = True
+        bp.history_start = start
+        turns = [Turn(t.role, self.history_text(t, keep_state)) for t in history[start:]]
+        final = neutralise(f"{part4}\n\n{newest}" if part4 else newest)
+        turns.append(Turn("user", final))
+        bp.text = self.render(f"{p1}\n\n{p2}", turns)
+        bp.parts = {"part1_rules_story_cast_profile": self.count(p1), "part2_cards_lore_summary": self.count(p2),
+                    "part3_history": hist_tokens(start), "part4_state": self.count(part4) if part4 else 0,
+                    "part5_message": self.count(newest)}
+        if bp.parts["part1_rules_story_cast_profile"] > b["rules"] + b["profile"] + 400:
+            bp.warnings.append("part 1 is over budget")
+        if bp.parts["part2_cards_lore_summary"] > b["story_and_cards"] + b["summary"]:
+            bp.warnings.append("part 2 is over budget")
+        if bp.parts["part4_state"] > b["turn_state"]:
+            bp.warnings.append("part 4 is over budget")
+        total = sum(bp.parts.values()) + 20
+        bp.parts["total"] = total
+        if total + b["reply"] > b["context"]:
+            bp.warnings.append(f"prompt ({total} tokens) plus reply budget is over the context budget ({b['context']})")
+        return bp
+
+
+def _known(e, chars, player=None):
+    """Who knows a lore entry. Only the literal "everyone" is public; anything else is restricted."""
+    kb = e.known_by
+    if kb == "everyone":
+        return ""
+    if isinstance(kb, str):
+        kb = [kb]
+    names = [chars[i].short_name for i in kb if i in chars]
+    if player is not None and player.id in kb:
+        names.append(player.name)
+    return f" (known only to: {', '.join(names)})" if names else " (known to no character here)"
+
+
+def match_lore(story, texts, limit=4):
+    """Keyword lore entries mentioned in the given recent texts (not always-on ones)."""
+    low = " ".join(texts).lower()
+    hits = [e for e in story.lore if not e.always_on and any(k.lower() in low for k in e.keywords if k)]
+    return hits[:limit]

@@ -1,0 +1,69 @@
+{
+ "emotions": [
+  {
+   "emotion": "grief",
+   "exchanges": [
+    [
+     "*I find Soha crying behind the medicine hall, a letter crushed in her hand*",
+     "**The sound of quiet weeping drifts from the medicine hall.**\nSoha: \"N-no...\"\nGwak: \"Hohoho! What is this noise? Is someone spoiling the morning tranquility?\""
+    ],
+    [
+     "*I sit beside her quietly* You don't have to tell me.",
+     "**Soha flinches at the sound of your voice, clutching the crumpled paper tighter.**\nSoha: \"S-senior brother... please...\"\nGwak: \"Honestly, the melodrama! If you're feeling poorly, you should report it to the steward, not... indulging in puddles of tears.\""
+    ]
+   ]
+  },
+  {
+   "emotion": "anger",
+   "exchanges": [
+    [
+     "*I slam the ledger down in front of Elder Gwak* You lied to everyone about the debt!",
+     "**Elder Gwak jumps, scattering a handful of coins with a loud clatter.**\nGwak: \"Hoho! What is this commotion, little one? A ledger dispute before the morning dew?\"\nSoha: \"S-senior brother Hyun...?\"\nJinyun: \"Gwak. Control yourself.\""
+    ],
+    [
+     "Master, he's been hiding it for months!",
+     "**Jinyun's expression tightens, his usual stoicism cracking slightly as he looks at Elder Gwak.**\nJinyun: \"Gwak. Speak.\"\nGwak: \"Nonsense! It is merely a slight accounting discrepancy, young man. Nothing of import to... to *you*.\"\nSoha: \"S-senior brother Hyun... please don't make trouble...\""
+    ]
+   ]
+  },
+  {
+   "emotion": "fear",
+   "exchanges": [
+    [
+     "*Torches flare at the east gate. Someone shouts that masked men are climbing the wall.*",
+     "**The sound of clanging metal interrupts the morning routine. Soha gasps, dropping her water flask.**\nGwak: \"Hoho! What is this commotion?\"\nJinyun: \"Alert! All disciples, immediate formation!\""
+    ],
+    [
+     "*I grab Soha's good arm* We have to move. Now.",
+     "**Jinyun snaps into a defensive posture, his eyes immediately scanning the wall.**\nJinyun: \"Soha, secure her injuries. Gwak, take the inventory ledger and secure the inner courtyard.\"\nSoha: \"Senior brother... they look so... strong...\"\nGwak: \"Hoho! Let the riffraff try to breach the Namgung halls! I'll make sure the coffers are safe, little one!\""
+    ]
+   ]
+  },
+  {
+   "emotion": "joy",
+   "exchanges": [
+    [
+     "*I burst into the yard waving a scroll* I passed! I'm an inner disciple now!",
+     "**Gwak drops a handful of silver into a nearby basin with a loud clatter.**\nGwak: \"Hohoho! Well now, look at that! A promotion! A fine specimen, that is!\"\nSoha: \"S-senior brother...?\"\nJinyun: \"Stop.\""
+    ],
+    [
+     "*I bow to Jinyun* Thank you, master. I couldn't have done it without you.",
+     "Jinyun: \"Do not mistake effort for grace.\"\nGwak: \"Indeed! A sign of excellent stewardship! We shall require a proper celebratory meal, little one! The treasury must be pleased!\"\nSoha: \"Senior brother... congratulations...\""
+    ]
+   ]
+  },
+  {
+   "emotion": "embarrassment",
+   "exchanges": [
+    [
+     "*I slip on the wet stones and land face-first in a puddle in front of everyone*",
+     "**A sharp, loud splat breaks the morning quiet.**\nGwak: \"Hohoho! Watch where you're going, little one!\"\nSoha: \"Oh! Senior brother!\"\nJinyun: \"Get up.\""
+    ],
+    [
+     "*I sit up, dripping* ...Nobody saw that.",
+     "Jinyun: \"I saw it. The stones are slick. Focus.\"\nGwak: \"Well now, such a dramatic entrance! Are you testing the water, young man?\"\nSoha: \"S-senior brother, please be careful...\""
+    ]
+   ]
+  }
+ ]
+}

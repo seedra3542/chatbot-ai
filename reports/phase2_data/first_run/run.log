@@ -1,0 +1,16 @@
+keep=False: {'turns': 20, 'lines_released': 70, 'lines_rejected': 4, 'turns_with_error': 0, 'rejected_reasons': ['repeats an earlier line word for word', 'repeats an earlier line word for word', 'repeats an earlier line word for word', 'repeats an earlier line word for word'], 'first_line_s': [0.92, 0.64, 0.66, 0.26, 0.56, 0.47, 0.34, 0.78, 0.57, 0.56, 0.36, 0.54, 0.53, 0.6, 0.48, 0.57, 0.5, 0.52, 0.26, 0.53], 'prompt_n': [842, 135, 138, 160, 121, 139, 200, 13, 201, 170, 170, 115, 145, 150, 161, 181, 160, 161, 150, 98], 'cache_n': [598, 1396, 1493, 1583, 1704, 1783, 1890, 2034, 1980, 2083, 2194, 2309, 2383, 2490, 2601, 2706, 2825, 2929, 3042, 3153], 'gen_tps': 47.0}
+keep=True: {'turns': 20, 'lines_released': 75, 'lines_rejected': 0, 'turns_with_error': 0, 'rejected_reasons': [], 'first_line_s': [0.48, 0.46, 0.8, 0.58, 0.45, 0.51, 0.33, 0.71, 0.52, 0.5, 0.49, 0.62, 0.67, 0.69, 0.62, 0.34, 0.53, 0.57, 0.64, 0.42], 'prompt_n': [45, 44, 54, 45, 48, 38, 116, 13, 86, 47, 43, 47, 44, 45, 62, 68, 62, 54, 45, 48], 'cache_n': [1395, 1509, 1634, 1779, 1919, 2026, 2128, 2188, 2279, 2434, 2557, 2658, 2786, 2908, 3018, 3159, 3295, 3441, 3579, 3711], 'gen_tps': 46.9}
+sidenotes: 8/8 one-line replies
+cues: 15 replies
+emotions: 5 scenes
+Traceback (most recent call last):
+  File "D:\_mainProjects\_mimir\tests\phase2\run_engine_tests.py", line 309, in <module>
+    main()
+    ~~~~^^
+  File "D:\_mainProjects\_mimir\tests\phase2\run_engine_tests.py", line 300, in main
+    SUITES[n](cfg, llm, res)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\_mainProjects\_mimir\tests\phase2\run_engine_tests.py", line 237, in suite_trim
+    turns.append({"turn": i + 1, "history_tokens": st["parts"]["part3_history"], "trimmed": st["trimmed"],
+                                                                                            ~~^^^^^^^^^^^
+KeyError: 'trimmed'

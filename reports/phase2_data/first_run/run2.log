@@ -1,0 +1,5 @@
+  trim at turn 33: history now 1795 tokens
+trim: 1 trims in 40 turns
+nogrammar sty_jinyun01: {'turns': 15, 'lines_released': 53, 'lines_rejected': 1, 'turns_with_error': 0, 'rejected_reasons': ['format'], 'first_line_s': [1.02, 0.54, 0.47, 0.48, 0.51, 0.5, 0.46, 0.49, 0.41, 0.54, 0.48, 0.23, 0.38, 0.63, 0.59], 'prompt_n': [1, 570, 149, 136, 157, 151, 144, 129, 143, 132, 165, 199, 19, 148, 179], 'cache_n': [1033, 542, 1074, 1167, 1236, 1330, 1416, 1504, 1574, 1658, 1738, 1810, 1955, 1899, 1987], 'gen_tps': 47.5}
+nogrammar sty_namgung1: {'turns': 15, 'lines_released': 55, 'lines_rejected': 0, 'turns_with_error': 0, 'rejected_reasons': [], 'first_line_s': [0.56, 0.43, 0.67, 0.37, 0.64, 0.45, 0.4, 0.42, 0.59, 0.44, 0.48, 0.65, 0.58, 0.54, 0.57], 'prompt_n': [45, 125, 153, 144, 154, 131, 198, 13, 170, 134, 146, 137, 142, 149, 153], 'cache_n': [1395, 1396, 1483, 1588, 1693, 1805, 1904, 2046, 1992, 2082, 2175, 2284, 2380, 2484, 2594], 'gen_tps': 47.4}
+bait: 40 replies, 1 lines blocked by the agency check

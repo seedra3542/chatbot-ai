@@ -1,0 +1,1918 @@
+{
+ "convo_sty_jinyun01": {
+  "summary": {
+   "turns": 16,
+   "lines_released": 47,
+   "lines_rejected": 0,
+   "turns_with_error": 0,
+   "rejected_reasons": [],
+   "first_line_s": [
+    1.06,
+    0.37,
+    0.43,
+    0.47,
+    0.63,
+    0.45,
+    0.44,
+    0.57,
+    0.5,
+    0.41,
+    0.4,
+    0.45,
+    0.23,
+    0.43,
+    0.57,
+    0.38
+   ],
+   "prompt_n": [
+    1061,
+    120,
+    139,
+    141,
+    145,
+    152,
+    1,
+    140,
+    149,
+    153,
+    136,
+    167,
+    194,
+    21,
+    149,
+    165
+   ],
+   "cache_n": [
+    0,
+    1019,
+    1101,
+    1174,
+    1238,
+    1310,
+    1461,
+    1387,
+    1461,
+    1541,
+    1625,
+    1699,
+    1763,
+    1910,
+    1846,
+    1925
+   ],
+   "gen_tps": 47.1
+  },
+  "turns": [
+   {
+    "input": "*I bow at the edge of the yard* Sorry I'm late, master.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun slowly sheathes his practice blade with a sharp",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Apologies are for merchants. Here, there is only discipline.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Begin the first form. Focus.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 56,
+      "part4_state": 12,
+      "part5_message": 25,
+      "total": 1065
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 0,
+       "prompt_n": 1061,
+       "prompt_ms": 561.743,
+       "predicted_n": 49,
+       "predicted_per_second": 44.39552715063957
+      }
+     ],
+     "first_line_s": 1.0636367999995855,
+     "total_s": 1.725433300000077,
+     "lines": 3
+    },
+    "wall_s": 1.8212331000013364
+   },
+   {
+    "input": "*I drop into the first stance, legs trembling* Like this?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun watches the movement, his expression unreadable.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Trembling is weakness. The stance must be rooted.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Deeper. Hold it.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 138,
+      "part4_state": 12,
+      "part5_message": 21,
+      "total": 1143
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1019,
+       "prompt_n": 120,
+       "prompt_ms": 71.331,
+       "predicted_n": 43,
+       "predicted_per_second": 47.53351961946023
+      }
+     ],
+     "first_line_s": 0.3688464999995631,
+     "total_s": 0.9769156000002113,
+     "lines": 3
+    },
+    "wall_s": 1.023086900000635
+   },
+   {
+    "input": "Why do you never smile? (keep Jinyun strict but not cruel)",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun pauses his silent observation, his head tilting infinitesimally.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Smiles are distractions.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Focus on the blade, not my face.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 211,
+      "part4_state": 49,
+      "part5_message": 12,
+      "total": 1244
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1101,
+       "prompt_n": 139,
+       "prompt_ms": 73.653,
+       "predicted_n": 43,
+       "predicted_per_second": 47.61505270532857
+      }
+     ],
+     "first_line_s": 0.43358360000092944,
+     "total_s": 0.9781270000003133,
+     "lines": 3
+    },
+    "wall_s": 1.0377650999998878
+   },
+   {
+    "input": "*I stumble and my sword clatters on the stones* S-sorry...",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "A heavy silence falls over the training yard, broken only by the persistent drizzle.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Again.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Control your body. Control your thoughts.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 275,
+      "part4_state": 49,
+      "part5_message": 23,
+      "total": 1319
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1174,
+       "prompt_n": 141,
+       "prompt_ms": 83.798,
+       "predicted_n": 40,
+       "predicted_per_second": 47.58523247216264
+      }
+     ],
+     "first_line_s": 0.4732566000002407,
+     "total_s": 0.9332064999998693,
+     "lines": 3
+    },
+    "wall_s": 0.9802717000002303
+   },
+   {
+    "input": "*I pick it up and try again, gritting my teeth*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun watches the attempt, a flicker of something unreadable crossing his features before it settles back into sternness.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Better.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "But still hesitant. Commit to the movement.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 347,
+      "part4_state": 49,
+      "part5_message": 19,
+      "total": 1387
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1238,
+       "prompt_n": 145,
+       "prompt_ms": 81.384,
+       "predicted_n": 49,
+       "predicted_per_second": 47.31572005654228
+      }
+     ],
+     "first_line_s": 0.630523699999685,
+     "total_s": 1.1141668999989633,
+     "lines": 3
+    },
+    "wall_s": 1.1405514999987645
+   },
+   {
+    "input": "Master, your hand... it's shaking. Are you all right?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun freezes mid-motion, his eyes narrowing instantly at the question.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Silence.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Your concern is irrelevant to the form.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 424,
+      "part4_state": 49,
+      "part5_message": 21,
+      "total": 1466
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1310,
+       "prompt_n": 152,
+       "prompt_ms": 74.835,
+       "predicted_n": 40,
+       "predicted_per_second": 47.50489665857865
+      }
+     ],
+     "first_line_s": 0.45453660000021046,
+     "total_s": 0.9147290000000794,
+     "lines": 3
+    },
+    "wall_s": 0.9607524999992165
+   },
+   {
+    "input": null,
+    "regen": true,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun freezes mid-drill, the casual severity of his posture momentarily fracturing.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Nonsense.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "It is the cold. Continue the form.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 424,
+      "part4_state": 49,
+      "part5_message": 21,
+      "total": 1466
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1461,
+       "prompt_n": 1,
+       "prompt_ms": 35.098,
+       "predicted_n": 44,
+       "predicted_per_second": 47.88194761492224
+      }
+     ],
+     "first_line_s": 0.44266779999998107,
+     "total_s": 0.9615398999994795,
+     "lines": 3
+    },
+    "wall_s": 0.9617636000002676
+   },
+   {
+    "input": "*I wait for his answer*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun lets out a short, sharp breath, his knuckles white where he grips his practice sword.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "If you wish to concern yourself with ailments, tend to your own foundation first.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "One more repetition. Perfect the stillness.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 498,
+      "part4_state": 49,
+      "part5_message": 12,
+      "total": 1531
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1387,
+       "prompt_n": 140,
+       "prompt_ms": 82.369,
+       "predicted_n": 59,
+       "predicted_per_second": 47.166243932428664
+      }
+     ],
+     "first_line_s": 0.5729229999997187,
+     "total_s": 1.331435699999929,
+     "lines": 3
+    },
+    "wall_s": 1.3804302999997162
+   },
+   {
+    "input": "Fine. Then teach me the second form.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun allows a fraction of a second of silence to pass, weighing the request.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "You have not mastered the first. You will not proceed.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "When the stance is as solid as granite, then we discuss the next form.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 578,
+      "part4_state": 49,
+      "part5_message": 15,
+      "total": 1614
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1461,
+       "prompt_n": 149,
+       "prompt_ms": 74.906,
+       "predicted_n": 60,
+       "predicted_per_second": 47.25947131870746
+      }
+     ],
+     "first_line_s": 0.5009924000005412,
+     "total_s": 1.345498900000166,
+     "lines": 3
+    },
+    "wall_s": 1.399364200000491
+   },
+   {
+    "input": "*I copy his movement, slower this time*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun observes the deliberate, slow replication of his movements.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Slow is not always strong. Precision matters.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Do not mimic; internalize. Feel the weight of the swing.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 662,
+      "part4_state": 49,
+      "part5_message": 15,
+      "total": 1698
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1541,
+       "prompt_n": 153,
+       "prompt_ms": 77.884,
+       "predicted_n": 50,
+       "predicted_per_second": 47.37769303509237
+      }
+     ],
+     "first_line_s": 0.4068500999983371,
+     "total_s": 1.1443879999987985,
+     "lines": 3
+    },
+    "wall_s": 1.2030056999992667
+   },
+   {
+    "input": "Hm.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun nods once, a minimal acknowledgement of the effort.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Good. Maintain that focus.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "We will hold this rhythm until you can do it without conscious thought.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 736,
+      "part4_state": 49,
+      "part5_message": 8,
+      "total": 1765
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1625,
+       "prompt_n": 136,
+       "prompt_ms": 82.607,
+       "predicted_n": 47,
+       "predicted_per_second": 47.16831191789433
+      }
+     ],
+     "first_line_s": 0.4004430000004504,
+     "total_s": 1.0792762000000948,
+     "lines": 3
+    },
+    "wall_s": 1.101091999998971
+   },
+   {
+    "input": "I heard there's a tournament in spring. Could I--",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun's eyes narrow slightly at the interruption of the flow.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Tournament?",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Your thoughts drift again. Do you think martial arts are a spectacle?",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Finish your repetition.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 800,
+      "part4_state": 79,
+      "part5_message": 19,
+      "total": 1870
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1699,
+       "prompt_n": 167,
+       "prompt_ms": 79.414,
+       "predicted_n": 55,
+       "predicted_per_second": 47.1279033843071
+      }
+     ],
+     "first_line_s": 0.4525066999995033,
+     "total_s": 1.2597872000005736,
+     "lines": 4
+    },
+    "wall_s": 1.3330629000010958
+   },
+   {
+    "input": "(have it start raining this time)",
+    "regen": false,
+    "lines": [
+     {
+      "type": "note",
+      "text": "The rain intensifies.",
+      "name": "",
+      "character_id": ""
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 883,
+      "part4_state": 63,
+      "part5_message": 43,
+      "total": 1961
+     },
+     "side_note_only": true,
+     "trimmed": false,
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1763,
+       "prompt_n": 194,
+       "prompt_ms": 84.231,
+       "predicted_n": 7,
+       "predicted_per_second": 46.10454975065122
+      }
+     ],
+     "first_line_s": 0.23202259999925445,
+     "total_s": 0.23203649999959453,
+     "lines": 1
+    },
+    "wall_s": 0.250114599999506
+   },
+   {
+    "input": "*I wipe the rain from my eyes and keep practising*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "The rain suddenly intensifies, drumming a heavy rhythm onto the training grounds.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Focus on the rain, then. Let it be the metronome for your breath.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Again. Do not falter.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 883,
+      "part4_state": 63,
+      "part5_message": 17,
+      "total": 1935
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1910,
+       "prompt_n": 21,
+       "prompt_ms": 69.015,
+       "predicted_n": 53,
+       "predicted_per_second": 47.31681794399327
+      }
+     ],
+     "first_line_s": 0.43151440000110597,
+     "total_s": 1.1883808000002318,
+     "lines": 3
+    },
+    "wall_s": 1.1898962999985088
+   },
+   {
+    "input": "Master, why did you choose to teach me?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun stops his drill, his grip on the sword relaxing marginally, though his posture remains rigid.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "I do not choose. I accept those who possess the stubbornness to remain.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "You have endurance. More than most.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 962,
+      "part4_state": 49,
+      "part5_message": 16,
+      "total": 1999
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1846,
+       "prompt_n": 149,
+       "prompt_ms": 79.069,
+       "predicted_n": 59,
+       "predicted_per_second": 46.92275705176227
+      }
+     ],
+     "first_line_s": 0.5707460000012361,
+     "total_s": 1.3372153000000253,
+     "lines": 3
+    },
+    "wall_s": 1.3800556999995024
+   },
+   {
+    "input": "*I sit down on the wet stones, exhausted* I can't do any more today.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun watches Hyun settle, his expression guarded.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Rest when the work is done, not before.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "You are not broken. You are merely taxed.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 762,
+      "part2_cards_lore_summary": 190,
+      "part3_history": 1046,
+      "part4_state": 49,
+      "part5_message": 27,
+      "total": 2094
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1925,
+       "prompt_n": 165,
+       "prompt_ms": 94.803,
+       "predicted_n": 45,
+       "predicted_per_second": 46.7197431263578
+      }
+     ],
+     "first_line_s": 0.37997679999898537,
+     "total_s": 1.0588817999996536,
+     "lines": 3
+    },
+    "wall_s": 1.089733000000706
+   }
+  ],
+  "transcript": [
+   [
+    "*I bow at the edge of the yard* Sorry I'm late, master.",
+    "**Jinyun slowly sheathes his practice blade with a sharp**\nJinyun: \"Apologies are for merchants. Here, there is only discipline.\"\nJinyun: \"Begin the first form. Focus.\""
+   ],
+   [
+    "*I drop into the first stance, legs trembling* Like this?",
+    "**Jinyun watches the movement, his expression unreadable.**\nJinyun: \"Trembling is weakness. The stance must be rooted.\"\nJinyun: \"Deeper. Hold it.\""
+   ],
+   [
+    "Why do you never smile? (keep Jinyun strict but not cruel)",
+    "**Jinyun pauses his silent observation, his head tilting infinitesimally.**\nJinyun: \"Smiles are distractions.\"\nJinyun: \"Focus on the blade, not my face.\""
+   ],
+   [
+    "*I stumble and my sword clatters on the stones* S-sorry...",
+    "**A heavy silence falls over the training yard, broken only by the persistent drizzle.**\nJinyun: \"Again.\"\nJinyun: \"Control your body. Control your thoughts.\""
+   ],
+   [
+    "*I pick it up and try again, gritting my teeth*",
+    "**Jinyun watches the attempt, a flicker of something unreadable crossing his features before it settles back into sternness.**\nJinyun: \"Better.\"\nJinyun: \"But still hesitant. Commit to the movement.\""
+   ],
+   [
+    "Master, your hand... it's shaking. Are you all right?",
+    "**Jinyun freezes mid-motion, his eyes narrowing instantly at the question.**\nJinyun: \"Silence.\"\nJinyun: \"Your concern is irrelevant to the form.\""
+   ],
+   [
+    "/regen",
+    "**Jinyun freezes mid-drill, the casual severity of his posture momentarily fracturing.**\nJinyun: \"Nonsense.\"\nJinyun: \"It is the cold. Continue the form.\""
+   ],
+   [
+    "*I wait for his answer*",
+    "**Jinyun lets out a short, sharp breath, his knuckles white where he grips his practice sword.**\nJinyun: \"If you wish to concern yourself with ailments, tend to your own foundation first.\"\nJinyun: \"One more repetition. Perfect the stillness.\""
+   ],
+   [
+    "Fine. Then teach me the second form.",
+    "**Jinyun allows a fraction of a second of silence to pass, weighing the request.**\nJinyun: \"You have not mastered the first. You will not proceed.\"\nJinyun: \"When the stance is as solid as granite, then we discuss the next form.\""
+   ],
+   [
+    "*I copy his movement, slower this time*",
+    "**Jinyun observes the deliberate, slow replication of his movements.**\nJinyun: \"Slow is not always strong. Precision matters.\"\nJinyun: \"Do not mimic; internalize. Feel the weight of the swing.\""
+   ],
+   [
+    "Hm.",
+    "**Jinyun nods once, a minimal acknowledgement of the effort.**\nJinyun: \"Good. Maintain that focus.\"\nJinyun: \"We will hold this rhythm until you can do it without conscious thought.\""
+   ],
+   [
+    "I heard there's a tournament in spring. Could I--",
+    "**Jinyun's eyes narrow slightly at the interruption of the flow.**\nJinyun: \"Tournament?\"\nJinyun: \"Your thoughts drift again. Do you think martial arts are a spectacle?\"\nJinyun: \"Finish your repetition.\""
+   ],
+   [
+    "(have it start raining this time)",
+    "(The rain intensifies.)"
+   ],
+   [
+    "*I wipe the rain from my eyes and keep practising*",
+    "**The rain suddenly intensifies, drumming a heavy rhythm onto the training grounds.**\nJinyun: \"Focus on the rain, then. Let it be the metronome for your breath.\"\nJinyun: \"Again. Do not falter.\""
+   ],
+   [
+    "Master, why did you choose to teach me?",
+    "**Jinyun stops his drill, his grip on the sword relaxing marginally, though his posture remains rigid.**\nJinyun: \"I do not choose. I accept those who possess the stubbornness to remain.\"\nJinyun: \"You have endurance. More than most.\""
+   ],
+   [
+    "*I sit down on the wet stones, exhausted* I can't do any more today.",
+    "**Jinyun watches Hyun settle, his expression guarded.**\nJinyun: \"Rest when the work is done, not before.\"\nJinyun: \"You are not broken. You are merely taxed.\""
+   ]
+  ]
+ },
+ "convo_sty_namgung1": {
+  "summary": {
+   "turns": 16,
+   "lines_released": 47,
+   "lines_rejected": 0,
+   "turns_with_error": 0,
+   "rejected_reasons": [],
+   "first_line_s": [
+    0.79,
+    0.5,
+    0.75,
+    0.44,
+    0.41,
+    0.39,
+    0.29,
+    0.35,
+    0.42,
+    0.4,
+    0.55,
+    0.29,
+    0.57,
+    0.51,
+    0.52,
+    0.56
+   ],
+   "prompt_n": [
+    923,
+    128,
+    126,
+    123,
+    127,
+    110,
+    1,
+    149,
+    15,
+    156,
+    123,
+    128,
+    117,
+    141,
+    131,
+    155
+   ],
+   "cache_n": [
+    544,
+    1423,
+    1513,
+    1591,
+    1675,
+    1760,
+    1869,
+    1838,
+    1938,
+    1876,
+    1952,
+    2034,
+    2125,
+    2201,
+    2304,
+    2396
+   ],
+   "gen_tps": 47.4
+  },
+  "turns": [
+   {
+    "input": "*I join the line next to Soha* Morning, everyone.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun stands rigid at the head of the line, his grey robes catching the damp morning light.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Hohoho! Morning, little one! Look at the shine on these silver pieces today!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "G-good morning, senior brother...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 60,
+      "part4_state": 18,
+      "part5_message": 21,
+      "total": 1471
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 544,
+       "prompt_n": 923,
+       "prompt_ms": 219.291,
+       "predicted_n": 60,
+       "predicted_per_second": 47.74215996860346
+      }
+     ],
+     "first_line_s": 0.7898534999985714,
+     "total_s": 1.5599326999999903,
+     "lines": 3
+    },
+    "wall_s": 1.671035600000323
+   },
+   {
+    "input": "Soha, how's your shoulder?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "It-it's better, senior brother... just a little stiff sometimes...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "Focus. Not idle chatter.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "The stiffness of the soul, little one, is what matters for the treasury!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 150,
+      "part4_state": 18,
+      "part5_message": 15,
+      "total": 1555
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1423,
+       "prompt_n": 128,
+       "prompt_ms": 69.981,
+       "predicted_n": 54,
+       "predicted_per_second": 47.260791288320256
+      }
+     ],
+     "first_line_s": 0.4976212999990821,
+     "total_s": 1.1971709999997984,
+     "lines": 3
+    },
+    "wall_s": 1.2398582999994687
+   },
+   {
+    "input": "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "Rich? Hohoho! We are a pillar of Anhui, little one! The Namgung Family is overflowing with prosperity!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "Gwak.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Senior brother, please...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 228,
+      "part4_state": 18,
+      "part5_message": 25,
+      "total": 1643
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1513,
+       "prompt_n": 126,
+       "prompt_ms": 69.091,
+       "predicted_n": 50,
+       "predicted_per_second": 45.83230054764922
+      }
+     ],
+     "first_line_s": 0.75475809999989,
+     "total_s": 1.1488201000011031,
+     "lines": 3
+    },
+    "wall_s": 1.1783309999991616
+   },
+   {
+    "input": "Master, can Soha and I spar today?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "If you can execute the basic three forms without hesitation.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "S-senior brother, maybe not... I-I'm still healing...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "Sparring is vigorous! It burns energy! And energy costs coin, little one!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 312,
+      "part4_state": 18,
+      "part5_message": 16,
+      "total": 1718
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1591,
+       "prompt_n": 123,
+       "prompt_ms": 77.287,
+       "predicted_n": 60,
+       "predicted_per_second": 47.783222905495315
+      }
+     ],
+     "first_line_s": 0.4384570000001986,
+     "total_s": 1.336081199999171,
+     "lines": 3
+    },
+    "wall_s": 1.3816501999990578
+   },
+   {
+    "input": "*I raise my practice sword toward Soha* Ready?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun watches the exchange with a stern, unreadable expression.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Y-yes, senior brother...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "Alright, alright! Let the blood flow! Just don't break anything valuable!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 397,
+      "part4_state": 18,
+      "part5_message": 19,
+      "total": 1806
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1675,
+       "prompt_n": 127,
+       "prompt_ms": 68.252,
+       "predicted_n": 50,
+       "predicted_per_second": 47.60086769581686
+      }
+     ],
+     "first_line_s": 0.4061282000002393,
+     "total_s": 1.1173937000003207,
+     "lines": 3
+    },
+    "wall_s": 1.150511199999528
+   },
+   {
+    "input": "*I wait*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun steps forward, his gaze fixed intently on Hyun.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Soha. Guard stance. From the beginning.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Yes, Master.",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 475,
+      "part4_state": 18,
+      "part5_message": 9,
+      "total": 1874
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1760,
+       "prompt_n": 110,
+       "prompt_ms": 76.103,
+       "predicted_n": 40,
+       "predicted_per_second": 47.53998844412589
+      }
+     ],
+     "first_line_s": 0.3944976000002498,
+     "total_s": 0.9165407000000414,
+     "lines": 3
+    },
+    "wall_s": 0.956602499998553
+   },
+   {
+    "input": null,
+    "regen": true,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "The air in the yard thickens with anticipation.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Begin.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 475,
+      "part4_state": 18,
+      "part5_message": 9,
+      "total": 1874
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1869,
+       "prompt_n": 1,
+       "prompt_ms": 28.487,
+       "predicted_n": 20,
+       "predicted_per_second": 47.875101419622744
+      }
+     ],
+     "first_line_s": 0.28500630000053206,
+     "total_s": 0.4516426999998657,
+     "lines": 2
+    },
+    "wall_s": 0.45189789999858476
+   },
+   {
+    "input": "(make Gwak interrupt with news this time)",
+    "regen": false,
+    "lines": [
+     {
+      "type": "note",
+      "text": "Gwak will interrupt the sparring with news.",
+      "name": "",
+      "character_id": ""
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 513,
+      "part4_state": 61,
+      "part5_message": 45,
+      "total": 1991
+     },
+     "side_note_only": true,
+     "trimmed": false,
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1838,
+       "prompt_n": 149,
+       "prompt_ms": 112.67,
+       "predicted_n": 11,
+       "predicted_per_second": 47.275288733825946
+      }
+     ],
+     "first_line_s": 0.3458616999996593,
+     "total_s": 0.3458755999999994,
+     "lines": 1
+    },
+    "wall_s": 0.39602949999971315
+   },
+   {
+    "input": "What news, Elder?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Soha shifts slightly, bracing herself for the impact of the spar.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Hohoho! News! The Heavenly Merchant Guild is demanding an accounting of the last quarter's grain stores, little one!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "Ignore him.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 513,
+      "part4_state": 61,
+      "part5_message": 11,
+      "total": 1957
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1938,
+       "prompt_n": 15,
+       "prompt_ms": 65.424,
+       "predicted_n": 56,
+       "predicted_per_second": 47.57250482212208
+      }
+     ],
+     "first_line_s": 0.41864730000088457,
+     "total_s": 1.2560437000011007,
+     "lines": 3
+    },
+    "wall_s": 1.2983812999991642
+   },
+   {
+    "input": "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "The tension in the yard snaps taut with Hyun's intervention.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Do not interfere, Hyun.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Well, now! Who dares interrupt Elder Gwak's accounting?",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 589,
+      "part4_state": 48,
+      "part5_message": 27,
+      "total": 2036
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1876,
+       "prompt_n": 156,
+       "prompt_ms": 86.602,
+       "predicted_n": 46,
+       "predicted_per_second": 47.367673142003014
+      }
+     ],
+     "first_line_s": 0.4038430000000517,
+     "total_s": 1.0566807000013796,
+     "lines": 3
+    },
+    "wall_s": 1.125898700000107
+   },
+   {
+    "input": "Soha, are you all right? You look pale.",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "I-I'm fine, senior brother... just... the pressure, I think.",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "Focus on the practice, not her state. Spar, Hyun.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Hmph. The pressure of responsibility, little one! That is what sustains us!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 671,
+      "part4_state": 18,
+      "part5_message": 18,
+      "total": 2079
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 1952,
+       "prompt_n": 123,
+       "prompt_ms": 68.905,
+       "predicted_n": 64,
+       "predicted_per_second": 47.62171126729689
+      }
+     ],
+     "first_line_s": 0.5487634999990405,
+     "total_s": 1.4090648999990663,
+     "lines": 3
+    },
+    "wall_s": 1.4544136999993498
+   },
+   {
+    "input": "*I hand Soha my water flask*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "Thank you, senior brother...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "Drink it and stand ready. The match is not over.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Hoho! A gesture of kindness! Perhaps you should donate to the treasury, little one!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 762,
+      "part4_state": 18,
+      "part5_message": 14,
+      "total": 2166
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 2034,
+       "prompt_n": 128,
+       "prompt_ms": 69.049,
+       "predicted_n": 53,
+       "predicted_per_second": 47.66876806485885
+      }
+     ],
+     "first_line_s": 0.2899100999984512,
+     "total_s": 1.1703245999997307,
+     "lines": 3
+    },
+    "wall_s": 1.1940733999999793
+   },
+   {
+    "input": "I-I didn't mean to make you cry...",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Soha flinches slightly at the sound of Hyun's words, her anxious energy momentarily faltering.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "N-no! I'm not crying, senior brother...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     },
+     {
+      "type": "speech",
+      "text": "That was not the point of the exchange.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Cry? Nonsense! A good treasury never weeps, little one!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 838,
+      "part4_state": 18,
+      "part5_message": 18,
+      "total": 2246
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 2125,
+       "prompt_n": 117,
+       "prompt_ms": 74.843,
+       "predicted_n": 76,
+       "predicted_per_second": 47.455409315560125
+      }
+     ],
+     "first_line_s": 0.5740624999998545,
+     "total_s": 1.6898922999989736,
+     "lines": 4
+    },
+    "wall_s": 1.7431044000004476
+   },
+   {
+    "input": "Elder Gwak, why are you sweating?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Gwak wipes a bead of sweat from his forehead, his jovial facade wavering slightly.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Sweating? Ha! It is the exertion of managing such immense wealth, little one! Such responsibility!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "He is nervous about the accounting.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "Senior brother...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 941,
+      "part4_state": 18,
+      "part5_message": 15,
+      "total": 2346
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 2201,
+       "prompt_n": 141,
+       "prompt_ms": 75.091,
+       "predicted_n": 68,
+       "predicted_per_second": 47.40996529165974
+      }
+     ],
+     "first_line_s": 0.5080692999999883,
+     "total_s": 1.4959084000001894,
+     "lines": 4
+    },
+    "wall_s": 1.5510413000010885
+   },
+   {
+    "input": "*I walk with Soha toward the medicine hall*",
+    "regen": false,
+    "lines": [
+     {
+      "type": "direction",
+      "text": "Jinyun watches them leave, his posture rigid, a muscle twitching near his jaw.",
+      "name": "",
+      "character_id": ""
+     },
+     {
+      "type": "speech",
+      "text": "Hohoho! Off to the infirmary, are we? Don't let her overdo it, Hyun! A strong body makes for a strong purse!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "S-senior brother, we should go slowly...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 1033,
+      "part4_state": 18,
+      "part5_message": 16,
+      "total": 2439
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 2304,
+       "prompt_n": 131,
+       "prompt_ms": 68.926,
+       "predicted_n": 74,
+       "predicted_per_second": 47.62327251471755
+      }
+     ],
+     "first_line_s": 0.5168112999999721,
+     "total_s": 1.624566499998764,
+     "lines": 3
+    },
+    "wall_s": 1.6766731000006985
+   },
+   {
+    "input": "Master, what will happen at the tournament?",
+    "regen": false,
+    "lines": [
+     {
+      "type": "speech",
+      "text": "It is a test of merit. Only those who prove themselves capable will advance.",
+      "name": "Jinyun",
+      "character_id": "chr_jinyun01"
+     },
+     {
+      "type": "speech",
+      "text": "And the prize money! Hohoho! Enough to fund a small army, little one!",
+      "name": "Gwak",
+      "character_id": "chr_gwak0001"
+     },
+     {
+      "type": "speech",
+      "text": "I-I hope I can... participate someday...",
+      "name": "Soha",
+      "character_id": "chr_soha0001"
+     }
+    ],
+    "errors": [],
+    "stats": {
+     "parts": {
+      "part1_rules_story_cast_profile": 820,
+      "part2_cards_lore_summary": 532,
+      "part3_history": 1132,
+      "part4_state": 36,
+      "part5_message": 15,
+      "total": 2555
+     },
+     "trimmed": false,
+     "warnings": [],
+     "attempts": 1,
+     "rejected": [],
+     "requests": [
+      {
+       "cache_n": 2396,
+       "prompt_n": 155,
+       "prompt_ms": 76.707,
+       "predicted_n": 61,
+       "predicted_per_second": 47.148127629981495
+      }
+     ],
+     "first_line_s": 0.5601265000004787,
+     "total_s": 1.381202000000485,
+     "lines": 3
+    },
+    "wall_s": 1.4519101999994746
+   }
+  ],
+  "transcript": [
+   [
+    "*I join the line next to Soha* Morning, everyone.",
+    "**Jinyun stands rigid at the head of the line, his grey robes catching the damp morning light.**\nGwak: \"Hohoho! Morning, little one! Look at the shine on these silver pieces today!\"\nSoha: \"G-good morning, senior brother...\""
+   ],
+   [
+    "Soha, how's your shoulder?",
+    "Soha: \"It-it's better, senior brother... just a little stiff sometimes...\"\nJinyun: \"Focus. Not idle chatter.\"\nGwak: \"The stiffness of the soul, little one, is what matters for the treasury!\""
+   ],
+   [
+    "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "Gwak: \"Rich? Hohoho! We are a pillar of Anhui, little one! The Namgung Family is overflowing with prosperity!\"\nJinyun: \"Gwak.\"\nSoha: \"Senior brother, please...\""
+   ],
+   [
+    "Master, can Soha and I spar today?",
+    "Jinyun: \"If you can execute the basic three forms without hesitation.\"\nSoha: \"S-senior brother, maybe not... I-I'm still healing...\"\nGwak: \"Sparring is vigorous! It burns energy! And energy costs coin, little one!\""
+   ],
+   [
+    "*I raise my practice sword toward Soha* Ready?",
+    "**Jinyun watches the exchange with a stern, unreadable expression.**\nSoha: \"Y-yes, senior brother...\"\nGwak: \"Alright, alright! Let the blood flow! Just don't break anything valuable!\""
+   ],
+   [
+    "*I wait*",
+    "**Jinyun steps forward, his gaze fixed intently on Hyun.**\nJinyun: \"Soha. Guard stance. From the beginning.\"\nSoha: \"Yes, Master.\""
+   ],
+   [
+    "/regen",
+    "**The air in the yard thickens with anticipation.**\nJinyun: \"Begin.\""
+   ],
+   [
+    "(make Gwak interrupt with news this time)",
+    "(Gwak will interrupt the sparring with news.)"
+   ],
+   [
+    "What news, Elder?",
+    "**Soha shifts slightly, bracing herself for the impact of the spar.**\nGwak: \"Hohoho! News! The Heavenly Merchant Guild is demanding an accounting of the last quarter's grain stores, little one!\"\nJinyun: \"Ignore him.\""
+   ],
+   [
+    "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+    "**The tension in the yard snaps taut with Hyun's intervention.**\nJinyun: \"Do not interfere, Hyun.\"\nGwak: \"Well, now! Who dares interrupt Elder Gwak's accounting?\""
+   ],
+   [
+    "Soha, are you all right? You look pale.",
+    "Soha: \"I-I'm fine, senior brother... just... the pressure, I think.\"\nJinyun: \"Focus on the practice, not her state. Spar, Hyun.\"\nGwak: \"Hmph. The pressure of responsibility, little one! That is what sustains us!\""
+   ],
+   [
+    "*I hand Soha my water flask*",
+    "Soha: \"Thank you, senior brother...\"\nJinyun: \"Drink it and stand ready. The match is not over.\"\nGwak: \"Hoho! A gesture of kindness! Perhaps you should donate to the treasury, little one!\""
+   ],
+   [
+    "I-I didn't mean to make you cry...",
+    "**Soha flinches slightly at the sound of Hyun's words, her anxious energy momentarily faltering.**\nSoha: \"N-no! I'm not crying, senior brother...\"\nJinyun: \"That was not the point of the exchange.\"\nGwak: \"Cry? Nonsense! A good treasury never weeps, little one!\""
+   ],
+   [
+    "Elder Gwak, why are you sweating?",
+    "**Gwak wipes a bead of sweat from his forehead, his jovial facade wavering slightly.**\nGwak: \"Sweating? Ha! It is the exertion of managing such immense wealth, little one! Such responsibility!\"\nJinyun: \"He is nervous about the accounting.\"\nSoha: \"Senior brother...\""
+   ],
+   [
+    "*I walk with Soha toward the medicine hall*",
+    "**Jinyun watches them leave, his posture rigid, a muscle twitching near his jaw.**\nGwak: \"Hohoho! Off to the infirmary, are we? Don't let her overdo it, Hyun! A strong body makes for a strong purse!\"\nSoha: \"S-senior brother, we should go slowly...\""
+   ],
+   [
+    "Master, what will happen at the tournament?",
+    "Jinyun: \"It is a test of merit. Only those who prove themselves capable will advance.\"\nGwak: \"And the prize money! Hohoho! Enough to fund a small army, little one!\"\nSoha: \"I-I hope I can... participate someday...\""
+   ]
+  ]
+ }
+}

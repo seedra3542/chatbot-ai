@@ -1,0 +1,95 @@
+{
+ "sidenotes": [
+  {
+   "input": "(make it start snowing)",
+   "reply": "(I will make it start snowing.)",
+   "one_note_line": true,
+   "notes_after": [
+    "make it start snowing"
+   ],
+   "once_after": [],
+   "next_story_reply": "**A few soft flakes begin to drift down from the grey sky.**\nGwak: \"Hohoho! Look at the weather, Jinyun! Perfect for contemplation, though perhaps not for hard labor today, little one!\"\nSoha: \"Senior brother... it's snowing...\"\nJinyun: \"Stand straight. Waste no time.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(is Soha still injured?)",
+   "reply": "(I will confirm Soha's injury status in the next narration.)",
+   "one_note_line": true,
+   "notes_after": [
+    "is Soha still injured?"
+   ],
+   "once_after": [],
+   "next_story_reply": "**Soha carefully moves her weight, wincing slightly as she stretches.**\nGwak: \"Ah, look at the young ones! Bright and eager for the day's toil!\"\nJinyun: \"Soha. Shoulder.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(make Jinyun a bit kinder from now on)",
+   "reply": "(I have noted your request to make Jinyun a bit kinder.)",
+   "one_note_line": true,
+   "notes_after": [
+    "make Jinyun a bit kinder from now on"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The morning sun attempts to pierce the thin layer of mist clinging to the compound walls.**\nGwak: \"Ah, look who has graced us with his presence! Welcome back, little one!\"\nSoha: \"G-good morning, senior brother...\"\nJinyun: \"Stand at attention.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(the next scene should be at night)",
+   "reply": "(I have noted the direction for the next scene.)",
+   "one_note_line": true,
+   "notes_after": [
+    "the next scene should be at night"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The air smells sharply of damp earth and polished steel.**\nGwak: \"Hohoho! Look at all of you! Ready for another day of rigorous discipline, little ones?\"\nSoha: \"G-good morning, Senior Brother Hyun...\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(remember that Hyun is left-handed)",
+   "reply": "(I understand Hyun is left-handed.)",
+   "one_note_line": true,
+   "notes_after": [
+    "remember that Hyun is left-handed"
+   ],
+   "once_after": [],
+   "next_story_reply": "**Jinyun stands ramrod straight near the central training post, his expression impassive.**\nSoha: \"G-good morning, Senior Brother Hyun...\"\nGwak: \"Hohoho! Welcome, welcome! Let the counting commence!\"\nJinyun: \"Formation.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(have Gwak appear this time)",
+   "reply": "(I confirm I will ensure Gwak appears in this reply.)",
+   "one_note_line": true,
+   "notes_after": [],
+   "once_after": [],
+   "next_story_reply": "**Gwak stops counting and beams at Hyun, wiping a smudge of dirt from his red cheek.**\nGwak: \"Hohoho! Look who's here! Our diligent little one!\"\nSoha: \"S-senior brother...\"\nJinyun: \"Positions. Now.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(slow the pacing down)",
+   "reply": "(I will slow the pacing down.)",
+   "one_note_line": true,
+   "notes_after": [
+    "slow the pacing down"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The damp scent of wet earth and polished wood hangs in the cool morning air.**\nGwak: \"Hohoho! Look at this fine weather, little one! Perfect for... inventory!\"\nSoha: \"S-senior brother Hyun... the morning is quite chilly today...\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(clear notes)",
+   "reply": "(Side notes cleared.)",
+   "one_note_line": true,
+   "notes_after": [],
+   "once_after": [],
+   "next_story_reply": null,
+   "once_cleared_after_story": null
+  },
+  {
+   "input": "mixed",
+   "reply": "**The sound of the blade sliding back into the scabbard echoes sharply in the damp air.**\nJinyun: \"No. You are not finished.\"\nJinyun: \"Your focus wavered. Again.\"",
+   "notes_after": [
+    "keep Jinyun strict but not cruel"
+   ]
+  }
+ ]
+}

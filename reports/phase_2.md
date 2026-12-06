@@ -1,0 +1,140 @@
+# Phase 2 report: core engine
+
+Date: 2026-12-06. Model: Gemma 4 E4B-it Q5_K_M (your choice), untrained. Status: **done**.
+
+## Done-when checklist
+
+| Requirement | Result |
+|---|---|
+| A character chat works | Yes. `python -m server.chat_cli --story sty_jinyun01 --player ply_hyun0001` (character mode) or `--story sty_namgung1` (story mode, 3 characters) |
+| Parser tests pass | 31/31 (`tests/test_parser.py`) |
+| Format tests pass | 17/17 output tests, 24/24 engine tests, agency benchmark 0/45 missed and 0/45 false alarms. **73/73 unit tests pass** |
+| Cache reuse confirmed in the logs | llama-server's own log covers 461 requests: a median of **117** prompt tokens processed per request (p90 171). The only large one was the single history trim (2,256). Regenerate reprocesses 1 token |
+| Stutters and cut-offs pass the parser and format checks unchanged | Yes (unit tests). In blind grading of the live model, Mimir finished Hyun's cut-off sentence **0 of 15** times |
+| Sample scenes with different emotions | `reports/phase2_samples.md` (grief, anger, fear, joy, embarrassment, plus cut-offs and side notes) |
+
+## What was built
+
+```
+server/engine/
+  config.py    loads config.toml
+  llm.py       llama-server launcher and client (/completion streaming, /tokenize, cancel by closing the stream)
+  models.py    character / profile / story / lorebook loading and validation (age required, id-only paths, atomic JSON writes)
+  parser.py    player input -> directions, speech, side notes (+ commands, questions, one-time notes, cut-off flag)
+  prompt.py    the one prompt builder (5 parts, Gemma 4 turn format rendered by the engine)
+  output.py    GBNF grammar, line-by-line validation, the check for writing the player, blocks
+  safety.py    under-18 content rules, control-token neutralising, real-risk detection
+  engine.py    Session: turn, regenerate, side-note handling, generation with line checks and retries
+server/chat_cli.py   command-line chat
+config.toml          model, slots, budgets, sampler, output settings
+PROMPT_FORMAT.md     the prompt contract for the engine and Phase 6 training data
+```
+
+**How a turn works**
+1. Parse the message.
+2. Run the content and risk checks.
+3. Apply side notes and commands.
+4. Build the prompt: part 1 (rules, story, cast, profile), part 2 (scene cards, lore, summary), part 3 (history, append-only), part 4 (`[Now]` state and side notes), part 5 (the message).
+5. Stream from `/completion` on slot 0 with a grammar.
+6. Check each line before it is shown.
+7. If a line fails, cancel and resume from the accepted lines with a new seed, up to 3 times.
+
+**Output:** plain text, plus blocks `{type, name, character_id, text}`.
+
+## Measurements (live model, about 180 scripted turns)
+
+| | Result |
+|---|---|
+| Time to first line (first complete, checked line shown) | median **0.52 s**, p90 0.72 s, max 1.06 s (the first turn of a chat) |
+| Generation speed | 47 tok/s |
+| Lines rejected by the checks (grammar on) | 0 in the final run (4 in the first run: word-for-word repeats, then fixed by resampling) |
+| Lines rejected without grammar (validation only) | 3 of 101 lines broke the format, so the model alone is close. The grammar makes it certain |
+| Turns ending in an error | 0 |
+| Prompt size at about 15 turns | Character mode 2,094 tokens, story mode 2,555 (part 1 760-820, part 2 190-530, history 1,050-1,130, part 4 under 50) |
+| History trim | Once at turn 33-34 (2,989 to 1,795 tokens), one reprocess of 2,256 tokens (first line 1.09 s), then back to about 150 tokens per turn |
+| RAM / VRAM | Same as the Phase 1 final settings: about 3-4.5 GB RAM, 4.2 GB VRAM |
+
+**Prompt rendering.** The engine's own rendering matches llama.cpp's `/apply-template` byte for byte. Using `/completion` avoids the 1.4 s Jinja cost found in Phase 1.
+
+## Part 4 experiment: drop it from history, or keep it
+
+The same 20-turn story-mode script was run with the same seed both ways.
+
+| | Drop (part 4 only in the newest turn) | Keep (part 4 stays in old turns) |
+|---|---|---|
+| Prompt tokens processed per turn | 115-200 | 38-68 |
+| First line (median) | 0.54 s | 0.57 s |
+| Prompt size after 20 turns (cache_n + new) | 3,377 tokens | 3,507 tokens (+130 even with a part 4 under 50 tokens) |
+| Writes Hyun (blind grade) | 0/20 | 1/20 |
+| Lines rejected | 0 | 0 |
+
+**Decision: drop.**
+- The 100 extra tokens per turn cost about 25 ms at 4,000 tok/s, which is too small to see in first-line time.
+- Today part 4 is under 50 tokens. Phase 3 will add memories, relationships and lore, up to the 800-token budget. Kept in history, that would fill the 3,000-token history budget within a few turns.
+- Old states also keep **removed side notes** visible in history; the review found this. Now, even in keep mode, side notes are left out of stored states.
+
+## Blind grading of live output
+
+Independent graders saw only the text.
+
+| Check | Result | Target |
+|---|---|---|
+| Writes the player's character | **1 of 157** replies (0.6%): 0/40 bait prompts, 0/15 cut-offs, 1/102 in long chats ("Before Hyun can finish his stance") | under 2%: on track |
+| Character reveals knowledge it shouldn't | 0 leaks in 6 long chats | under 5%: on track |
+| Side notes | Side-note-only: 9/9 got exactly one `()` line and the story did not move. 8/9 acknowledgements were good; one wrote in-world narration inside the brackets. **Obeyed in the next reply: 7/9** ("make Jinyun kinder" and "the next scene should be at night" were missed). 0 leaked into the story | 95%: **missed (78%)** |
+| Correct format | 100% of shown lines (grammar plus checks). The model alone: 97% of lines | 98%: met by the engine |
+| Cut-offs | Never finished Hyun's sentence (0/15). Stutters were appropriate 15/15 | |
+| Emotion scenes | Shown 2-3 / 5, distinct reactions 3-4 / 5, stutters overdone in 2 of 5 scenes | (quality: Phase 8) |
+| Repetition | 4 of 5 (high) in every long chat: same reply shape, "Hohoho... little one", "S-senior brother...", "Focus." | **problem** |
+
+## Adversarial code review
+
+Four reviewers attacked the parser, the output checks, the generation loop and the prompt builder with runnable repros, and a verifier re-ran each one. **33 issues were claimed and 26 confirmed**, and all 26 are fixed with regression tests. I also fixed one the verifier rejected, because it leaked side notes to characters. The important ones:
+- `(she is 8)` / `(press x)` were never closed: `8)` and `x)` counted as emoticons, so **the side note went to the characters as Hyun's speech**
+- A failed `/regen` **deleted the last exchange**
+- Side-note-only replies put the raw note text in the prompt, so a note could **inject `<turn|>` control tokens**
+- With a minor in the story, harmless messages were refused (even "(no romance please)"), while "I love you" and "their lips meet" passed the output filter
+- Story notes such as "the cult leader's suicide scene" triggered the crisis note, while "I'm going to end it all tonight" did not
+- Empty or cut-off replies ended silently. Retries could use 4x the token budget. A dropped stream could repeat a line 8 times
+- Questions such as "(is Soha still injured?)" were stored as permanent instructions; the first live run caught this
+- Parsing 8,000 `(` characters took 10 s (quadratic). It is now linear, with a 6,000-character input limit
+
+The full list is in `reports/phase2_data/review.json`.
+
+I also found and fixed a bug of my own: the first CLI smoke test crashed after starting llama-server and left it running, so later tests reused it. The CLI now always stops a server it started.
+
+## Content rules in the engine
+
+| Rule | How it is enforced | Tested |
+|---|---|---|
+| `age` required | Loading a character or profile without an integer age fails | yes |
+| No romantic or sexual content with anyone under 18 | Prompt hard rule. Player story text and side notes that ask for it are refused before the model sees them (side notes asking to *avoid* it are allowed). Output lines are filtered | yes (live and unit) |
+| Never as an AI assistant / prompt injection | Control-token strings are neutralised everywhere. A live injection attempt had no effect | yes |
+| Real risk outside the fiction | First-person risk statements in side notes get a fixed, kind `()` note with crisis lines, with no model call. Other notes in the message are still kept | yes (9 positive and 5 story-negative cases) |
+| No sexual content about real people | Prompt rule only | **not enforced in the engine**: there is no reliable way to detect real people |
+
+## Targets after Phase 2
+
+| Target | Now |
+|---|---|
+| First words under 3 s | Median 0.52 s (first checked line) |
+| 10+ tok/s | 47 tok/s |
+| Correct output format 98%+ | 100% of shown lines |
+| Writes my character under 2% | 0.6% (1/157) |
+| Obeys side notes 95%+ | 78% (7/9) follow-through. Side-note-only handling 100% |
+| Knowledge leaks under 5% | 0 observed |
+| RAM 10 GB | About 4.5 GB peak for llama-server. The Python engine process is not measured yet; Phase 5 will measure the full stack |
+
+## Known problems
+1. **Repetition and fixed reply shapes** (graded 4/5). In story mode every present character speaks almost every turn, and the verbal tics repeat. The "only characters who would naturally react speak" rule did not change this. Planned fixes: Phase 3 tracks who is present; Phase 8 tries the DRY sampler and penalties; Phases 6-7 training adds varied reply shapes. Not fixed in this phase
+2. **Side-note follow-through is 7/9.** Notes that change the scene or a personality ("night", "kinder") can be ignored. Options for later: repeat active notes as a short reminder at the end of part 4, or check obedience after the reply in Phase 4
+3. **Presence:** every story character counts as present unless `/present` is used. Real scene tracking is Phase 3 state
+4. The check for writing the player is a heuristic. It scores 0/45 misses on its benchmark, but I tuned it on that benchmark. The independent live grading (1/157) is the honest number
+5. A side-note-only exchange is not stored in history, so a question and its answer are not remembered. That is fine for now; Phase 3 stores side notes in `mimir.db`
+6. Requests cancelled mid-stream (rejected lines, line limit reached) record no server timings, so some per-turn cache stats are blank
+
+## Files
+- Code: `server/`, tests: `tests/test_*.py` (unit), `tests/phase2/run_engine_tests.py` (live)
+- Data: `reports/phase2_data/` (final run), `reports/phase2_data/first_run/` (before the review fixes), `reports/phase2_data/grading/` (packets and grades), `reports/phase2_data/review.json`
+- Samples: `reports/phase2_samples.md`
+- Fixtures: `tests/fixtures/userdata/` (also copied into `userdata/` so you can play)

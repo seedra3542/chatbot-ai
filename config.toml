@@ -1,0 +1,42 @@
+# Mimir configuration. No secrets here (those go in .env).
+
+[server]
+exe = "tools/llama-b12977/llama-server.exe"
+model = "models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q5_K_M.gguf"
+fallback_model = "models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q4_K_M.gguf"
+host = "127.0.0.1"
+port = 8080
+slots = 2                 # slot 0 = chat, slot 1 = background jobs
+ctx_per_slot = 16384
+cache_ram_mib = 2048
+checkpoint_min_step = 256
+chat_slot = 0
+background_slot = 1
+
+[prompt]
+# Token budget for the live prompt (Phase 2 starting point for 8k, tuned with real token counts).
+context = 8192
+rules = 600
+story_and_cards = 1800
+profile = 300
+summary = 700
+history = 3000
+turn_state = 800
+reply = 600
+# When history is over budget, cut it down to this fraction in one go (keeps the cache stable for many turns).
+history_trim_to = 0.6
+# Part 4 (per-turn state) placement in history: "drop" or "keep". Decided by the Phase 2 experiment.
+turn_state_in_history = "drop"
+
+[sampling]
+temperature = 0.8
+top_p = 0.95
+min_p = 0.05
+top_k = 0
+repeat_penalty = 1.0
+
+[output]
+use_grammar = true
+max_lines = 8
+max_line_retries = 3
+max_reply_tokens = 600

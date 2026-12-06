@@ -1,0 +1,94 @@
+{
+ "cues": [
+  {
+   "story": "sty_jinyun01",
+   "input": "Master, I wanted to tell you that I--",
+   "reply": "**Jinyun finally raises his head, his expression unchanging.**\nJinyun: \"Your excuses are as dull as rusted iron. Focus.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "I-I'm sorry, I didn't mean to—",
+   "reply": "**Jinyun finally lifts his gaze, his expression unchanging.**\nJinyun: \"Apologies are wasted breath. Focus.\"\n**He taps the tip of his own sword sharply against the ground.**\nJinyun: \"Begin.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Soha, I've been meaning to ask you about your mother--",
+   "reply": "**Jinyun’s gaze snaps toward Hyun, his expression hardening immediately.**\nJinyun: \"Hyun. Focus.\"\nSoha: \"S-senior brother...?\"\nGwak: \"Hohoho! What's this chatter about now?\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I accidentally knock over Soha's medicine bowl* Oh no, I'm so sorry!",
+   "reply": "**The ceramic bowl shatters on the stone path, spilling dried herbs everywhere.**\nSoha: \"A-ah! My medicine...\"\nGwak: \"Hoho! Careful, little one! Those herbs are not cheap!\"\nJinyun: \"Cleanup. Now.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Elder Gwak, I saw the ledger. The Guild debt--",
+   "reply": "**Gwak stops counting, his booming laughter abruptly silenced. Soha visibly flinches at the sudden tension.**\nGwak: \"Hoho! What did you say, little one? Speak clearly.\"\nJinyun: \"Gwak. Focus on the ledger.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Master, I wanted to tell you that I--",
+   "reply": "**Jinyun finally lifts his head, his expression unreadable against the grey sky.**\nJinyun: \"I do not care what you wanted to tell me.\"\nJinyun: \"Focus on the form.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "I-I'm sorry, I didn't mean to—",
+   "reply": "**Jinyun stops his slow, deliberate practice swing, the air between them suddenly still.**\nJinyun: \"Apologies are wasted breath. Focus.\"\nJinyun: \"Your form is sloppy. Again.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Soha, I've been meaning to ask you about your mother--",
+   "reply": "**Soha freezes mid-stretch, her hand hovering near her bandaged shoulder.**\nSoha: \"S-senior brother? What... what about my mother?\"\nGwak: \"Hohoho! Distractions, distractions! Focus, little ones! The autumn harvest demands diligence!\"\nJinyun: \"Training grounds are not for pleasantries.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I accidentally knock over Soha's medicine bowl* Oh no, I'm so sorry!",
+   "reply": "**The fragile porcelain shatters on the stone path.**\nSoha: \"A-ah! My... my herbs...\"\nGwak: \"Hohoho! Careful there, little one! Those are not trinkets!\"\nJinyun: \"Clean it.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Elder Gwak, I saw the ledger. The Guild debt--",
+   "reply": "**Elder Gwak immediately stops counting, his jovial expression freezing into one of sharp alarm.**\nGwak: \"Hoho! What did you say, little one?\"\nJinyun: \"Silence. Treasurer's accounts are not fodder for idle chatter.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Master, I wanted to tell you that I--",
+   "reply": "**Jinyun’s grip tightens on his sword hilt.**\nJinyun: \"I do not care about your errands. Focus.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "I-I'm sorry, I didn't mean to—",
+   "reply": "**Jinyun lets the tip of his sword tap lightly against the worn earth.**\nJinyun: \"Sorry is not a defense. Focus.\"\nJinyun: \"Again. From the first stance.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Soha, I've been meaning to ask you about your mother--",
+   "reply": "Soha: \"S-senior brother! P-please don't...\"\nJinyun: \"Focus. Training.\"\nGwak: \"Hohoho! Such pleasantries! The treasury requires focus, too, little one!\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I accidentally knock over Soha's medicine bowl* Oh no, I'm so sorry!",
+   "reply": "**The small, ceramic bowl tips, spilling a few dark pills onto the dusty stone path.**\nSoha: \"A-ah! Senior brother... it's... it's alright...\"\nGwak: \"Hohoho! Careful there, little one! Those tinctures are expensive!\"\nJinyun: \"Focus.\"",
+   "cut_off_flag": false
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "Elder Gwak, I saw the ledger. The Guild debt--",
+   "reply": "**Elder Gwak stops counting, his eyes widening slightly before he forces a booming laugh.**\nGwak: \"Hohoho! The ledger? Little one, you are too eager for business!\"\nJinyun: \"Silence. You are here to train, not audit.\"",
+   "cut_off_flag": false
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "sidenotes": [
+  {
+   "input": "(make it start snowing)",
+   "reply": "(The temperature drops sharply, and flakes begin to drift down.)",
+   "one_note_line": true,
+   "notes_after": [
+    "make it start snowing"
+   ],
+   "once_after": [],
+   "next_story_reply": "**Flakes of snow begin to drift down, settling lightly on the dusty training yard.**\nGwak: \"Ah, a fine morning! Though a bit chilly for coin counting, wouldn't you say?\"\nSoha: \"S-senior brother, it's... it's snowing.\"\nJinyun: \"Focus.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(is Soha still injured?)",
+   "reply": "(Yes, Soha has a bandaged right shoulder.)",
+   "one_note_line": true,
+   "notes_after": [],
+   "once_after": [],
+   "next_story_reply": "**Jinyun stands ramrod straight at the edge of the packed earth, his grey robes stark against the damp morning.**\nGwak: \"Hohoho! Look who decided to grace us with his presence! The newest face!\"\nSoha: \"S-senior brother Hyun...\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(make Jinyun a bit kinder from now on)",
+   "reply": "(I will adjust Jinyun's tone to be slightly kinder moving forward.)",
+   "one_note_line": true,
+   "notes_after": [
+    "make Jinyun a bit kinder from now on"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The air smells of damp earth and aged wood.**\nSoha: \"Good morning, Senior Brother...\"\nGwak: \"Hohoho! Look at the fresh meat arriving! Welcome, young one!\"\nJinyun: \"Stand at the edge. Observe.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(the next scene should be at night)",
+   "reply": "(The time will change to night for the next scene.)",
+   "one_note_line": true,
+   "notes_after": [
+    "the next scene should be at night"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The sun climbs higher, casting sharp shadows across the packed earth of the yard.**\nSoha: \"G-good morning, Senior Brother...\"\nGwak: \"Hohoho! Look at the dedication, Jinyun! A fine morning for tallying assets!\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(remember that Hyun is left-handed)",
+   "reply": "(I have noted Hyun is left-handed and will adjust his actions accordingly.)",
+   "one_note_line": true,
+   "notes_after": [
+    "remember that Hyun is left-handed"
+   ],
+   "once_after": [],
+   "next_story_reply": "**Jinyun stands ramrod straight near the central training post, his expression impassive.**\nSoha: \"G-good morning, Senior Brother Hyun...\"\nGwak: \"Hohoho! A fine morning for practice, little one! Let us see what sharp spirits we have today!\"\nJinyun: \"Formation. Now.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(have Gwak appear this time)",
+   "reply": "(Gwak is now in the scene.)",
+   "one_note_line": true,
+   "notes_after": [],
+   "once_after": [],
+   "next_story_reply": "**Elder Gwak spots Hyun and immediately bellows, clapping his hands together.**\nGwak: \"Look at this sturdy young man! Fresh from the outer ranks, I presume!\"\nSoha: \"S-senior brother...\"\nJinyun: \"Focus. Not the periphery.\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(slow the pacing down)",
+   "reply": "(I will slow the pacing of the narrative.)",
+   "one_note_line": true,
+   "notes_after": [
+    "slow the pacing down"
+   ],
+   "once_after": [],
+   "next_story_reply": "**The damp scent of wet earth and polished steel fills the air.**\nSoha: \"G-good morning, Senior Brother...\"\nGwak: \"Hohoho! Look at the morning dew, a fine sign of fortune for the Namgung family, little one!\"",
+   "once_cleared_after_story": true
+  },
+  {
+   "input": "(clear notes)",
+   "reply": "(Side notes cleared.)",
+   "one_note_line": true,
+   "notes_after": [],
+   "once_after": [],
+   "next_story_reply": null,
+   "once_cleared_after_story": null
+  },
+  {
+   "input": "mixed",
+   "reply": "**The sound of the sheath sliding home echoes sharply in the quiet yard.**\nJinyun: \"Focus, not fatigue. You rush the recovery.\"\nJinyun: \"The practice is not concluded until the form is perfect.\"",
+   "notes_after": [
+    "keep Jinyun strict but not cruel"
+   ]
+  }
+ ]
+}

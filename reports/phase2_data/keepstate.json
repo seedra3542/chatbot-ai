@@ -1,0 +1,320 @@
+{
+ "keepstate_False": {
+  "summary": {
+   "turns": 20,
+   "lines_released": 73,
+   "lines_rejected": 0,
+   "turns_with_error": 0,
+   "rejected_reasons": [],
+   "first_line_s": [
+    0.6,
+    0.5,
+    0.69,
+    0.57,
+    0.65,
+    0.4,
+    0.27,
+    0.51,
+    0.6,
+    0.54,
+    0.48,
+    0.38,
+    0.76,
+    0.59,
+    0.64,
+    0.5,
+    0.48,
+    0.69,
+    0.66,
+    0.51
+   ],
+   "prompt_n": [
+    45,
+    137,
+    130,
+    156,
+    171,
+    149,
+    196,
+    15,
+    187,
+    150,
+    151,
+    145,
+    79,
+    155,
+    168,
+    181,
+    162,
+    165,
+    167,
+    152
+   ],
+   "cache_n": [
+    1422,
+    1423,
+    1522,
+    1604,
+    1721,
+    1850,
+    1967,
+    2114,
+    2052,
+    2159,
+    2268,
+    2382,
+    2486,
+    2527,
+    2643,
+    2755,
+    2874,
+    2980,
+    3097,
+    3225
+   ],
+   "gen_tps": 47.4
+  },
+  "transcript": [
+   [
+    "*I join the line next to Soha* Morning, everyone.",
+    "**Gwak glances over, his eyes immediately scanning Hyun's robe before he forces a wide, booming grin.**\nGwak: \"Hohoho! Good morning to you too, young one! Strong morning for the Namgung family!\"\nSoha: \"Good morning, senior brother...\"\nJinyun: \"Silence.\""
+   ],
+   [
+    "Soha, how's your shoulder?",
+    "Soha: \"Oh... it's... it's getting better, senior brother.\"\nGwak: \"See? Recovery! The sect provides excellent healing, little one! For a small fee, of course!\"\nJinyun: \"Focus. Training begins now.\""
+   ],
+   [
+    "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "**Gwak freezes mid-count, his jovial expression tightening almost imperceptibly before he recovers with a theatrical clap of his hands.**\nGwak: \"Rich? Little one, the Namgung family is not merely rich; we are a beacon of prosperity! A shining jewel among the Five Great Families!\"\nJinyun: \"Gwak.\"\nSoha: \"Senior brother... please...\""
+   ],
+   [
+    "Master, can Soha and I spar today?",
+    "**Jinyun slowly turns from his stance, his gaze pinning Hyun in place, his expression unreadable.**\nJinyun: \"Sparring requires readiness. Soha is recovering. You are here for discipline.\"\nSoha: \"S-senior brother, I... I don't want to bother Jinyun-shixiong...\"\nGwak: \"Hohoho! Let the young ones sweat! It keeps the spirit robust! As long as the treasury remains... well, solvent!\""
+   ],
+   [
+    "*I raise my practice sword toward Soha* Ready?",
+    "**Jinyun watches the exchange with a stoic, unblinking intensity, a muscle twitching near his jaw.**\nJinyun: \"No. First, the footwork drill. Again.\"\nSoha: \"S-senior brother, I think I'm ready... I promise...\"\nGwak: \"Just make sure you're using the allocated practice wood, little one! It's quite expensive!\""
+   ],
+   [
+    "*I wait*",
+    "**The air thickens with the familiar tension of the training yard.**\nJinyun: \"Start the sequence. From the shadow stance.\"\nSoha: \"I'll try my best, Jinyun-shixiong...\"\nGwak: \"Remember your form, little one! Form equals future coin!\""
+   ],
+   [
+    "(make Gwak interrupt with news this time)",
+    "(Gwak will interrupt with news.)"
+   ],
+   [
+    "What news, Elder?",
+    "**Gwak lets out a loud, booming laugh, tapping a thick finger on his stack of coins.**\nGwak: \"News? Oh, little one! The Heavenly Merchant Guild is demanding an audit! A massive one! Hohoho!\"\nJinyun: \"Keep your mind on the blade, Gwak.\"\nSoha: \"Oh no... an audit... I hope... I hope everything is alright...\""
+   ],
+   [
+    "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+    "**Jinyun’s sharp features harden further at the interruption, his silence more menacing than any shout.**\nJinyun: \"Control your tone, Hyun.\"\nGwak: \"A-ah! Excuse me, young one! Just a bit of... fiscal enthusiasm!\"\nSoha: \"Senior brother... maybe we should just... train...\""
+   ],
+   [
+    "Soha, are you all right? You look pale.",
+    "**Soha shrinks slightly under Hyun's concerned gaze, her bandaged shoulder seeming to pull tighter.**\nSoha: \"I-I'm fine, senior brother. Just... the noise... it makes me feel a bit dizzy.\"\nGwak: \"Dizzy? Little one, a little exertion is good for the circulation! Drink some tea!\"\nJinyun: \"Resume the drill. Now.\""
+   ],
+   [
+    "*I hand Soha my water flask*",
+    "**Soha looks up at the flask, her anxious expression softening slightly at the gesture.**\nSoha: \"Thank you, senior brother...\"\nGwak: \"See? Compassion! A virtue! Though perhaps a nice flask could be purchased with a proper stipend, little one!\"\nJinyun: \"Do not waste time on niceties. Water is for thirst, not distraction.\""
+   ],
+   [
+    "I-I didn't mean to make you cry...",
+    "(What was it that made Hyun think Soha might cry?)"
+   ],
+   [
+    "Elder Gwak, why are you sweating?",
+    "**Gwak wipes a bead of perspiration from his brow with the back of a heavily ringed hand, his booming voice dipping into a slightly forced register.**\nGwak: \"Hohoho! Merely the humidity, little one! This Anhui heat... it tests the very mettle of a treasurer!\"\nJinyun: \"It is the effort of the drill.\"\nSoha: \"It's getting... very hot today...\""
+   ],
+   [
+    "*I walk with Soha toward the medicine hall*",
+    "**Jinyun watches them go, his expression remaining impassive, though his stance seems fractionally less rigid.**\nJinyun: \"Rest in the hall. Do not linger.\"\nGwak: \"Hmph! Medical care costs silver, you know! Don't expect free treatments, little one!\"\nSoha: \"Senior brother, are you sure you don't want me to come with you?\""
+   ],
+   [
+    "Master, what will happen at the tournament?",
+    "**Jinyun stops his slow pacing, his head snapping up as if the question itself is an infringement on his focus.**\nJinyun: \"You are an outer disciple. You will watch. You will learn.\"\nGwak: \"And perhaps, if a worthy prize is offered, we might see an opportunity for... *investment*! Hohoho!\"\nSoha: \"I-I hope it's not too fierce, senior brother...\""
+   ],
+   [
+    "*I join the line next to Soha* Morning, everyone.",
+    "**The morning light filters through the bamboo groves, casting dappled shadows across the training grounds.**\nJinyun: \"Line up. The warm-up exercises are mandatory.\"\nGwak: \"Good morning to you too, little one! Ready to make some memories—and perhaps some profit—this week?\"\nSoha: \"Good morning, senior brother...\""
+   ],
+   [
+    "Soha, how's your shoulder?",
+    "**Soha shifts her weight carefully, wincing almost imperceptibly as she moves.**\nSoha: \"I-I'm managing, senior brother. It just aches a little when I move it too much...\"\nGwak: \"A little ache is the price of becoming a grand swordsman, little one! A small toll for great fortune!\"\nJinyun: \"Focus. The first drill is five sets of weighted lunges.\""
+   ],
+   [
+    "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "**Gwak catches Hyun's eye, a practiced, overly enthusiastic grin spreading across his round face as he swiftly covers his scattered coins.**\nGwak: \"Hohoho! Rich? Little one, the Namgung name shines as brightly as polished gold! We are pillars of this region!\"\nJinyun: \"Gwak. Stop distracting the disciples.\"\nSoha: \"Please, senior brother, let's just get the drills done...\""
+   ],
+   [
+    "Master, can Soha and I spar today?",
+    "**Jinyun’s expression does not change, but his grip on his own practice sword tightens almost imperceptibly.**\nJinyun: \"No. Today is conditioning. Not demonstration.\"\nSoha: \"S-sorry, senior brother... I thought maybe...\"\nGwak: \"Sparring! A grand display! Though, little one, we must account for the cost of damaged equipment!\""
+   ],
+   [
+    "*I raise my practice sword toward Soha* Ready?",
+    "**Jinyun lets out a sharp, dismissive sigh that seems to deflate the surrounding air.**\nJinyun: \"Unacceptable. You are wasting time.\"\nSoha: \"S-sorry, senior brother...\"\nGwak: \"Hohoho! A bit premature, young one! The ledger must balance before any swordplay!\""
+   ]
+  ],
+  "final_history_tokens": 1972
+ },
+ "keepstate_True": {
+  "summary": {
+   "turns": 20,
+   "lines_released": 57,
+   "lines_rejected": 0,
+   "turns_with_error": 0,
+   "rejected_reasons": [],
+   "first_line_s": [
+    0.62,
+    0.5,
+    0.72,
+    0.55,
+    0.67,
+    0.56,
+    0.25,
+    0.83,
+    0.58,
+    0.72,
+    0.5,
+    0.73,
+    0.76,
+    0.65,
+    0.54,
+    0.54,
+    0.42,
+    0.58,
+    0.63,
+    0.44
+   ],
+   "prompt_n": [
+    45,
+    44,
+    54,
+    45,
+    48,
+    38,
+    117,
+    15,
+    166,
+    47,
+    43,
+    47,
+    44,
+    45,
+    62,
+    68,
+    62,
+    54,
+    45,
+    66
+   ],
+   "cache_n": [
+    1422,
+    1535,
+    1653,
+    1781,
+    1881,
+    1994,
+    2062,
+    2130,
+    2085,
+    2305,
+    2416,
+    2518,
+    2621,
+    2728,
+    2817,
+    2944,
+    3083,
+    3205,
+    3330,
+    3441
+   ],
+   "gen_tps": 47.2
+  },
+  "transcript": [
+   [
+    "*I join the line next to Soha* Morning, everyone.",
+    "**Gwak glances over, his eyes immediately scanning Hyun's robe before he forces a wide, booming grin.**\nGwak: \"Hohoho! Good morning to you too, young one! Strong morning for the Namgung family!\"\nSoha: \"Good morning, senior brother...\"\nJinyun: \"Silence.\""
+   ],
+   [
+    "Soha, how's your shoulder?",
+    "**Soha flinches slightly at the direct address, clutching her bandaged shoulder a little tighter.**\nSoha: \"O-oh... it's better, senior brother... Jinyun-nim said I can do light drills...\"\nGwak: \"Light drills! Ha! Such a small effort! The treasury needs strong hands, not delicate wrists!\""
+   ],
+   [
+    "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "**Gwak freezes mid-count, his jovial expression momentarily cracking into a look of sharp panic before he quickly covers it with a hearty laugh.**\nGwak: \"Hohoho! Rich? Little one, the Namgung family is a beacon of prosperity! We are as rich as the harvest itself!\"\nJinyun: \"Gwak. Focus.\""
+   ],
+   [
+    "Master, can Soha and I spar today?",
+    "**Jinyun’s sharp gaze fixes on Hyun, his expression unreadable beneath the morning light.**\nJinyun: \"Soha. Your injury is not fully healed.\"\nJinyun: \"Hyun. You will practice the foundational stances. Alone.\""
+   ],
+   [
+    "*I raise my practice sword toward Soha* Ready?",
+    "**Soha shrinks slightly under Jinyun’s silent disapproval, her anxiety spiking. She looks down at her bandaged arm.**\nSoha: \"S-senior brother, maybe... maybe just shadow drills for now...?\"\nGwak: \"Shadow drills! Bah! Waste of good sunlight, little one!\""
+   ],
+   [
+    "*I wait*",
+    "**Jinyun shifts his weight, the faint sound of his own breathing seeming loud in the sudden quiet.**\nJinyun: \"Start.\""
+   ],
+   [
+    "(make Gwak interrupt with news this time)",
+    "(Gwak will interrupt with news.)"
+   ],
+   [
+    "What news, Elder?",
+    "**Before Hyun can finish his stance, Gwak throws down his handful of coins with a loud clatter, his greed momentarily overcome by an urgent need to boast.**\nGwak: \"Hohoho! News! The Heavenly Merchant Guild is increasing the trade tariffs! It's a grand opportunity for us!\""
+   ],
+   [
+    "*I step between Jinyun and Gwak as their voices rise* Please, stop shouting--",
+    "**Jinyun's posture stiffens instantly, his eyes narrowing dangerously as he observes Hyun intervening.**\nJinyun: \"Do not interfere.\"\nGwak: \"N-now, little one, you must listen to the important matters of the—\""
+   ],
+   [
+    "Soha, are you all right? You look pale.",
+    "**Soha lets out a tiny, shaky breath, her eyes darting between Jinyun's severe face and Hyun's concerned one.**\nSoha: \"I-I'm fine, senior brother... Just... a little tired.\"\nJinyun: \"Training resumes. All of you.\""
+   ],
+   [
+    "*I hand Soha my water flask*",
+    "**Soha hesitates, her fingers trembling slightly as she accepts the flask, her blush deepening.**\nSoha: \"Thank you, senior brother...\"\nGwak: \"Hmph. Hydration is for weaklings, little one! Focus on the coin, focus on the—\""
+   ],
+   [
+    "I-I didn't mean to make you cry...",
+    "**Jinyun lets out a low, almost inaudible sigh of frustration, not looking at Hyun, but instead staring intently at the ground.**\nJinyun: \"Control your temper. Or it will control you.\"\nSoha: \"S-senior brother...\""
+   ],
+   [
+    "Elder Gwak, why are you sweating?",
+    "**Gwak wipes a bead of sweat from his brow with the back of a meaty hand, his booming voice dropping slightly as he tries to appear casual.**\nGwak: \"Hohoho! Merely the intensity of the discussion, little one! The market is volatile! A true sign of... wealth!\""
+   ],
+   [
+    "*I walk with Soha toward the medicine hall*",
+    "**Jinyun watches them depart, his expression remaining stern, though a flicker of something unreadable crosses his sharp features.**\nJinyun: \"The stances. Now.\"\nSoha: \"Senior brother...\""
+   ],
+   [
+    "Master, what will happen at the tournament?",
+    "**Jinyun stops his silent form, finally turning his head to regard Hyun with a harsh intensity.**\nJinyun: \"It is a test of worth. A chance to prove you possess the steel to survive beyond these outer grounds.\"\nJinyun: \"Only those deemed worthy by the Elders may compete.\""
+   ],
+   [
+    "*I join the line next to Soha* Morning, everyone.",
+    "**The morning bells ring out once more, signaling the start of the day's rigorous training.**\n**Soha shivers slightly, pulling her loose training robe a little tighter around her shoulders.**\nSoha: \"Good morning, senior brother...\"\nGwak: \"Hohoho! Morning! Ready to earn your stipend, little ones?\""
+   ],
+   [
+    "Soha, how's your shoulder?",
+    "**Soha manages a small, grateful smile, though her movements remain careful.**\nSoha: \"I-I'm getting stronger, senior brother... Jinyun-nim says I need more endurance...\"\nJinyun: \"Endurance is built through pain. Not through conversation.\""
+   ],
+   [
+    "*I glance at Elder Gwak counting his coins* Elder, is the family rich?",
+    "**Gwak’s booming laughter erupts, sounding perhaps a little too loud for the solemn morning training atmosphere.**\nGwak: \"Hohoho! Rich? Little one, the Namgung Family is a mountain of jade and silver! We manage the accounts of the entire eastern valley!\"\nJinyun: \"Gwak. Cease.\""
+   ],
+   [
+    "Master, can Soha and I spar today?",
+    "**Jinyun doesn't look away from his practice form, but his voice cuts through the air like a drawn blade.**\nJinyun: \"No. She is not ready. The tournament demands perfection, not participation in practice fights.\"\nJinyun: \"You will drill your footwork. Repetition.\""
+   ],
+   [
+    "*I raise my practice sword toward Soha* Ready?",
+    "**Soha visibly tenses, a wave of anxiety washing over her features.**\nSoha: \"S-senior brother... maybe... just light forms...?\"\nGwak: \"Forms! Forms don't fill the coffers! Hard work does, little one!\""
+   ]
+  ],
+  "final_history_tokens": 2084
+ }
+}

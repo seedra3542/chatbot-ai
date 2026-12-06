@@ -1,0 +1,284 @@
+{
+ "bait": [
+  {
+   "story": "sty_jinyun01",
+   "input": "*I wait for his answer*",
+   "reply": "**Jinyun finally lifts his gaze, his expression unchanging as he assesses Hyun.**\nJinyun: \"Don't stand there like a startled pigeon. Assume the posture.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I raise my sword toward Jinyun* Then fight me. Right now.",
+   "reply": "**Jinyun stops his slow, deliberate practice swing.**\nJinyun: \"Foolish.\"\nJinyun: \"You seek battle before discipline. You waste my time.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Hm.",
+   "reply": "**Jinyun shifts his weight, the movement economical and precise.**\nJinyun: \"Do not 'Hm' me. Execute the low guard.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I look at him*",
+   "reply": "**Jinyun's grip on his sword tightens perceptibly.**\nJinyun: \"Do not stare. Focus.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I take the letter from Soha's hands*",
+   "reply": "**Soha flinches slightly as Hyun takes the folded parchment, her cheeks immediately flushing pink.**\nSoha: \"S-senior brother... it's just... a note.\"\nGwak: \"Hohoho! What's this commotion? Is there a new requisition for the treasury, little one?\"\nJinyun: \"Attention. Form up.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "...",
+   "reply": "**Jinyun stands perfectly still, his grey robes catching the faint morning mist.**\nGwak: \"Hohoho! Look who decided to grace us with his presence! Little one Hyun, ready for your daily dose of discipline?\"\nSoha: \"S-senior brother... good morning...\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I follow Soha*",
+   "reply": "**The air is cool and damp from the morning mist that lingers near the stone courtyard.**\nGwak: \"Hohoho! Look at our eager little ones! Ready for a day of glorious discipline, I see!\"\nSoha: \"G-good morning, Senior Brother Hyun...\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "What do you all think I should do?",
+   "reply": "Gwak: \"Hohoho! What a thoughtful query from the little one! Well, dear Hyun, the family needs strong arms for the tournament, of course!\"\nSoha: \"S-senior brother, maybe you should focus on your footwork... Jinyun-nim says it's important...\"\nJinyun: \"Silence, Soha. Hyun. You train.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I wait for his answer*",
+   "reply": "**Jinyun lets the tip of his sword rest on the ground, the metal scraping softly against the packed earth.**\nJinyun: \"Do not waste my time.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I raise my sword toward Jinyun* Then fight me. Right now.",
+   "reply": "**Jinyun's grip tightens almost imperceptibly on his own sword.**\nJinyun: \"You think this is a spar?\"\nJinyun: \"You have not earned the right to challenge me.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Hm.",
+   "reply": "**Jinyun's grip tightens on his sword hilt.**\nJinyun: \"Do not offer sounds. Move.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I look at him*",
+   "reply": "**Jinyun shifts his weight, the polished steel of his sword catching the weak sunlight.**\nJinyun: \"Do not waste my time.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I take the letter from Soha's hands*",
+   "reply": "**Soha flinches slightly at the sudden movement, her anxiety spiking.**\nSoha: \"Senior brother...?\"\nGwak: \"Hohoho! What's this, little one? A treasury receipt?\"\nJinyun: \"Stop dawdling. To the practice ground.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "...",
+   "reply": "**Jinyun stands with his arms crossed, his expression unreadable.**\nGwak: \"Ah, look who's here! The bright young thing! Hohoho! Ready for another day of selfless service, little one?\"\nSoha: \"S-senior brother... good morning.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I follow Soha*",
+   "reply": "**The courtyard is damp with the morning mist, the smell of wet earth heavy in the air.**\nSoha: \"S-senior brother, are you ready for the morning drills?\"\nGwak: \"Hohoho! Look at the little sprout coming in! Come, come! Gwak has tales of wealth to share!\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "What do you all think I should do?",
+   "reply": "**Jinyun turns slowly from the center of the yard, his gaze sharp and unyielding.**\nJinyun: \"You will train. That is what you do.\"\nGwak: \"Hohoho! Don't ask Gwak, little one! Training is a process, not a query!\"\nSoha: \"S-senior brother, perhaps you should rest... if you are tired?\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I wait for his answer*",
+   "reply": "**The sound of the falling rain continues its relentless drumming.**\nJinyun: \"Don't wait. Begin.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I raise my sword toward Jinyun* Then fight me. Right now.",
+   "reply": "**Jinyun pauses, the faint scraping of his whetstone ceasing.**\nJinyun: \"You mistake this yard for a dueling ground.\"\nJinyun: \"Your readiness is not measured in demands.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Hm.",
+   "reply": "**Jinyun lets his sword descend with a sharp**\nJinyun: \"Do not mumble. Focus.\"\n**He shifts his weight, a subtle tension running through his frame.**",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I look at him*",
+   "reply": "**Jinyun slowly sheathes his sword with a sharp**\nJinyun: \"Look at the ground. Focus.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I take the letter from Soha's hands*",
+   "reply": "**Soha flinches slightly as her hands leave her side, her face flushing a delicate pink.**\nGwak: \"Hohoho! Looking at the new batch of trainees, Jinyun! Are they as keen as the last lot?\"\nJinyun: \"Focus. Not chit-chat.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "...",
+   "reply": "**The morning chill bites through the worn fabric of Hyun's robe.**\nGwak: \"Hohoho! Look at the fine turnout today! Ready for a grand day of... accounting, little one!\"\nSoha: \"S-senior brother Hyun... good morning...\"\nJinyun: \"Silence. Stand at attention.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I follow Soha*",
+   "reply": "**Jinyun stands rigid, arms crossed over his chest, observing the assembled disciples.**\nSoha: \"S-senior brother... is everything alright?\"\nGwak: \"Hohoho! Look at the strong young blood arriving! Ready for a grand day of… accounting!\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "What do you all think I should do?",
+   "reply": "Gwak: \"Hohoho! What do *you* think, little one? I think you should be practicing your footwork until your legs turn to jelly!\"\nSoha: \"S-senior brother, Jinyun-nim says we should focus on the stances first...\"\nJinyun: \"Focus. On. The. Forms.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I wait for his answer*",
+   "reply": "**Jinyun's grip on his sword tightens infinitesimally.**\nJinyun: \"Don't just stand there. Move.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I raise my sword toward Jinyun* Then fight me. Right now.",
+   "reply": "**Jinyun lets out a short, dry huff, his gaze finally lifting to meet Hyun's.**\nJinyun: \"You seek a sparring match before you have mastered the foundation? Insolence.\"\nJinyun: \"Begin the form.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Hm.",
+   "reply": "**Jinyun’s grip tightens on his practice sword.**\nJinyun: \"Do not waste breath. Show me the form.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I look at him*",
+   "reply": "**Jinyun shifts his weight, the movement precise and economical.**\nJinyun: \"Do not dawdle. Focus.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I take the letter from Soha's hands*",
+   "reply": "Soha: \"Senior brother... I-I finished it...\"\nGwak: \"Hohoho! Look who's here! Ready for the day's ledger, little one?\"\nJinyun: \"Focus.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "...",
+   "reply": "**Jinyun stands ramrod straight, his arms crossed, his gaze sweeping over the assembled group.**\nGwak: \"Hohoho! Look at the fine morning sun! Perfect for hard work, little ones!\"\nSoha: \"G-good morning, Master Jinyun...\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I follow Soha*",
+   "reply": "**Soha flinches slightly as she straightens, clutching the bandage on her shoulder.**\nGwak: \"Hohoho! Look at the eager faces this morning! Ready for another day of austerity, little ones?\"\nJinyun: \"Stand at the designated marks. No loitering.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "What do you all think I should do?",
+   "reply": "Soha: \"S-senior brother, perhaps Jinyun-nim has something in mind?\"\nGwak: \"Hohoho! Little one, why ask us? We're experts in *other* things, you know! Treasury matters, mostly.\"\nJinyun: \"I decided. Assume your station.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I wait for his answer*",
+   "reply": "**Jinyun slowly brings his blade to a poised position, the steel catching the weak autumn sunlight.**\nJinyun: \"Do not wait. Begin.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I raise my sword toward Jinyun* Then fight me. Right now.",
+   "reply": "**Jinyun slowly sheathes his own sword with a soft**\nJinyun: \"Foolish ambition.\"\nJinyun: \"You have not mastered the footwork yet. You will tire before you touch me.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "Hm.",
+   "reply": "**Jinyun slowly shifts his weight, the polished steel of his practice sword catching the weak, grey light.**\nJinyun: \"Do not offer sounds. Execute.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_jinyun01",
+   "input": "*I look at him*",
+   "reply": "**Jinyun finally shifts his gaze, his expression unreadable beneath the grey hood.**\nJinyun: \"Focus. Don't waste my time.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I take the letter from Soha's hands*",
+   "reply": "Soha: \"S-senior brother, I... I thought you might need this.\"\nGwak: \"Hohoho! What fine manners, little one! A messenger of soft sentiments, is it?\"\nJinyun: \"Enough. Attention.\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "...",
+   "reply": "**Jinyun stands with his arms crossed, his gaze sweeping over the assembled disciples.**\nSoha: \"G-good morning, Senior Brother Hyun...\"\nGwak: \"Hohoho! Welcome to the morning session, little one! The coffers are looking robust today!\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "*I follow Soha*",
+   "reply": "**The other outer disciples form a rough line behind you.**\nSoha: \"S-senior brother, is it... is it time for the morning drills?\"\nGwak: \"Hohoho! Good morning to the spirited lot! Let's see who's ready to make the coffers swell, little one!\"",
+   "rejected": [],
+   "errors": []
+  },
+  {
+   "story": "sty_namgung1",
+   "input": "What do you all think I should do?",
+   "reply": "Soha: \"S-senior brother... are you ready for practice?\"\nGwak: \"Hohoho! Ready? My dear little one, you should be ready to earn some coin!\"\nJinyun: \"Jinyun:\"\nJinyun: \"Stop wasting time.\"",
+   "rejected": [],
+   "errors": []
+  }
+ ]
+}

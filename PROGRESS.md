@@ -1,6 +1,6 @@
 # Mimir progress
 
-## Phase 1: Setup and model (done 2026-12-06, waiting for model choice)
+## Phase 1: Setup and model (done 2026-12-06)
 Report: `reports/phase_1.md`. Samples: `reports/phase1_samples.md`. Raw data: `reports/phase1_data/`.
 
 ### Done
@@ -10,7 +10,7 @@ Report: `reports/phase_1.md`. Samples: `reports/phase1_samples.md`. Raw data: `r
 - Tested Gemma 4 E4B (Q4/Q5), Qwen3.5-9B (Q4/Q5), Ministral 3 8B (Q4/Q5), Gemma 4 12B (IQ4_XS) on 20 roleplay prompts, blind-graded; RAM, VRAM, TTFT, tok/s at 8k and 16k; cache reuse incl. regenerate and edit; flash attention and q8_0 KV variants
 
 ### Decisions
-- Recommended main model: Gemma 4 E4B-it Q5_K_M; fallback: same model at Q4_K_M (**user has not chosen yet**)
+- **Chosen by user (2026-12-06): main model Gemma 4 E4B-it Q5_K_M, fallback Gemma 4 E4B-it Q4_K_M**
 - Server: 2 fixed slots of 16k (`-np 2 -c 32768 --no-kv-unified`), `--load-mode none`, `-fa on`, f16 KV, `--cache-ram 2048`, `-cms 256`, `--reasoning off`, `--no-mmproj`, `--fit off -ngl all`. Exact command in report section 9
 - Quantized KV cache not used (format quality dropped in all 4 paired tests)
 - Phase 2 engine should render the prompt itself and call `/completion` (Gemma's Jinja template costs 1.4 s per turn at 16k)
@@ -23,6 +23,28 @@ Report: `reports/phase_1.md`. Samples: `reports/phase1_samples.md`. Raw data: `r
 - One sample per test per config, so the quality ranking is coarse
 - Gemma 4 "Prohibited use" / "Terms of use" pages not read yet (read before Phase 7)
 
+
+## Phase 2: Core engine (done 2026-12-06)
+Report: `reports/phase_2.md`. Samples: `reports/phase2_samples.md`. Prompt contract: `PROMPT_FORMAT.md`.
+
+### Done
+- Engine in `server/engine/`: parser, prompt builder (Gemma 4 format rendered by the engine, sent to `/completion`), GBNF grammar plus line-by-line checks with retries, blocks output, content and risk guards, Session (turn, regenerate, side notes)
+- Command-line chat: `.venv/Scripts/python -m server.chat_cli --story sty_jinyun01 --player ply_hyun0001`
+- 73 unit tests (`python -m unittest discover -s tests`) and live suites (`tests/phase2/run_engine_tests.py`)
+- Adversarial review: 26 confirmed defects fixed, each with a regression test
+
+### Decisions
+- Part 4 (per-turn state) is dropped from history: same speed as keeping it, and keeping it would bloat history and leave removed side notes in old turns
+- Grammar on: shown lines are 100% correct format. The model alone gets 97% of lines right
+- Side-note-only messages, note commands and questions are handled by the engine and are not stored in story history
+- History is trimmed in one block to 60% of budget when over the 3,000-token budget
+- Sampler unchanged from Phase 1 (temp 0.8, top_p 0.95, min_p 0.05). Repetition controls are left to Phase 8
+
+### Known problems
+- Repetition and fixed reply shapes (graded 4/5); in story mode every character speaks almost every turn
+- Side-note follow-through 7/9 (target 95%)
+- Scene presence is not tracked yet (Phase 3 state); `/present` in the CLI sets it by hand
+- No engine check for sexual content about real people (prompt rule only)
+
 ### Next
-- User picks the main model
-- Phase 2: core engine (`phase_2_core_engine.md`)
+- Phase 3: memory (`phase_3_memory.md`)
