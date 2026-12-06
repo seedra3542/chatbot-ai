@@ -1,0 +1,17 @@
+{
+ "label": "gemma12b-iq4__16k_faoff",
+ "model": "gemma-4-12b-it-IQ4_XS.gguf",
+ "model_size_mib": 6080,
+ "ctx_per_slot": 16384,
+ "flags": "-fa off",
+ "vram_baseline_mib": 477,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "does_not_fit": "VRAM 7824 MiB of 8188: spilling into shared memory"
+}

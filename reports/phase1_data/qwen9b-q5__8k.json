@@ -1,0 +1,45 @@
+{
+ "label": "qwen9b-q5__8k",
+ "model": "Qwen3.5-9B-Q5_K_M.gguf",
+ "model_size_mib": 6273,
+ "ctx_per_slot": 8192,
+ "flags": "",
+ "vram_baseline_mib": 772,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_Qwen3.5-9B-GGUF/Qwen3.5-9B-Q5_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 16384 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui",
+ "mem_loaded": {
+  "system_ram_drop_mib": 1230,
+  "rss_mib": 1207,
+  "private_mib": 7957,
+  "peak_wset_mib": 1207
+ },
+ "vram_loaded_mib": 6428,
+ "context": {
+  "8192": {
+   "prompt_tokens": 7644,
+   "cold_ttft_s": 3.64497399999982,
+   "cold_prompt_tps": 2136.8232170147485,
+   "gen_tps": 34.51508767184463,
+   "warm_ttft_s": 0.2647709000002578,
+   "warm_cache_n": 7640,
+   "warm_prompt_n": 69,
+   "warm_gen_tps": 34.68856062556255,
+   "recall_ok": true,
+   "reply": "**Soha clutches her chest, eyes widening in panic as she spots you.**\nSoha: \"Please... do not tell senior brother! My grandmother named it 'Frost Wren'... I only told you because you asked...\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 1707,
+  "rss_mib": 1694,
+  "private_mib": 8411,
+  "peak_wset_mib": 1694
+ },
+ "vram_after_mib": 6438
+}

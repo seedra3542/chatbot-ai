@@ -1,0 +1,83 @@
+{
+ "label": "qwen9b-q4__16k_cms256",
+ "model": "Qwen3.5-9B-Q4_K_M.gguf",
+ "model_size_mib": 5417,
+ "ctx_per_slot": 16384,
+ "flags": "-cms 256",
+ "vram_baseline_mib": 958,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 32768 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui -cms 256",
+ "mem_loaded": {
+  "system_ram_drop_mib": 1092,
+  "rss_mib": 1093,
+  "private_mib": 7629,
+  "peak_wset_mib": 1093
+ },
+ "vram_loaded_mib": 6215,
+ "cache": {
+  "turns": [
+   {
+    "turn": 1,
+    "cache_n": 0,
+    "prompt_n": 6711,
+    "prompt_ms": 5891.858,
+    "ttft_s": 6.06030359999977
+   },
+   {
+    "turn": 2,
+    "cache_n": 6707,
+    "prompt_n": 87,
+    "prompt_ms": 207.642,
+    "ttft_s": 0.23915420000002996
+   },
+   {
+    "turn": 3,
+    "cache_n": 6790,
+    "prompt_n": 91,
+    "prompt_ms": 182.583,
+    "ttft_s": 0.22334300000011353
+   },
+   {
+    "turn": 4,
+    "cache_n": 6877,
+    "prompt_n": 108,
+    "prompt_ms": 187.317,
+    "ttft_s": 0.23873779999985345
+   },
+   {
+    "turn": 5,
+    "cache_n": 6981,
+    "prompt_n": 94,
+    "prompt_ms": 187.113,
+    "ttft_s": 0.2392507999998088
+   }
+  ],
+  "regenerate": {
+   "cache_n": 7071,
+   "prompt_n": 4,
+   "ttft_s": 0.10636999999996988
+  },
+  "edit_old": {
+   "edited_index": 200,
+   "of": 212,
+   "cache_n": 6318,
+   "prompt_n": 760,
+   "ttft_s": 0.6457369999998264,
+   "tokens_after_edit_est": 491
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 2444,
+  "rss_mib": 2602,
+  "private_mib": 9110,
+  "peak_wset_mib": 2854
+ },
+ "vram_after_mib": 6227
+}

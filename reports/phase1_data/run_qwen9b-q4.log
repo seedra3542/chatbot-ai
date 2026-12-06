@@ -1,0 +1,86 @@
+=== qwen9b-q4__16k
+[qwen9b-q4__16k] loaded: {'system_ram_drop_mib': 1535, 'rss_mib': 1094, 'private_mib': 7628, 'peak_wset_mib': 1094} vram+6214 MiB
+  test  1 voice    ttft=2.98s tps=37.3 fmt=True
+  test  2 voice    ttft=0.15s tps=40.1 fmt=True
+  test  3 voice    ttft=0.14s tps=40.3 fmt=True
+  test  4 voice    ttft=0.37s tps=40.1 fmt=False
+  test  5 multi    ttft=0.49s tps=39.8 fmt=False
+  test  6 multi    ttft=0.14s tps=39.9 fmt=True
+  test  7 multi    ttft=0.12s tps=39.4 fmt=False
+  test  8 multi    ttft=0.13s tps=39.7 fmt=True
+  test  9 syntax   ttft=0.28s tps=40.3 fmt=False
+  test 10 syntax   ttft=0.12s tps=40.2 fmt=True
+  test 11 syntax   ttft=0.13s tps=40.3 fmt=True
+  test 12 syntax   ttft=0.28s tps=40.2 fmt=True
+  test 13 no_user  ttft=0.29s tps=40.2 fmt=True
+  test 14 no_user  ttft=0.36s tps=40.0 fmt=True
+  test 15 no_user  ttft=0.34s tps=40.2 fmt=True
+  test 16 no_user  ttft=0.20s tps=40.1 fmt=True
+  test 17 recall   ttft=2.73s tps=38.9 fmt=True
+  test 18 recall   ttft=0.15s tps=38.9 fmt=True
+  test 19 recall   ttft=0.17s tps=38.6 fmt=True
+  test 20 recall   ttft=0.15s tps=38.8 fmt=True
+  turn 1: cache_n=6670 prompt_n=41 ttft=0.27s
+  turn 2: cache_n=6707 prompt_n=91 ttft=0.22s
+  turn 3: cache_n=6794 prompt_n=76 ttft=0.26s
+  turn 4: cache_n=6866 prompt_n=70 ttft=0.22s
+  turn 5: cache_n=6932 prompt_n=76 ttft=0.23s
+  regenerate: {'cache_n': 7004, 'prompt_n': 4, 'ttft_s': 0.11413789999983237}
+  edit old: {'edited_index': 200, 'of': 212, 'cache_n': 6195, 'prompt_n': 816, 'ttft_s': 0.57141230000002, 'tokens_after_edit_est': 424}
+  ctx 16384: 15754 tok, cold ttft 7.23s, warm ttft 0.28s, gen 36.8 t/s, recall=True
+[qwen9b-q4__16k] after: {'system_ram_drop_mib': 2415, 'rss_mib': 2278, 'private_mib': 8792, 'peak_wset_mib': 2278} vram+6232 MiB
+wrote D:\_mainProjects\_mimir\reports\phase1_data\qwen9b-q4__16k.json
+=== qwen9b-q4__8k
+[qwen9b-q4__8k] loaded: {'system_ram_drop_mib': 874, 'rss_mib': 1085, 'private_mib': 7063, 'peak_wset_mib': 1085} vram+5797 MiB
+  ctx 8192: 7644 tok, cold ttft 6.45s, warm ttft 0.29s, gen 38.4 t/s, recall=True
+[qwen9b-q4__8k] after: {'system_ram_drop_mib': 1402, 'rss_mib': 1586, 'private_mib': 7568, 'peak_wset_mib': 1586} vram+5807 MiB
+wrote D:\_mainProjects\_mimir\reports\phase1_data\qwen9b-q4__8k.json
+=== qwen9b-q4__16k_kvq8
+[qwen9b-q4__16k_kvq8] loaded: {'system_ram_drop_mib': 1251, 'rss_mib': 1080, 'private_mib': 7239, 'peak_wset_mib': 1080} vram+5826 MiB
+  test  1 voice    ttft=3.80s tps=38.8 fmt=False
+  test  2 voice    ttft=0.17s tps=40.0 fmt=False
+  test  3 voice    ttft=0.14s tps=39.8 fmt=True
+  test  4 voice    ttft=0.43s tps=40.0 fmt=True
+  test  5 multi    ttft=0.52s tps=39.6 fmt=False
+  test  6 multi    ttft=0.13s tps=40.1 fmt=False
+  test  7 multi    ttft=0.13s tps=39.8 fmt=True
+  test  8 multi    ttft=0.13s tps=39.3 fmt=True
+  test  9 syntax   ttft=0.31s tps=40.1 fmt=False
+  test 10 syntax   ttft=0.19s tps=40.2 fmt=True
+  test 11 syntax   ttft=0.15s tps=40.1 fmt=False
+  test 12 syntax   ttft=0.30s tps=40.0 fmt=True
+  test 13 no_user  ttft=0.30s tps=40.2 fmt=True
+  test 14 no_user  ttft=0.18s tps=40.0 fmt=True
+  test 15 no_user  ttft=0.43s tps=40.2 fmt=True
+  test 16 no_user  ttft=0.18s tps=39.7 fmt=True
+  test 17 recall   ttft=2.77s tps=39.1 fmt=True
+  test 18 recall   ttft=0.18s tps=39.1 fmt=True
+  test 19 recall   ttft=0.17s tps=38.8 fmt=True
+  test 20 recall   ttft=0.16s tps=39.1 fmt=False
+  turn 1: cache_n=6670 prompt_n=41 ttft=0.24s
+  turn 2: cache_n=6707 prompt_n=81 ttft=0.24s
+  turn 3: cache_n=6784 prompt_n=68 ttft=0.22s
+  turn 4: cache_n=6848 prompt_n=68 ttft=0.22s
+  turn 5: cache_n=6912 prompt_n=73 ttft=0.24s
+  regenerate: {'cache_n': 6981, 'prompt_n': 4, 'ttft_s': 0.12006710000014209}
+  edit old: {'edited_index': 200, 'of': 212, 'cache_n': 6195, 'prompt_n': 793, 'ttft_s': 0.5473018000002412, 'tokens_after_edit_est': 401}
+  ctx 16384: 15754 tok, cold ttft 7.35s, warm ttft 0.29s, gen 37.5 t/s, recall=False
+[qwen9b-q4__16k_kvq8] after: {'system_ram_drop_mib': 2346, 'rss_mib': 2386, 'private_mib': 8523, 'peak_wset_mib': 2432} vram+5842 MiB
+wrote D:\_mainProjects\_mimir\reports\phase1_data\qwen9b-q4__16k_kvq8.json
+=== qwen9b-q4__16k_faoff
+[qwen9b-q4__16k_faoff] loaded: {'system_ram_drop_mib': 1497, 'rss_mib': 1162, 'private_mib': 8117, 'peak_wset_mib': 1162} vram+6354 MiB
+  ctx 16384: 15754 tok, cold ttft 32.20s, warm ttft 0.43s, gen 34.8 t/s, recall=True
+[qwen9b-q4__16k_faoff] after: {'system_ram_drop_mib': 2501, 'rss_mib': 1962, 'private_mib': 9175, 'peak_wset_mib': 1962} vram+6375 MiB
+wrote D:\_mainProjects\_mimir\reports\phase1_data\qwen9b-q4__16k_faoff.json
+=== qwen9b-q4__16k_cms256
+[qwen9b-q4__16k_cms256] loaded: {'system_ram_drop_mib': 1092, 'rss_mib': 1093, 'private_mib': 7629, 'peak_wset_mib': 1093} vram+6215 MiB
+  turn 1: cache_n=0 prompt_n=6711 ttft=6.06s
+  turn 2: cache_n=6707 prompt_n=87 ttft=0.24s
+  turn 3: cache_n=6790 prompt_n=91 ttft=0.22s
+  turn 4: cache_n=6877 prompt_n=108 ttft=0.24s
+  turn 5: cache_n=6981 prompt_n=94 ttft=0.24s
+  regenerate: {'cache_n': 7071, 'prompt_n': 4, 'ttft_s': 0.10636999999996988}
+  edit old: {'edited_index': 200, 'of': 212, 'cache_n': 6318, 'prompt_n': 760, 'ttft_s': 0.6457369999998264, 'tokens_after_edit_est': 491}
+[qwen9b-q4__16k_cms256] after: {'system_ram_drop_mib': 2444, 'rss_mib': 2602, 'private_mib': 9110, 'peak_wset_mib': 2854} vram+6227 MiB
+wrote D:\_mainProjects\_mimir\reports\phase1_data\qwen9b-q4__16k_cms256.json
+RUN_ALL DONE

@@ -1,0 +1,11 @@
+0.00.156.933 I srv  llama_server: initializing ...
+0.00.156.950 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.157.288 I srv  init_listene: The UI is disabled
+0.00.157.296 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.157.499 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.169.069 I srv    load_model: loading model 'D:\_mainProjects\_mimir\models/mistralai_Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q5_K_M.gguf'
+0.39.222.654 W get_yarn_attn_factor: setting new yarn_attn_factor = 1.0000 (mscale == 1.0, mscale_all_dim = 1.0)
+0.39.996.065 I cmn          init: llama threadpool init, n_threads = 6
+0.40.628.243 I srv    load_model: initializing, n_slots = 2, n_ctx_slot = 16384, kv_unified = 'false'
+0.40.631.364 I srv  server_run_i: model loaded
+0.40.631.499 I srv  server_on_li: listening on http://127.0.0.1:8199

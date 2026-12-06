@@ -1,0 +1,45 @@
+{
+ "label": "ministral8b-q5__8k",
+ "model": "Ministral-3-8B-Instruct-2512-Q5_K_M.gguf",
+ "model_size_mib": 5778,
+ "ctx_per_slot": 8192,
+ "flags": "",
+ "vram_baseline_mib": 727,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/mistralai_Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q5_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 16384 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui",
+ "mem_loaded": {
+  "system_ram_drop_mib": 1896,
+  "rss_mib": 1634,
+  "private_mib": 8846,
+  "peak_wset_mib": 1634
+ },
+ "vram_loaded_mib": 7059,
+ "context": {
+  "8192": {
+   "prompt_tokens": 7663,
+   "cold_ttft_s": 39.51649339999949,
+   "cold_prompt_tps": 194.39238255974183,
+   "gen_tps": 4.400705873222065,
+   "warm_ttft_s": 0.1925643000004129,
+   "warm_cache_n": 7696,
+   "warm_prompt_n": 10,
+   "warm_gen_tps": 4.343776459707075,
+   "recall_ok": false,
+   "reply": "**Soha hesitates, then lowers her voice.**\nSoha: \"...It was my mother’s name. Sora. She left me when I was small.\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 1586,
+  "rss_mib": 1767,
+  "private_mib": 8874,
+  "peak_wset_mib": 1767
+ },
+ "vram_after_mib": 7067
+}

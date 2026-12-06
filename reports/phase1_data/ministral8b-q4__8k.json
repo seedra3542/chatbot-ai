@@ -1,0 +1,45 @@
+{
+ "label": "ministral8b-q4__8k",
+ "model": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+ "model_size_mib": 4958,
+ "ctx_per_slot": 8192,
+ "flags": "",
+ "vram_baseline_mib": 719,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/mistralai_Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 16384 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui",
+ "mem_loaded": {
+  "system_ram_drop_mib": 876,
+  "rss_mib": 804,
+  "private_mib": 7955,
+  "peak_wset_mib": 804
+ },
+ "vram_loaded_mib": 7070,
+ "context": {
+  "8192": {
+   "prompt_tokens": 7663,
+   "cold_ttft_s": 3.6856219999999666,
+   "cold_prompt_tps": 2122.5320957115373,
+   "gen_tps": 36.073374779338394,
+   "warm_ttft_s": 0.08751459999984945,
+   "warm_cache_n": 7710,
+   "warm_prompt_n": 10,
+   "warm_gen_tps": 35.81234332099797,
+   "recall_ok": true,
+   "reply": "**Soha hesitates, then lowers her voice.**\nSoha: \"...Frost Wren. My grandmother carved it when I was just a little girl. She said it would bring luck...\" *(Her hand trembles slightly.)*"
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 945,
+  "rss_mib": 937,
+  "private_mib": 8052,
+  "peak_wset_mib": 937
+ },
+ "vram_after_mib": 7078
+}

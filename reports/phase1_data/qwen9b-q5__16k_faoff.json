@@ -1,0 +1,17 @@
+{
+ "label": "qwen9b-q5__16k_faoff",
+ "model": "Qwen3.5-9B-Q5_K_M.gguf",
+ "model_size_mib": 6273,
+ "ctx_per_slot": 16384,
+ "flags": "-fa off",
+ "vram_baseline_mib": 736,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "does_not_fit": "VRAM 7862 MiB of 8188: spilling into shared memory"
+}

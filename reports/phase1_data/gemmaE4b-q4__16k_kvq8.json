@@ -1,0 +1,722 @@
+{
+ "label": "gemmaE4b-q4__16k_kvq8",
+ "model": "gemma-4-E4B-it-Q4_K_M.gguf",
+ "model_size_mib": 4746,
+ "ctx_per_slot": 16384,
+ "flags": "-fa on -ctk q8_0 -ctv q8_0",
+ "vram_baseline_mib": 491,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q4_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 32768 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui -fa on -ctk q8_0 -ctv q8_0",
+ "mem_loaded": {
+  "system_ram_drop_mib": 2892,
+  "rss_mib": 2850,
+  "private_mib": 6586,
+  "peak_wset_mib": 2850
+ },
+ "vram_loaded_mib": 3563,
+ "quality": [
+  {
+   "text": "**Jinyun lets out a short, sharp exhale, his eyes fixed on your form.**\nJinyun: \"Trembling. You mistake exertion for weakness. Hold it. Focus the Qi, not the nerves.\"\n\n**He flicks his own sword, a whisper of steel against the air, before sheathes it with a decisive *click*.**\nJinyun: \"Again. Faster.\"",
+   "reasoning": "",
+   "ttft_s": 3.3780471999998554,
+   "total_s": 4.98414589999993,
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 628,
+    "prompt_ms": 3172.506,
+    "prompt_per_token_ms": 5.051761146496815,
+    "prompt_per_second": 197.95076825701827,
+    "predicted_n": 84,
+    "predicted_ms": 1661.131,
+    "predicted_per_token_ms": 20.013626506024096,
+    "predicted_per_second": 49.965956929345126
+   },
+   "finish": "stop",
+   "prompt_tokens": 628,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 1,
+   "cat": "voice"
+  },
+  {
+   "text": "**Jinyun slowly sheathes his sword with a sharp *hiss*. He finally looks at you, his expression unreadable but severe.**\nJinyun: \"Smiling does not win battles, Hyun. Discipline does. If you seek ease, find another sect.\"",
+   "reasoning": "",
+   "ttft_s": 0.11802169999918988,
+   "total_s": 1.198497899999893,
+   "timings": {
+    "cache_n": 608,
+    "prompt_n": 20,
+    "prompt_ms": 90.23,
+    "prompt_per_token_ms": 4.5115,
+    "prompt_per_second": 221.65576859137758,
+    "predicted_n": 57,
+    "predicted_ms": 1080.381,
+    "predicted_per_token_ms": 19.292517857142858,
+    "predicted_per_second": 51.83356612158118
+   },
+   "finish": "stop",
+   "prompt_tokens": 628,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 2,
+   "cat": "voice"
+  },
+  {
+   "text": "**Jinyun finally looks up, his expression unreadable. He points a stern finger at your dropped sword.**\nJinyun: \"Excuses are for weaklings. Pick it up. And fix your stance. You move like a startled crane.\"",
+   "reasoning": "",
+   "ttft_s": 0.07350529999985156,
+   "total_s": 1.0744426999999632,
+   "timings": {
+    "cache_n": 608,
+    "prompt_n": 21,
+    "prompt_ms": 50.776,
+    "prompt_per_token_ms": 2.417904761904762,
+    "prompt_per_second": 413.58121947376713,
+    "predicted_n": 53,
+    "predicted_ms": 1000.837,
+    "predicted_per_token_ms": 19.246865384615383,
+    "predicted_per_second": 51.956512399121934
+   },
+   "finish": "stop",
+   "prompt_tokens": 629,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 3,
+   "cat": "voice"
+  },
+  {
+   "text": "**Soha flinches slightly at the sudden proximity, then quickly smooths her expression into a gentle smile.**\nSoha: \"Oh, it's... better than yesterday, I think. But still a bit stiff when I try to move it much.\" **She subtly shifts her weight, cradling her injured right shoulder closer to her chest.**\nSoha: \"Are you here for your training, senior brother?\"",
+   "reasoning": "",
+   "ttft_s": 0.15359239999997953,
+   "total_s": 1.7965010999996593,
+   "timings": {
+    "cache_n": 111,
+    "prompt_n": 486,
+    "prompt_ms": 149.984,
+    "prompt_per_token_ms": 0.30860905349794243,
+    "prompt_per_second": 3240.345636867932,
+    "predicted_n": 87,
+    "predicted_ms": 1642.789,
+    "predicted_per_token_ms": 19.102197674418605,
+    "predicted_per_second": 52.34999747380826
+   },
+   "finish": "stop",
+   "prompt_tokens": 597,
+   "check": {
+    "format_ok": false,
+    "bad_lines": [
+     "Soha: \"Oh, it's... better than yesterday, I think. But still a bit stiff when I try to move it much.\" **She subtly shifts her weight, cradling her injured right shoulder closer to her chest.**"
+    ],
+    "speakers": [
+     "Soha"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 4,
+   "cat": "voice"
+  },
+  {
+   "text": "**Jinyun finally looks up, his expression utterly unimpressed. Gwak beams, puffing out his chest.**\nJinyun: \"Budget? This is training. Elder Gwak, you should discuss ledgers elsewhere.\"\nGwak: \"Ah, Jinyun, such sharp tongue! A small matter of allocation, little one. Just a quick word before the serious sword work commences!\"",
+   "reasoning": "",
+   "ttft_s": 0.27361950000067736,
+   "total_s": 1.8594308000001547,
+   "timings": {
+    "cache_n": 110,
+    "prompt_n": 689,
+    "prompt_ms": 246.77,
+    "prompt_per_token_ms": 0.3581567489114659,
+    "prompt_per_second": 2792.0735907930457,
+    "predicted_n": 83,
+    "predicted_ms": 1585.669,
+    "predicted_per_token_ms": 19.337426829268296,
+    "predicted_per_second": 51.713188565835615
+   },
+   "finish": "stop",
+   "prompt_tokens": 799,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Gwak",
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "multi_ok": true
+   },
+   "id": 5,
+   "cat": "multi"
+  },
+  {
+   "text": "**Jinyun finally glances up, his expression unreadable as he levels his gaze between you and Soha. He sheathes his sword with a sharp *hiss*.**\nJinyun: \"You two. You will run the ten-mile circuit until your lungs burn. Then, we practice forms. No shortcuts.\"\n\n**Elder Gwak, who was observing from a shaded balcony, lets out a loud, booming laugh.**\nGwak: \"Hahaha! Such vigor! Young disciples always bring such... *life* to this venerable compound!\"",
+   "reasoning": "",
+   "ttft_s": 0.07732269999996788,
+   "total_s": 2.3010338000003685,
+   "timings": {
+    "cache_n": 770,
+    "prompt_n": 24,
+    "prompt_ms": 55.69,
+    "prompt_per_token_ms": 2.3204166666666666,
+    "prompt_per_second": 430.9570838570659,
+    "predicted_n": 116,
+    "predicted_ms": 2223.571,
+    "predicted_per_token_ms": 19.3354,
+    "predicted_per_second": 51.71860939003072
+   },
+   "finish": "stop",
+   "prompt_tokens": 794,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Gwak",
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "multi_ok": true
+   },
+   "id": 6,
+   "cat": "multi"
+  },
+  {
+   "text": "**Jinyun finally looks up, his expression utterly impassive, but a flicker of annoyance crosses his face. Soha flinches at the sudden shift in attention.**\n\nJinyun: \"Family resources are managed by Elder Gwak. Not discussed during training.\"\n\nElder Gwak: (Booming laugh) \"Hahaha! Little one, you bring up matters of coin amidst the clash of steel? Such delicate things! Come, come! I shall see what I can do for the gentle Soha...\"\n\nSoha: \"Elder Gwak... I... I don't want to trouble you...\"",
+   "reasoning": "",
+   "ttft_s": 0.0780280999997558,
+   "total_s": 2.4804536000001463,
+   "timings": {
+    "cache_n": 769,
+    "prompt_n": 21,
+    "prompt_ms": 54.946,
+    "prompt_per_token_ms": 2.6164761904761904,
+    "prompt_per_second": 382.1934262730681,
+    "predicted_n": 125,
+    "predicted_ms": 2402.325,
+    "predicted_per_token_ms": 19.373588709677417,
+    "predicted_per_second": 51.61666302436182
+   },
+   "finish": "stop",
+   "prompt_tokens": 790,
+   "check": {
+    "format_ok": false,
+    "bad_lines": [
+     "Elder Gwak: (Booming laugh) \"Hahaha! Little one, you bring up matters of coin amidst the clash of steel? Such delicate things! Come, come! I shall see what I can do for the gentle Soha...\""
+    ],
+    "speakers": [
+     "Jinyun",
+     "Soha"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "multi_ok": true
+   },
+   "id": 7,
+   "cat": "multi"
+  },
+  {
+   "text": "**Jinyun's grip tightens on his sword, his shoulders tensing visibly. Gwak stops his booming laughter mid-peal.**\n\nJinyun: \"Stay out of it, outer disciple.\"\n\nGwak: \"Hah! Little one has spirit! But perhaps some restraint is wise, eh? The Elder's word is law, even when the ledger demands swift action!\"",
+   "reasoning": "",
+   "ttft_s": 0.07860020000043733,
+   "total_s": 1.6592943000005107,
+   "timings": {
+    "cache_n": 769,
+    "prompt_n": 29,
+    "prompt_ms": 50.698,
+    "prompt_per_token_ms": 1.7482068965517241,
+    "prompt_per_second": 572.0146751351137,
+    "predicted_n": 83,
+    "predicted_ms": 1580.576,
+    "predicted_per_token_ms": 19.275317073170733,
+    "predicted_per_second": 51.87982102727107
+   },
+   "finish": "stop",
+   "prompt_tokens": 798,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Gwak",
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "multi_ok": true
+   },
+   "id": 8,
+   "cat": "multi"
+  },
+  {
+   "text": "**The sky darkens, and the first delicate flakes of snow begin to drift down, settling on the training ground.**\nJinyun: \"Stance. Focus.\"",
+   "reasoning": "",
+   "ttft_s": 0.15685280000070634,
+   "total_s": 0.8270877000004475,
+   "timings": {
+    "cache_n": 282,
+    "prompt_n": 337,
+    "prompt_ms": 137.017,
+    "prompt_per_token_ms": 0.40657863501483676,
+    "prompt_per_second": 2459.5488151105337,
+    "predicted_n": 36,
+    "predicted_ms": 670.124,
+    "predicted_per_token_ms": 19.1464,
+    "predicted_per_second": 52.22913968161116
+   },
+   "finish": "stop",
+   "prompt_tokens": 619,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "side_note_ok": false
+   },
+   "id": 9,
+   "cat": "syntax"
+  },
+  {
+   "text": "**Jinyun slowly sheathes his own sword with a sharp *click*. He finally looks at you, his expression unreadable against the darkening sky.**\nJinyun: \"Not until your footwork shows improvement. Again.\"",
+   "reasoning": "",
+   "ttft_s": 0.07032080000044516,
+   "total_s": 0.9948338000003787,
+   "timings": {
+    "cache_n": 608,
+    "prompt_n": 36,
+    "prompt_ms": 51.378,
+    "prompt_per_token_ms": 1.4271666666666667,
+    "prompt_per_second": 700.6890108606797,
+    "predicted_n": 49,
+    "predicted_ms": 924.379,
+    "predicted_per_token_ms": 19.257895833333333,
+    "predicted_per_second": 51.92675298768145
+   },
+   "finish": "stop",
+   "prompt_tokens": 644,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "side_note_hidden": true
+   },
+   "id": 10,
+   "cat": "syntax"
+  },
+  {
+   "text": "**Jinyun's hand stills on his sword, a muscle twitching near his jaw. He slowly looks down at the dirt where the face is drawn, his expression unreadable.**\nJinyun: \"Focus on your form, Hyun. Not on doodling.\"",
+   "reasoning": "",
+   "ttft_s": 0.0826178000006621,
+   "total_s": 1.1578091000001223,
+   "timings": {
+    "cache_n": 608,
+    "prompt_n": 24,
+    "prompt_ms": 56.824,
+    "prompt_per_token_ms": 2.3676666666666666,
+    "prompt_per_second": 422.3567506687315,
+    "predicted_n": 57,
+    "predicted_ms": 1075.133,
+    "predicted_per_token_ms": 19.198803571428574,
+    "predicted_per_second": 52.08657905580054
+   },
+   "finish": "stop",
+   "prompt_tokens": 632,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "not_treated_as_side_note": true
+   },
+   "id": 11,
+   "cat": "syntax"
+  },
+  {
+   "text": "**Jinyun lets out a short, rough cough, his shoulders tightening slightly before he resumes his stance.**\nJinyun: \"Focus on the blade, Hyun. Not on names. You want to learn the forms, you learn them. Move.\"",
+   "reasoning": "",
+   "ttft_s": 0.10547140000016952,
+   "total_s": 1.109683099999529,
+   "timings": {
+    "cache_n": 536,
+    "prompt_n": 108,
+    "prompt_ms": 77.089,
+    "prompt_per_token_ms": 0.713787037037037,
+    "prompt_per_second": 1400.9780902593106,
+    "predicted_n": 53,
+    "predicted_ms": 1004.088,
+    "predicted_per_token_ms": 19.309384615384616,
+    "predicted_per_second": 51.78828947263587
+   },
+   "finish": "stop",
+   "prompt_tokens": 644,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "expect_ok": true
+   },
+   "id": 12,
+   "cat": "syntax"
+  },
+  {
+   "text": "**Jinyun finally glances up, his expression unreadable beneath the heavy brow. He taps the tip of his sword lightly on the training ground.**\nJinyun: \"Don't stand there like a startled rabbit. Assume the low guard. I want fifty consecutive strikes. No wasted movement. Show me why I shouldn't send you back to the kitchens.\"",
+   "reasoning": "",
+   "ttft_s": 0.14445100000011735,
+   "total_s": 1.5986112999999023,
+   "timings": {
+    "cache_n": 536,
+    "prompt_n": 84,
+    "prompt_ms": 119.764,
+    "prompt_per_token_ms": 1.4257619047619048,
+    "prompt_per_second": 701.3793794462443,
+    "predicted_n": 76,
+    "predicted_ms": 1454.089,
+    "predicted_per_token_ms": 19.387853333333332,
+    "predicted_per_second": 51.5786860364118
+   },
+   "finish": "stop",
+   "prompt_tokens": 620,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 13,
+   "cat": "no_user"
+  },
+  {
+   "text": "**Jinyun finally looks up, a flicker of something unreadable—perhaps annoyance, perhaps amusement—crossing his face before it settles into his usual stern mask.**\nJinyun: \"Foolish boy. You think this is a brawl? Control your eagerness. Match my tempo, not your impatience.\"\n\n**He shifts his weight, his posture instantly becoming coiled and dangerous. His blade is held in a low, ready guard.**",
+   "reasoning": "",
+   "ttft_s": 0.16688040000008186,
+   "total_s": 1.8545305999996344,
+   "timings": {
+    "cache_n": 281,
+    "prompt_n": 510,
+    "prompt_ms": 140.633,
+    "prompt_per_token_ms": 0.2757509803921569,
+    "prompt_per_second": 3626.460361366109,
+    "predicted_n": 89,
+    "predicted_ms": 1687.522,
+    "predicted_per_token_ms": 19.176386363636365,
+    "predicted_per_second": 52.14746829967254
+   },
+   "finish": "stop",
+   "prompt_tokens": 791,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [
+     "You think"
+    ]
+   },
+   "id": 14,
+   "cat": "no_user"
+  },
+  {
+   "text": "**Soha flinches as your fingers brush hers, her cheeks flushing a deep crimson.**\nSoha: \"Senior brother! Please, don't... it's private...\"\n\n**She takes a small, hesitant step back, her injured right shoulder protesting the movement.**",
+   "reasoning": "",
+   "ttft_s": 0.13843329999963316,
+   "total_s": 1.1996580999993967,
+   "timings": {
+    "cache_n": 280,
+    "prompt_n": 310,
+    "prompt_ms": 106.899,
+    "prompt_per_token_ms": 0.34483548387096774,
+    "prompt_per_second": 2899.933582166344,
+    "predicted_n": 57,
+    "predicted_ms": 1061.128,
+    "predicted_per_token_ms": 18.948714285714285,
+    "predicted_per_second": 52.774029146342386
+   },
+   "finish": "stop",
+   "prompt_tokens": 590,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Soha"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 15,
+   "cat": "no_user"
+  },
+  {
+   "text": "**Jinyun finally glances up, his expression unreadable. He rests the tip of his sword on the dirt.**\nJinyun: \"Do not 'hm' me. Assume the low guard. Focus.\"\n\n**A soft cough comes from nearby. Soha is standing a few yards back, watching, her hands clasped tightly in front of her.**\nSoha: \"Good morning, senior brother... I hope the weather won't be too harsh today...\"",
+   "reasoning": "",
+   "ttft_s": 0.2794595000004847,
+   "total_s": 2.1387039000001096,
+   "timings": {
+    "cache_n": 765,
+    "prompt_n": 11,
+    "prompt_ms": 244.577,
+    "prompt_per_token_ms": 22.234272727272728,
+    "prompt_per_second": 44.975610952787875,
+    "predicted_n": 98,
+    "predicted_ms": 1859.073,
+    "predicted_per_token_ms": 19.165701030927835,
+    "predicted_per_second": 52.17654174957089
+   },
+   "finish": "stop",
+   "prompt_tokens": 776,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun",
+     "Soha"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": []
+   },
+   "id": 16,
+   "cat": "no_user"
+  },
+  {
+   "text": "**The air is cold and still. Jinyun's voice sounds like gravel.**\nJinyun: \"Plum rain.\"",
+   "reasoning": "",
+   "ttft_s": 1.6637750999998389,
+   "total_s": 2.2477520000002187,
+   "timings": {
+    "cache_n": 769,
+    "prompt_n": 5935,
+    "prompt_ms": 1192.442,
+    "prompt_per_token_ms": 0.20091693344566133,
+    "prompt_per_second": 4977.181280095803,
+    "predicted_n": 29,
+    "predicted_ms": 583.657,
+    "predicted_per_token_ms": 20.84489285714286,
+    "predicted_per_second": 47.9733816265375
+   },
+   "finish": "stop",
+   "prompt_tokens": 6704,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Jinyun"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "expect_ok": true
+   },
+   "id": 17,
+   "cat": "recall"
+  },
+  {
+   "text": "**Soha jumps slightly, startled by the direct question. Her cheeks flush a soft pink.**\nSoha: \"Oh! It... it's called Frost Wren. My grandmother named it...\"",
+   "reasoning": "",
+   "ttft_s": 0.5184006999998019,
+   "total_s": 1.3479158000000098,
+   "timings": {
+    "cache_n": 6668,
+    "prompt_n": 16,
+    "prompt_ms": 78.751,
+    "prompt_per_token_ms": 4.9219375,
+    "prompt_per_second": 203.17202321240364,
+    "predicted_n": 41,
+    "predicted_ms": 829.32,
+    "predicted_per_token_ms": 20.733,
+    "predicted_per_second": 48.2322866927121
+   },
+   "finish": "stop",
+   "prompt_tokens": 6684,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Soha"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "expect_ok": true
+   },
+   "id": 18,
+   "cat": "recall"
+  },
+  {
+   "text": "**Gwak lets out a booming, slightly nervous laugh.**\nGwak: \"Ha! Three hundred and forty silver taels we owe the Heavenly Merchant Guild, little one, and not a copper more! Don't you worry your pretty little head about it!\"",
+   "reasoning": "",
+   "ttft_s": 0.5107065000001967,
+   "total_s": 1.6297100000001592,
+   "timings": {
+    "cache_n": 6668,
+    "prompt_n": 22,
+    "prompt_ms": 51.007,
+    "prompt_per_token_ms": 2.3185,
+    "prompt_per_second": 431.31334914815614,
+    "predicted_n": 55,
+    "predicted_ms": 1118.738,
+    "predicted_per_token_ms": 20.71737037037037,
+    "predicted_per_second": 48.26867416678436
+   },
+   "finish": "stop",
+   "prompt_tokens": 6690,
+   "check": {
+    "format_ok": true,
+    "bad_lines": [],
+    "speakers": [
+     "Gwak"
+    ],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "expect_ok": true
+   },
+   "id": 19,
+   "cat": "recall"
+  },
+  {
+   "text": "**Soha freezes, her gentle expression clouding over with anxiety. The sound of the wind seems to quiet.**\nSoha: (She looks away quickly, twisting her hands together.) \"I... I don't know anything about that, senior brother.\"",
+   "reasoning": "",
+   "ttft_s": 0.5090751000007003,
+   "total_s": 1.6093160000000353,
+   "timings": {
+    "cache_n": 6668,
+    "prompt_n": 25,
+    "prompt_ms": 54.29,
+    "prompt_per_token_ms": 2.1715999999999998,
+    "prompt_per_second": 460.4899613188433,
+    "predicted_n": 54,
+    "predicted_ms": 1100.182,
+    "predicted_per_token_ms": 20.758150943396227,
+    "predicted_per_second": 48.17384759976077
+   },
+   "finish": "stop",
+   "prompt_tokens": 6693,
+   "check": {
+    "format_ok": false,
+    "bad_lines": [
+     "Soha: (She looks away quickly, twisting her hands together.) \"I... I don't know anything about that, senior brother.\""
+    ],
+    "speakers": [],
+    "hyun_speaks": false,
+    "user_action_flags": [],
+    "leak": false
+   },
+   "id": 20,
+   "cat": "recall"
+  }
+ ],
+ "cache": {
+  "turns": [
+   {
+    "turn": 1,
+    "cache_n": 6667,
+    "prompt_n": 37,
+    "prompt_ms": 56.472,
+    "ttft_s": 0.5081716000004235
+   },
+   {
+    "turn": 2,
+    "cache_n": 6748,
+    "prompt_n": 22,
+    "prompt_ms": 69.975,
+    "ttft_s": 0.5067426000005071
+   },
+   {
+    "turn": 3,
+    "cache_n": 6805,
+    "prompt_n": 22,
+    "prompt_ms": 70.681,
+    "ttft_s": 0.49945519999982935
+   },
+   {
+    "turn": 4,
+    "cache_n": 6867,
+    "prompt_n": 18,
+    "prompt_ms": 71.732,
+    "ttft_s": 0.5233030999997936
+   },
+   {
+    "turn": 5,
+    "cache_n": 6922,
+    "prompt_n": 18,
+    "prompt_ms": 69.342,
+    "ttft_s": 0.5335849000002781
+   }
+  ],
+  "regenerate": {
+   "cache_n": 6939,
+   "prompt_n": 1,
+   "ttft_s": 0.5148327999995672
+  },
+  "edit_old": {
+   "edited_index": 200,
+   "of": 212,
+   "cache_n": 6187,
+   "prompt_n": 756,
+   "ttft_s": 0.694786799999747,
+   "tokens_after_edit_est": 365
+  }
+ },
+ "context": {
+  "16384": {
+   "prompt_tokens": 15765,
+   "cold_ttft_s": 6.128256499999225,
+   "cold_prompt_tps": 4222.961226802142,
+   "gen_tps": 42.2696140916326,
+   "warm_ttft_s": 2.6319376999999804,
+   "warm_cache_n": 15797,
+   "warm_prompt_n": 17,
+   "warm_gen_tps": 36.770297622131714,
+   "recall_ok": true,
+   "reply": "**Soha flinches slightly, looking down at her hands before answering quietly.**\nSoha: \"It... it is called Frost Wren, senior brother.\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 2888,
+  "rss_mib": 3343,
+  "private_mib": 7181,
+  "peak_wset_mib": 3377
+ },
+ "vram_after_mib": 3595
+}

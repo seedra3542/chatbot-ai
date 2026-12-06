@@ -1,0 +1,45 @@
+{
+ "label": "gemmaE4b-q5__8k",
+ "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+ "model_size_mib": 5227,
+ "ctx_per_slot": 8192,
+ "flags": "",
+ "vram_baseline_mib": 772,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q5_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 16384 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui",
+ "mem_loaded": {
+  "system_ram_drop_mib": 2997,
+  "rss_mib": 2924,
+  "private_mib": 7010,
+  "peak_wset_mib": 2924
+ },
+ "vram_loaded_mib": 3924,
+ "context": {
+  "8192": {
+   "prompt_tokens": 7634,
+   "cold_ttft_s": 2.235588900000039,
+   "cold_prompt_tps": 4658.716799089862,
+   "gen_tps": 46.1094813555689,
+   "warm_ttft_s": 0.6520314999997936,
+   "warm_cache_n": 7671,
+   "warm_prompt_n": 17,
+   "warm_gen_tps": 46.14314877664965,
+   "recall_ok": true,
+   "reply": "**Soha flinches slightly, her gentle expression clouding with anxiety. She looks down at her hands.**\nSoha: \"I... I told you already... Frost Wren...\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 3387,
+  "rss_mib": 3365,
+  "private_mib": 7450,
+  "peak_wset_mib": 3366
+ },
+ "vram_after_mib": 3950
+}

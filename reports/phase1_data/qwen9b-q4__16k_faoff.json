@@ -1,0 +1,45 @@
+{
+ "label": "qwen9b-q4__16k_faoff",
+ "model": "Qwen3.5-9B-Q4_K_M.gguf",
+ "model_size_mib": 5417,
+ "ctx_per_slot": 16384,
+ "flags": "-fa off",
+ "vram_baseline_mib": 1486,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 32768 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui -fa off",
+ "mem_loaded": {
+  "system_ram_drop_mib": 1497,
+  "rss_mib": 1162,
+  "private_mib": 8117,
+  "peak_wset_mib": 1162
+ },
+ "vram_loaded_mib": 6354,
+ "context": {
+  "16384": {
+   "prompt_tokens": 15754,
+   "cold_ttft_s": 32.201609499999904,
+   "cold_prompt_tps": 491.6160183689763,
+   "gen_tps": 34.764598892905546,
+   "warm_ttft_s": 0.42599920000020575,
+   "warm_cache_n": 15750,
+   "warm_prompt_n": 86,
+   "warm_gen_tps": 34.962761591995616,
+   "recall_ok": true,
+   "reply": "**At the medicine hall, Soha freezes. Her hand hovers over her shoulder, wincing slightly. The bell for the hour rings twice.**\nSoha: \"Frost Wren... my grandmother named it Frost Wren. She said it was meant to cut through the thickest winter mist without a sound...\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 2501,
+  "rss_mib": 1962,
+  "private_mib": 9175,
+  "peak_wset_mib": 1962
+ },
+ "vram_after_mib": 6375
+}

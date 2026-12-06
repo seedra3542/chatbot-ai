@@ -1,0 +1,17 @@
+{
+ "label": "ministral8b-q5__16k_kvq8",
+ "model": "Ministral-3-8B-Instruct-2512-Q5_K_M.gguf",
+ "model_size_mib": 5778,
+ "ctx_per_slot": 16384,
+ "flags": "-fa on -ctk q8_0 -ctv q8_0",
+ "vram_baseline_mib": 490,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "does_not_fit": "VRAM 7844 MiB of 8188: spilling into shared memory"
+}

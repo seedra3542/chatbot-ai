@@ -1,0 +1,11 @@
+# Never commit (CLAUDE.md working rules)
+userdata/
+models/
+datasets/
+.env
+# Local tools and environments
+.venv/
+tools/
+__pycache__/
+*.pyc
+bench_out/

@@ -1,0 +1,14 @@
+0.00.124.277 I srv  llama_server: initializing ...
+0.00.124.286 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.124.472 I srv  init_listene: The UI is disabled
+0.00.124.475 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.124.583 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.128.891 I srv    load_model: loading model 'D:\_mainProjects\_mimir\models/unsloth_gemma-4-12b-it-GGUF/gemma-4-12b-it-IQ4_XS.gguf'
+0.00.594.894 W load: control-looking token:      1 '<eos>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.594.921 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.595.004 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.638.337 W load: '</s>' is a normal token here, removing it from EOG list
+0.38.642.310 I cmn          init: llama threadpool init, n_threads = 6
+0.39.190.619 I srv    load_model: initializing, n_slots = 2, n_ctx_slot = 16384, kv_unified = 'false'
+0.39.196.120 I srv  server_run_i: model loaded
+0.39.196.227 I srv  server_on_li: listening on http://127.0.0.1:8199

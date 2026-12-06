@@ -1,0 +1,586 @@
+{
+ "llama.cpp flags": {
+  "latest_release_tag": "v1.1.1 (stable, published 2026-12-04; its binaries are attached to build tag b12977). Newest nightly build: b13023 (2026-12-05T22:51Z), which has the same asset naming.",
+  "release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1 (assets: https://github.com/ggml-org/llama.cpp/releases/tag/b12977)",
+  "windows_cuda_asset_names": [
+   "llama-b12977-bin-win-cuda-12.4-x64.zip",
+   "cudart-llama-bin-win-cuda-12.4-x64.zip",
+   "llama-b12977-bin-win-cuda-13.5-x64.zip",
+   "cudart-llama-bin-win-cuda-13.5-x64.zip"
+  ],
+  "response_timing_fields": "The per-response `timings` object comes from server_slot_stats::to_json() in tools/server/server-common.cpp on master. Fields: cache_n (prompt tokens reused from cache), prompt_n (prompt tokens actually processed), prompt_ms, prompt_per_token_ms, prompt_per_second, predicted_n, predicted_ms, predicted_per_token_ms, predicted_per_second. It adds draft_n and draft_n_accepted only when speculative decoding drafted tokens. The README says total tokens in context = prompt_n + cache_n + predicted_n. This object is returned by /completion and /v1/chat/completions (v1.1.1 also adds it to Anthropic /v1/messages, PR #30244). /completion also returns top-level tokens_cached, tokens_evaluated, truncated, stop_type, stopping_word and generation_settings (includes n_ctx). With the request option `timings_per_token: true` (default false), streamed chunks carry timings too. Slot save/restore responses carry timings.save_ms and timings.restore_ms, plus n_saved/n_written and n_restored/n_read.",
+  "flags": [
+   {
+    "flag": "-cram, --cache-ram N",
+    "default": "8192 MiB",
+    "meaning": "Maximum size in MiB of the host-RAM prompt cache. -1 means no limit, 0 disables it (0 is also the default for decision models). Counts against the 10 GB RAM budget, so set it on purpose, e.g. 1024-2048. Env LLAMA_ARG_CACHE_RAM.",
+    "source": "tools/server/README.md (master) + common/arg.cpp L1706-1713"
+   },
+   {
+    "flag": "-ctxcp, --ctx-checkpoints, --swa-checkpoints N",
+    "default": "32",
+    "meaning": "Maximum number of context checkpoints per slot. --swa-checkpoints is an alias of the same flag. Checkpoints let SWA, hybrid and recurrent models reuse a prefix without --swa-full. Env LLAMA_ARG_CTX_CHECKPOINTS (PR #15293).",
+    "source": "README + arg.cpp L1689-1695"
+   },
+   {
+    "flag": "-cms, --checkpoint-min-step N",
+    "default": "8192 tokens",
+    "meaning": "New flag: the minimum token spacing between context checkpoints (0 = no minimum). Env LLAMA_ARG_CHECKPOINT_MIN_SPACING_NT.",
+    "source": "README + arg.cpp L1697-1704"
+   },
+   {
+    "flag": "--swa-full",
+    "default": "false",
+    "meaning": "Keeps a full-size SWA KV cache, which uses more VRAM but lets any prefix be reused. Env LLAMA_ARG_SWA_FULL.",
+    "source": "README L55"
+   },
+   {
+    "flag": "-np, --parallel N",
+    "default": "-1 (auto)",
+    "meaning": "Number of server slots. Auto (-1) sets n_parallel=4 and kv_unified=true (tools/server/server.cpp server_prepare_params L141-146). For a single user, set -np 1 explicitly.",
+    "source": "README L178 + server.cpp"
+   },
+   {
+    "flag": "-kvu/--kv-unified, -no-kvu/--no-kv-unified",
+    "default": "enabled only when the slot count is auto",
+    "meaning": "One KV buffer shared by all sequences. Env LLAMA_ARG_KV_UNIFIED.",
+    "source": "README L170 + arg.cpp L1715-1721"
+   },
+   {
+    "flag": "-c, --ctx-size N (split across slots)",
+    "default": "0 = loaded from model (then reduced by --fit to what fits, but not below --fit-ctx 4096)",
+    "meaning": "This is the total KV size. With kv_unified each slot may use the full n_ctx (n_ctx_seq = n_ctx). Without it, each slot gets n_ctx / n_parallel, padded to 256 (src/llama-context.cpp L397-401). The per-slot value is also capped by n_ctx_train and by --kv-unified-per-slot N. That newer flag sizes the pool to n_parallel*N when -c is not set. Env LLAMA_ARG_CTX_SIZE.",
+    "source": "README L50, L166; server-context.cpp n_ctx_slot()"
+   },
+   {
+    "flag": "-fa, --flash-attn [on|off|auto]",
+    "default": "auto",
+    "meaning": "Flash attention mode. Env LLAMA_ARG_FLASH_ATTN. A quantized V cache needs FA.",
+    "source": "README L56"
+   },
+   {
+    "flag": "-ctk/--cache-type-k, -ctv/--cache-type-v TYPE",
+    "default": "f16",
+    "meaning": "KV cache types. Allowed: f32, f16, bf16, f8_e4m3 (new), q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1. Env LLAMA_ARG_CACHE_TYPE_K/V.",
+    "source": "README L71-72"
+   },
+   {
+    "flag": "--jinja / --no-jinja",
+    "default": "enabled",
+    "meaning": "Jinja chat template engine. On by default, so passing --jinja is redundant. Env LLAMA_ARG_JINJA.",
+    "source": "README L240"
+   },
+   {
+    "flag": "-rea, --reasoning [on|off|auto]",
+    "default": "auto (detected from template)",
+    "meaning": "New, preferred way to turn thinking on or off. Env LLAMA_ARG_REASONING.",
+    "source": "README L242"
+   },
+   {
+    "flag": "--reasoning-budget N",
+    "default": "-1",
+    "meaning": "Thinking token budget: -1 unrestricted, 0 ends thinking immediately, N>0 is a budget. Companion flag --reasoning-budget-message. Env LLAMA_ARG_THINK_BUDGET.",
+    "source": "README L244-245"
+   },
+   {
+    "flag": "--reasoning-format FORMAT",
+    "default": "auto",
+    "meaning": "none: thoughts stay in content. deepseek: thoughts go to message.reasoning_content. deepseek-legacy: keeps <think> in content and also fills reasoning_content. Env LLAMA_ARG_THINK.",
+    "source": "README L241"
+   },
+   {
+    "flag": "--reasoning-effort LEVEL / --reasoning-preserve",
+    "default": "default / enabled",
+    "meaning": "New flags. --reasoning-effort passes an effort level to the template. --reasoning-preserve keeps reasoning in the full history for templates that support it.",
+    "source": "README L243, L246"
+   },
+   {
+    "flag": "--chat-template-kwargs STRING",
+    "default": "none",
+    "meaning": "A JSON object passed to the template. Setting enable_thinking here still works but logs a deprecation warning: use --reasoning on/off. Per request: chat_template_kwargs {\"enable_thinking\": false}, or reasoning_effort \"none\". Env LLAMA_ARG_CHAT_TEMPLATE_KWARGS.",
+    "source": "README L223, L1471-1473; arg.cpp L3602-3618"
+   },
+   {
+    "flag": "-hf <user>/<model>[:quant] and --mmproj-auto / --no-mmproj / --no-mmproj-auto",
+    "default": "quant Q4_K_M; mmproj auto enabled",
+    "meaning": "-hf also downloads the mmproj automatically when the repo has one. Pass --no-mmproj to skip it and save VRAM and RAM for text-only roleplay. Env LLAMA_ARG_MMPROJ_AUTO. Other related flags: --mmproj-offload (default on).",
+    "source": "README L104, L180-184"
+   },
+   {
+    "flag": "--cache-reuse N",
+    "default": "0 (disabled)",
+    "meaning": "Minimum chunk size to try reusing from the cache by KV shifting. Needs prompt caching. Per-request equivalent: n_cache_reuse. Env LLAMA_ARG_CACHE_REUSE.",
+    "source": "README L228, L551"
+   },
+   {
+    "flag": "-ngl, --gpu-layers, --n-gpu-layers N|auto|all",
+    "default": "auto",
+    "meaning": "Maximum number of layers in VRAM. The default is now auto.",
+    "source": "README L85; arg.cpp L2795-2806"
+   },
+   {
+    "flag": "-fit, --fit [on|off]; -fitt/--fit-target MiB; -fitc/--fit-ctx N",
+    "default": "on; 1024 MiB margin; 4096",
+    "meaning": "With fit on, arguments you leave unset (ngl, ctx) are adjusted to fit device memory, keeping a 1024 MiB margin per device. Context will not go below 4096. Pin -c and -ngl to get repeatable measurements. Env LLAMA_ARG_FIT, LLAMA_ARG_FIT_TARGET, LLAMA_ARG_FIT_CTX.",
+    "source": "README L89-91"
+   },
+   {
+    "flag": "-lm, --load-mode auto|none|mmap|mlock|mmap+mlock|dio (replaces --mlock / --no-mmap)",
+    "default": "auto (mmap unless a device does not support it)",
+    "meaning": "--mlock and --no-mmap are no longer in master arg.cpp; using them would fail as unknown arguments. Use --load-mode none for no mmap and --load-mode mlock or mmap+mlock to lock. Related: -lzm/--lazy-mode. Env LLAMA_ARG_LOAD_MODE.",
+    "source": "README L74, L322-324; arg.cpp L2678-2691"
+   },
+   {
+    "flag": "--slot-save-path PATH",
+    "default": "disabled",
+    "meaning": "Directory for POST /slots/{id_slot}?action=save|restore|erase with a filename. Env LLAMA_ARG_SLOT_SAVE_PATH.",
+    "source": "README L232, L1272-1320"
+   },
+   {
+    "flag": "--metrics",
+    "default": "disabled",
+    "meaning": "Prometheus /metrics endpoint. Separately, /slots monitoring is on by default (--no-slots turns it off). Env LLAMA_ARG_ENDPOINT_METRICS.",
+    "source": "README L229, L231"
+   },
+   {
+    "flag": "cache_prompt (request field)",
+    "default": "true",
+    "meaning": "Reuses the KV cache for the common prefix. Results may be nondeterministic across batch sizes.",
+    "source": "README L606; server-task.h L80"
+   },
+   {
+    "flag": "id_slot (request field)",
+    "default": "-1 (any idle slot)",
+    "meaning": "Sends the task to a specific slot.",
+    "source": "README L604; server-context.cpp L5366"
+   },
+   {
+    "flag": "--cache-idle-slots / --no-cache-idle-slots",
+    "default": "enabled (requires cache-ram)",
+    "meaning": "When a new task arrives, idle slots are saved to the RAM prompt cache. With unified KV they are then cleared.",
+    "source": "README L171"
+   },
+   {
+    "flag": "--port PORT / --host",
+    "default": "9931 / 127.0.0.1",
+    "meaning": "The default port is now 9931, not 8080.",
+    "source": "README L194-195"
+   },
+   {
+    "flag": "--context-shift",
+    "default": "disabled",
+    "meaning": "Context shift during long generation.",
+    "source": "README L172"
+   }
+  ],
+  "notes": "Sources (fetched 2026-12-06):\n- GitHub API: https://api.github.com/repos/ggml-org/llama.cpp/releases/latest (v1.1.1), plus /releases/tags/b12977 and /releases/tags/b13023\n- https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\n- https://github.com/ggml-org/llama.cpp/releases/tag/b12977\n- https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/server/README.md (identical to the copy at tag b12977)\n- https://raw.githubusercontent.com/ggml-org/llama.cpp/master/common/arg.cpp\n- tools/server/server.cpp, server-context.cpp, server-common.cpp and server-task.h on master\n- https://raw.githubusercontent.com/ggml-org/llama.cpp/master/src/llama-context.cpp\n\nRelease structure:\n- llama.cpp now has semver releases (v1.1.1, which bundles ggml v1.2.0). The v1.1.1 release page has only nightly-tag.txt; its binaries are on build tag b12977.\n- Nightlies continue as bNNNNN, latest b13023.\n- Download URLs:\n  - https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-win-cuda-12.4-x64.zip (375.5 MB)\n  - https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-bin-win-cuda-12.4-x64.zip (391.4 MB). The cudart zip name has no build number.\n  - The CUDA 13.5 pair is 234.8 MB + 426.3 MB.\n\nChoosing CUDA 12.4 or 13.5:\n- The release labels them \"Windows x64 (CUDA 12)\" and \"Windows x64 (CUDA 13)\".\n- The driver reports CUDA 13.3 and the runtime would be 13.5. That relies on CUDA minor-version compatibility. It should work for precompiled sm_89 kernels, but I have not verified it.\n- The CUDA 12.4 build is the safe choice on driver 610. Try 13.5 only if you benchmark it.\n\nBehaviour changes that affect Phase 1:\n1. Default port is 9931.\n2. -np defaults to auto, which means 4 slots with unified KV. Set -np 1 for a single user.\n3. --fit is on and -ngl defaults to auto, so -c and -ngl are adjusted unless you pin them. Pin both for repeatable benchmarks.\n4. --mlock and --no-mmap are gone. Use --load-mode.\n5. --jinja is already the default.\n6. Turning thinking off with --chat-template-kwargs enable_thinking is deprecated. Use --reasoning off, or per request chat_template_kwargs {\"enable_thinking\":false} or reasoning_effort \"none\".\n7. The --cache-ram default of 8192 MiB lives in host RAM. Cap it to stay under the 10 GB RAM target.\n8. The new -cms/--checkpoint-min-step defaults to 8192 tokens. It may limit checkpoint-based prefix reuse on SWA or hybrid models at roleplay prompt sizes. Consider -cms 0 or a lower value, and test it.\n\nOther notes:\n- The v1.1.1 fixes include \"reuse SWA cells shared by several sequences\" (#32309) and \"avoid re-verifying tokens on checkpoint replay at temp 0\" (#33373).\n- Speculative decoding flags are now all --spec-*. The old --draft-max etc. are removed."
+ },
+ "training options": {
+  "local_qlora_feasible": "Yes for 4B, and for 7-9B only at short context. Unsloth's own tables (checked 2026-12-06) give these minimum QLoRA (4-bit) VRAM figures: 3B 3.5 GB, 7B 5 GB, 8B 6 GB, 9B 6.5 GB, 11B 7.5 GB, 14B 8.5 GB. Its benchmark page gives the maximum context for Llama 3.1 8B with 4-bit QLoRA, batch 1, rank 32: on 8 GB, 2,972 tokens with Unsloth, against out-of-memory with plain Hugging Face + FlashAttention2. The same setup reaches 21,848 tokens on 12 GB, 40,724 on 16 GB and 78,475 on 24 GB. In practice on the RTX 4060 8 GB:\n- **4B:** comfortable. My estimate is about 4-8K sequence length with gradient checkpointing.\n- **7-8B:** works with Unsloth at about 1-2K tokens per sample, realistically about 2K. The 2,972 figure is the upper bound, and the Windows desktop also uses some VRAM.\n- **9B:** marginal at about 1K.\n- **Over 11B:** not practical.\n\nPlain TRL+PEFT or Axolotl without Unsloth kernels will run out of memory at 8B on 8 GB. Roleplay samples with multi-turn context are often 2-4K+ tokens, so local 8B training would force truncation. Local is fine for a 4B model or for short pilot and debug runs, while a full 8B run with 4K context belongs on a 24 GB+ cloud GPU.",
+  "local_details": "**Windows status, from Unsloth docs fetched 2026-12-06:**\n- Unsloth now supports Windows natively (Desktop .exe, Studio, or Core via conda: Python 3.12, PyTorch cu130, `pip install unsloth`). WSL2 (Ubuntu 24.04) and the Docker image `unsloth/unsloth` are alternatives.\n- Training needs Python 3.11-3.13 and Visual Studio Build Tools 2022 (installed by hand).\n- The sample run shows Unsloth 2026.1.4, Torch 2.10.0+cu130, Triton 3.6.0 and Transformers 4.57.6.\n- The docs' Windows example sets `dataset_num_proc=1`. vLLM, and so GRPO/RL, needs WSL or Linux. Plain SFT QLoRA does not need vLLM.\n- The 4060 has compute capability 8.9 (Ada), so bf16 and FlashAttention work. The driver (CUDA 13.3) is new enough for the cu130 wheels.\n\n**Settings to fit 8 GB:**\n- `load_in_4bit=True` (bitsandbytes NF4), using pre-quantized unsloth/*-bnb-4bit safetensors checkpoints\n- `use_gradient_checkpointing=\"unsloth\"` (offloads activations to system RAM; 16 GB RAM is enough for 8B)\n- batch size 1 with gradient accumulation of 8-16, LoRA rank 16-32, `adamw_8bit` optimizer\n- `max_seq_length` 2048 for 8B, about 1024 for 9B\n- packing off, or careful packing\n- close GPU-heavy apps during training\n\nA third-party guide (DEV Community, May 2026) agrees: 2048 for 8B, dropping to 1024 on out-of-memory. Models with large vocabularies (Qwen/Gemma, 150K-260K tokens) use more VRAM for logits, so expect lower context than the Llama figures.\n\n**Local speed (my estimate, not measured):** the 4060 has roughly 1/3 the tensor throughput of an RTX 4090. That suggests about 800-1,500 tokens/s for 8B QLoRA, so 40M training tokens would take about 8-14 hours of GPU time at short sequence length. This should be measured with a 10-minute benchmark before deciding.\n\n**Sources:**\n- https://unsloth.ai/docs/get-started/beginner-start-here/unsloth-requirements\n- https://unsloth.ai/docs/basics/unsloth-benchmarks\n- https://unsloth.ai/docs/get-started/install/windows-installation\n- https://dev.to/jovan_chan_9500711396d4e6/fine-tuning-llama3-unsloth-2026-4odd",
+  "options": [
+   {
+    "name": "Kaggle Notebooks",
+    "kind": "free",
+    "price": "$0",
+    "gpu": "T4 x2 (2x16 GB) or P100 16 GB. P100 may have been retired on 2026-09-15 (unconfirmed), so check the accelerator menu",
+    "limits": "12 h per GPU session. About 30 GPU-h/week, community-reported because Kaggle publishes no number; the real figure is shown in account settings. Linked Colab Pro/Pro+ adds 15/30 h/week. T4 has no bf16 and is slow, so a full 8B run needs checkpoint/resume across sessions",
+    "source": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits (dated 2026-09-21); https://aicreditmart.com/ai-credits-providers/kaggle-free-gpu-tpu-30-hours-week-access-guide-2026/ ; fetched 2026-12-06"
+   },
+   {
+    "name": "Google Colab free tier",
+    "kind": "free",
+    "price": "$0",
+    "gpu": "Usually T4 16 GB (Google does not name it)",
+    "limits": "'Very limited' GPU access, sessions of at most 12 h, idle timeouts, no published quota. Unreliable for multi-hour runs",
+    "source": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits (2026-09-21)"
+   },
+   {
+    "name": "Modal Starter",
+    "kind": "free",
+    "price": "$30/month of free compute credit, then per-second billing",
+    "gpu": "T4 ~$0.54/h, L4 ~$0.74/h, A10 ~$0.99/h, L40S ~$1.99/h, A100 40 GB ~$2.19/h, A100 80 GB ~$2.69/h, H100 ~$4.29/h, H200 ~$4.99/h, B200 ~$7.49/h",
+    "limits": "Code-first serverless platform (Python functions), not a notebook. $30 covers about 11 h on an L40S or 7 h on an H100, enough for one 8B run each month",
+    "source": "https://modal.com/pricing (fetched 2026-12-06; hourly = per-second x 3600)"
+   },
+   {
+    "name": "Lightning AI free plan",
+    "kind": "free",
+    "price": "$0 plus some monthly credit (amount unconfirmed)",
+    "gpu": "Varies",
+    "limits": "One free Studio, 4 h restarts, 50 GB storage",
+    "source": "https://gpuperhour.com/blog/free-cloud-gpus-and-credits (2026-09-21)"
+   },
+   {
+    "name": "RunPod",
+    "kind": "paid",
+    "price": "Community / Secure cloud per hour: RTX 4090 24 GB $0.34 / $0.89; RTX 5090 32 GB $0.69 / $1.39; RTX A6000 48 GB $0.33 / $0.69; L40S 48 GB $0.79 / $1.09; A100 80 GB PCIe $1.19 / $2.09; A100 80 GB SXM $1.39 / $2.19; H100 PCIe $1.99 / $2.89; H100 SXM $2.69 / $4.39",
+    "gpu": "RTX 4090, RTX 5090, A6000, L40S, A100 80 GB, H100",
+    "limits": "Per-second billing plus storage. Community cloud is cheaper but less reliable",
+    "source": "https://www.runpod.io/pricing (fetched 2026-12-06)"
+   },
+   {
+    "name": "Vast.ai",
+    "kind": "paid",
+    "price": "Marketplace prices. RTX 4090: min ~$0.30/h, median ~$0.46/h (live API sample 2026-12-06). H100 SXM from ~$1.59-1.73/h, median ~$1.74-1.93 (Nov 2026). A100 SXM4 from ~$0.35/h, median ~$0.84 (Nov 2026)",
+    "gpu": "RTX 4090, RTX 5090, A100, H100, L40S and others from third-party hosts",
+    "limits": "Host reliability varies, so pick verified/datacenter hosts. Interruptible instances are cheaper but can be pre-empted. Storage and bandwidth are billed",
+    "source": "https://cloud.vast.ai/api/v0/bundles/ (queried 2026-12-06); https://markaicode.com/pricing/vast-ai-pricing/ (2026-11-16); https://aliteq.com/vast-ai-pricing (2026-11-27)"
+   },
+   {
+    "name": "Lambda (lambda.com)",
+    "kind": "paid",
+    "price": "1x per GPU per hour: A6000 48 GB $1.09; A100 40 GB $1.99; GH200 96 GB $2.59; H100 PCIe $3.79; H100 SXM $4.89; B200 $7.99",
+    "gpu": "A6000, A100 40 GB, GH200, H100, B200",
+    "limits": "First-come capacity, often sold out. No RTX 4090 or L40S listed",
+    "source": "https://lambda.com/pricing (fetched 2026-12-06)"
+   },
+   {
+    "name": "Google Colab Pro / Pay As You Go",
+    "kind": "paid",
+    "price": "$9.99 for 100 compute units (~$0.10/unit), units expire after 90 days. Burn rates: T4 ~1.15-1.19 units/h (~$0.12/h), L4 ~1.7-1.9 units/h (~$0.19/h), A100 40 GB ~5.4 units/h (~$0.54/h)",
+    "gpu": "T4, L4 24 GB, A100 40 GB (availability not guaranteed)",
+    "limits": "Session limits apply and A100 availability varies. Pro also adds 15 Kaggle GPU-h/week. Rates are secondary-source figures; the official consumer Colab pricing page could not be read",
+    "source": "https://mccormickml.com/2024/04/23/colab-gpus-features-and-pricing/ (page says checked 2026-03-10); https://flaviocopes.com/google-colab"
+   }
+  ],
+  "notes": "**Cost estimate for 20M tokens x 2 epochs = 40M trained tokens, 8B QLoRA with Unsloth, 2-4K sequence length.**\n\nThese throughput figures are my estimates. No trustworthy official absolute tokens/s figure exists, because Unsloth publishes only relative speedups. One unsourced page claims about 3,900 tok/s for Unsloth 8B QLoRA on a 4090.\n\n| GPU | Est. tok/s | Time | Cost |\n|---|---|---|---|\n| RTX 4090 | ~2,500-4,000 | ~3-4.5 h | ~$1-2 on Vast/RunPod community, ~$3-4 on RunPod secure |\n| L40S | ~3,000-4,500 | ~2.5-4 h | ~$2-4.5 |\n| A100 80 GB | ~4,000-6,000 | ~2-3 h | ~$2.5-6.5 |\n| H100 SXM | ~6,000-10,000 | ~1.1-1.9 h | ~$3-8.5 (RunPod $2.69-4.39/h); ~$5.5-9 on Lambda |\n| Kaggle T4 (free) | ~500-900 | ~12-22 h | $0, about 1-2 weeks of quota across 2-3 sessions with resume |\n| Local RTX 4060 | ~800-1,500 | ~8-14 h | Only electricity, but capped at ~2K context for 8B |\n\nAdd about 0.5-1 h of overhead per run for setup, model download, evaluation and merging to GGUF. A realistic paid budget is therefore about $3-10 per full run, and $20-50 to cover several iterations.\n\n**Recommendation:**\n1. Prototype and debug locally on the 4060, using a 4B model at full context or 8B at 2K.\n2. Run real 8B/9B trainings at 4K context on a rented 24 GB RTX 4090 (Vast or RunPod community, ~$0.30-0.46/h) or a 48 GB L40S/A6000.\n3. Use H100 only if wall-clock time matters.\n\nRenting needs the user's approval, since the project rules require asking before spending money.\n\n**Caveats:**\n- Vast.ai prices are live and vary by host.\n- Kaggle quotas are not published.\n- Colab consumer rates come from secondary sources.\n- All throughput numbers should be confirmed with a short timed benchmark on the target GPU before committing to a run.\n\nSources are cited per option above, plus https://unsloth.ai/docs/basics/unsloth-benchmarks for context limits."
+ },
+ "candidate models": {
+  "candidates": [
+   {
+    "name": "Qwen3.5-9B (instruct, hybrid thinking)",
+    "family": "Qwen 3.5 (Alibaba)",
+    "params_b": 9,
+    "hf_repo": "https://huggingface.co/Qwen/Qwen3.5-9B",
+    "gguf_repo": "unsloth/Qwen3.5-9B-GGUF (alt: bartowski/Qwen_Qwen3.5-9B-GGUF, lmstudio-community/Qwen3.5-9B-GGUF)",
+    "gguf_q4_file": "Qwen3.5-9B-Q4_K_M.gguf (unsloth, 5.68 GB); bartowski: Qwen_Qwen3.5-9B-Q4_K_M.gguf 6.17 GB",
+    "gguf_q5_file": "Qwen3.5-9B-Q5_K_M.gguf (unsloth, 6.58 GB); bartowski: Qwen_Qwen3.5-9B-Q5_K_M.gguf 7.11 GB",
+    "q4_size_gb": 5.68,
+    "q5_size_gb": 6.58,
+    "licence": "Apache-2.0",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-02-27 (HF repo created); small series announced 2026-03-02",
+    "architecture_notes": "Dense ~9B (safetensors reports ~10B incl. vision encoder). Hybrid attention: 32 layers in layout 8 x (3 x Gated DeltaNet linear-attention + 1 x Gated full attention), so KV cache only grows on 8 of 32 layers - long context is cheap. 16 Q / 4 KV heads, head dim 256. Native context 262,144. Multimodal (image/video in). THINKING ON BY DEFAULT (<think>...</think>); disable with chat_template_kwargs {\"enable_thinking\": false} (llama.cpp server: --chat-template-kwargs or per-request chat_template_kwargs; verify flag in current llama.cpp docs). /think and /nothink soft switches are NOT supported in 3.5. Non-thinking sampling per card: temp 0.7, top_p 0.8, top_k 20, presence_penalty 1.5. FINE-TUNE CAVEAT: Unsloth says QLoRA (4-bit) is not recommended for any Qwen3.5 model; bf16 LoRA on 9B needs ~22 GB VRAM, so local training on an 8 GB card is not practical (cloud GPU = money, must ask). Qwen3.5-4B (unsloth Q4_K_M 2.74 GB / Q5_K_M 3.14 GB, LoRA ~10 GB) is the trainable sibling.",
+    "base_or_instruct_or_rp_finetune": "instruct (post-trained, hybrid thinking)",
+    "roleplay_reputation": "Most common 8 GB VRAM recommendation in 2026 community guides, including RP guides (reported 54-58 tok/s on 8 GB cards). Not RP-tuned; Qwen prose can be dry/assistant-like and needs prompting.",
+    "content_concerns": "Official base instruct model; no indication of training for sexual content. Many derivative 'Uncensored/Heretic/NSFW-RP' 9B repos exist (e.g. DavidAU, HauhauCS, mradermacher NSFW-RP) - avoid those.",
+    "gguf_format": "GGUF (llama.cpp) and safetensors only; no pickle",
+    "sources": [
+     "https://huggingface.co/Qwen/Qwen3.5-9B",
+     "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF",
+     "https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GGUF",
+     "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF",
+     "https://unsloth.ai/docs/models/qwen3.5/fine-tune",
+     "https://venturebeat.com/technology/alibabas-small-open-source-qwen3-5-9b-beats-openais-gpt-oss-120b-and-can-run",
+     "https://localllm.in/blog/best-local-llms-8gb-vram-2025",
+     "https://multiic.space/blog/best-local-llms-roleplay/"
+    ]
+   },
+   {
+    "name": "Gemma 4 E4B-it",
+    "family": "Gemma 4 (Google)",
+    "params_b": 8,
+    "hf_repo": "https://huggingface.co/google/gemma-4-E4B-it",
+    "gguf_repo": "unsloth/gemma-4-E4B-it-GGUF (alt: bartowski/google_gemma-4-E4B-it-GGUF; official QAT: google/gemma-4-E4B-it-qat-q4_0-gguf)",
+    "gguf_q4_file": "gemma-4-E4B-it-Q4_K_M.gguf (unsloth, 4.98 GB); bartowski: google_gemma-4-E4B-it-Q4_K_M.gguf 5.41 GB",
+    "gguf_q5_file": "gemma-4-E4B-it-Q5_K_M.gguf (unsloth, 5.48 GB); bartowski: google_gemma-4-E4B-it-Q5_K_M.gguf 5.82 GB",
+    "q4_size_gb": 4.98,
+    "q5_size_gb": 5.48,
+    "licence": "Apache-2.0 (first Gemma generation under Apache)",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-03-02 (HF repo created)",
+    "architecture_notes": "4.5B effective / ~8B total params with Per-Layer Embeddings (large lookup tables, cheap compute). 42 layers, local sliding-window attention (window 512) interleaved with global attention, last layer global -> small KV cache. Context 128K. Multimodal. Thinking OFF unless system prompt starts with <|think|> (Transformers: enable_thinking flag); E4B does not emit an empty thought block when off. Card sampling: temp 1.0, top_p 0.95, top_k 64. Unsloth: E4B training 'requires 10GB VRAM', E4B LoRA 17 GB - borderline/too much for 8 GB locally.",
+    "base_or_instruct_or_rp_finetune": "instruct",
+    "roleplay_reputation": "Named as the 8 GB alternative to Qwen3.5-9B in 2026 guides; Gemma family generally considered better prose/creative writing than Qwen. Fast; leaves room for long context.",
+    "content_concerns": "Official model; card states rigorous CSAM filtering at multiple stages of data prep. No concerns.",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/google/gemma-4-E4B-it",
+     "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF",
+     "https://huggingface.co/bartowski/google_gemma-4-E4B-it-GGUF",
+     "https://ai.google.dev/gemma/docs/core/model_card_4",
+     "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+     "https://unsloth.ai/docs/models/gemma-4/train"
+    ]
+   },
+   {
+    "name": "Gemma 4 12B-it (Unified)",
+    "family": "Gemma 4 (Google)",
+    "params_b": 12,
+    "hf_repo": "https://huggingface.co/google/gemma-4-12B-it",
+    "gguf_repo": "unsloth/gemma-4-12b-it-GGUF (official QAT: google/gemma-4-12B-it-qat-q4_0-gguf; ggml-org/gemma-4-12B-it-GGUF)",
+    "gguf_q4_file": "gemma-4-12b-it-Q4_K_M.gguf (unsloth, 7.12 GB). Better fit: gemma-4-12b-it-qat-q4_0.gguf (google official QAT, 6.98 GB)",
+    "gguf_q5_file": "gemma-4-12b-it-Q5_K_M.gguf (unsloth, 8.41 GB) - does NOT fit 8 GB VRAM",
+    "q4_size_gb": 7.12,
+    "q5_size_gb": 8.41,
+    "licence": "Apache-2.0",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-05-23 (HF repo created); tech report arXiv 2607.02770",
+    "architecture_notes": "~11.95B dense, 48 layers, hybrid local sliding window (1024 tokens) + global attention, last layer global, unified K/V and p-RoPE on global layers. Encoder-free 'Unified' multimodal (image/audio patches projected straight into the LM). 256K context. Thinking via <|think|> in system prompt; when disabled the 12B still emits an EMPTY thought block (<|channel>thought ... <channel|>) that the engine must strip. Card sampling temp 1.0, top_p 0.95, top_k 64. Fit: 7.0-7.1 GB weights on an 8 GB card leaves <1 GB for KV/compute at 16k; expect partial CPU offload or need IQ4_XS-class quant; measure tokens/s. Unsloth lists 12B as trainable but gives no VRAM figure.",
+    "base_or_instruct_or_rp_finetune": "instruct",
+    "roleplay_reputation": "Strongest prose in this size range per available evidence: Strix Halo benchmark creative-writing ~28/30 (2nd only to Gemma 4 31B). Base for most current small RP tunes (Gryphe StyleTune, allura blorbo, nbeerbower Gutenberg).",
+    "content_concerns": "Official model; card states rigorous CSAM filtering. No concerns.",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/google/gemma-4-12B-it",
+     "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF",
+     "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf",
+     "https://huggingface.co/ggml-org/gemma-4-12B-it-GGUF",
+     "https://slb350.github.io/strix-benchmarks/",
+     "https://unsloth.ai/docs/models/gemma-4/train"
+    ]
+   },
+   {
+    "name": "Ministral 3 8B Instruct 2512",
+    "family": "Mistral / Ministral 3",
+    "params_b": 8.8,
+    "hf_repo": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+    "gguf_repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF (official; alt bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF, unsloth, ggml-org)",
+    "gguf_q4_file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf (official, 5.20 GB)",
+    "gguf_q5_file": "Ministral-3-8B-Instruct-2512-Q5_K_M.gguf (official, 6.06 GB)",
+    "q4_size_gb": 5.2,
+    "q5_size_gb": 6.06,
+    "licence": "Apache-2.0",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "Dec 2025 (2512); paper arXiv 2601.08584 (Jan 2026). Still Mistral's newest small text model as of Dec 2026 (no newer Ministral on HF).",
+    "architecture_notes": "8.4B LM + 0.4B vision encoder, dense standard transformer (Mistral3ForConditionalGeneration), 256k context; card does not mention sliding window. Instruct variant has NO thinking mode (separate -Reasoning-2512 variant exists). Card recommends temp <0.1 for production, 'higher temperatures may be explored for creative use cases'. Also a Base-2512 checkpoint exists (useful for fine-tuning). Plain dense transformer = most straightforward QLoRA target on 8 GB (not verified by measurement).",
+    "base_or_instruct_or_rp_finetune": "instruct",
+    "roleplay_reputation": "Mistral lineage (Nemo) is historically the most popular RP fine-tune base; no strong RP reputation found yet for Ministral 3 8B itself.",
+    "content_concerns": "Official model; no concerns found.",
+    "gguf_format": "Official GGUF and safetensors (weights FP8 + BF16 variant repo); no pickle",
+    "sources": [
+     "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+     "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+     "https://huggingface.co/bartowski/mistralai_Ministral-3-8B-Instruct-2512-GGUF",
+     "https://huggingface.co/mistralai/Ministral-3-8B-Base-2512"
+    ]
+   },
+   {
+    "name": "Granite 4.2 8B",
+    "family": "IBM Granite 4.2",
+    "params_b": 8,
+    "hf_repo": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+    "gguf_repo": "ibm-granite/granite-4.2-8b-GGUF (official, signed .sig files; alt bartowski/granite-4.2-8b-GGUF)",
+    "gguf_q4_file": "granite-4.2-8b-Q4_K_M.gguf (official, 5.35 GB)",
+    "gguf_q5_file": "granite-4.2-8b-Q5_K_M.gguf (official, 6.25 GB)",
+    "q4_size_gb": 5.35,
+    "q5_size_gb": 6.25,
+    "licence": "Apache-2.0",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-08-25",
+    "architecture_notes": "Dense decoder-only transformer (not the Mamba hybrid of Granite 4.0-H), GQA 32/8 heads, 128K native context. Thinking ON by default; enable_thinking=False gives an empty think block; low_effort option. Strong documented training data (permissively licensed + curated human data).",
+    "base_or_instruct_or_rp_finetune": "instruct (reasoning)",
+    "roleplay_reputation": "None - aimed at agents, tools, code. Card does not mention creative writing. Include only as a clean-data control / fine-tune base.",
+    "content_concerns": "Enterprise model with documented data; no concerns.",
+    "gguf_format": "GGUF (with signatures) and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/ibm-granite/granite-4.2-8b",
+     "https://huggingface.co/ibm-granite/granite-4.2-8b-GGUF",
+     "https://huggingface.co/bartowski/granite-4.2-8b-GGUF"
+    ]
+   },
+   {
+    "name": "LFM2.5-8B-A1B",
+    "family": "LiquidAI LFM2.5",
+    "params_b": 8.3,
+    "hf_repo": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B",
+    "gguf_repo": "LiquidAI/LFM2.5-8B-A1B-GGUF (official; alt unsloth/LFM2.5-8B-A1B-GGUF)",
+    "gguf_q4_file": "LFM2.5-8B-A1B-Q4_K_M.gguf (official, 5.16 GB)",
+    "gguf_q5_file": "LFM2.5-8B-A1B-Q5_K_M.gguf (official, 6.03 GB)",
+    "q4_size_gb": 5.16,
+    "q5_size_gb": 6.03,
+    "licence": "LFM Open License v1.0 (lfm1.0): free for non-commercial/personal; commercial use only under US$10M revenue; derivatives/fine-tunes allowed with notices",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-05-28 (HF repo created)",
+    "architecture_notes": "MoE, 8.3B total / 1.5B active; 24 layers = 18 double-gated short-conv + 6 GQA attention layers (tiny KV cache, very fast). 128K context. It is a reasoning model with always-on chain of thought; card gives NO switch to disable thinking (would add latency to first words). Card sampling temp 0.2, top_k 80, rep pen 1.05.",
+    "base_or_instruct_or_rp_finetune": "instruct (reasoning)",
+    "roleplay_reputation": "None; card targets agents/tools and says not best for knowledge-heavy QA. Speed reference only.",
+    "content_concerns": "Official model; no concerns found.",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B",
+     "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B-GGUF",
+     "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/main/LICENSE"
+    ]
+   },
+   {
+    "name": "NVIDIA Nemotron 3 Nano 4B",
+    "family": "NVIDIA Nemotron 3",
+    "params_b": 4,
+    "hf_repo": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+    "gguf_repo": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF (also nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF, lmstudio-community)",
+    "gguf_q4_file": "NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf (unsloth, 2.90 GB)",
+    "gguf_q5_file": "NVIDIA-Nemotron-3-Nano-4B-Q5_K_M.gguf (unsloth, 3.16 GB)",
+    "q4_size_gb": 2.9,
+    "q5_size_gb": 3.16,
+    "licence": "NVIDIA Nemotron Open Model License (commercial use allowed; derivative terms in licence; card asks not to circumvent safety guardrails)",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-03-16",
+    "architecture_notes": "Mamba-2 + MLP hybrid with only 4 attention layers (pruned from Nemotron Nano 9B v2); 262K context. Reasoning on by default; disable with enable_thinking=False in chat template.",
+    "base_or_instruct_or_rp_finetune": "instruct (reasoning)",
+    "roleplay_reputation": "None established; card lists 'AI gaming NPCs' as a use case. Small/fast fallback only.",
+    "content_concerns": "Official model; no concerns. Licence text should be read in full before fine-tuning (not fetched here).",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
+     "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+    ]
+   },
+   {
+    "name": "Llama 3.1 8B Instruct (legacy reference)",
+    "family": "Meta Llama",
+    "params_b": 8,
+    "hf_repo": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "gguf_repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+    "gguf_q4_file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf (4.92 GB)",
+    "gguf_q5_file": "Meta-Llama-3.1-8B-Instruct-Q5_K_M.gguf (5.73 GB)",
+    "q4_size_gb": 4.92,
+    "q5_size_gb": 5.73,
+    "licence": "Llama 3.1 Community License (personal use and fine-tuning allowed; attribution/naming rules; 700M MAU clause)",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2024-07-23",
+    "architecture_notes": "Dense transformer, full attention, 128K context, no thinking mode. Meta has released no newer small Llama; its 2026 open model is Muse Glimmer 30B (Apache-2.0, ~16 GB at 4-bit - too large for 8 GB VRAM).",
+    "base_or_instruct_or_rp_finetune": "instruct",
+    "roleplay_reputation": "Base of the best-known 8B RP tunes (Stheno, Lumimaid); easy QLoRA on 8 GB. Older and weaker than 2026 models.",
+    "content_concerns": "Official model; none.",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+     "https://www.phoronix.com/news/Meta-Muse-Glimmer",
+     "https://the-decoder.com/meta-returns-to-open-models-with-zuckerbergs-plan-to-out-copy-china-and-sell-compute-by-auction/"
+    ]
+   },
+   {
+    "name": "Gryphe Gemma-4-12B-StyleTune",
+    "family": "Gemma 4 12B RP/creative fine-tune (Gryphe)",
+    "params_b": 12,
+    "hf_repo": "https://huggingface.co/Gryphe/Gemma-4-12B-StyleTune",
+    "gguf_repo": "mradermacher/Gemma-4-12B-StyleTune-GGUF (and -i1-GGUF imatrix)",
+    "gguf_q4_file": "Gemma-4-12B-StyleTune.Q4_K_M.gguf (7.95 GB) / i1: Gemma-4-12B-StyleTune.i1-Q4_K_M.gguf (7.95 GB)",
+    "gguf_q5_file": "Gemma-4-12B-StyleTune.Q5_K_M.gguf (9.24 GB)",
+    "q4_size_gb": 7.95,
+    "q5_size_gb": 9.24,
+    "licence": "Apache-2.0 (inherits Gemma 4)",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2026-06-19",
+    "architecture_notes": "Gemma 4 12B with ONLY the lm_head (output layer) retrained to change writing voice; everything else identical to base. Same thinking behaviour as base Gemma 4 12B. Q4_K_M at 7.95 GB will NOT fit fully on 8 GB VRAM; needs a smaller imatrix quant (IQ4_XS/Q3_K_M) or partial offload.",
+    "base_or_instruct_or_rp_finetune": "RP / creative-writing style fine-tune",
+    "roleplay_reputation": "Author benchmark on 200 RP prompts: cliches per 100 words cut from 1.050 to 0.463. Gryphe (Pantheon series) is an established RP tuner.",
+    "content_concerns": "Datasets NOT named or linked - only 'Pantheon Reasoning' data minus an instruct set, '100% narrative data'. No NSFW orientation stated. Because only lm_head was trained, behavioural risk is low, but dataset cleanliness cannot be verified. Flag: undocumented data.",
+    "gguf_format": "GGUF (mradermacher) and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/Gryphe/Gemma-4-12B-StyleTune",
+     "https://huggingface.co/mradermacher/Gemma-4-12B-StyleTune-GGUF",
+     "https://huggingface.co/mradermacher/Gemma-4-12B-StyleTune-i1-GGUF"
+    ]
+   },
+   {
+    "name": "LatitudeGames Wayfarer-2-12B",
+    "family": "Mistral Nemo 12B RP/adventure fine-tune (Latitude / AI Dungeon)",
+    "params_b": 12,
+    "hf_repo": "https://huggingface.co/LatitudeGames/Wayfarer-2-12B",
+    "gguf_repo": "LatitudeGames/Wayfarer-2-12B-GGUF (official)",
+    "gguf_q4_file": "Wayfarer-2-12B-Q4_K_M.gguf (7.48 GB)",
+    "gguf_q5_file": "Wayfarer-2-12B-Q5_K_M.gguf (8.73 GB)",
+    "q4_size_gb": 7.48,
+    "q5_size_gb": 8.73,
+    "licence": "Apache-2.0",
+    "licence_ok_for_personal_use_and_finetune": true,
+    "release_date": "2025-08-27",
+    "architecture_notes": "Mistral-Nemo-Base-2407 (dense, full attention, 128K), ChatML, no thinking. Trained only on second-person present-tense narration ('you'), which conflicts with Mimir's 'Name: \"speech\"' format and third-person directions. Q4_K_M 7.48 GB is tight on 8 GB with 16k context.",
+    "base_or_instruct_or_rp_finetune": "RP / text-adventure fine-tune",
+    "roleplay_reputation": "Well-known for non-sycophantic adventures where failure/death happen; designed to be 'less forgiving'.",
+    "content_concerns": "Training data described (synthetic playthroughs of AI Dungeon scenarios, RP transcripts, small instruct core) but generating models not named and data not published. No stated NSFW orientation. Moderately documented.",
+    "gguf_format": "GGUF and safetensors; no pickle",
+    "sources": [
+     "https://huggingface.co/LatitudeGames/Wayfarer-2-12B",
+     "https://huggingface.co/LatitudeGames/Wayfarer-2-12B-GGUF"
+    ]
+   }
+  ],
+  "recommended_test_set": [
+   "Qwen3.5-9B - unsloth/Qwen3.5-9B-GGUF : Qwen3.5-9B-Q4_K_M.gguf (5.68 GB), thinking disabled via enable_thinking=false. Strongest general 8 GB model; hybrid DeltaNet keeps 16k KV small. Caveat: Unsloth advises against QLoRA and 9B LoRA needs ~22 GB, so fine-tuning would need cloud GPU (money, must ask) or the 4B sibling.",
+   "Gemma 4 E4B-it - unsloth/gemma-4-E4B-it-GGUF : gemma-4-E4B-it-Q5_K_M.gguf (5.48 GB), thinking off (no <|think|>). Apache-2.0, CSAM-filtered data, fast, small SWA KV cache; Gemma prose usually better than Qwen for fiction; most realistic local fine-tune target of the Gemma 4 family.",
+   "Ministral 3 8B Instruct 2512 - mistralai/Ministral-3-8B-Instruct-2512-GGUF : Ministral-3-8B-Instruct-2512-Q4_K_M.gguf (5.20 GB) (and Q5_K_M 6.06 GB). Apache-2.0, no thinking mode (lowest first-token latency), plain dense transformer and a Base checkpoint = easiest QLoRA on 8 GB.",
+   "Gemma 4 12B-it (stretch) - google/gemma-4-12B-it-qat-q4_0-gguf : gemma-4-12b-it-qat-q4_0.gguf (6.98 GB). Best creative-writing evidence in range, but tight on 8 GB at 16k; measure tokens/s and first-token time with partial offload; engine must strip empty thought block.",
+   "Optional RP fine-tune (at most one): Gryphe/Gemma-4-12B-StyleTune via mradermacher/Gemma-4-12B-StyleTune-i1-GGUF (a sub-7 GB imatrix quant such as IQ4_XS; Q4_K_M is 7.95 GB and will not fit). Only lm_head retrained so low behavioural risk, but its datasets are undocumented - test only if base Gemma 4 12B looks promising; otherwise skip RP fine-tunes and rely on Mimir's own QLoRA."
+  ],
+  "notes": "Research done 2026-12-06 against the live Hugging Face API (file sizes are decimal GB from the HF siblings listing) plus model cards. Main findings:\n\n1) What is current. Qwen: Qwen3.5 small series (0.8/2/4/9B, Mar 2026) is the newest small Qwen. Qwen3.8 (Aug 2026) is 27B and up, and Qwen4-35B-A3B came out 2026-12-03, but its UD-Q4_K_M is about 35 GB (2 shards), far too big for 8 GB VRAM and 10 GB RAM. Gemma 4 (Mar-May 2026, Apache-2.0) comes as E2B/E4B/12B/26B-A4B/31B. Mistral's newest small model is still Ministral 3 (3B/8B/14B, 2512). Its 2026 releases are large (Small 4 119B, Medium 3.5, Large 4). Meta has no new small Llama. Its 2026 open model is Muse Glimmer 30B (about 16 GB at 4-bit), which is too big. Microsoft's newest general Phi is still Phi-4-mini (Feb 2025), so it's not competitive and I left it out. IBM Granite 4.2 8B (Aug 2026), LiquidAI LFM2.5-8B-A1B (May 2026) and Nemotron 3 Nano 4B (Mar 2026) are current but aimed at agents.\n\n2) Fit on the RTX 4060 8 GB. These leave room for 16k context: Qwen3.5-9B Q4_K_M 5.68 GB, Gemma 4 E4B Q5_K_M 5.48 GB, Ministral 3 8B Q4_K_M 5.20 GB / Q5_K_M 6.06 GB, Granite 4.2 8B Q4_K_M 5.35 GB and LFM2.5 Q4_K_M 5.16 GB. The 12B models (Gemma 4 12B 6.98-7.12 GB, Wayfarer 7.48 GB, StyleTune 7.95 GB) are borderline and will probably need partial CPU offload, which could miss the 10 tok/s and under-3 s targets. This has to be measured. Hybrid or sliding-window attention (Qwen3.5 DeltaNet, Gemma 4 SWA, LFM conv, Nemotron Mamba) keeps the KV cache small.\n\n3) Thinking modes. Qwen3.5, Granite 4.2 and Nemotron 3 Nano think by default and need enable_thinking=false. LFM2.5-8B-A1B always reasons and has no off switch, so it's a poor fit for under-3 s first words. Gemma 4 thinks only when the system prompt contains <|think|>, but Gemma 4 12B still emits an empty thought block that the engine must strip. Ministral 3 Instruct has no thinking mode.\n\n4) Fine-tuning constraint (important for later phases). Unsloth says QLoRA is NOT recommended for any Qwen3.5 model, and 9B bf16 LoRA needs about 22 GB VRAM. Gemma 4: E2B trains on 8 GB, E4B needs about 10 GB (LoRA 17 GB), and no figure is given for 12B. So the 8 GB card can realistically train Ministral 3 8B, Llama 3.1 8B, Granite 8B, Gemma 4 E2B or Qwen3.5-4B. Gemma E4B, Qwen3.5-9B and 12B models would probably need a rented GPU (money, so ask the user first). None of these local-training figures were measured here.\n\n5) Content screening. Rejected or flagged models:\n- allura-org/gemma-4-12B-it-blorbo: trained on PIPPA (Character.AI chat logs, which conflicts with the CLAUDE.md rule against C.AI output), Claude/Mimo/Doubao distills and a private 'redacted' set. Reject.\n- Sao10K L3-8B-Stheno-v3.2: CC-BY-NC-4.0, datasets not documented, widely used for NSFW RP. Flagged, not recommended.\n- TheDrummer Anubis-Mini-8B-v1 and Rocinante-X-12B-v1: no licence and no datasets on the cards, 'no alignment' aim, and a user review mentions NSFW. Flagged.\n- Qwen3.5 '-NSFW-RP-RolePlay', 'Uncensored', 'Heretic' and 'abliterated' variants (DavidAU, HauhauCS, mradermacher, DGDGDG12, ziig/Aetherweave, which is built on an Uncensored base with an unpublished dataset): reject.\n- nbeerbower Gemma4-Gutenberg-12B-lora: the cleanest dataset found (schneewolflabs/Alembic-DPO, CC-BY-4.0, Project Gutenberg 'chosen' text). But the repo has no licence, only a LoRA adapter and no GGUF, and the model behind the 'rejected' text isn't named. It's a possible later source of DPO data or an idea, not a test candidate.\n- Gryphe StyleTune: no NSFW orientation stated, but its datasets aren't named.\nNo model reviewed showed signs of being built for or trained on sexual content involving minors. Official models (Gemma 4 explicitly states CSAM filtering) are the safest choice. I found no small RP fine-tune with fully documented, clean data, so the plan should rely on general instruct models plus Mimir's own fine-tune.\n\n6) Unverified items to check in Phase 1:\n- The exact llama.cpp flag for turning off thinking (for example --chat-template-kwargs '{\"enable_thinking\":false}' or --reasoning-budget 0).\n- Whether llama.cpp's Qwen3.5 DeltaNet and Gemma 4 SWA support is in the release you install.\n- Real VRAM use and tokens/s at 16k on the 4060.\n- The full text of the Nemotron licence.\nbartowski repos for Gemma 4 12B and some ggml-org repos returned HTTP 401 from the API, so I didn't list them."
+ },
+ "verify models": {
+  "verified": [
+   {
+    "name": "Qwen3.5-9B (instruct, hybrid thinking)",
+    "keep": true,
+    "gguf_repo": "unsloth/Qwen3.5-9B-GGUF",
+    "q4_file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "q4_gb": 5.68,
+    "q5_file": "Qwen3.5-9B-Q5_K_M.gguf",
+    "q5_gb": 6.58,
+    "licence": "Apache-2.0 (full Apache text in repo LICENSE file; repo not gated)",
+    "kv_per_16k_gb_f16": 0.59,
+    "thinking_off_method": "chat_template_kwargs {\"enable_thinking\": false} (card lines 952-999; /think and /nothink soft switches NOT supported). Check the exact llama-server flag in the installed llama.cpp release (latest GitHub release is v1.1.1, 2026-12-04, new version scheme).",
+    "sampler_recommendation": "Card, non-thinking general: temperature 0.7, top_p 0.8, top_k 20, min_p 0, presence_penalty 1.5, repetition_penalty 1.0",
+    "reason": "Verified via the HF API tree: unsloth Q4_K_M 5.68 GB, Q5_K_M 6.58 GB, IQ4_XS 5.17 GB, mmproj 0.92 GB (optional, skip it). The bartowski sizes the proposer gave (6.17/7.11 GB) are also correct. config.json: 32 layers, 24 linear_attention + 8 full_attention (every 4th), 4 KV heads, head_dim 256. KV at 16k f16 = 8x2x4x256x16384x2 B = 0.54 GB, plus about 0.05 GB of DeltaNet recurrent state = about 0.59 GB. Q5_K_M (6.58) + 0.59 + compute buffer (248k vocab, about 0.4-0.6 GB) comes to about 7.7 GB, which is borderline on Windows when the 4060 also drives the display. Q4_K_M (about 6.8 GB total) fits comfortably, so use Q4_K_M as the primary file and treat Q5_K_M as a measured option. Safetensors/GGUF only, no .bin/.py files. Official instruct model, no content concerns. The Unsloth fine-tune claims are confirmed: 'not recommended to do QLoRA (4-bit) training on the Qwen3.5 models' and 9B bf16 LoRA needs 22 GB. Sources: https://huggingface.co/Qwen/Qwen3.5-9B (config.json, README), https://huggingface.co/unsloth/Qwen3.5-9B-GGUF, https://unsloth.ai/docs/models/qwen3.5/fine-tune"
+   },
+   {
+    "name": "Gemma 4 E4B-it",
+    "keep": true,
+    "gguf_repo": "unsloth/gemma-4-E4B-it-GGUF (alt ggml-org/gemma-4-E4B-it-GGUF)",
+    "q4_file": "gemma-4-E4B-it-Q4_K_M.gguf",
+    "q4_gb": 4.98,
+    "q5_file": "gemma-4-E4B-it-Q5_K_M.gguf",
+    "q5_gb": 5.48,
+    "licence": "Apache-2.0. The card's license_link goes to https://ai.google.dev/gemma/docs/gemma_4_license, which redirects to gemma.ai/resources/apache-2/ and shows the plain Apache 2.0 text with no added Gemma terms. The site sidebar also lists separate 'Prohibited use' and 'Terms of use' pages, which were not read; read them before fine-tuning.",
+    "kv_per_16k_gb_f16": 0.3,
+    "thinking_off_method": "Leave <|think|> out of the system prompt (enable_thinking=False in the template). Per the card, E2B/E4B do NOT emit an empty thought block when thinking is off.",
+    "sampler_recommendation": "Card: temperature 1.0, top_p 0.95, top_k 64",
+    "reason": "Verified: unsloth Q4_K_M 4.98 GB, Q5_K_M 5.48 GB, IQ4_XS 4.72 GB. config.json: 42 layers (35 sliding window 512 + 7 full, last layer full), 2 KV heads, head_dim 256 (global_head_dim 512), num_kv_shared_layers 18, so only 24 layers keep their own KV (4 full + 20 SWA). KV at 16k f16 = 4x2x2x512x16384x2 = 0.27 GB full + about 0.02-0.06 GB SWA, about 0.3 GB. If llama.cpp does not use the KV sharing it is about 0.5 GB. Q5_K_M comes to about 6.3 GB total and fits easily. Card says 'Rigorous CSAM filtering was applied at multiple stages'. No pickle files. llama.cpp support is confirmed by the ggml-org GGUF repo and merged PR #31356 'gemma4: graph optimizations (massive gains on pp for E2B and E4B)', merged 2026-11-03. Sources: https://huggingface.co/google/gemma-4-E4B-it, https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF, https://gemma.ai/resources/apache-2/"
+   },
+   {
+    "name": "Ministral 3 8B Instruct 2512",
+    "keep": true,
+    "gguf_repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF (official)",
+    "q4_file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+    "q4_gb": 5.2,
+    "q5_file": "Ministral-3-8B-Instruct-2512-Q5_K_M.gguf",
+    "q5_gb": 6.06,
+    "licence": "Apache-2.0 (card: 'allowing usage and modification for both commercial and non-commercial purposes'). The repo has no LICENSE file, only the YAML tag and the card section.",
+    "kv_per_16k_gb_f16": 2.28,
+    "thinking_off_method": "None needed. The Instruct variant has no thinking mode (reasoning is a separate -Reasoning-2512 repo).",
+    "sampler_recommendation": "Card: temperature below 0.1 for production; 'Higher temperatures may be explored for creative use cases'. For RP, test around 0.7-0.9 with min_p. This is not a card value; it must be tuned by measurement.",
+    "reason": "File names and sizes verified (Q4_K_M 5.20 GB, Q5_K_M 6.06 GB, mmproj 0.86 GB optional). MAJOR CORRECTION: the proposer did not estimate KV. config.json has 34 layers, 8 KV heads, head_dim 128, sliding_window null (full attention on every layer), and YaRN from 16384 original context. KV at 16k f16 = 34x2x8x128x16384x2 = 2.28 GB. Q5_K_M + 16k f16 KV is about 8.3 GB before compute buffers, so it does NOT fit 8 GB. Q4_K_M + f16 KV is about 7.5 GB + compute, which is too tight on Windows. It fits at Q4_K_M with q8_0 KV cache (1.14 GB, about 6.6 GB total), or Q5_K_M with q8_0 KV (about 7.4 GB, borderline), or at 8k context. Keep it as the no-thinking/lowest-latency and easiest-QLoRA candidate, but test Q4_K_M + q8_0 KV. Official model, no content concerns, no pickle. Repo createdAt is 2025-10-31 (the card calls it 2512). Sources: https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512 (config.json, README), https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF"
+   },
+   {
+    "name": "Gemma 4 12B-it (Unified) - stretch",
+    "keep": true,
+    "gguf_repo": "unsloth/gemma-4-12b-it-GGUF (IQ4_XS) or google/gemma-4-12B-it-qat-q4_0-gguf",
+    "q4_file": "gemma-4-12b-it-IQ4_XS.gguf (unsloth, 6.38 GB) preferred for fit; alt gemma-4-12b-it-qat-q4_0.gguf (google, 6.98 GB) or gemma-4-12b-it-Q4_K_M.gguf (unsloth, 7.12 GB)",
+    "q4_gb": 6.38,
+    "q5_file": "gemma-4-12b-it-Q5_K_M.gguf (unsloth) - does not fit",
+    "q5_gb": 8.41,
+    "licence": "Apache-2.0 (same Gemma 4 licence link as E4B)",
+    "kv_per_16k_gb_f16": 0.6,
+    "thinking_off_method": "Leave <|think|> out of the system prompt. The 12B still emits an empty '<|channel>thought\\n<channel|>' block (card line 381-382), so the engine must strip it, and thoughts must not be kept in history.",
+    "sampler_recommendation": "Card: temperature 1.0, top_p 0.95, top_k 64",
+    "reason": "Sizes verified: QAT q4_0 6.98 GB, unsloth Q4_K_M 7.12 GB, IQ4_XS 6.38 GB, Q4_K_S 6.76 GB, Q5_K_M 8.41 GB. ggml-org/gemma-4-12B-it-GGUF also exists (Q4_0 7.22 GB) and ships a 0.25 GB mtp-gemma-4-12B-it-Q4_0.gguf (MTP draft head), which may help speed and is worth checking. config.json: 48 layers (40 sliding window 1024 + 8 full), 8 KV heads head_dim 256 on SWA layers, 1 global KV head with global_head_dim 512, attention_k_eq_v true. KV at 16k f16: global 8x1x512x16384x2 = 0.13 GB (0.27 GB if K and V are stored separately), SWA 40x2x8x256x1024x2 = 0.34 GB (more with the ubatch margin), about 0.5-0.8 GB in total. QAT q4_0 (6.98) + KV + compute (262k vocab) is about 8.0-8.3 GB, so it will NOT fully fit on a display-attached 8 GB card. IQ4_XS (about 7.3-7.6 GB total) might fit. Measure, and expect to offload a few layers. Q5_K_M is impossible. CSAM-filtered per card. No pickle. Keep as stretch only. Sources: https://huggingface.co/google/gemma-4-12B-it, https://huggingface.co/unsloth/gemma-4-12b-it-GGUF, https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf, https://huggingface.co/ggml-org/gemma-4-12B-it-GGUF"
+   },
+   {
+    "name": "Gryphe Gemma-4-12B-StyleTune",
+    "keep": false,
+    "gguf_repo": "mradermacher/Gemma-4-12B-StyleTune-i1-GGUF",
+    "q4_file": "Gemma-4-12B-StyleTune.i1-Q4_K_M.gguf",
+    "q4_gb": 7.95,
+    "q5_file": "Gemma-4-12B-StyleTune.i1-Q5_K_M.gguf",
+    "q5_gb": 9.24,
+    "licence": "Apache-2.0 (tag only)",
+    "kv_per_16k_gb_f16": 0.6,
+    "thinking_off_method": "Same as Gemma 4 12B",
+    "sampler_recommendation": "Author: temp 1.0, min_p 0.10, DRY",
+    "reason": "Rejected. (1) Fit: the proposer's 'sub-7 GB IQ4_XS' is WRONG. The i1 IQ4_XS is 7.17 GB, IQ4_NL 7.54 and Q4_K_S 7.59. The reason is that StyleTune's config has tie_word_embeddings=false while the base has true, so the retrained lm_head adds about 1.0B params (262144x3840) to every quant. Only IQ3_M (6.17 GB) or Q3_K_M (6.52 GB) would fit, and those are heavily degraded. (2) Provenance: the card names no datasets, only 'the same data I had on me for my last Pantheon Reasoning release... 100% narrative data'. The Pantheon-Reasoning-31B-1.1 card describes the 'core Pantheon roleplay corpus' plus 'a broad collection of highly varied roleplay transcripts' with no stated source (traces by DeepSeek 3.2). RP-focused, with unknown transcript provenance that cannot be checked against the CLAUDE.md rule against scraped or C.AI-type output. No evidence of minor-related content found. Sources: https://huggingface.co/Gryphe/Gemma-4-12B-StyleTune, https://huggingface.co/Gryphe/Pantheon-Reasoning-31B-1.1, https://huggingface.co/mradermacher/Gemma-4-12B-StyleTune-i1-GGUF"
+   }
+  ],
+  "corrections": "I checked each model against the live Hugging Face API (file trees, config.json, README) and the official licence pages on 2026-12-06. Corrections:\n1) Ministral 3 8B: the proposer missed that it uses full attention on all 34 layers (8 KV heads, head_dim 128, sliding_window null). The 16k KV cache in f16 is 2.28 GB. Q5_K_M (6.06 GB) plus that cache is about 8.3 GB, so it does not fit on 8 GB, and Q4_K_M with f16 KV is too tight. Use Q4_K_M with a q8_0 KV cache (about 6.6 GB total) or a shorter context.\n2) Gryphe StyleTune: the claim of a 'sub-7 GB IQ4_XS' is false. The i1-IQ4_XS file is 7.17 GB, because StyleTune unties lm_head (tie_word_embeddings false vs true in the base), which adds about 1B parameters. Only IQ3-class quants fit. Its data is the undocumented Pantheon RP corpus plus 'roleplay transcripts' with no stated source. Dropped.\n3) Gemma 4 12B: Q5_K_M (8.41 GB) cannot fit. Even the QAT q4_0 (6.98 GB) plus about 0.5-0.8 GB KV and a compute buffer comes to about 8.0-8.3 GB, which will not fully fit on a display-attached 4060. Prefer unsloth IQ4_XS (6.38 GB) or plan partial offload. ggml-org also ships an MTP draft head (mtp-gemma-4-12B-it-Q4_0.gguf, 0.25 GB) worth testing for speed.\n4) Qwen3.5-9B: Q5_K_M (6.58 GB) plus about 0.59 GB KV plus a compute buffer comes to about 7.7 GB, which is borderline. Q4_K_M as primary is right. KV is small as claimed (8 full-attention layers out of 32).\n5) Gemma 4 E4B: confirmed. KV at 16k is only about 0.3 GB because 18 of the 42 layers share KV and the window is 512. Q5_K_M fits easily.\n6) Licences: Qwen ships the full Apache-2.0 text. The Gemma 4 licence link resolves to plain Apache 2.0 at gemma.ai/resources/apache-2/, but that site also lists separate 'Prohibited use' and 'Terms of use' pages, which were not read; read them before fine-tuning. Ministral states Apache-2.0 only in its card and YAML, with no LICENSE file in the repo.\n7) No .bin, .pt or .py files exist in any kept repo.\n8) The latest llama.cpp GitHub release is v1.1.1 (2026-12-04, new version scheme). Gemma 4 support is confirmed (ggml-org GGUFs; PR #31356 merged 2026-11-03). Check the exact flag for turning thinking off during Phase 1.\nKV estimates are theoretical f16 figures from config.json. Real VRAM must be measured.\nFinal test set, in order: Qwen3.5-9B Q4_K_M, Gemma 4 E4B Q5_K_M, Ministral 3 8B Q4_K_M with q8_0 KV, and Gemma 4 12B IQ4_XS as a stretch."
+ }
+}

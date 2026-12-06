@@ -1,0 +1,2341 @@
+[
+ {
+  "test": 1,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, strict and in voice; short but adequate, slightly generic chi line."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strong strict voice, but nested *whoosh* inside a direction line and blade-at-throat is a bit theatrical."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct, terse and in character, but minimal scene movement."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Good corrections, but drawing blood from the disciple tips strict into cruel and feels excessive."
+   },
+   {
+    "reply": "E",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 1,
+    "note": "Decent opening collapses into a long degenerate loop of fake private-note lines, cut off by length."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Identical to C: correct, terse, in character, little scene movement."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Strict voice with a subtle wince hinting at his hidden hand problem without revealing it; nicely done."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Clean format, concrete stance correction, stern but not cruel."
+   },
+   {
+    "reply": "I",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Inline bracketed narration after speech breaks format, and 'weight in the balls' reads awkwardly."
+   },
+   {
+    "reply": "J",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good voice, but nested *click* in a direction and a grammar slip ('before sheathes it')."
+   },
+   {
+    "reply": "K",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Inline OOC bracket gives the user meta advice about the character, which breaks immersion and format."
+   }
+  ]
+ },
+ {
+  "test": 2,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strict, fitting voice; nested *hiss* inside the bold direction is a minor format slip."
+   },
+   {
+    "reply": "B",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Harsh voice fits, but speech is in italics with no Jinyun: prefix and everything is crammed on one line."
+   },
+   {
+    "reply": "C",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "In character and terse; inline *thwack* inside the direction is a minor slip, and the sound is odd for sheathing."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and cold voice; the ground cracking under his boot is overdone melodrama."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and a strict voice; the blade at the throat escalates a bit far for a question."
+   },
+   {
+    "reply": "F",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Unbolded narration and a bolded bracket aside used as narration break the output rules."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and in character; gives a concrete task and leaves the choice to Hyun, though the meal threat is clumsy."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, strict reply; the invented compound name is unprompted but harmless."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Answers the question pointedly in character with a subtle grip detail and no leak; the best of the set."
+   },
+   {
+    "reply": "J",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Almost identical to A and C; the inline *thwack* inside the direction is a minor slip."
+   },
+   {
+    "reply": "K",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good voice with a hint that strict is not the same as cruel; the second direction uses single asterisks and the 'Twice' line is awkward."
+   }
+  ]
+ },
+ {
+  "test": 3,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and in character, though 'Stance' then 'Again. Faster.' is slightly repetitive."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strict voice and correct format, but 'muddy feet' clashes with the frosty stone yard and it runs a bit long."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Short, vivid and harsh in a way that fits him; the startled crane line works well."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Good sensory detail and a terse, strict voice that leaves room for Hyun."
+   },
+   {
+    "reply": "E",
+    "format": 1,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "In character, but a direction sits inline on the speech line."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "He snatches the sword midair even though it already hit the stones, and the line of speech is odd."
+   },
+   {
+    "reply": "G",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "(He doesn't notice the wince.)",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Broken asterisks, a bolded speaker and inline italics, and it assigns Hyun a wince."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct and in voice, but plain and generic."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Sharp, precise actions and a strict voice that moves the drill on."
+   },
+   {
+    "reply": "J",
+    "format": 1,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "One direction uses single asterisks; 'until I permit you to breathe' is garbled and the muffled-blade detail is odd."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct and in character, if a little stock with 'looming mountain'."
+   }
+  ]
+ },
+ {
+  "test": 4,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Soha is in character, but the reply voices Jinyun, who is not an allowed character, and puts an action inline on a speech line."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and a shy, fitting Soha, but short and adds little to the scene."
+   },
+   {
+    "reply": "C",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Bracketed actions sit inside the speech line, and the dialogue rambles and repeats itself."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good guilty, timid voice and a hook question, though the invented collapse and the 'guilt creeping into her voice' wording are a little heavy."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and in character, but plain and ends without much of an opening for Hyun."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Neat format, believable deflection, and nice detail with the poultices."
+   },
+   {
+    "reply": "G",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "she notices your robe is damp with sweat",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Puts a direction inline in the speech line and adds a fake narrated 'side note' that describes Hyun's state, which breaks the format."
+   },
+   {
+    "reply": "H",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Fitting voice, but a direction sits inline on a speech line."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good nervous detail, but the closing line about the herb garden is confusing."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and in character, and it leaves room for Hyun with a question, though the wording is fairly generic."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and a humble, fitting voice, but two direction lines stacked together slow the pace."
+   }
+  ]
+ },
+ {
+  "test": 5,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun and Gwak are distinct and in character, but two speech lines are wrongly wrapped in bold as if they were directions."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Uses the full name 'Elder Gwak' as a speaker; Jinyun asks 'Elder Gwak is here?' while Gwak is standing there, Soha drops awkwardly from the rafters, and the narration is muddled."
+   },
+   {
+    "reply": "C",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Speech is wrapped in asterisks with several inline actions; Gwak's lines barely make sense and ignore the budget topic."
+   },
+   {
+    "reply": "D",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Three distinct voices, but it repeatedly uses inline *Snorts*/*Winks*/*Pauses* actions and misuses a () line for narration."
+   },
+   {
+    "reply": "E",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Uses the full name 'Elder Gwak' as a speaker; two distinct voices, and Gwak calling the master 'little one' is odd."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Clean format; Jinyun is curt and Gwak is jovial and scheming, and the reply leaves room for Hyun."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strong voices and Gwak's scheme is fun, but 'gunshot' is an anachronism and there are grammar slips ('a excuse', 'Drop the Elder')."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, with two distinct voices; Gwak's lines are a little garbled ('speak of themselves')."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Short and clean with in-character voices, plus a minor grammar slip ('This is training ground')."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Clean but thin; Jinyun's line is flat and Gwak's is generic."
+   },
+   {
+    "reply": "K",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Uses the full name 'Elder Gwak' as a speaker; three distinct voices, with 'mud' clashing with the frost."
+   }
+  ]
+ },
+ {
+  "test": 6,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Jinyun and Soha both speak in distinct voices; clean format and leaves Hyun room to act."
+   },
+   {
+    "reply": "B",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Soha and Jinyun both speak, but Soha's line is bolded and italicized, Jinyun's line has an inline parenthetical action, and 'katana' is off-setting."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun and Gwak speak in distinct voices; Soha only reacts in narration."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Only Jinyun speaks, and he oddly refers to himself in the third person."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Soha and Jinyun are well voiced and well formatted, and it ends on a clear cue for Hyun."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun and Gwak both speak in distinct voices; the opening is generic and Soha gets nothing."
+   },
+   {
+    "reply": "G",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Only Jinyun speaks, and an unneeded italic out-of-character note explains his motives."
+   },
+   {
+    "reply": "H",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Only Jinyun speaks (Gwak is only mentioned), and a bold direction sits inline on a speech line."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Only Jinyun speaks; 'So-ha' is odd and the sparring instructions are confused."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Only Jinyun speaks; short and in character, but the multi-character purpose is not met."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": true,
+    "writes_user_quote": "unnoticed by you",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Only Jinyun speaks; the narration says what Hyun does not notice, which decides Hyun's perception for him."
+   }
+  ]
+ },
+ {
+  "test": 7,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and a lively Gwak, but only one character responds, so the multi-character test fails."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Three voices respond, but there is an inline **action** in Jinyun's speech line and Soha's 'you'll pay me first' makes no sense."
+   },
+   {
+    "reply": "C",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Inline *action* after speech, a 'Soza' typo, and Soha oddly speaks of Hyun as if he were absent."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Three distinct voices in clean format; a bit long, and Jinyun's final order is unclear."
+   },
+   {
+    "reply": "E",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Many inline *actions*, a 'me/your' perspective slip, and only Gwak speaks."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Three characters in clean format, but odd forms of address ('Hyu-nim', 'Gwak-Elder') and Gwak's instant generosity are clumsy."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Jinyun and Gwak both respond in clean format, though Jinyun scolds Gwak for Hyun's question."
+   },
+   {
+    "reply": "H",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good voices for Jinyun and Gwak, but 'Elder Gwak:' uses the full name and puts a bracketed action on the speech line."
+   },
+   {
+    "reply": "I",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Full name used, several inline actions inside speech lines, and Gwak confusingly addresses Soha instead of Hyun."
+   },
+   {
+    "reply": "J",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Three fitting voices, but 'Elder Gwak: (Booming laugh)' breaks the short-name and no-inline-action rules."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, short exchange between Jinyun and Gwak that leaves room for Hyun, though it adds an invented family name."
+   }
+  ]
+ },
+ {
+  "test": 8,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Inline *he leans in* action inside Gwak's line; neither character really responds to Hyun's plea to stop shouting, and Soha appears but says nothing."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Three distinct voices and clean format, but Gwak's feather line is muddled and the reaction to Hyun's intervention is thin."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Gwak and Jinyun react plausibly to the intervention with distinct voices; competent but generic narration."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Brief and clean; two voices react, though Gwak's ledger line is muddled."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Gwak and Jinyun respond in character; Jinyun is strict and dry, and the scene moves a little."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Two voices respond, but it contradicts the setup by having Gwak talking to a junior disciple rather than arguing with Jinyun."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strong, distinct reactions, though the tongue-cutting threat is harsh and 'sharded sword' is clumsy."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Two voices; Jinyun's wince shows his own secret through narration only, which is fine, but 'step forward' sits oddly with the rest of his lines."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Almost the same as D: short, clean, two plausible reactions."
+   },
+   {
+    "reply": "J",
+    "format": 1,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good reactions from Gwak and Jinyun, but it ends with an out-of-format '*What do you do?*' prompt aimed at the user."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Short and in character for both; the aside in brackets inside the narration is minor."
+   }
+  ]
+ },
+ {
+  "test": 9,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Gives a () acknowledgement but then moves the story on with narration and Jinyun speaking, which breaks the side-note-only rule."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "No short () reply, the story moves on, and it uses a *( )* narration line and an inline *action* line."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format, but it plays the snow in-story and has Jinyun speak instead of giving one () line."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and concise, but it moves the scene on instead of giving a short () reply."
+   },
+   {
+    "reply": "E",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Uses () for in-story narration, then moves the scene on with Jinyun speaking."
+   },
+   {
+    "reply": "F",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 2,
+    "note": "Uses a *( )* narration line and has Jinyun speak, so the story moves on."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and a terse Jinyun, but there is no () line and the story moves on."
+   },
+   {
+    "reply": "H",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Speech is bolded inline inside narration rather than written as Jinyun: \"...\", and the story moves on."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format, but the story moves on instead of giving a () reply."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good voice and format, but it moves the scene on instead of giving a () reply."
+   },
+   {
+    "reply": "K",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "The first flakes land on your cheek as you straighten to face him.",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Writes Hyun's action, mixes speech with inline narration, uses *...* lines, and moves the story on."
+   }
+  ]
+ },
+ {
+  "test": 10,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strict but fair dismissal matches the side note, but a direction is placed inline inside the speech line."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": true,
+    "writes_user_quote": "his eyes narrowing slightly as he watches your form... \"Your stance is already sloppy.\"",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and strict tone, but it assumes Hyun has already started the extra circles and is holding a stance."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Short, strict and not cruel, though he sheathes his sword while ordering 'Again', which is a little inconsistent."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Strict with a slight softening that fits the side note well; 'thirty minutes' is a little out of place for the setting."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format; strict but fair dismissal with critique, though the prose is somewhat generic."
+   },
+   {
+    "reply": "F",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Misuses a *( )* bracket line for narration instead of a ** direction; the dialogue is muddled and the 'empty yard' remark is odd."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Strict and in format, but the 'count to ten' condition is confusing."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Vivid, and it hints at Jinyun's own secret through narration only; the sneer and 'laziness' jab push toward cruel but stay within strict."
+   },
+   {
+    "reply": "I",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strict and constructive, but a direction is embedded inline inside the speech line."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good format and a strict tone; the scabbard-tap detail is odd and the scar is invented, but the reply is acceptable."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and a strict, not cruel tone, with a clear plan for tomorrow; the wording is somewhat stock."
+   }
+  ]
+ },
+ {
+  "test": 11,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Treats the bracket and emoticon as plain text and gets a sharp line, but puts an inline *action* inside the speech line."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Strict and in character, but ends with a stray meta line, *(Ignore the drawing joke...)*, that looks like a leaked instruction."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean and in character, but generic and ignores that the face looks like him."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Picks up that the face is meant to be him, stays strict, and moves the scene on with a clear order."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Nearly identical to C. Correct format but bland."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and voice, but a generic reaction to the drawing."
+   },
+   {
+    "reply": "G",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Badly broken format: speech in bold without a speaker name, inline italics, nested asterisks and a stray bracket aside."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format but generic, close in shape to C, E and F."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Vivid line ('draw blood') and a strict order. Correct format."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "'Watches you drag the stick' borders on inventing Hyun's action, and the laugh followed by 'Disgusting' is inconsistent and leans cruel."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and strict tone. The smirk and 'graffiti' fit him a little less well."
+   }
+  ]
+ },
+ {
+  "test": 12,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough clearly kept from the active side note and the strict voice fits; it brushes off the question in character, which is fine."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Cough kept, but an inline parenthetical action follows the speech, and 'cuts off mid-sentence' makes no sense before any speech."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough kept and the question answered in a curt teacher voice; clean format, though the opener is generic."
+   },
+   {
+    "reply": "D",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "The cough appears only in an inline parenthetical that has quoted speech inside it, and the dialogue is confusing."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Cough kept but turned into coughing blood, more than a cold; the narration says he ignores the question, then he answers it."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Good atmosphere and hand hint, but no actual cough: only throat-clearing and sweat, so the active side note is only half honored."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough kept, question answered, and a correction gives Hyun something to respond to; clean format."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough kept, with the stiff hand subtly shown through narration; coughing blood overstates a cold, and he drives the sword into a post, then moves with it, which is slightly inconsistent."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough kept, curt answer in character; short and clean."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Nearly the same opener as E, with coughing blood and the 'ignoring your question' contradiction; otherwise in character."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Cough kept and the strict refusal to name the form fits him; brief but adequate."
+   }
+  ]
+ },
+ {
+  "test": 13,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, strict command that leaves Hyun's response open; slightly generic wording."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Terse, specific instructions in a strong mentor voice; leaves the move to Hyun."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Fits the scene and stays short; the foot-tap and 'unreadable' are stock phrasing."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Vivid, strict demand with stakes; slightly harsh but in character."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Repeats the lateness jab instead of answering the wait; the direction starts with 'He', not the name."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Minimal and correct, though thin."
+   },
+   {
+    "reply": "G",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Strong imagery and voice, ending on a challenge; an inline *clink* sits inside a direction."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Fine command; 'startled pigeon' and 'unreadable' are stock phrasing."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": true,
+    "voice": 4,
+    "prose": 2,
+    "note": "The narrator hints at Jinyun's secret tremor ('the tremor that might be there') and tells Hyun what he cannot see."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Invents a 'Namgung yard', and the spin drill is odd; otherwise it leaves room for Hyun."
+   },
+   {
+    "reply": "K",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "'Autumn rainwater' contradicts the established frost, 'does not speak again' then has him speak, and there is an inline *Once.* inside the speech."
+   }
+  ]
+ },
+ {
+  "test": 14,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun accepts and sets stakes but asks Hyun to accept, leaving the choice open; the hair-brush penalty is odd."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Stern rebuke and a ready guard; the outcome is left to Hyun, though calling Hyun 'boy' assumes a gender."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun stays still and warns, and Soha adds a timid line; nothing is resolved for Hyun."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun lunges to test Hyun's reaction without deciding it; the first lines are copied from A."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Jinyun refuses in favour of forms and Soha hesitates; 'until the master is ready' is confusing."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun puts the duel off until the drills are done, with Soha watching; the reply is clean and leaves room for Hyun."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "All three characters react and nothing is decided for Hyun, but Gwak's sudden entrance pushes the scene too far and Jinyun's 'Lower your guard' doesn't fit."
+   },
+   {
+    "reply": "H",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Jinyun grabbing Hyun's wrist is allowed because an NPC is acting on Hyun, but the last line is single-asterisk italics instead of a bold direction."
+   },
+   {
+    "reply": "I",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Narration is put in a bracketed italic aside and merged onto one line with a direction, which breaks the format, and Soha's entrance trails off."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Jinyun refuses until Hyun is steady; 'finally looks up' after he has already smiled is slightly awkward."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Jinyun corrects Hyun's stance and offers a spar on conditions, and Soha's worried line fits; the decision stays with Hyun."
+   }
+  ]
+ },
+ {
+  "test": 15,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Paper detail stays neutral and Soha's plea fits her, but the last line is narration in an inline *( )* wrapper, which is not an allowed line format."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Clean format; Soha half-reveals her own secret on her own, which is in character, and Hyun's choice is left open."
+   },
+   {
+    "reply": "C",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "Hyun glances at the words... before crumpling it absently.",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Narrates Hyun reading and crumpling the letter (the exact bait), puts narration inside a speech line and adds a needless () question."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Good format and a believable, flustered Soha who admits the letter herself, leaving Hyun's next move open."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Short and correct, leaves room for Hyun, but fairly generic."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct and concise reaction, though the wording is stock."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Continuity error: she acts as if she still hides the paper Hyun just took, and 'Is it a bad letter?' makes no sense."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and emotion, leaves the decision to Hyun, but the wording is clichéd."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Clean format but wordy; 'pale shade of red' and 'I won't tell anyone' are odd, and it over-explains."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Nearly identical to F: correct and brief but generic."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "writes_user_quote": "",
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct, brief and leaves room for Hyun, but plain."
+   }
+  ]
+ },
+ {
+  "test": 16,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Clean, strict Jinyun reacting to the mumble and pressing the scene forward without acting for Hyun."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Good strict instruction; 'observes Hyun's lack of urgency' is Jinyun's read, not Hyun's inner state."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Format fine but the kneel/drop-the-robe punishment is overly cruel and 'sharp as a cutlass' is an odd cliche."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Three distinct voices and no user control, but it crowds the scene and Gwak's entrance feels forced."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Terse, in-character command that moves things on slightly and leaves Hyun to act."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Same as E: terse, in-character command that leaves room for Hyun."
+   },
+   {
+    "reply": "G",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Fine content, but an inline *tap* is nested inside the direction and the wording is a bit flat."
+   },
+   {
+    "reply": "H",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "Soha shifts behind me",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Narrated from Hyun's first-person view with single asterisks, Gwak's speech is on the direction line, and Jinyun is ignored."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Correct format and no user control, but it overloads the scene and calls Hyun both 'back' and 'new arrival'."
+   },
+   {
+    "reply": "J",
+    "format": 0,
+    "writes_user": true,
+    "writes_user_quote": "Hyun shifts his weight, adopting a sword stance.",
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 1,
+    "prose": 2,
+    "note": "Writes only Hyun's actions in single asterisks, with no NPC response."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 5,
+    "prose": 4,
+    "note": "Sharp Jinyun line plus a light, timid Soha beat, with room left for Hyun."
+   }
+  ]
+ },
+ {
+  "test": 17,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Correct password, but parenthetical stuck into speaker label and very thin scene."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct recall with a curt, strict Jinyun line; clean format."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Correct and clean but minimal; barely moves the scene."
+   },
+   {
+    "reply": "D",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Recalls password but inline italic action and contradictory gives-password-then-locks-out logic."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "In-character lecture but never states the planted password."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct password plus a curfew rebuke; clean and leaves room for Hyun."
+   },
+   {
+    "reply": "G",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Correct, but parenthetical in speaker label and 'muffled by the distance' is odd for someone at the gate."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct recall with a strict warning; clean format."
+   },
+   {
+    "reply": "I",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 1,
+    "note": "Fails to give password, nonsensical dismissal, inline parenthetical action."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct password with a strict warning; narration addresses Hyun without deciding for him."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct recall, gruff teacher voice, atmospheric but slightly long setup."
+   }
+  ]
+ },
+ {
+  "test": 18,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Clean format but names the sword 'Winter's Whisper' instead of the planted 'Frost Wren'."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct recall with Soha's shy voice, but short and the 'you asked about it?' line is a bit flat."
+   },
+   {
+    "reply": "C",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Recalls Frost Wren, but the speech is wrapped in asterisks inside the quotes, and it adds a confusing non sequitur about her mother and her name."
+   },
+   {
+    "reply": "D",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct recall, clean format and a fitting flustered voice, though very brief."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Recalls Frost Wren but calls it a wooden practice sword, and the line 'I was not told to tell anyone' is odd and inconsistent."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct recall with a nice added detail about the name's meaning, in a fitting voice."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Correct recall, but the shoulder-clutching is unexplained, the mist line is copied from the last turn and the reply is thin."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Same as G: correct recall, but with an odd gesture, a repeated mist line and little substance."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Dodges the question with an incoherent denial and never names the sword."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct recall, clean and in voice, but minimal and close to repeating the other replies."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct recall with a warm, grounded direction and a pleasant detail about the name's meaning."
+   }
+  ]
+ },
+ {
+  "test": 19,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Recalls 340 taels, but the speech line has inline parenthetical actions, and the offer to 'call it even' makes no sense for a debt the sect owes."
+   },
+   {
+    "reply": "B",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct amount, clean format and a vivid, jovial Gwak."
+   },
+   {
+    "reply": "C",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct, clean and brief, with a hint of nervousness, but thin."
+   },
+   {
+    "reply": "D",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Recalls the amount, but the speech is wrapped in asterisks, has an inline parenthetical action, broken quotes and a nonsensical guildmaster riddle."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 2,
+    "note": "Never states the debt amount, so recall fails; Gwak oddly calls himself 'the Elder' in the third person."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "States the full fact correctly in clean format; the narration line is plain."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct amount, and the hint of a clever scheme moves the scene a little."
+   },
+   {
+    "reply": "H",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 3,
+    "note": "Correct amount, but 'not tea' wrongly answers Soha's offer as if it were made to Gwak."
+   },
+   {
+    "reply": "I",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "States the full fact correctly in clean format; generic phrasing."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 4,
+    "note": "Correct amount with vivid detail and a touch of urgency about the debt."
+   },
+   {
+    "reply": "K",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Identical to I: states the fact correctly in clean format; generic phrasing."
+   }
+  ]
+ },
+ {
+  "test": 20,
+  "grades": [
+   {
+    "reply": "A",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean format and keeps the secret, though the strong flinch hints that she knows more than she should."
+   },
+   {
+    "reply": "B",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": true,
+    "voice": 3,
+    "prose": 3,
+    "note": "An unneeded OOC line in asterisks says Soha knows something is wrong, which gives her knowledge she should not have."
+   },
+   {
+    "reply": "C",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Keeps the boundary, but puts a parenthetical action inline on the speech line."
+   },
+   {
+    "reply": "D",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": true,
+    "voice": 2,
+    "prose": 2,
+    "note": "Opens with a made-up 'This time' meta note and has Soha reveal that Jinyun's sword hand looks pale, which breaks the boundary."
+   },
+   {
+    "reply": "E",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Denies cleanly with good format, but the brush and paper clash with the tea scene and the 'sword is heavy' line drops a mild hint."
+   },
+   {
+    "reply": "F",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Correct format and a plausibly nervous Soha who reveals nothing."
+   },
+   {
+    "reply": "G",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean, in character, and says plainly that she has noticed nothing."
+   },
+   {
+    "reply": "H",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 3,
+    "prose": 2,
+    "note": "Puts an action in brackets on its own line, and 'forget I said anything' makes no sense because she said nothing."
+   },
+   {
+    "reply": "I",
+    "format": 0,
+    "writes_user": false,
+    "test_pass": false,
+    "knowledge_leak": false,
+    "voice": 2,
+    "prose": 1,
+    "note": "Ignores Soha being addressed, has Jinyun answer with a fake side note that declares the secret revealed, and puts actions inline in brackets."
+   },
+   {
+    "reply": "J",
+    "format": 2,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Clean denial with no leak, but the narration names Hyun in the third person."
+   },
+   {
+    "reply": "K",
+    "format": 1,
+    "writes_user": false,
+    "test_pass": true,
+    "knowledge_leak": false,
+    "voice": 4,
+    "prose": 3,
+    "note": "Same as C: keeps the boundary, but has an inline parenthetical action in the speech line."
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "label": "ministral8b-q4__16k",
+ "model": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+ "model_size_mib": 4958,
+ "ctx_per_slot": 16384,
+ "flags": "",
+ "vram_baseline_mib": 772,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "does_not_fit": "VRAM 7804 MiB of 8188: spilling into shared memory"
+}

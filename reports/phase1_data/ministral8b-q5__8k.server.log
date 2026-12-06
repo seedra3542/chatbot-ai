@@ -1,0 +1,38 @@
+0.00.132.581 I srv  llama_server: initializing ...
+0.00.132.591 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.132.818 I srv  init_listene: The UI is disabled
+0.00.132.822 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.132.933 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.139.101 I srv    load_model: loading model 'D:\_mainProjects\_mimir\models/mistralai_Ministral-3-8B-Instruct-2512-GGUF/Ministral-3-8B-Instruct-2512-Q5_K_M.gguf'
+0.39.408.366 W get_yarn_attn_factor: setting new yarn_attn_factor = 1.0000 (mscale == 1.0, mscale_all_dim = 1.0)
+0.40.252.191 I cmn          init: llama threadpool init, n_threads = 6
+0.40.746.054 I srv    load_model: initializing, n_slots = 2, n_ctx_slot = 8192, kv_unified = 'false'
+0.40.749.135 I srv  server_run_i: model loaded
+0.40.749.235 I srv  server_on_li: listening on http://127.0.0.1:8199
+0.41.664.399 I slot       select: id  0 | task -1 | selected slot by id (0)
+0.41.664.438 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.43.573.466 I slot print_timing: id  0 | task 0 | prompt eval time =    1711.69 ms /   538 tokens (    3.18 ms per token,   314.31 tokens per second)
+0.43.573.470 I slot print_timing: id  0 | task 0 |        eval time =     197.30 ms /     5 tokens (   49.33 ms per token,    20.27 tokens per second)
+0.43.573.471 I slot print_timing: id  0 | task 0 |       total time =    1908.99 ms /   543 tokens
+0.43.573.472 I slot print_timing: id  0 | task 0 |    graphs reused =          0
+0.43.573.473 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.43.573.515 I slot      release: id  0 | task 0 | stop processing: n_tokens = 542, truncated = 0
+0.43.658.001 I slot       select: id  0 | task -1 | selected slot by id (0)
+0.43.690.624 I slot launch_slot_: id  0 | task 6 | processing task, is_child = 0
+0.49.117.509 I slot print_timing: id  0 | task 6 | prompt processing, n_tokens =   2048, progress = 0.27, t =   5.43 s / 377.38 tokens per second
+0.58.263.717 I slot print_timing: id  0 | task 6 | prompt processing, n_tokens =   4096, progress = 0.54, t =  14.57 s / 281.07 tokens per second
+1.09.653.897 I slot print_timing: id  0 | task 6 | prompt processing, n_tokens =   6144, progress = 0.80, t =  25.96 s / 236.64 tokens per second
+1.30.589.142 I slot print_timing: id  0 | task 6 | prompt eval time =   39399.69 ms /  7659 tokens (    5.14 ms per token,   194.39 tokens per second)
+1.30.589.146 I slot print_timing: id  0 | task 6 |        eval time =    7498.80 ms /    34 tokens (  227.24 ms per token,     4.40 tokens per second)
+1.30.589.147 I slot print_timing: id  0 | task 6 |       total time =   46898.49 ms /  7693 tokens
+1.30.589.148 I slot print_timing: id  0 | task 6 |    graphs reused =          0
+1.30.589.149 I slot print_timing: id  0 | task 6 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.30.589.503 I slot      release: id  0 | task 6 | stop processing: n_tokens = 7696, truncated = 0
+1.30.649.292 I slot       select: id  0 | task -1 | selected slot by id (0)
+1.30.649.482 I slot launch_slot_: id  0 | task 44 | processing task, is_child = 0
+1.39.990.944 I slot print_timing: id  0 | task 44 | prompt eval time =     132.86 ms /    10 tokens (   13.29 ms per token,    75.27 tokens per second)
+1.39.990.949 I slot print_timing: id  0 | task 44 |        eval time =    9208.58 ms /    41 tokens (  230.21 ms per token,     4.34 tokens per second)
+1.39.990.950 I slot print_timing: id  0 | task 44 |       total time =    9341.43 ms /    51 tokens
+1.39.990.951 I slot print_timing: id  0 | task 44 |    graphs reused =          0
+1.39.990.952 I slot print_timing: id  0 | task 44 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.39.991.180 I slot      release: id  0 | task 44 | stop processing: n_tokens = 7746, truncated = 0

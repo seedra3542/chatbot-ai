@@ -1,0 +1,13 @@
+=== qwen9b-q5__16k
+Traceback (most recent call last):
+  File "D:\_mainProjects\_mimir\tests\phase1\bench.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "D:\_mainProjects\_mimir\tests\phase1\bench.py", line 245, in main
+    p, args = start_server(a.model, a.ctx, a.flags, log_path)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\_mainProjects\_mimir\tests\phase1\bench.py", line 215, in start_server
+    raise RuntimeError("server did not become healthy")
+RuntimeError: server did not become healthy
+=== qwen9b-q5__8k
+[qwen9b-q5__8k] loaded: {'system_ram_drop_mib': 7055, 'rss_mib': 4580, 'private_mib': 6734, 'peak_wset_mib': 5740} vram+1213 MiB

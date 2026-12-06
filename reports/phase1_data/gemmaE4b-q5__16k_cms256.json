@@ -1,0 +1,83 @@
+{
+ "label": "gemmaE4b-q5__16k_cms256",
+ "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+ "model_size_mib": 5227,
+ "ctx_per_slot": 16384,
+ "flags": "-cms 256",
+ "vram_baseline_mib": 423,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q5_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 32768 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui -cms 256",
+ "mem_loaded": {
+  "system_ram_drop_mib": 3024,
+  "rss_mib": 2933,
+  "private_mib": 7284,
+  "peak_wset_mib": 2933
+ },
+ "vram_loaded_mib": 4220,
+ "cache": {
+  "turns": [
+   {
+    "turn": 1,
+    "cache_n": 1,
+    "prompt_n": 6703,
+    "prompt_ms": 4466.001,
+    "ttft_s": 4.925092499999664
+   },
+   {
+    "turn": 2,
+    "cache_n": 6757,
+    "prompt_n": 22,
+    "prompt_ms": 164.249,
+    "ttft_s": 0.5993422999999893
+   },
+   {
+    "turn": 3,
+    "cache_n": 6810,
+    "prompt_n": 22,
+    "prompt_ms": 80.622,
+    "ttft_s": 0.5351108000004388
+   },
+   {
+    "turn": 4,
+    "cache_n": 6863,
+    "prompt_n": 18,
+    "prompt_ms": 116.682,
+    "ttft_s": 0.6030774999999267
+   },
+   {
+    "turn": 5,
+    "cache_n": 6918,
+    "prompt_n": 18,
+    "prompt_ms": 80.647,
+    "ttft_s": 0.5540912999995271
+   }
+  ],
+  "regenerate": {
+   "cache_n": 6935,
+   "prompt_n": 1,
+   "ttft_s": 0.5339943999997558
+  },
+  "edit_old": {
+   "edited_index": 200,
+   "of": 212,
+   "cache_n": 6607,
+   "prompt_n": 332,
+   "ttft_s": 0.6877220999995188,
+   "tokens_after_edit_est": 361
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 3775,
+  "rss_mib": 3765,
+  "private_mib": 8122,
+  "peak_wset_mib": 3861
+ },
+ "vram_after_mib": 4246
+}

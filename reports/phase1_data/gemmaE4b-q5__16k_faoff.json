@@ -1,0 +1,45 @@
+{
+ "label": "gemmaE4b-q5__16k_faoff",
+ "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+ "model_size_mib": 5227,
+ "ctx_per_slot": 16384,
+ "flags": "-fa off",
+ "vram_baseline_mib": 499,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "top_k": 0,
+  "repeat_penalty": 1.0,
+  "seed": 42
+ },
+ "server_args": "-m D:\\_mainProjects\\_mimir\\models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q5_K_M.gguf --host 127.0.0.1 --port 8199 -np 2 -c 32768 --no-kv-unified -ngl all --fit off --no-mmproj --reasoning off --reasoning-budget 0 --cache-ram 2048 --load-mode none --metrics --no-webui -fa off",
+ "mem_loaded": {
+  "system_ram_drop_mib": 2979,
+  "rss_mib": 2935,
+  "private_mib": 7592,
+  "peak_wset_mib": 2935
+ },
+ "vram_loaded_mib": 4497,
+ "context": {
+  "16384": {
+   "prompt_tokens": 15765,
+   "cold_ttft_s": 6.359580000000278,
+   "cold_prompt_tps": 4061.2160564881046,
+   "gen_tps": 40.781838827624085,
+   "warm_ttft_s": 2.8042500000001382,
+   "warm_cache_n": 15797,
+   "warm_prompt_n": 17,
+   "warm_gen_tps": 37.37879281966279,
+   "recall_ok": true,
+   "reply": "**Soha turns, surprised by the directness of the question.**\nSoha: \"It is called Frost Wren... My grandmother gave it to me...\""
+  }
+ },
+ "mem_after": {
+  "system_ram_drop_mib": 3507,
+  "rss_mib": 3464,
+  "private_mib": 8264,
+  "peak_wset_mib": 3465
+ },
+ "vram_after_mib": 4641
+}

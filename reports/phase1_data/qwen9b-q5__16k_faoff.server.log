@@ -1,0 +1,10 @@
+0.00.158.321 I srv  llama_server: initializing ...
+0.00.158.346 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.158.804 I srv  init_listene: The UI is disabled
+0.00.158.815 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.159.102 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.172.214 I srv    load_model: loading model 'D:\_mainProjects\_mimir\models/unsloth_Qwen3.5-9B-GGUF/Qwen3.5-9B-Q5_K_M.gguf'
+0.05.059.324 I cmn          init: llama threadpool init, n_threads = 6
+0.05.372.519 I srv    load_model: initializing, n_slots = 2, n_ctx_slot = 16384, kv_unified = 'false'
+0.05.376.717 I srv  server_run_i: model loaded
+0.05.376.821 I srv  server_on_li: listening on http://127.0.0.1:8199
