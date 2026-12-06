@@ -48,6 +48,7 @@ class Session:
         self.q = cfg.get("quality", {})
         self.fresh_notes = set()              # notes not yet shown in a story reply
         self.focus = []                       # characters the player is currently talking to (story mode)
+        self.length_profile = "normal"        # "normal" or "short" (Phase 4 adds the control)
 
     # ------------------------------------------------------------------ helpers
     def speakers(self):
@@ -69,14 +70,31 @@ class Session:
         in the prompt, e.g. '[Hyun]\\n*I turn to Soha*\\n"Are you hurt?"'), self.story.mode ("character" or "story").
         Must never return an empty dict.
         """
+        return self.speaker_plan(newest)[0]
+
+    def speaker_plan(self, newest):
+        """Returns (allowed, leads, max_speakers).
+        Short story replies: only 1-2 chosen characters may speak (capped). Normal (long) story replies: everyone
+        present may speak, the chosen 1-2 lead, and there is no cap - long scenes may need everyone."""
         present = self.speakers()
         if self.story.mode == "character" or not self.q.get("speaker_select") or len(present) <= 1:
-            return present
+            return present, [], None
         player_text = newest.split("\n", 1)[-1]  # drop the "[Hyun]" label
         chosen, self.focus = variety.choose_speakers(self.present, self.chars, self.story, player_text,
-                                                     self.recent_speakers(), self.rng, self.q.get("max_speakers", 2),
-                                                     focus=self.focus)
-        return {self.chars[i].short_name: i for i in chosen} or present
+                                                     self.recent_speakers(), self.rng, 2, focus=self.focus)
+        chosen_names = [self.chars[i].short_name for i in chosen]
+        if self.length_profile == "short":
+            cap = self.q.get("max_speakers_short", 2)
+            return ({n: self.speakers()[n] for n in chosen_names} or present), [], cap
+        return present, chosen_names, None
+
+    def length(self, side_note=False):
+        """Length settings for the next reply: mode (character/story) x profile (normal/short)."""
+        L = self.cfg["length"]
+        if side_note:
+            return {"min_lines": 1, **L["side_note"]}
+        mode = "story" if self.story.mode == "story" else "character"
+        return L[mode][self.length_profile]
 
     def minors_present(self):
         return bool(self.builder.minors(self.present))
@@ -196,29 +214,32 @@ class Session:
         recent = [t.text for t in self.history[-4:]] + [newest]
         lore = match_lore(self.story, recent)
         q = self.q
-        speakers = self.allowed_speakers(newest)
-        story_mode = self.story.mode == "story" and len(self.present) > 1
+        length = self.length()
+        allowed, leads, cap = self.speaker_plan(newest)
+        restricted = cap is not None
         model_texts = [t.text for t in self.history if t.role == "model"]
         avoid = (variety.overused_phrases(model_texts, names=[c.short_name for c in self.chars.values()])
                  if q.get("avoid_phrases") else [])
         part4 = self.builder.part4(present_ids=self.present, side_notes=self.side_notes, once_notes=meta["once"],
                                    retrieved_lore=lore, cut_off=meta["cut_off"], extra=meta["extra"],
                                    fresh_notes=self.fresh_notes if q.get("note_reminder") else (),
-                                   speakers=list(speakers) if (story_mode and q.get("speaker_select")) else None,
+                                   speakers=list(allowed) if restricted else None, leads=leads or None,
                                    avoid=avoid, shape_hint=variety.shape_hint(model_texts) if q.get("shape_hint") else "",
-                                   emotion_cue=bool(q.get("emotion_hint")))
+                                   emotion_cue=bool(q.get("emotion_hint")), length=length)
         prompt_newest = newest
         if q.get("note_reminder") and (self.side_notes or meta["once"]):
             prompt_newest += "\n\n[Reminder: follow the side notes: " + "; ".join(self.side_notes + meta["once"]) + "]"
         bp = self.builder.build(history=self.history, history_start=self.history_start, present_ids=self.present,
-                                part4=part4, newest=prompt_newest, summary=self.summary, keep_state=self.keep_state)
-        validator = LineValidator(speakers=speakers, player_name=self.player.name,
+                                part4=part4, newest=prompt_newest, summary=self.summary, keep_state=self.keep_state,
+                                reply_budget=length["max_reply_tokens"])
+        validator = LineValidator(speakers=allowed, player_name=self.player.name,
                                   minors_present=self.minors_present(), recent_lines=self.recent_model_lines(),
-                                  max_speakers=q.get("max_speakers") if (story_mode and q.get("speaker_select")) else None)
+                                  max_speakers=cap, no_short_runs=length.get("min_lines", 1) >= 8)
         blocks = []
         stats = {"parts": bp.parts, "trimmed": bp.trimmed, "warnings": bp.warnings, "avoid": avoid,
-                 "allowed_speakers": sorted(validator.speakers)}
-        for ev in self._generate(bp.text, validator, stats, side_note_only=False):
+                 "allowed_speakers": sorted(validator.speakers), "leads": leads, "length": dict(length),
+                 "history_budget": bp.history_budget}
+        for ev in self._generate(bp.text, validator, stats, length=length):
             if ev.kind == "line":
                 blocks.append(ev.block)
             if ev.kind != "noop":
@@ -248,36 +269,40 @@ class Session:
                    "Do not continue the story. Reply with exactly one short line in round brackets, out of character, "
                    "saying plainly what will change.")
         bp = self.builder.build(history=self.history, history_start=self.history_start, present_ids=self.present,
-                                part4=part4, newest=ask, summary=self.summary, keep_state=self.keep_state)
+                                part4=part4, newest=ask, summary=self.summary, keep_state=self.keep_state,
+                                reply_budget=self.length(side_note=True)["max_reply_tokens"])
         validator = LineValidator(speakers={}, player_name=self.player.name, minors_present=self.minors_present(),
                                   side_note_only=True)
         stats = {"parts": bp.parts, "side_note_only": True, "trimmed": False}
         for m in command_msgs:
             yield _note(m)
-        for ev in self._generate(bp.text, validator, stats, side_note_only=True):
+        for ev in self._generate(bp.text, validator, stats, side_note_only=True, length=self.length(side_note=True)):
             if ev.kind != "noop":
                 yield ev
         self.last_stats = stats
         yield Event("done", stats=stats)
 
     # ------------------------------------------------------------------ generation with line checks
-    def _generate(self, prompt, validator, stats, side_note_only):
+    def _generate(self, prompt, validator, stats, side_note_only=False, length=None):
         out = self.cfg["output"]
-        max_lines = 1 if side_note_only else out["max_lines"]
+        length = length or self.length(side_note=side_note_only)
+        max_lines, min_lines = length["max_lines"], length.get("min_lines", 1)
         sampling = dict(self.cfg["sampling"])
         accepted = []
-        failures = 0
-        budget = out["max_reply_tokens"]
-        stats.update({"attempts": 0, "rejected": [], "requests": []})
+        failures, in_a_row = 0, 0
+        budget = length["max_reply_tokens"]
+        stats.update({"attempts": 0, "rejected": [], "requests": [], "tokens": 0})
         t0 = time.perf_counter()
         error = None
         while len(accepted) < max_lines:
             if budget <= 20:
+                stats["stopped"] = "token budget used up"
                 break
             prefix = prompt + "".join(l + "\n" for l in accepted)
-            grammar = build_grammar(validator.speakers, max_lines - len(accepted), side_note_only) \
-                if out["use_grammar"] else None
+            grammar = build_grammar(validator.speakers, max_lines - len(accepted), side_note_only,
+                                    min_lines=max(1, min_lines - len(accepted))) if out["use_grammar"] else None
             stats["attempts"] += 1
+            accepted_before = len(accepted)
             buf, pieces = "", 0
             failed, finished, final = "", False, None
             try:
@@ -322,7 +347,9 @@ class Session:
                 tm = final.get("timings", {})
                 stats["requests"].append({k: tm.get(k) for k in ("cache_n", "prompt_n", "prompt_ms", "predicted_n",
                                                                   "predicted_per_second")})
-                budget -= tm.get("predicted_n") or pieces
+                used = tm.get("predicted_n") or pieces
+                budget -= used
+                stats["tokens"] += used
                 tail = buf.strip()
                 if tail and final.get("stop_type") == "limit":
                     failed = "cut off by the token limit"
@@ -342,14 +369,17 @@ class Session:
                     failed = "empty reply"
             else:
                 budget -= pieces  # abandoned or dropped attempt: its tokens still count
+                stats["tokens"] += pieces
                 if not failed and not finished:
                     failed = "the stream ended without finishing"
             if finished:
                 break
             if failed:
                 failures += 1
+                in_a_row = 1 if len(accepted) > accepted_before else in_a_row + 1
                 stats.setdefault("failures", []).append(failed)
-                if failures > out["max_line_retries"]:
+                if in_a_row >= out["max_consecutive_failures"] or failures >= out["max_failures_per_reply"]:
+                    stats["stopped"] = "too many failed lines"
                     break
         if not accepted:
             error = error or ("(Mimir could not write a reply that follows the rules. Try /regen, or rephrase "

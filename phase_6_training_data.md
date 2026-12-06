@@ -9,6 +9,13 @@ First use the finished engine to find where the base model actually fails. Aim t
 ## Format
 Build every sample with the same prompt builder and chat template as the live engine (`PROMPT_FORMAT.md`).
 
+## Reply length (must match the engine)
+A "line" is one direction (`**...**`) or one line of speech (`Name: "..."`). Training replies follow the same targets as `config.toml` `[length.*]` and `PROMPT_FORMAT.md`:
+- Character mode, normal: 10-15 lines. Story mode, normal: 50-60 lines. Short: character 3-5, story 8-12. Side-note-only: one `()` line
+- The prompt for each sample includes the same `Length:` line in part 4 as the live engine
+- Long story replies follow the scene beats in `PROMPT_FORMAT.md` (react to the player, characters among themselves, something happens, reactions, end where the player can respond), with about one narration line per two speech lines
+- Reject samples that pad: runs of one-word lines, repeated phrases, summaries, or the scene waiting for the player in the middle
+
 ## Cover
 - Character and Story modes, 2-5 distinct voices
 - Persistent and one-off side notes, and short `()` questions

@@ -3,8 +3,14 @@
 Build the server only, **not the app**.
 
 ## API (document in `API.md`)
-- Versioned paths (`/v1/`), consistent errors, paged chat history
-- Characters, players, stories, lorebooks, images, chats, memories, side notes, ratings and all controls
+Read `reference/OOC_REFERENCE.md`. The phone app (Phase 9) is built only from this API.
+- Versioned paths (`/v1/`), consistent errors, paged lists and chat history
+- **Titles:** characters, stories, personas and lorebooks: create, read, edit, duplicate, archive, restore, delete, import and export, with tags, drafts and starting scenarios
+- **Pictures:** upload and fetch avatars, covers and expressions, with thumbnails
+- **Library:** recently played, my titles, search by name, description and tags, recent searches, favorites, drafts
+- **History:** chats with title, cover, last message preview and time, and continue or start a new chat from a title
+- **Chats:** messages, streaming replies, every message action from Phase 4, status line and info card data, speaker images
+- **Settings:** per chat and defaults for new chats, my slash commands, user notes, memories, side notes, ratings, and the `innocence` toggle (never the 18+ flag, which only the PC can set)
 - Status endpoint: loading, ready, busy, error
 - Streaming replies with event IDs, so a dropped phone can resume
 - If the phone disconnects, finish and save the reply

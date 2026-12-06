@@ -19,6 +19,7 @@ This replaces every earlier Mimir file. Delete the old copies so they don't get 
 | 6 Training data | Clean data in Mimir's exact format |
 | 7 Training | The fine-tuned Mimir |
 | 8 Quality | Testing, tuning, comparison with OOC |
+| 9 Phone app | Play from your phone, based on the OOC screenshots |
 
 Training comes late on purpose: it must use the same prompt format as the finished engine.
 
@@ -29,4 +30,4 @@ Training comes late on purpose: it must use the same prompt format as the finish
 - A decision on paid cloud training, if your GPU can't do it
 - Tailscale on your PC and phone (Phase 5)
 
-The phone app is not included. It will be designed from your OOC screenshots.
+The OOC screenshots are in `reference/ooc/`, explained in `reference/OOC_REFERENCE.md`. The phone app is Phase 9.

@@ -53,5 +53,10 @@ Report: `reports/phase_2.md`. Samples: `reports/phase2_samples.md`. Prompt contr
 - Server refusals (HTTP 4xx) are no longer retried and are reported clearly
 - Still weak: emotion (middling, grief scenes weakest), repetition 3/5, continuity slips (need Phase 3 state)
 
+### Longer replies (2026-12-06): built, retest FAILED
+- Mode-dependent reply lengths (character 10-15, story 50+), whole 16k slot for the prompt, grammar-enforced line counts, scene beats, new padding and meta-text checks, retry policy for long replies, `/length short|normal`. Targets recorded in CLAUDE.md, PROMPT_FORMAT.md, phase_6_training_data.md
+- Retest (`reports/phase_2.md` last section): length, first line (under 1.1 s), knowledge leaks, errors and cancellation pass. **Repetition (4-5 of 5), padding (21-27% of lines, including the model's planning notes leaking into story replies) and writing my character in character mode (6.9%) fail**
+- Phase 3 not started, as instructed. Options in the report; waiting for a decision
+
 ### Next
-- Phase 3: memory (`phase_3_memory.md`)
+- Decide how to handle long replies (report options 1-4), then Phase 3: memory (`phase_3_memory.md`)

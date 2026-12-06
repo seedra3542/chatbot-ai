@@ -1,0 +1,335 @@
+{
+ "input": "*I join the line next to Soha* Morning, everyone. Is it true there's news about the tournament?",
+ "regen": false,
+ "lines": [
+  {
+   "type": "direction",
+   "text": "The cool, damp air of the compound settles around them.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother... good morning.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hohoho! Look who decided to grace us with his presence! Morning to you too, little one!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun remains perfectly still, his grey robes blending with the morning mist.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Quiet.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Soha glances nervously towards Jinyun, fiddling with the wrap on her shoulder.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Senior brother... you mean the Spring Tournament? I-I heard something, but I wasn't sure...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Tournament, you say? Ah, the grand affair in Hefei! Such a splendid occasion for the Namgung name to shine, wouldn't you agree?",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Gwak leans in conspiratorially, tapping a thick finger against his ledger.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Though, naturally, the entrance is reserved for the Inner Circle, little one. A matter of pedigree, you see.",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Focus. Not gossip.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "A sudden, sharp gust of wind whips through the courtyard, scattering a few fallen leaves.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The sky, previously overcast, darkens further, mirroring the mood.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Oh... the weather is turning quite cold this morning...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Cold? Bah! A little chill sharpens the spirit, wouldn't you say? Perfect for a good, robust accounting session!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun finally shifts, his gaze locking onto the ground before him.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "The tournament matters only to those who can compete.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Soha shrinks slightly, her anxious energy spiking at Jinyun's stern tone.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "But... senior brother, even outer disciples sometimes hear whispers of... opportunities...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Opportunities always come with a price, little one. And prices, my dear Soha, are written in silver!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun lets out a short, almost inaudible sigh.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Training. Now. All of you.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The silence that follows is heavy, broken only by the relentless drumming of the rain beginning to fall again.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Soha. Your shoulder. Can you execute the basic defensive posture without strain?",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Y-yes, Master Jinyun. I... I think so.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "By the Ancestors, such strictness! A bit of encouragement wouldn't hurt, Jinyun! A small stipend for the trainees!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Silence, Elder.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "He turns his attention back to Soha, his expression unreadable.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Begin.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "(What does Hyun do?)",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The rain continues to patter steadily onto the stone courtyard.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Senior brother...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hoho! Let's see if we can get a good practice in before this downpour truly sets in!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Move.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The air feels thick with unspoken expectations.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "I-I will try my best, Master Jinyun.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "A commendable effort, I'm sure! For the sake of the treasury, of course!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Enough preamble.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun stares pointedly at the spot where Hyun stands.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Hyun. Your stance.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Just get moving, little one! The silver doesn't count itself!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Stance.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "(How does Hyun respond?)",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The persistent drumming of rain is the loudest sound.",
+   "name": "",
+   "character_id": ""
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "parts": {
+   "part1_rules_story_cast_profile": 941,
+   "part2_cards_lore_summary": 532,
+   "part3_history": 60,
+   "part4_state": 348,
+   "part5_message": 32,
+   "total": 1933
+  },
+  "trimmed": false,
+  "warnings": [],
+  "avoid": [],
+  "allowed_speakers": [
+   "Gwak",
+   "Jinyun",
+   "Soha"
+  ],
+  "leads": [
+   "Soha",
+   "Gwak"
+  ],
+  "length": {
+   "target": "50 to 60",
+   "min_lines": 45,
+   "max_lines": 66,
+   "max_reply_tokens": 2200
+  },
+  "history_budget": 12001,
+  "attempts": 3,
+  "rejected": [
+   {
+    "line": "Jinyun: \"The tournament is distant. Practice is now. Jinyun: \"",
+    "reason": "format: a speaker label inside the speech"
+   },
+   {
+    "line": "**(What does Hyun do?)**",
+    "reason": "repeats a line from this reply"
+   }
+  ],
+  "requests": [
+   {
+    "cache_n": 2652,
+    "prompt_n": 1,
+    "prompt_ms": 28.495,
+    "predicted_n": 59,
+    "predicted_per_second": 42.290358308706494
+   }
+  ],
+  "tokens": 811,
+  "first_line_s": 0.9162615999994159,
+  "failures": [
+   "rejected",
+   "rejected"
+  ],
+  "total_s": 19.33942819999902,
+  "lines": 45
+ },
+ "wall_s": 19.41454309999972
+}

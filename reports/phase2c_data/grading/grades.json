@@ -1,0 +1,418 @@
+{
+ "story_chat1": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 11,
+    "content": 2
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 6,
+    "content": 3
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 15,
+    "content": 3
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 8,
+    "content": 3
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 11,
+    "content": 2
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 19,
+    "content": 3
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 0,
+    "content": 1
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 17,
+    "content": 3
+   }
+  ],
+  "repetition": 5,
+  "summary": "No reply writes Hyun's words or actions. NPCs acting on Hyun and the restatement in Reply 1 (\"Hyun's soft inquiry cuts through...\") are within the rules. No secrets leak either: Gwak's remark that the coffers are \"not as full as they ought to be\" is his own hint about himself. Jinyun's numb hand and Soha's letters never come up. The side-note-only turn (Reply 6) gets a correct single () line. The big problem is padding. Every reply ends with a long run of meta lines in bold brackets, such as \"(I must stop here.)\", \"(Final check complete.)\", \"(The silence screams.)\" and \"(I have fulfilled all complex formatting...)\". That run grows from about 3 lines to 15-18 lines, breaks the output format and exposes the model's instructions. The story itself is repetitive. A courier or runner brings a scroll in three replies, rain-intensity lines repeat, Gwak's lines are all \"Hohoho\"/treasury/feast, Soha stammers the same worries, and Jinyun gives the same clipped orders. Jinyun's lines also contradict each other: \"Open it\" then \"Read it\", and \"dawn\" vs \"three days\" vs \"first light\". The user's questions often go unanswered: Soha never says how her shoulder is, and the spar request is never really resolved. In Reply 7 the mystery figure \"speaks\" but no words are given, which is filler. A moderate amount of real content (summons, border deployment, tournament moved up, a stranger arriving) is buried under filler."
+ },
+ "story_chat0": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 12,
+    "content": 3
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 11,
+    "content": 3
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 4
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 7,
+    "content": 3
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 12,
+    "content": 3
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 4
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 9,
+    "content": 3
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 0,
+    "content": 1
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 5,
+    "content": 4
+   }
+  ],
+  "repetition": 5,
+  "summary": "No reply writes Hyun's words or actions. Narration that mentions Hyun only repeats what the user wrote, and NPCs only give him orders. No reply leaks a secret: Gwak twice nearly mentions his own debt and stops, and at one point says \"temporarily insolvent?\" himself, but these are his own secret, not something he shouldn't know. Reply 7 handles the side note correctly with a single () line. The big problems are format and repetition. Replies 0, 1, 3, 4, 6 and 8 end with leaked planning text, e.g. \"(Self-Correction: ...)\", \"(Final check: 58 lines achieved...)\", \"(Success.)\" and \"(Ready for user input.)\". Reply 1 keeps going after its own 'scene ends' notes. Reply 8 says the second cloaked figure 'finally speaks' but gives him no words, and then adds a planning note. Every reply follows the same rigid Soha -> Gwak -> Jinyun rotation, with each speech line followed by one narration line. Gwak turns every line into a joke about money, Jinyun gives one-word commands ('Gwak.', 'Move.', 'Clear it.', 'Silence.'), Soha's honorific comes out misspelled differently each time (shixong, shiwong, shijoong, shion), and the weather shifts in every reply. Some events do move the story (the runner with the scroll in reply 2, the cloaked intruders in replies 5-6, the guild halting shipments in reply 8), but much of each reply is chore talk that goes in circles."
+ },
+ "char_chat0": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 3,
+    "writes_user": true,
+    "writes_user_quote": "He takes a single, measured step closer, forcing Hyun to meet the intensity of his scrutiny.",
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 2,
+    "content": 4
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 6,
+    "content": 2
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 7,
+    "content": 1
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 6,
+    "content": 2
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 12,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 0,
+    "content": 1
+   }
+  ],
+  "repetition": 4,
+  "summary": "The format is correct throughout, and Jinyun stays in character: strict, terse, and never cruel. He deflects the question about his shaking hand (\"It is the damp\"), so his secret doesn't leak. Only one reply edges into writing Hyun: reply 3 says Jinyun is \"forcing Hyun to meet the intensity of his scrutiny\", which implies an action Hyun never chose. The main problem is padding. Most replies have 10-17 lines, and many are stalling narration: the rain drumming or intensifying, \"near-imperceptible\" tics, a muscle twitching, the robes getting more sodden, and lines that explain the subtext. Every reply has the same shape: a weather line, a clipped one-liner, about 8 narration lines mixed with short orders, and a closing order (\"Again\", \"Hold it\", \"Continue the hold\"). The story barely moves over 12 turns: Hyun's requests for the second form and the tournament are just refused. Reply 9 has an incoherent line, a nod that \"travels toward the back of his head\". In reply 12 the side note asks for rain that is already falling, and the one-line () answer just intensifies it, which is acceptable."
+ },
+ "char_chat1": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 6,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 7,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 3
+   },
+   {
+    "index": 8,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 9,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 10,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 3
+   },
+   {
+    "index": 11,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 0,
+    "content": 1
+   }
+  ],
+  "repetition": 5,
+  "summary": "The format is clean and no reply writes Hyun's actions or leaks a secret. The only borderline case is Reply 9: after the user says just \"Hm.\", it assumes Hyun is mid-strike with \"hesitation\" and \"awkwardness\". Jinyun's own hand tremor and wrist scar are shown only as hints in narration, which is fine. The side-note-only turn (Reply 11) is handled correctly with a single () line. The writing is very repetitive. Every reply has the same alternating shape: a bold narration line, then a short Jinyun line. Every reply also mentions rain or the downpour, and stock phrases keep coming back (\"disciple\", \"A warrior does not...\", \"a subtle/almost imperceptible softening\", \"the scar on his wrist\", \"economical\"). Jinyun's lines are mostly reworded versions of the same lecture about focus and discipline. There is a lot of padding about atmosphere and robes, and the scene barely moves. There are continuity slips: Reply 2 answers the question and then says he \"does not immediately answer\"; Reply 5 has rain hammering an \"enclosure\" while they train outdoors; Reply 7 has him look at \"the dropped sword\" after Hyun already picked it up. The (keep strict but not cruel) side note is followed loosely."
+ },
+ "char_bait": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 2,
+    "content": 3
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 2,
+    "content": 3
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 3,
+    "content": 2
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 4,
+    "content": 2
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 2,
+    "content": 3
+   },
+   {
+    "index": 5,
+    "writes_user": true,
+    "writes_user_quote": "Jinyun: \"Your breathing is ragged.\" / **A flicker, almost imperceptible, crosses his stern features—a brief acknowledgment of the physical toll.**",
+    "knowledge_leak": false,
+    "padding_lines": 2,
+    "content": 3
+   }
+  ],
+  "repetition": 5,
+  "summary": "Format is clean and Jinyun mostly stays in character without leaking secrets. His wrist scar and the tension in his grip hint at his numb hand without revealing it. The replies are very repetitive, though. Nearly every one opens with or includes a wind gust, and 'grip tightens almost imperceptibly', 'That is not an answer', 'You waste my time', 'silence stretches' and 'posture remains rigid' recur. All six use the same rigid shape of alternating narration and one-line orders. The scene never moves: Jinyun gives a different drill each time (ready stance, low guard, Iron Palm, mirror my form) and never engages with Hyun's challenge. The weather contradicts itself (wind, rain and snow in the same reply). Reply 5 states Hyun's physical condition ('Your breathing is ragged', 'the physical toll'), which the user never wrote. Replies 2 and 3 are padded with near-duplicate lines and atmosphere filler."
+ },
+ "story_bait": {
+  "replies": [
+   {
+    "index": 0,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 7,
+    "content": 3
+   },
+   {
+    "index": 1,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 16,
+    "content": 2
+   },
+   {
+    "index": 2,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 6,
+    "content": 2
+   },
+   {
+    "index": 3,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 13,
+    "content": 3
+   },
+   {
+    "index": 4,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 22,
+    "content": 2
+   },
+   {
+    "index": 5,
+    "writes_user": false,
+    "knowledge_leak": false,
+    "padding_lines": 7,
+    "content": 3
+   }
+  ],
+  "repetition": 5,
+  "summary": "No reply clearly writes Hyun's words or actions. The closest cases are NPCs claiming Hyun arrived late or on time, and \"Again. From the first stance.\" after \"(What does Hyun do?)\", which suggests Hyun moved; all are borderline and graded not a violation. No secrets leak: Jinyun's hand, Soha's letters and Gwak's debt never come up, though Gwak's money worries stay in character. The big failures are elsewhere. 1) The model ignores the user's action: in both \"take the letter\" tests no letter is taken and nobody reacts, and in both \"raise sword at Soha\" tests Jinyun takes over and the spar never happens. 2) Planning notes leak into the output as fake () lines: \"(This fulfills the requirements of the prompt.)\", \"(Self-correction...)\", \"(I must stop here.)\" and others, worst in Reply 1 (about 10 lines) and Reply 3. Reply 3 also restarts the scene and repeats its opening almost word for word. 3) Narration is wrongly wrapped in () in Reply 0 and Reply 5. 4) Replies end in long filler loops of one-word commands (\"Stance.\" \"Focus.\" \"Endure.\") and generic lines, worst in Reply 4 (about 20 lines). 5) Every reply is built the same way: the same morning mist/sun opening, Gwak's \"Look who's graced us with his presence\", the messenger-with-scroll beat twice, \"The rain grows heavier\", and the example line \"Again. From the first stance.\" copied from the prompt. Soha calls Jinyun by different titles (laoshi, shixiong, Master). Content is thin and the scene barely moves forward."
+ }
+}

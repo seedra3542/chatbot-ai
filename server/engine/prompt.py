@@ -27,8 +27,8 @@ Your reply
 - Speech: ShortName: "words" on its own line, using the short names below. Never put actions inside a speech line.
 - Never write {player}'s words, actions, thoughts, feelings or decisions, and never narrate what {player} does next. Characters may act on {player}, but how {player} responds is the user's choice. End where {player} would naturally respond.
 - Only write a line in (round brackets) if you truly must ask the user something out of character.
-- React to what {player} just did, move the scene forward a little, and keep it short: usually 2 to 6 lines.
-- Only characters who would naturally react speak. Often one or two is enough; others can stay silent, act, or leave.
+- React to what {player} just did and move the scene forward, at the length asked for under [Now].
+- Characters speak when the scene gives them a reason. Nobody has to speak every turn; others can stay silent, act, or leave.
 - Keep each character's voice, personality and knowledge separate. A character only knows what they saw, were told, or their card says. Secrets stay secret unless revealed in the story.
 - Characters may disagree, refuse, lie, or dislike {player} if it fits them. They do not exist to please {player}.
 - Vary your openings, phrases and reply shapes. Do not repeat earlier lines.
@@ -95,6 +95,7 @@ class BuiltPrompt:
     parts: dict = field(default_factory=dict)        # name -> token count
     history_start: int = 0
     trimmed: bool = False
+    history_budget: int = 0
     warnings: list = field(default_factory=list)
 
 
@@ -173,13 +174,21 @@ class PromptBuilder:
         return neutralise("\n\n".join(out))
 
     def part4(self, *, present_ids, side_notes, once_notes, retrieved_lore=(), cut_off=False, extra=(),
-              fresh_notes=(), speakers=None, avoid=(), shape_hint="", emotion_cue=False):
+              fresh_notes=(), speakers=None, leads=None, avoid=(), shape_hint="", emotion_cue=False, length=None):
+        """speakers: the only characters allowed to speak (short replies). leads: who responds first (long replies).
+        length: dict from config [length.*] with "target" (e.g. "50 to 60")."""
         names = ", ".join(self.chars[i].short_name for i in present_ids)
-        lines = ["[Now]", f"Present: {names} and {self.player.name}."]
+        pn = self.player.name
+        lines = ["[Now]", f"Present: {names} and {pn}."]
         if speakers:
             silent = [self.chars[i].short_name for i in present_ids if self.chars[i].short_name not in speakers]
             lines.append(f"Speaking in this reply: {', '.join(speakers)}." +
                          (f" {', '.join(silent)} may act in narration or stay silent, but do not speak." if silent else ""))
+        if leads:
+            lines.append(f"{' and '.join(leads)} respond{'s' if len(leads) == 1 else ''} to {pn} first. Other "
+                         f"characters speak only when the scene gives them a reason; nobody has to speak every turn.")
+        if length:
+            lines.append(self.length_line(length, story=len(present_ids) > 1 or self.story.mode == "story"))
         for e in retrieved_lore:
             lines.append(f"Lore: {e.text}" + _known(e, self.chars, self.player))
         if side_notes or once_notes:
@@ -205,6 +214,30 @@ class PromptBuilder:
         lines += list(extra)
         return neutralise("\n".join(lines))
 
+    def length_line(self, length, story):
+        pn = self.player.name
+        lines = length["target"]
+        if story and length.get("min_lines", 0) >= 20:
+            return (f"Length: write a full scene of about {lines} lines, in this order:\n"
+                    f"1. The characters react to what {pn} just did or said.\n"
+                    f"2. They talk and act among themselves: arguments, side conversations, plans, teasing, worries. "
+                    f"This does not need {pn}.\n"
+                    f"3. Something happens around them: a new arrival, news, an accident, a change in weather or mood, "
+                    f"a task to do.\n"
+                    f"4. The characters react to that, each in their own way, and the scene moves on.\n"
+                    f"5. End at a moment where {pn} can respond.\n"
+                    f"Mix narration and dialogue: about one **narration** line for every two speech lines, describing "
+                    f"actions, faces, the surroundings and small events. Every line must add something new: no "
+                    f"padding, no one-word lines in a row, no repeated phrases, no summaries. Never write {pn}'s "
+                    f"words, actions, thoughts or decisions, and never wait for {pn} in the middle of the scene: "
+                    f"keep the other characters busy until the end.")
+        if length.get("min_lines", 0) >= 8:
+            return (f"Length: write about {lines} lines: react to {pn}, then add actions, the surroundings, emotion "
+                    f"shown through behaviour, dialogue, and something that moves the moment forward, ending where "
+                    f"{pn} can respond. Mix narration and dialogue. Every line must add something new: no padding, no "
+                    f"repeated phrases. Never write {pn}'s words, actions, thoughts or decisions.")
+        return f"Length: keep this reply short, about {lines} lines."
+
     def player_message(self, rendered):
         return neutralise(f"[{self.player.name}]\n{rendered}")
 
@@ -221,17 +254,22 @@ class PromptBuilder:
             return f"{t.state}\n\n{t.text}"
         return t.text
 
-    def build(self, *, history, history_start, present_ids, part4, newest, summary="", keep_state=False):
-        """history: list[Turn] (complete user/model pairs). Returns BuiltPrompt with a possibly new history_start."""
+    def build(self, *, history, history_start, present_ids, part4, newest, summary="", keep_state=False,
+              reply_budget=600):
+        """history: list[Turn] (complete user/model pairs). Returns BuiltPrompt with a possibly new history_start.
+        History gets what is left of the context after parts 1, 2, 4, 5, the reply budget and a margin."""
         b = self.cfg["prompt"]
         p1, p2 = self.part1(), self.part2(present_ids, summary)
         bp = BuiltPrompt(text="")
+        fixed = self.count(p1) + self.count(p2) + self.count(part4 or "") + self.count(newest) + 30
+        history_budget = max(500, b["context"] - fixed - reply_budget - b["margin"])
+        bp.history_budget = history_budget
         # Trim history in one large block when it is over budget (keeps the prefix stable for many turns).
         def hist_tokens(start):
             return sum(self.count(self.history_text(t, keep_state)) + 5 for t in history[start:])
         start = history_start
-        if hist_tokens(start) > b["history"]:
-            target = b["history"] * b["history_trim_to"]
+        if hist_tokens(start) > history_budget:
+            target = history_budget * b["history_trim_to"]
             while start < len(history) and hist_tokens(start) > target:
                 start += 2  # whole exchanges (user + model)
             bp.trimmed = True
@@ -251,7 +289,7 @@ class PromptBuilder:
             bp.warnings.append("part 4 is over budget")
         total = sum(bp.parts.values()) + 20
         bp.parts["total"] = total
-        if total + b["reply"] > b["context"]:
+        if total + reply_budget > b["context"]:
             bp.warnings.append(f"prompt ({total} tokens) plus reply budget is over the context budget ({b['context']})")
         return bp
 

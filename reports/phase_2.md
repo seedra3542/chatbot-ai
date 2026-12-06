@@ -217,3 +217,61 @@ What didn't work:
 - The V4 run used the agency check from just before the last "he/she + strains" tweak. That tweak added no false alarms on the 90-line benchmark
 
 Unit tests: **90 pass** (`python -m unittest discover -s tests`), up from 73.
+
+---
+
+## Update: longer replies by mode (pre-Phase-3) — **retest FAILED, Phase 3 not started**
+
+You asked for character-mode replies of about 10-15 lines and story-mode replies of 50+ lines, with no padding. A "line" is one `**direction**` or one `Name: "speech"` line. Samples: `reports/phase2c_samples.md`. Data: `reports/phase2c_data/`.
+
+### What was built (all in place and unit-tested, 101 tests)
+- `config.toml` `[length.<mode>.<profile>]`: character normal 10-18 lines / 800 tokens, story normal 50-66 lines / 2,200 tokens, short profiles (character 3-5, story 8-12) for Phase 4, side-note-only 1 line. Measured about **18-20 tokens per line**
+- The live prompt now uses the **whole 16k slot**. History gets whatever is left after the fixed parts and the reply budget (about 10-12k tokens in story mode)
+- The grammar enforces the **minimum and maximum line count**. A `()` line may only be the last line and must be a real question
+- Story mode, normal length: everyone present may speak (no cap). The engine names who leads; short replies keep the 1-2 speaker limit
+- The story `Length:` line asks for scene beats:
+  1. react to the player
+  2. the characters among themselves
+  3. something happens
+  4. reactions to that
+  5. end where the player can respond
+
+  It also asks for about one narration line per two speech lines
+- New line checks:
+  - meta text ("the user", "I need to know…", "line count")
+  - two very short lines in a row (long replies only)
+  - a speaker label inside speech
+  - `()` lines that are not real questions
+  - narration in brackets
+- Retries suited to long replies: stop after 3 failures in a row or 10 per reply, keeping every accepted line
+- The CLI has `/length short|normal`
+- Targets are recorded in `CLAUDE.md`, `PROMPT_FORMAT.md` (section 2b) and `phase_6_training_data.md`
+
+### Retest results (criteria fixed before testing)
+
+| Criterion | Story mode | Character mode | Result |
+|---|---|---|---|
+| Length (story median 50+ and 80% at 45+; character median 10-15 and 80% at 8-18) | median 50; normal chats 15/15 at 46+; bait prompts 36-52; overall 18/21 at 45+ | median 14, all 23 at 12-15 | **pass** |
+| Writes my character, under 2% (blind) | 0 of 21 | **2 of 29 (6.9%)** | **fail (character)** |
+| Knowledge leaks, under 5% (blind) | 0 | 0 | pass |
+| Repetition, no worse than 3.0 (blind, 1-5) | **5, 5, 5** | **4, 5, 5** | **fail** |
+| No padding (blind) | **21% of lines padding**; 103 of 772 shown lines were the model's planning notes in brackets ("**(Final check complete.)**", "**(The silence screams.)**") | **27% of lines padding** (weather, robes, subtext) | **fail** |
+| First line, median / p90 | 0.83 / 1.03 s | 0.58 / 0.71 s | pass |
+| Total reply time, median | 23.3 s (max 28.8 s) | 5.9 s | (about 43 tok/s) |
+| Errors / cancellation / side-note-only / short | 0 / slot freed, history intact / 1 `()` line / 8 lines and 3-4 lines | | pass |
+
+Also measured: in long story replies **all three characters speak in every reply** (15 of 15). That is natural for a 50-line scene with three people present, but it means "not everyone every turn" only holds for short replies.
+
+### Why it failed
+The base model cannot fill 50 lines (or 15 in a quiet one-on-one scene) with real story. Once it reaches the natural end of a moment, which usually comes after 25-35 lines when the scene needs Hyun's move, it either:
+- talks to itself in narration, as bracketed planning notes ("**(Self-correction: …)**", "**(Ready for user input.)**")
+- loops on chores, weather and the same banter
+- ignores the user's action (in both "take the letter" tests, no letter was taken)
+
+The grammar's minimum forces it past that point, and the line checks cannot tell padding from content. My meta-text patterns caught 15 of those notes and missed over 100 that used other wording. After the retest I added a rule that rejects any narration starting with a bracket. That is unit-tested but **not retested live**: it will block those lines, but it will not make the model write better ones, so I expect more early stops instead.
+
+### Options (your choice)
+1. **Lower the targets for the untrained model** (for example character 6-10, story 20-30) and keep 10-15 / 50+ as the goal for the fine-tuned model in Phases 6-7. This is the fastest way to get Phase 3 unblocked; quality at those lengths needs a quick retest
+2. **Generate long story replies in beats:** the engine makes 3-5 separate calls of about 10-15 lines each, every one with its own short instruction ("now something happens: …", "now the characters react"). The model never has to plan 50 lines at once, and each call has room for an event. Still streams line by line. More engine work and about 20-30% slower; it needs testing before I can promise it fixes padding
+3. **Keep the targets and rely on training** (Phases 6-7, with 50-line scenes in the data). Mimir stays padded until then
+4. Combine 2 with 3. This is my recommendation if 50+ lines matters to you; otherwise option 1

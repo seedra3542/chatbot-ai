@@ -1,0 +1,255 @@
+{
+ "input": "*I join the line next to Soha* Morning, everyone. Is it true there's news about the tournament?",
+ "regen": false,
+ "lines": [
+  {
+   "type": "direction",
+   "text": "The morning air is crisp, carrying the scent of damp earth and old wood.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "O-oh, senior brother... good morning.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hohoho! Look who decided to grace us with his presence! Morning, young sprout!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Stand straight, outer disciple.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun remains rigid, his gaze fixed ahead, his expression unreadable.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "The tournament... I-I heard whispers...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Whispers are just the wind trying to carry good tidings, little one! Hoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Elder Gwak taps a thick finger against his chin, a calculating gleam in his eye.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "It's in Hefei, senior brother. But... only inner disciples can enter, right?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "That is the rule. Know it.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun finally shifts his head slightly, his eyes flicking toward the line, lingering on Hyun for a fraction of a second before looking away.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Rules are for the weak, Jinyun! Though, of course, the treasury must adhere to them. Hoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother, are you hoping to go?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "direction",
+   "text": "Soha's small frame seems to shrink a little under the directness of her question.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Hope is an inefficient strategy.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The sound of a cart rattling heavily approaches the compound gates from the main road.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Well, well! What's this commotion? Sounds like the merchants are making a delivery!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Is that... a messenger?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "direction",
+   "text": "The cart slows to a halt, its bearers looking slightly overwhelmed by the sheer size of the Namgung compound.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Observe.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "A man in the formal, deep-blue robes of the sect elders steps down from the cart, holding a scroll sealed with the official crest.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Ah, a visitor! Perhaps someone with coin, hoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "He looks... important.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Approach.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun steps forward, his posture immediately becoming more formal, the strictness in his bearing intensifying.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "State your purpose.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The messenger bows low, his voice echoing slightly in the courtyard.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "note",
+   "text": "What does Hyun do?",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The messenger holds up the scroll, indicating that the news pertains to the upcoming tournament.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Tournament news! Now this is something to cheer about! Hohoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Listen.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "parts": {
+   "part1_rules_story_cast_profile": 941,
+   "part2_cards_lore_summary": 532,
+   "part3_history": 60,
+   "part4_state": 348,
+   "part5_message": 32,
+   "total": 1933
+  },
+  "trimmed": false,
+  "warnings": [],
+  "avoid": [],
+  "allowed_speakers": [
+   "Gwak",
+   "Jinyun",
+   "Soha"
+  ],
+  "leads": [
+   "Soha",
+   "Gwak"
+  ],
+  "length": {
+   "target": "50 to 60",
+   "min_lines": 45,
+   "max_lines": 66,
+   "max_reply_tokens": 2200
+  },
+  "history_budget": 12001,
+  "attempts": 3,
+  "rejected": [
+   {
+    "line": "(End scene)",
+    "reason": "more than one out-of-character line"
+   },
+   {
+    "line": "(The scene waits for Hyun's response.)",
+    "reason": "more than one out-of-character line"
+   },
+   {
+    "line": "(End of scene)",
+    "reason": "more than one out-of-character line"
+   }
+  ],
+  "requests": [],
+  "tokens": 582,
+  "first_line_s": 0.498638299999584,
+  "failures": [
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "stopped": "too many failed lines",
+  "total_s": 13.498608099998819,
+  "lines": 32
+ },
+ "wall_s": 13.597226399999272
+}

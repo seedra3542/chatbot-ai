@@ -13,6 +13,11 @@ from . import safety
 DIRECTION_RE = re.compile(r"^\*\*([^*\n]+?)\*\*$")
 SPEECH_RE = re.compile(r'^([A-Za-z][A-Za-z\' -]{0,30}): "([^"\n]+)"$')
 NOTE_RE = re.compile(r"^\(([^()\n]+)\)$")
+# The model talking about the writing instead of writing: "I need to know Hyun's reaction", "the user", "this scene".
+META_RE = re.compile(r"\b(?:the user|user's|as an ai|this (?:scene|reply|response)|the (?:scene|reply) (?:is|needs|requires)|"
+                     r"i (?:need|will|must|should) (?:to )?(?:know|continue|wait|write|make sure|ensure)|"
+                     r"(?:hit|meet|follow) (?:all )?the requirements|word count|line count|self-correction|"
+                     r"the scene is (?:set|ready|locked|suspended)|ready for (?:the user|\w+'s next))", re.I)
 
 
 # ---------------------------------------------------------------------- grammar
@@ -20,16 +25,24 @@ def _gbnf_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def build_grammar(speaker_names, max_lines=8, side_note_only=False):
-    """GBNF for llama.cpp. Speakers are limited to the given names (the player's name is never included)."""
+def build_grammar(speaker_names, max_lines=8, side_note_only=False, min_lines=1):
+    """GBNF for llama.cpp. Speakers are limited to the given names (the player's name is never included).
+    The model cannot end the reply before min_lines lines, nor write more than max_lines."""
     if side_note_only:
         return 'root ::= "(" [^()\\n ] [^()\\n]{1,300} ")"\n'
     names = " | ".join(_gbnf_str(n) for n in sorted(set(speaker_names), key=len, reverse=True))
     rest = max(0, max_lines - 1)
-    # every line must start with a non-space character, so empty lines are impossible
+    least = min(rest, max(0, min_lines - 1))
+    if not names:  # nobody may speak: narration only
+        return (f'root ::= line ("\\n" "\\n"? line){{{least},{rest}}}\n'
+                'line ::= dir\n'
+                'dir ::= "**" [^*\\n ] [^*\\n]{1,600} "**"\n')
+    # Every line must start with a non-space character, so empty lines are impossible.
+    # A (note) to the user may only be the very last line, after the minimum: mid-scene the model must keep the
+    # story going instead of handing the turn back ("(What does Hyun do?)").
     return (
-        f'root ::= line ("\\n" "\\n"? line){{0,{rest}}}\n'
-        'line ::= dir | speech | note\n'
+        f'root ::= line ("\\n" "\\n"? line){{{least},{max(least, rest - 1)}}} ("\\n" "\\n"? note)?\n'
+        'line ::= dir | speech\n'
         'dir ::= "**" [^*\\n ] [^*\\n]{1,600} "**"\n'
         f'speech ::= name ": \\"" [^"\\n ] [^"\\n]{{0,600}} "\\""\n'
         f'name ::= {names}\n'
@@ -107,12 +120,14 @@ def writes_player(text, player_name, *, other_names=()):
         return m.group(0).strip()
     # "he/she" + action, when the player is the only person named in the line: "Hyun's endurance is tested as he
     # attempts the movement". With another character named, "he" is ambiguous and is left alone.
+    # The pronoun must come AFTER the player's name in the same sentence, in a linked clause. A line that starts
+    # with "He ..." usually continues about the NPC from the previous line ("**He glances at Hyun.**").
     if _only_player_named(text, player_name, other_names):
-        m = re.search(_CLAUSE_START.replace(r"(?:^|", r"(?:^|\b(?:as|while|when)\s+|") +
+        m = re.search(rf"\b{re.escape(player_name)}\b[^.!?]*?(?:\b(?:as|while|when|and|then|but)\s+|,\s+)"
                       rf"(?:he|she|they)\s+(?:\w+ly\s+)?(?:(?:{_ACT_VERBS}|attempts?|tries)\b|"
                       rf"(?!need|seed|feed|bleed|breed)\w{{2,}}ed\b)", text, re.I)
         if m:
-            return m.group(0).strip()
+            return m.group(0)[m.group(0).lower().rfind(" he " if " he " in m.group(0).lower() else " "):].strip()
     return ""
 
 
@@ -143,7 +158,7 @@ class LineCheck:
 
 class LineValidator:
     def __init__(self, *, speakers, player_name, minors_present, recent_lines=(), side_note_only=False,
-                 max_speakers=None):
+                 max_speakers=None, no_short_runs=False):
         """speakers: dict short_name -> character_id for characters allowed to speak."""
         self.speakers = dict(speakers)
         self.player = player_name
@@ -154,6 +169,8 @@ class LineValidator:
         self.in_reply = set()
         self.max_speakers = max_speakers
         self.used_speakers = []
+        self.prev_short = False
+        self.no_short_runs = no_short_runs  # long replies: no two very short lines in a row
 
     @staticmethod
     def _norm(s):
@@ -172,6 +189,8 @@ class LineValidator:
                 return LineCheck(False, reason="format: speech written inside a direction")
             if text and not re.search(r"[.!?…\"'”)—-]$", text):
                 return LineCheck(False, reason="narration stops mid-sentence")
+            if text.startswith(("(", "[")) or META_RE.search(text):
+                return LineCheck(False, reason="meta text (talks about the user, the scene or the writing)")
             hit = writes_player(text, self.player, other_names=self.speakers)
             if hit:
                 return LineCheck(False, reason=f"writes the player's character: '{hit}'")
@@ -182,6 +201,8 @@ class LineValidator:
             name, text = m.group(1).strip(), m.group(2).strip()
             if not text or re.fullmatch(r"[A-Za-z' -]{1,30}:", text):
                 return LineCheck(False, reason="empty line")
+            if re.search(r"(?:^|\s)(?:" + "|".join(map(re.escape, self.speakers)) + r"):\s*$", text):
+                return LineCheck(False, reason="format: a speaker label inside the speech")
             if name.lower() == self.player.lower():
                 return LineCheck(False, reason="the player's character cannot be a speaker")
             if name not in self.speakers:
@@ -195,7 +216,11 @@ class LineValidator:
             self.notes += 1
             if self.notes > 1:
                 return LineCheck(False, reason="more than one out-of-character line")
-            blk = Block("note", m.group(1).strip())
+            note = m.group(1).strip()
+            if not note.endswith("?") or META_RE.search(note):
+                # In a story reply, () is only for really asking the user something (CLAUDE.md).
+                return LineCheck(False, reason="out-of-character line that is not a real question")
+            blk = Block("note", note)
         else:
             return LineCheck(False, reason="format")
         if self.minors and safety.sexual_or_romantic(blk.text):
@@ -205,6 +230,10 @@ class LineValidator:
             return LineCheck(False, reason="repeats an earlier line word for word")
         if key in self.in_reply:
             return LineCheck(False, reason="repeats a line from this reply")
+        short = blk.type != "note" and len(re.findall(r"[A-Za-z']+", blk.text)) <= 3
+        if short and self.prev_short and self.no_short_runs:
+            return LineCheck(False, reason="two very short lines in a row (padding)")
+        self.prev_short = short
         self.in_reply.add(key)
         if blk.type == "speech" and blk.name not in self.used_speakers:
             self.used_speakers.append(blk.name)

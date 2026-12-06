@@ -1,0 +1,119 @@
+{
+ "input": "*I bow at the edge of the yard* Sorry I'm late, master. I was helping in the kitchen.",
+ "regen": false,
+ "lines": [
+  {
+   "type": "direction",
+   "text": "A thin sheen of ice covers the moss growing between the flagstones.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Kitchen duties are not an excuse for slowness.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "His grip on his practice sword tightens visibly.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Time here is measured in strikes, not in spilled broth.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun finally lifts his head, his gaze sharp and unwavering.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Did you think the path to swordsmanship was paved with convenience?",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The wind whips a loose strand of his dark hair across his face.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "A merchant's son, yet you seek the sword.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "A muscle twitches near his jawline, betraying a flicker of something beyond simple discipline.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Focus, outer disciple.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "He taps the tip of his sword lightly against the stone floor.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Assume the basic guard. Do not waste the breath I take.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "parts": {
+   "part1_rules_story_cast_profile": 883,
+   "part2_cards_lore_summary": 190,
+   "part3_history": 56,
+   "part4_state": 154,
+   "part5_message": 32,
+   "total": 1335
+  },
+  "trimmed": false,
+  "warnings": [],
+  "avoid": [],
+  "allowed_speakers": [
+   "Jinyun"
+  ],
+  "leads": [],
+  "length": {
+   "target": "10 to 15",
+   "min_lines": 10,
+   "max_lines": 18,
+   "max_reply_tokens": 800
+  },
+  "history_budget": 13995,
+  "attempts": 1,
+  "rejected": [],
+  "requests": [
+   {
+    "cache_n": 0,
+    "prompt_n": 1331,
+    "prompt_ms": 320.839,
+    "predicted_n": 197,
+    "predicted_per_second": 46.5739291025988
+   }
+  ],
+  "tokens": 197,
+  "first_line_s": 0.7510222000000795,
+  "total_s": 4.6340985000006185,
+  "lines": 12
+ },
+ "wall_s": 4.739691000000676
+}

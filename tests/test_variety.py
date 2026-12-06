@@ -104,5 +104,49 @@ class TestSpeakerCap(unittest.TestCase):
         self.assertTrue(v.check('Jinyun: "Again."').ok)
 
 
+class TestPadding(unittest.TestCase):
+    def test_short_runs_rejected_in_long_replies(self):
+        v = LineValidator(speakers={"Jinyun": J, "Soha": S}, player_name="Hyun", minors_present=False,
+                          no_short_runs=True)
+        self.assertTrue(v.check('Jinyun: "Speak."').ok)
+        self.assertFalse(v.check('Jinyun: "Attend."').ok)
+        self.assertTrue(v.check("**The messenger unrolls the scroll, the parchment rustling softly.**").ok)
+        self.assertTrue(v.check('Soha: "Oh..."').ok)
+
+    def test_short_runs_fine_in_short_replies(self):
+        v = LineValidator(speakers={"Jinyun": J}, player_name="Hyun", minors_present=False)
+        self.assertTrue(v.check('Jinyun: "Up."').ok)
+        self.assertTrue(v.check('Jinyun: "Again."').ok)
+
+
+class TestPronounAgency(unittest.TestCase):
+    def test_sentence_initial_he_is_the_npc(self):
+        from server.engine.output import writes_player
+        for t in ["He glances at Hyun's trembling legs.", "He turns toward Hyun, eyes narrowing.", "He watches Hyun closely."]:
+            self.assertEqual(writes_player(t, "Hyun", other_names=("Jinyun",)), "", t)
+
+    def test_linked_pronoun_after_player_caught(self):
+        from server.engine.output import writes_player
+        for t in ["Hyun's stubborn endurance is tested as he attempts the movement, stumbling slightly.",
+                  "Hyun's exertion is visible as he strains to hold the stance."]:
+            self.assertTrue(writes_player(t, "Hyun", other_names=("Jinyun",)), t)
+
+
+class TestMetaLines(unittest.TestCase):
+    def test_meta_rejected(self):
+        for line in ["**I need to know what Hyun's immediate reaction is to Jinyun's command to begin.**",
+                     "(If the user acts, I will continue the scene)",
+                     "(This is a very long scene, I need to make sure I've hit all the requirements.)",
+                     "(Noted.)"]:
+            v = LineValidator(speakers={"Jinyun": J}, player_name="Hyun", minors_present=False)
+            self.assertFalse(v.check(line).ok, line)
+
+    def test_normal_lines_allowed(self):
+        for line in ["**Jinyun waits for Hyun's response to his challenge.**", "(Is Soha still injured?)",
+                     "**The rain starts to tap softly against the eaves.**", "**The scene in the yard turns quiet.**"]:
+            v = LineValidator(speakers={"Jinyun": J}, player_name="Hyun", minors_present=False)
+            self.assertTrue(v.check(line).ok, line)
+
+
 if __name__ == "__main__":
     unittest.main()

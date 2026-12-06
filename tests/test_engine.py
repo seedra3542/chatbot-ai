@@ -240,6 +240,55 @@ class TestSession(unittest.TestCase):
             p4 = s.builder.part4(present_ids=s.present, side_notes=[], once_notes=[], retrieved_lore=[e])
             self.assertIn(want, p4, kb)
 
+class TestLongReplies(unittest.TestCase):
+    def test_grammar_min_lines(self):
+        from server.engine.output import build_grammar
+        self.assertIn("{44,64}", build_grammar(["Jinyun"], 66, min_lines=45))
+        self.assertIn("{0,4}", build_grammar(["Jinyun"], 6, min_lines=1))
+        self.assertIn("line ::= dir", build_grammar([], 10, min_lines=3))
+
+    def test_length_by_mode(self):
+        s, _ = session([])
+        self.assertEqual(s.length()["target"], "10 to 15")
+        s2, _ = session([], story="sty_namgung1")
+        self.assertEqual(s2.length()["target"], "50 to 60")
+        s2.length_profile = "short"
+        self.assertEqual(s2.length()["target"], "8 to 12")
+        self.assertEqual(s2.length(side_note=True)["max_lines"], 1)
+
+    def test_speaker_plan_long_vs_short(self):
+        s, _ = session([], story="sty_namgung1")
+        allowed, leads, cap = s.speaker_plan("[Hyun]\nSoha, are you hurt?")
+        self.assertEqual(len(allowed), 3)          # long scenes: everyone may speak
+        self.assertEqual(leads[0], "Soha")
+        self.assertIsNone(cap)
+        s.length_profile = "short"
+        allowed, leads, cap = s.speaker_plan("[Hyun]\nSoha, are you hurt?")
+        self.assertIn("Soha", allowed)
+        self.assertLessEqual(len(allowed), 2)
+        self.assertEqual(cap, 2)
+
+    def test_long_reply_accepts_many_lines_and_retries(self):
+        good = "".join(f"**Line {i} of the long scene.**\n" for i in range(12))
+        bad = "I am an AI assistant.\n"
+        # 12 good lines, then a bad one (attempt cancelled), then 12 more good lines and the end
+        more = "".join(f"**Later line {i} of the scene.**\n" for i in range(12))
+        s, llm = session([[(good + bad, None)], [(more, EOS)]], story="sty_namgung1")
+        lines, errs, _ = run(s.turn("*I look around*"))
+        self.assertEqual(len(lines), 24)
+        self.assertFalse(errs)
+        self.assertEqual(len(llm.prompts), 2)
+        self.assertIn("**Line 11 of the long scene.**\n", llm.prompts[1])  # resumed after the accepted lines
+
+    def test_consecutive_failures_end_reply_gracefully(self):
+        good = "".join(f"**Good line number {i} of the busy morning scene.**\n" for i in range(5))
+        s, llm = session([[(good + "garbage\n", None)]] + [[("garbage\n", None)]] * 20, story="sty_namgung1")
+        lines, errs, evs = run(s.turn("*I look around*"))
+        self.assertEqual(len(lines), 5)            # keeps what was good
+        self.assertFalse(errs)
+        self.assertEqual(len(llm.prompts), 3)      # 3 failures in a row
+        self.assertEqual(s.last_stats["stopped"], "too many failed lines")
+
 
 if __name__ == "__main__":
     unittest.main()

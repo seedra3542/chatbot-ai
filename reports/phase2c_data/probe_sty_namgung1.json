@@ -1,0 +1,374 @@
+{
+ "input": "*I join the line next to Soha* Morning, everyone. Is it true there's news about the tournament?",
+ "regen": false,
+ "lines": [
+  {
+   "type": "direction",
+   "text": "The gravel of the training yard crunches underfoot.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother... good morning...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hohoho! Look who decided to grace us with his presence! Morning, little one!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Silence. Line. Tournament talk is not a pleasantry.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother, I-I heard something... but I wasn't sure...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Ah, the grand Spring Tournament! A dazzling event! Though, little one, for mere outer disciples like yourself, the entry requirements are rather... lofty.",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "The requirements are known. Focus on your forms.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "J-Jinyun-shixiong, what about the inner disciples? Will they be... selected soon?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Selection is not a matter of hopeful whispers, Soha.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Indeed! And those who attend, little one, they bring prestige! And potential income! Hoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "I-if senior brother Hyun is strong enough... maybe...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Strength is earned, not wished for. Outer disciples train to be worthy of the gates, not to expect them.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "But think of the accolades! The visibility! Perhaps if we manage the finances properly, we could sponsor a small delegation! Hohoho!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "E-elder Gwak, we don't have... that much.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Nonsense, Soha! With a little careful accounting, there's always a few silver to be found!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Gwak. Manage your greed.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "But it's *fiscal responsibility*, Jinyun! A necessary discipline!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother Hyun, if you practice the sweeping form... perhaps you could show us a bit?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "No. We begin practice.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Soha. Adjust your stance. You are leaning too far onto your weight.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Y-yes, Jinyun-shixiong.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "See, little one? Discipline! That's what gets you noticed!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Stop listening to him.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "S-sorry...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hyun. Your first drill. Blade at the throat. Steady.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Do not rush the draw.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "I-I hope I can catch up to senior brother Hyun soon...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Catch up? Little one, you should aim to surpass them! Imagine the banquet halls!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Begin.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The heavy scent of damp earth and pine needles fills the air.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Focus.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Heh. Let's see what this outer disciple has.",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Strike.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "note",
+   "text": "I need to know what Hyun's immediate reaction is to Jinyun's command to begin.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "(If the user acts, I will continue the scene)",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The rain starts to tap softly against the eaves of the nearby watchtower.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Faster.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Go on, little one! Make it flashy!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hold.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The sun manages to pierce a momentary break in the clouds, casting a weak, watery light.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Again. From the beginning.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Steady as a mountain! Or at least, steady enough to count your earnings!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "parts": {
+   "part1_rules_story_cast_profile": 941,
+   "part2_cards_lore_summary": 532,
+   "part3_history": 60,
+   "part4_state": 233,
+   "part5_message": 32,
+   "total": 1818
+  },
+  "trimmed": false,
+  "warnings": [],
+  "avoid": [],
+  "allowed_speakers": [
+   "Gwak",
+   "Jinyun",
+   "Soha"
+  ],
+  "leads": [
+   "Soha",
+   "Gwak"
+  ],
+  "length": {
+   "target": "50 to 60",
+   "min_lines": 45,
+   "max_lines": 66,
+   "max_reply_tokens": 2200
+  },
+  "history_budget": 12116,
+  "attempts": 8,
+  "rejected": [
+   {
+    "line": "(This is a very long scene, I need to make sure I've hit all the requirements.)",
+    "reason": "more than one out-of-character line"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   },
+   {
+    "line": "Soha: \"...\"",
+    "reason": "repeats a line from this reply"
+   }
+  ],
+  "requests": [
+   {
+    "cache_n": 2571,
+    "prompt_n": 1,
+    "prompt_ms": 29.422,
+    "predicted_n": 27,
+    "predicted_per_second": 43.61303828553791
+   },
+   {
+    "cache_n": 2592,
+    "prompt_n": 1,
+    "prompt_ms": 31.98,
+    "predicted_n": 6,
+    "predicted_per_second": 47.86887757055872
+   },
+   {
+    "cache_n": 2592,
+    "prompt_n": 1,
+    "prompt_ms": 32.905,
+    "predicted_n": 6,
+    "predicted_per_second": 47.537554668187866
+   }
+  ],
+  "tokens": 845,
+  "first_line_s": 0.9686306999992667,
+  "failures": [
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "stopped": "too many failed lines",
+  "total_s": 20.64671399999861,
+  "lines": 44
+ },
+ "wall_s": 20.765157399999225
+}

@@ -14,19 +14,51 @@ chat_slot = 0
 background_slot = 1
 
 [prompt]
-# Token budget for the live prompt (Phase 2 starting point for 8k, tuned with real token counts).
-context = 8192
-rules = 600
-story_and_cards = 1800
+# The live prompt uses the whole 16k chat slot. Prompt + reply must fit in it.
+context = 16384
+# Targets for the fixed parts (warnings only; measured: part 1 ~800, part 2 190-530, part 4 < 400).
+rules = 1000
+story_and_cards = 2500
 profile = 300
-summary = 700
-history = 3000
-turn_state = 800
-reply = 600
-# When history is over budget, cut it down to this fraction in one go (keeps the cache stable for many turns).
+summary = 1200
+turn_state = 1000
+# History gets whatever is left: context - parts 1, 2, 4, 5 - reply budget - margin (real token counts).
+margin = 300
+# When history is over its budget, cut it down to this fraction in one go (keeps the cache stable for many turns).
 history_trim_to = 0.6
 # Part 4 (per-turn state) placement in history: "drop" or "keep". Decided by the Phase 2 experiment.
 turn_state_in_history = "drop"
+
+# Reply length by mode. A "line" is one **direction** or one Name: "speech" line.
+# min_lines is enforced by the grammar (the model cannot end earlier); target is what the prompt asks for.
+# Token budgets come from measured tokens per line (see reports/phase_2.md, "Longer replies").
+[length.character.normal]
+target = "10 to 15"
+min_lines = 10
+max_lines = 18
+max_reply_tokens = 800
+
+[length.character.short]
+target = "3 to 5"
+min_lines = 2
+max_lines = 6
+max_reply_tokens = 250
+
+[length.story.normal]
+target = "50 to 60"
+min_lines = 50
+max_lines = 66
+max_reply_tokens = 2200
+
+[length.story.short]
+target = "8 to 12"
+min_lines = 6
+max_lines = 14
+max_reply_tokens = 500
+
+[length.side_note]
+max_lines = 1
+max_reply_tokens = 120
 
 [sampling]
 temperature = 0.8
@@ -35,16 +67,18 @@ min_p = 0.05
 top_k = 0
 repeat_penalty = 1.0
 # DRY anti-repetition (chosen in the pre-Phase-3 tests). This llama.cpp build rejects -1 for the window, so use the
-# full prompt budget. XTC was tested and left out (worse coherence).
+# whole slot. XTC was tested and left out (worse coherence).
 dry_multiplier = 0.8
 dry_base = 1.75
 dry_allowed_length = 2
-dry_penalty_last_n = 8192
+dry_penalty_last_n = 16384
 
 [quality]
-# Story mode: the engine picks who speaks each reply (addressed characters first, then the least recent).
+# Story mode: the engine picks who leads each reply (addressed characters first, focus carries over).
 speaker_select = true
-max_speakers = 2
+# Cap on different speakers per reply for SHORT replies. Normal-length story replies have no cap: long scenes may
+# need everyone, but not everyone has to speak every turn.
+max_speakers_short = 2
 # List phrases used in 3+ of the last 6 replies in part 4 as "do not use this reply".
 avoid_phrases = true
 # Vary how replies open when the last three opened the same way.
@@ -56,6 +90,6 @@ note_reminder = true
 
 [output]
 use_grammar = true
-max_lines = 8
-max_line_retries = 3
-max_reply_tokens = 600
+# A failing line is regenerated. Give up after this many failures in a row, or this many in one reply.
+max_consecutive_failures = 3
+max_failures_per_reply = 10

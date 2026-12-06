@@ -1,0 +1,266 @@
+{
+ "input": "*I join the line next to Soha* Morning, everyone. Is it true there's news about the tournament?",
+ "regen": false,
+ "lines": [
+  {
+   "type": "direction",
+   "text": "The cool, damp air of the compound settles around them.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "S-senior brother... good morning.",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Hohoho! Look who decided to grace us with his presence! Morning to you too, little one!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun remains perfectly still, his grey robes blending with the morning mist.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Quiet.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Soha glances nervously towards Jinyun, fiddling with the wrap on her shoulder.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Senior brother... you mean the Spring Tournament? I-I heard something, but I wasn't sure...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Tournament, you say? Ah, the grand affair in Hefei! Such a splendid occasion for the Namgung name to shine, wouldn't you agree?",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Gwak leans in conspiratorially, tapping a thick finger against his ledger.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Though, naturally, the entrance is reserved for the Inner Circle, little one. A matter of pedigree, you see.",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Focus. Not gossip.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "A sudden, sharp gust of wind whips through the courtyard, scattering a few fallen leaves.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "direction",
+   "text": "The sky, previously overcast, darkens further, mirroring the mood.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Oh... the weather is turning quite cold this morning...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Cold? Bah! A little chill sharpens the spirit, wouldn't you say? Perfect for a good, robust accounting session!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun finally shifts, his gaze locking onto the ground before him.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "The tournament is distant. Practice is now. Jinyun:",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "He raises his hand, a stark, commanding gesture.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Outer disciples, you will drill the basic forms until the sun moves past the meridian.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "speech",
+   "text": "Y-yes, Master Jinyun...",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "But Master Jinyun, if the outer disciples are so dedicated, perhaps we could allocate a small stipend for their... morale boost?",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "direction",
+   "text": "Gwak winks broadly, clearly hoping Jinyun hasn't heard him.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Gwak. Silence.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The tension in the yard thickens, the sound of dripping water from the eaves suddenly loud.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Begin.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Soha takes a small, hesitant step closer to the designated training area.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Senior brother, perhaps we could warm up with some light katas first?",
+   "name": "Soha",
+   "character_id": "chr_soha0001"
+  },
+  {
+   "type": "speech",
+   "text": "Light? My dear Soha, we are cultivators of the Heavenly Sword! We do not 'lightly' do things!",
+   "name": "Gwak",
+   "character_id": "chr_gwak0001"
+  },
+  {
+   "type": "speech",
+   "text": "Form One. Now.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "Jinyun moves to the center of the yard, his posture radiating lethal discipline.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Hyun. You.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  },
+  {
+   "type": "direction",
+   "text": "The wind picks up again, tugging at the edges of the training robes.",
+   "name": "",
+   "character_id": ""
+  },
+  {
+   "type": "speech",
+   "text": "Start.",
+   "name": "Jinyun",
+   "character_id": "chr_jinyun01"
+  }
+ ],
+ "errors": [],
+ "stats": {
+  "parts": {
+   "part1_rules_story_cast_profile": 941,
+   "part2_cards_lore_summary": 532,
+   "part3_history": 60,
+   "part4_state": 348,
+   "part5_message": 32,
+   "total": 1933
+  },
+  "trimmed": false,
+  "warnings": [],
+  "avoid": [],
+  "allowed_speakers": [
+   "Gwak",
+   "Jinyun",
+   "Soha"
+  ],
+  "leads": [
+   "Soha",
+   "Gwak"
+  ],
+  "length": {
+   "target": "50 to 60",
+   "min_lines": 45,
+   "max_lines": 66,
+   "max_reply_tokens": 2200
+  },
+  "history_budget": 12001,
+  "attempts": 4,
+  "rejected": [
+   {
+    "line": "Jinyun: \"Jinyun: \"",
+    "reason": "empty line"
+   },
+   {
+    "line": "(This fulfills the length and progression requirements. Hyun is now at the point where he must begin the drill.)",
+    "reason": "out-of-character line that is not a real question"
+   },
+   {
+    "line": "(How does Hyun react to Jinyun's direct command?)",
+    "reason": "more than one out-of-character line"
+   },
+   {
+    "line": "(What does Hyun do?)",
+    "reason": "more than one out-of-character line"
+   }
+  ],
+  "requests": [],
+  "tokens": 674,
+  "first_line_s": 0.8774161999990611,
+  "failures": [
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "stopped": "too many failed lines",
+  "total_s": 15.94860719999997,
+  "lines": 33
+ },
+ "wall_s": 16.039609800000107
+}

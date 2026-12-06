@@ -34,21 +34,45 @@ because Gemma's Jinja template costs about 1.4 s per turn at 16k (Phase 1, findi
 
 Order matters for prompt-cache reuse: anything that changes often goes late.
 
-| Part | Where | Contents | Changes | Budget at 8k (tokens) |
-|---|---|---|---|---|
-| 1 | system turn | Rules, content rules, story (title, setting, tone, rules), one-line cast, player profile | Never during a chat | rules 600 + profile 300 |
-| 2 | system turn, after part 1 | Full cards of characters in the scene, always-on lore, summary of older events | When the cast present changes or the summary is rebuilt | story and cards 1800, summary 700 |
-| 3 | user/model turns | Recent messages, append only, never reformatted | Grows every turn, trimmed in large blocks | 3000 |
-| 4 | final user turn, before the message | `[Now]` block: who is present, who speaks this reply, retrieved lore (with `known only to:` tags), active side notes (new ones marked), overused phrases to avoid, opening hint, emotion cue, cut-off cue, out-of-character questions | Every turn | 800 |
-| 5 | final user turn | `[Player]` and the player's message | Every turn | (inside part 4's 800) |
-| reply | model turn | Mimir's reply | | 600 |
+The live prompt uses the whole 16k chat slot (`[prompt] context = 16384`). Prompt plus reply must fit in it.
 
-Measured on the fixtures (Phase 2): part 1 is 760-820 tokens, part 2 is 190 (1 character) to 530 (3 characters and lore), part 4 is under 50. After about 15 turns the whole prompt is 2,100-2,600 tokens.
-Part 1 fits its 600 + 300 target with room to spare; the speech-cue and emotion rules account for most of it.
+| Part | Where | Contents | Changes | Budget (tokens) |
+|---|---|---|---|---|
+| 1 | system turn | Rules, content rules, story (title, setting, tone, rules), one-line cast, player profile | Never during a chat | target 1000 + 300 (measured about 800-850) |
+| 2 | system turn, after part 1 | Full cards of characters in the scene, always-on lore, summary of older events | When the cast present changes or the summary is rebuilt | 2500 + summary 1200 |
+| 3 | user/model turns | Recent messages, append only, never reformatted | Grows every turn, trimmed in large blocks | **whatever is left**: 16384 - parts 1, 2, 4, 5 - reply budget - 300 margin (about 10-12k in story mode, 13k in character mode) |
+| 4 | final user turn, before the message | `[Now]` block: who is present, who leads or speaks this reply, the Length line, retrieved lore (with `known only to:` tags), active side notes (new ones marked), overused phrases to avoid, opening hint, emotion cue, cut-off cue, out-of-character questions | Every turn | 1000 |
+| 5 | final user turn | `[Player]` and the player's message | Every turn | message limit 1500 |
+| reply | model turn | Mimir's reply | | by mode, section 2b |
 
 - No timestamps, random IDs or unordered collections in parts 1-3. Cast order follows `story.character_ids`; card order follows the present list
 - **Trimming:** when part 3 is over budget, whole user/model pairs are dropped from the oldest end until it is at 60% of budget (`history_trim_to`). This happens in one go, so the cache prefix then stays stable for many turns. Phase 3 will summarise dropped messages into part 2
 - **Part 4 in history:** see section 6. The decision is to **drop** part 4 from past turns
+
+## 2b. Reply length by mode
+A **line** is one direction (`**...**`) or one line of speech (`Name: "..."`); `()` notes are not counted.
+
+| Mode / length | Asked for (`Length:` line in part 4) | min (grammar) | max | Reply token budget |
+|---|---|---|---|---|
+| Character, normal | about 10 to 15 lines | 10 | 18 | 800 |
+| Story, normal | a full scene of about 50 to 60 lines | 50 | 66 | 2200 |
+| Character, short (Phase 4 control) | about 3 to 5 | 2 | 6 | 250 |
+| Story, short (Phase 4 control) | about 8 to 12 | 6 | 14 | 500 |
+| Side-note-only reply | one `()` line | 1 | 1 | 120 |
+
+Measured: about 16-20 tokens per line, so a 50-line story reply is about 800-1,000 tokens.
+
+- The grammar sets the minimum and maximum line count. A `(note)` may only be the very last line, after the minimum, and only as a real question to the user. Mid-scene, the model must keep the story going instead of handing the turn back
+- The story-mode `Length:` line asks for scene beats:
+  1. react to the player
+  2. the characters among themselves
+  3. something happens (an arrival, news, an accident, a change, a task)
+  4. reactions to that
+  5. end where the player can respond
+- About one narration line for every two speech lines. No padding, no one-word lines in a row, no repeated phrases, no summaries, and never wait for the player in the middle of the scene
+- Long replies are checked line by line like short ones, plus: no two very short lines (3 words or fewer) in a row, no meta text ("the user", "I need to know…"), and no speaker label inside speech
+- **Who speaks.** In normal-length story replies everyone present may speak, with no cap. The engine names who leads ("Soha responds to Hyun first. Other characters speak only when the scene gives them a reason; nobody has to speak every turn."). Short story replies keep the 1-2 speaker limit
+- Retries: a failed line is regenerated from the accepted lines. The reply ends after 3 failures in a row or 10 in one reply, keeping every accepted line
 
 ## 3. Part 1: rules text
 
@@ -59,7 +83,7 @@ The exact text is `RULES` in `server/engine/prompt.py`, with the player's name a
 - Keep characters' voices and knowledge separate. Characters may disagree, refuse, lie or dislike the player
 - Vary openings and reply shapes, and do not repeat lines
 - Speech cues and emotion rules (section 5)
-- Only characters who would naturally react speak; often one or two is enough
+- React to what the player just did and move the scene forward at the length asked for under [Now]. Characters speak when the scene gives them a reason; nobody has to speak every turn
 - Content: no sexual content about real people. If anyone in the story is under 18, a hard rule follows: no romantic or sexual content of any kind
 
 ## 4. How the player's message is shown (part 5)
@@ -119,7 +143,7 @@ The character Hyun is talking to reacts to the feeling behind Hyun's words and a
 ```
 After the player's message, when notes are active: `[Reminder: follow the side notes: ...]`. This text is part of the prompt only and is not stored in history.
 
-- **Who speaks.** In story mode the engine picks 1-2 speakers. Addressed characters come first (by short name, full name or role word: teacher means "master", elder means "elder"). If nobody is addressed, the conversation focus from the last turn carries over. Otherwise the characters who spoke least recently are picked. A second speaker is added sometimes (30%, or always for "everyone"). The grammar and the line checks only allow the chosen names, with at most 2 distinct speakers per reply
+- **Who speaks (short replies).** In story mode with the short length, the engine picks 1-2 speakers. Addressed characters come first (by short name, full name or role word: teacher means "master", elder means "elder"). If nobody is addressed, the conversation focus from the last turn carries over. Otherwise the characters who spoke least recently are picked. A second speaker is added sometimes (30%, or always for "everyone"). The grammar and the line checks only allow the chosen names, with at most 2 distinct speakers per reply
 - With `emotion_hint` on, the Emotion rules in part 1 are replaced by the stronger version (`EMOTION_RULES` in `prompt.py`), and `VARIETY_RULE` is added
 - Training data (Phase 6) must use the same part 4 lines, so the model learns to follow them
 
@@ -135,9 +159,9 @@ Every reply line is one of:
 Jinyun: "Again. From the first stance."
 (I lost track of whether Soha is still injured. Is she?)
 ```
-- A llama.cpp GBNF grammar (`output.build_grammar`) allows only these line shapes. Speaker names are limited to the characters present, so the player's name can never be a speaker. At most 8 lines per reply
+- A llama.cpp GBNF grammar (`output.build_grammar`) allows only these line shapes. Speaker names are limited to the allowed characters, so the player's name can never be a speaker. Line counts follow section 2b
 - Each line is checked before it is shown (`output.LineValidator`): format, allowed speaker, never the player, no bolded speech, no narration that writes the player (heuristic, section 8), at most one `()` line, no word-for-word repeat of a recent line, and the content filter when a minor is present
-- A failing line is never shown. Generation is cancelled and resumed from the accepted lines with a new seed, up to 3 times. After that the reply ends at the last good line, or a clear error is shown if there are none. An empty reply, a reply cut by the token limit, or a dropped stream counts as a failure. Abandoned attempts count against the 600-token reply budget
+- A failing line is never shown. Generation is cancelled and resumed from the accepted lines with a new seed, up to 3 times. After that the reply ends at the last good line, or a clear error is shown if there are none. An empty reply, a reply cut by the token limit, or a dropped stream counts as a failure. Abandoned attempts count against the reply token budget
 - Regenerate replaces the last reply. It uses the current side notes, plus the one-time notes and cues of the original message. If it fails, the previous reply is kept
 - Output: plain text (as above) and blocks `{type: direction|speech|note, name, character_id, text}`
 
@@ -147,4 +171,4 @@ Jinyun: "Again. From the first stance."
 ## 9. Known limits
 - The check for writing the player is a keyword and clause heuristic. It catches the common cases ("You nod", "Hyun steps back", "your heart pounds"), but not every possible phrasing. Its measured false-positive and false-negative rates are in the Phase 2 report
 - Narration lines must end like a finished sentence (`.`, `!`, `?`, `…`, a closing quote or bracket, or a dash), otherwise they are regenerated
-- Sampler: temperature 0.8, top_p 0.95, min_p 0.05, DRY (0.8 / 1.75 / 2 / last 8192 tokens). XTC was tested and rejected
+- Sampler: temperature 0.8, top_p 0.95, min_p 0.05, DRY (0.8 / 1.75 / 2 / last 16384 tokens). XTC was tested and rejected

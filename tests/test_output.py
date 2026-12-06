@@ -100,7 +100,7 @@ class TestGrammar(unittest.TestCase):
         g = build_grammar(["Jinyun", "Soha"], 6)
         self.assertIn('"Jinyun"', g)
         self.assertNotIn("Hyun", g)
-        self.assertIn("{0,5}", g)
+        self.assertIn("{0,4}", g)
 
 
 class TestSafety(unittest.TestCase):

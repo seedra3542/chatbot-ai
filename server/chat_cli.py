@@ -2,7 +2,7 @@
 
   .venv/Scripts/python -m server.chat_cli --story sty_jinyun01 --player ply_hyun0001
 
-Commands: /regen  /notes  /present Name,Name  /stats  /quit
+Commands: /regen  /notes  /present Name,Name  /length short|normal  /stats  /quit
 Input syntax: *action*  plain speech  (side note)  \\( for a literal bracket.
 """
 import argparse
@@ -88,6 +88,12 @@ def chat(cfg, llm, a):
                     print(f"  (next reply only) {n}")
                 if not sess.side_notes and not sess.once_notes:
                     print("  (no side notes)")
+                continue
+            if raw.startswith("/length"):
+                arg = raw[len("/length"):].strip()
+                if arg in ("short", "normal"):
+                    sess.length_profile = arg
+                print(f"  reply length: {sess.length_profile}")
                 continue
             if raw == "/stats":
                 print(json.dumps(sess.last_stats, indent=1))
