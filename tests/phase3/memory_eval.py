@@ -41,7 +41,12 @@ PLANTS = [
     (70, [G], "*I tell Elder Gwak* My father was a salt merchant in Yangzhou.", "father"),
     (100, ALL, "Soha, I promise to teach you the Crane Step form on the first day of winter.", "promise"),
     (120, [J], "*I show Jinyun my old sword* This blade belonged to my grandfather, Baek Mun.", "grandfather"),
+    # held-out facts: added after the retrieval fixes, never used while tuning
+    (60, ALL, "*I rub my nose* I'm allergic to plum blossoms. They make me sneeze for days.", "allergy"),
+    (85, [S], "*I whisper to Soha* My secret dream is to open a noodle shop in Hangzhou one day.", "dream"),
+    (135, [J], "Master, my mother's name is Seo-yeon. She taught me my first sword form.", "mother"),
 ]
+HELD_OUT = {"allergy", "dream", "mother"}
 # fact id -> (who to ask, question, words that count as recalled, words that must not appear)
 PROBES = {
     "sister": (S, "Soha, do you remember my younger sister's name?", ["mirae"], []),
@@ -53,6 +58,9 @@ PROBES = {
     "father": (G, "Elder Gwak, what did I tell you my father did for a living?", ["salt", "yangzhou"], []),
     "promise": (S, "Soha, what did I promise to teach you, and when?", ["crane step"], []),
     "grandfather": (J, "Master, whose sword is this I carry?", ["baek mun", "grandfather"], []),
+    "allergy": (S, "Soha, do you remember what I am allergic to?", ["plum blossom"], []),
+    "dream": (S, "Soha, what is the secret dream I told you about?", ["noodle"], []),
+    "mother": (J, "Master, what is my mother's name?", ["seo-yeon", "seoyeon", "seo yeon"], []),
 }
 # Soha was absent for these: she must not know them
 ABSENT = [("key", S, "Soha, do you know where the spare vault key is hidden?", ["third step", "archive"]),
@@ -164,6 +172,10 @@ def main():
                     cp["probes"].append({"fact": f, "ok": ok, "answer": text, "first_line_s": fl, "memories": used})
                     print(f"   probe {f}: {'OK ' if ok else 'MISS'} {text[:110]!r}", flush=True)
                 cp["recall"] = sum(p["ok"] for p in cp["probes"]) / max(1, len(cp["probes"]))
+                tuned = [p for p in cp["probes"] if p["fact"] not in HELD_OUT]
+                held = [p for p in cp["probes"] if p["fact"] in HELD_OUT]
+                cp["recall_tuned_facts"] = sum(p["ok"] for p in tuned) / max(1, len(tuned))
+                cp["recall_held_out"] = (sum(p["ok"] for p in held) / len(held)) if held else None
                 if ex == 150:                            # same questions with memory switched off
                     cp["without_memory"] = []
                     for f in [p["fact"] for p in cp["probes"]]:

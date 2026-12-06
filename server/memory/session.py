@@ -15,7 +15,7 @@ from ..engine.prompt import Turn
 from . import retrieval
 
 ONCE_KEY = "once_notes"
-SUMMARY_AT = 0.7   # queue the next summary when history passes this share of its budget
+SUMMARY_AT = 0.85  # prepare the next summary when history passes this share of its budget (once per trim)
 
 
 class PersistentSession(Session):
@@ -212,17 +212,20 @@ class PersistentSession(Session):
             tokens -= self.builder.count(self.history[cut].text) + self.builder.count(self.history[cut + 1].text) + 10
             cut += 2
         last_cut = self.history[cut - 1].meta.get("ref") if cut > 0 else None
-        # one summary per trim: only if no summary (or pending summary job) already reaches the cut point
         if not last_cut:
             return
+        # ONE summary per trim cycle: skip if a summary (or summary job) on this branch already reaches past the
+        # start of the current history window, i.e. one was prepared since the last trim
+        window_start = self.history[self.history_start].meta.get("user_ref") if self.history else None
         active = self.store.active_ids(self.chat_id)
-        done = any(r[0] >= last_cut and r[0] in active for r in self.store.db.query(
-            "SELECT up_to_message_id FROM summaries WHERE chat_id=?", (self.chat_id,)))
-        queued = any(r[0] >= last_cut and r[0] in active for r in self.store.db.query(
+        reach = [r[0] for r in self.store.db.query("SELECT up_to_message_id FROM summaries WHERE chat_id=?",
+                                                    (self.chat_id,)) if r[0] in active]
+        reach += [r[0] for r in self.store.db.query(
             "SELECT message_id FROM jobs WHERE chat_id=? AND type='summary' AND status IN ('pending','running')",
-            (self.chat_id,)))
-        if not done and not queued:
-            self.store.add_job(self.chat_id, "summary", last_cut)
+            (self.chat_id,)) if r[0] in active]
+        if window_start and any(x > window_start for x in reach):
+            return
+        self.store.add_job(self.chat_id, "summary", last_cut)
 
     def _context_lines(self, newest):
         """Memories, moods, relationships and place for part 4."""
@@ -251,7 +254,8 @@ class PersistentSession(Session):
         budget = (self.last_stats or {}).get("history_budget") or int(self.cfg["prompt"]["context"] * 0.6)
         start = self.builder.trim_start(self.history, self.history_start, budget, self.keep_state)
         visible = [t.meta.get("ref") or t.meta.get("user_ref") for t in self.history[start:]]
-        picked = retrieval.retrieve(self.store, self.chat_id, newest + "\n" + last_reply[-800:],
+        names = [self.player.name] + [n for c in self.chars.values() for n in (c.short_name, c.name)]
+        picked = retrieval.retrieve(self.store, self.chat_id, newest, context=last_reply[-800:], names=names,
                                     present_ids=self.present, visible_message_ids=[v for v in visible if v],
                                     count=self.builder.count)
         lines += retrieval.format_memories(picked, self.chars, self.present)

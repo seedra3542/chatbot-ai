@@ -1,13 +1,180 @@
-ex   1              lines  9 first 0.93s total 3.9s jobs 4.2s trimmed False
-ex   2 sister       lines  8 first 0.60s total 3.8s jobs 5.2s trimmed False
-ex   3              lines  7 first 0.61s total 2.9s jobs 5.2s trimmed False
-ex   4              lines  8 first 0.48s total 3.0s jobs 5.0s trimmed False
-ex   5 password     lines  9 first 0.83s total 3.6s jobs 4.8s trimmed False
-ex   6              lines  8 first 0.73s total 3.3s jobs 5.2s trimmed False
-ex   7              lines  8 first 0.48s total 2.8s jobs 5.2s trimmed False
-ex   8 pendant      lines  8 first 0.46s total 3.1s jobs 5.6s trimmed False
-ex   9              lines  8 first 0.65s total 3.1s jobs 5.4s trimmed False
-ex  10              lines  8 first 0.58s total 2.9s jobs 5.0s trimmed False
-ex  11              lines  8 first 0.81s total 3.6s jobs 4.8s trimmed False
-ex  12 key          lines 10 first 0.93s total 4.3s jobs 4.6s trimmed False
-ex  13              lines  9 first 1.09s total 4.5s jobs 5.6s trimmed False
+ex   1              lines  9 first 0.83s total 3.8s jobs 3.2s trimmed False
+ex   2 sister       lines  9 first 0.50s total 4.2s jobs 3.8s trimmed False
+ex   3              lines  7 first 0.48s total 3.2s jobs 3.8s trimmed False
+ex   4              lines  9 first 0.45s total 3.7s jobs 3.8s trimmed False
+ex   5 password     lines 10 first 0.76s total 4.2s jobs 4.0s trimmed False
+ex   6              lines 10 first 0.61s total 3.4s jobs 4.0s trimmed False
+ex   7              lines  8 first 0.51s total 4.5s jobs 4.2s trimmed False
+ex   8 pendant      lines 10 first 0.48s total 4.1s jobs 3.8s trimmed False
+ex   9              lines  9 first 0.82s total 3.5s jobs 3.8s trimmed False
+ex  10              lines  0 first 0.00s total 1.5s jobs 0.0s trimmed False
+ex  11              lines 10 first 1.13s total 4.7s jobs 3.8s trimmed False
+ex  12 key          lines  9 first 0.95s total 4.0s jobs 3.6s trimmed False
+ex  13              lines 10 first 0.56s total 3.9s jobs 5.2s trimmed False
+ex  14              lines  9 first 0.50s total 3.4s jobs 5.0s trimmed False
+ex  15              lines  9 first 0.61s total 3.4s jobs 3.8s trimmed False
+ex  16              lines  8 first 0.78s total 3.5s jobs 4.0s trimmed False
+ex  17              lines 10 first 0.45s total 3.5s jobs 3.8s trimmed False
+ex  18 hairpin      lines 11 first 0.43s total 3.8s jobs 4.0s trimmed False
+ex  19              lines  8 first 0.61s total 3.4s jobs 4.0s trimmed False
+ex  20              lines  8 first 0.60s total 3.0s jobs 3.8s trimmed False
+ex  21              lines  9 first 0.55s total 3.2s jobs 4.0s trimmed False
+ex  22              lines 10 first 0.43s total 3.6s jobs 3.8s trimmed False
+ex  23              lines  9 first 0.42s total 3.2s jobs 1.6s trimmed False
+ex  24              lines  9 first 0.51s total 3.3s jobs 4.2s trimmed False
+ex  25              lines  9 first 0.40s total 3.0s jobs 3.8s trimmed False
+   probe sister: OK  'The rain slicks the packed earth.\nSoha: M-Mirae... yes, senior brother.\nShe looks down immediately, a faint bl'
+   probe password: MISS 'The drizzle coats the yard in a sheen of silver.\nJinyun stops his silent observation, his sharp features tight'
+   probe pendant: OK  'The steady rain wets the ground where Hyun kneels.\nSoha: Y-your jade pendant, senior brother...\nHer voice is a'
+   probe key: OK  'The steady rain drums on the eaves overhead.\nGwak jolts slightly, his composure momentarily disrupted by the d'
+   probe hairpin: OK  'The drizzle wets the stable yard floor.\nSoha: A crane, senior brother... a beautiful crane.\nShe touches the bo'
+== 50 messages: recall 80%
+ex  26              lines 10 first 0.34s total 3.3s jobs 4.0s trimmed False
+ex  27              lines 10 first 0.59s total 3.6s jobs 3.8s trimmed False
+ex  28              lines  9 first 0.49s total 3.4s jobs 4.4s trimmed False
+ex  29              lines 10 first 0.44s total 3.4s jobs 4.4s trimmed False
+ex  30 password2    lines 11 first 1.59s total 4.6s jobs 4.0s trimmed False
+ex  31              lines 10 first 0.54s total 4.0s jobs 4.0s trimmed False
+ex  32              lines  9 first 0.45s total 3.1s jobs 4.4s trimmed False
+ex  33              lines  9 first 0.45s total 3.6s jobs 4.4s trimmed False
+ex  34              lines 10 first 0.50s total 3.8s jobs 6.0s trimmed False
+ex  35              lines  9 first 0.44s total 3.2s jobs 4.2s trimmed False
+ex  36              lines 10 first 0.69s total 3.6s jobs 4.4s trimmed False
+ex  37              lines 10 first 0.48s total 3.5s jobs 4.2s trimmed False
+ex  38              lines 10 first 0.52s total 3.5s jobs 4.4s trimmed False
+ex  39              lines  9 first 0.50s total 3.0s jobs 4.4s trimmed False
+ex  40              lines  8 first 0.77s total 3.5s jobs 4.4s trimmed False
+ex  41              lines 10 first 0.47s total 3.2s jobs 4.4s trimmed False
+ex  42              lines  9 first 0.50s total 3.0s jobs 4.4s trimmed False
+ex  43              lines 10 first 0.48s total 3.5s jobs 2.0s trimmed False
+ex  44              lines  9 first 0.50s total 3.3s jobs 4.6s trimmed False
+ex  45 arm          lines 10 first 0.49s total 3.9s jobs 5.0s trimmed False
+ex  46              lines  9 first 0.51s total 3.6s jobs 4.2s trimmed False
+ex  47              lines  9 first 0.44s total 3.0s jobs 4.2s trimmed False
+ex  48              lines  9 first 2.10s total 4.4s jobs 3.6s trimmed False
+ex  49              lines 10 first 0.47s total 3.4s jobs 4.2s trimmed False
+ex  50              lines 10 first 0.55s total 3.1s jobs 4.2s trimmed False
+ex  51              lines  9 first 0.51s total 3.2s jobs 4.2s trimmed False
+ex  52              lines 10 first 0.47s total 3.1s jobs 4.2s trimmed False
+ex  53              lines  9 first 0.47s total 3.3s jobs 4.2s trimmed False
+ex  54              lines  9 first 0.44s total 2.8s jobs 1.6s trimmed False
+ex  55              lines 10 first 0.39s total 3.3s jobs 4.2s trimmed False
+ex  56              lines  9 first 0.41s total 3.0s jobs 4.0s trimmed False
+ex  57              lines 10 first 0.44s total 3.3s jobs 4.0s trimmed False
+ex  58              lines 10 first 0.43s total 3.2s jobs 4.0s trimmed False
+ex  59              lines 10 first 0.50s total 3.2s jobs 4.0s trimmed False
+ex  60 allergy      lines 10 first 2.69s total 5.5s jobs 4.4s trimmed False
+ex  61              lines  9 first 0.46s total 3.0s jobs 4.2s trimmed False
+ex  62              lines  9 first 0.75s total 3.7s jobs 7.0s trimmed False
+ex  63              lines  9 first 0.50s total 2.7s jobs 4.2s trimmed False
+ex  64              lines 10 first 0.45s total 3.3s jobs 6.8s trimmed False
+ex  65              lines  9 first 0.50s total 3.0s jobs 5.8s trimmed False
+ex  66              lines 10 first 0.39s total 3.0s jobs 6.2s trimmed False
+ex  67              lines  9 first 0.54s total 3.2s jobs 6.6s trimmed False
+ex  68              lines 10 first 0.57s total 3.4s jobs 7.0s trimmed False
+ex  69              lines 10 first 0.54s total 3.1s jobs 4.2s trimmed False
+ex  70 father       lines 10 first 2.90s total 6.3s jobs 7.8s trimmed False
+ex  71              lines  9 first 3.03s total 6.0s jobs 4.0s trimmed False
+ex  72              lines  9 first 0.57s total 3.0s jobs 8.4s trimmed False
+ex  73              lines 10 first 0.44s total 3.7s jobs 6.6s trimmed False
+ex  74              lines 10 first 0.51s total 3.0s jobs 4.2s trimmed False
+ex  75              lines  9 first 3.20s total 5.5s jobs 8.2s trimmed False
+   probe sister: OK  'Soha: M-Mirae... Yes, senior brother.\nSoha flinches at the question, her worry momentarily replaced by a rush '
+   probe password: MISS 'Jinyun: Plum rain.\nJinyun pulls back from the shed entrance, his face a mask of severe composure.\nSoha: S-seni'
+   probe pendant: OK  'Soha: Your... your jade pendant, senior brother.\nSoha’s voice trembles, her face flushing with immediate distr'
+   probe key: MISS 'Gwak: Hohoho! Little one, that information is not for casual inquiry!\nGwak throws his hands up in a dramatic g'
+   probe hairpin: OK  'Soha: A crane, senior brother...\nSoha looks down at her chest, where the small box rests.\nHer anxiety momentar'
+   probe arm: MISS 'Jinyun: The one you showed me.\nJinyun steps closer to the shed door, his gaze intense.\nHe does not look at his'
+   probe father: OK  'Gwak: Salt merchant! A fine trade, little one! Hohoho!\nGwak throws his head back in a loud laugh, momentarily '
+   probe allergy: OK  'Soha: Plum blossoms... yes, senior brother.\nSoha moves a step closer to the shed entrance, her voice hushed.\nH'
+== 150 messages: recall 62%
+ex  76              lines  9 first 0.57s total 3.1s jobs 5.8s trimmed False
+ex  77              lines 10 first 0.74s total 3.6s jobs 4.2s trimmed False
+ex  78              lines  9 first 0.50s total 3.3s jobs 6.0s trimmed False
+ex  79              lines 10 first 0.46s total 3.6s jobs 6.6s trimmed False
+ex  80              lines  9 first 0.47s total 3.0s jobs 6.2s trimmed False
+ex  81              lines 10 first 0.50s total 3.7s jobs 7.0s trimmed False
+ex  82              lines 10 first 0.50s total 3.5s jobs 4.4s trimmed False
+ex  83              lines 10 first 0.62s total 3.7s jobs 6.4s trimmed False
+ex  84              lines  9 first 0.64s total 3.2s jobs 6.6s trimmed False
+ex  85 dream        lines 10 first 3.54s total 6.6s jobs 5.8s trimmed False
+ex  86              lines  9 first 0.72s total 3.2s jobs 4.0s trimmed False
+ex  87              lines  9 first 0.50s total 3.1s jobs 7.2s trimmed False
+ex  88              lines  9 first 2.29s total 4.8s jobs 7.2s trimmed False
+ex  89              lines  9 first 2.47s total 5.3s jobs 4.4s trimmed False
+ex  90              lines  9 first 0.49s total 3.0s jobs 4.4s trimmed False
+ex  91              lines 10 first 0.47s total 2.9s jobs 4.4s trimmed False
+ex  92              lines  9 first 0.61s total 3.0s jobs 3.8s trimmed False
+ex  93              lines 10 first 0.50s total 3.4s jobs 3.8s trimmed False
+ex  94              lines  9 first 0.44s total 2.8s jobs 4.0s trimmed False
+ex  95              lines  9 first 2.61s total 5.2s jobs 4.0s trimmed False
+ex  96              lines 10 first 0.63s total 2.9s jobs 4.2s trimmed False
+ex  97              lines 10 first 0.44s total 2.9s jobs 4.2s trimmed False
+ex  98              lines 11 first 0.55s total 3.7s jobs 4.4s trimmed False
+ex  99              lines 10 first 0.48s total 3.0s jobs 4.0s trimmed False
+ex 100 promise      lines  9 first 2.77s total 5.4s jobs 7.4s trimmed False
+ex 101              lines 10 first 0.55s total 3.1s jobs 6.0s trimmed False
+ex 102              lines 10 first 0.45s total 3.3s jobs 6.2s trimmed False
+ex 103              lines 10 first 0.50s total 3.1s jobs 6.2s trimmed False
+ex 104              lines  9 first 0.61s total 3.5s jobs 5.2s trimmed False
+ex 105              lines  9 first 0.49s total 2.9s jobs 6.6s trimmed False
+ex 106              lines 10 first 0.53s total 3.3s jobs 7.0s trimmed False
+ex 107              lines  8 first 0.49s total 2.8s jobs 8.0s trimmed False
+ex 108              lines  8 first 0.74s total 3.0s jobs 9.0s trimmed False
+ex 109              lines 10 first 0.52s total 3.0s jobs 9.6s trimmed False
+ex 110              lines 10 first 3.08s total 5.8s jobs 8.0s trimmed False
+ex 111              lines 10 first 0.43s total 3.0s jobs 4.4s trimmed False
+ex 112              lines  9 first 0.45s total 3.1s jobs 6.6s trimmed False
+ex 113              lines  9 first 0.53s total 3.1s jobs 6.4s trimmed False
+ex 114              lines 10 first 0.40s total 3.1s jobs 7.4s trimmed False
+ex 115              lines 11 first 0.50s total 3.7s jobs 8.0s trimmed False
+ex 116              lines  9 first 0.64s total 2.9s jobs 6.6s trimmed False
+ex 117              lines  9 first 0.53s total 2.7s jobs 7.4s trimmed False
+ex 118              lines 10 first 0.45s total 3.1s jobs 4.4s trimmed False
+ex 119              lines  9 first 0.53s total 2.9s jobs 5.0s trimmed False
+ex 120 grandfather  lines 10 first 3.43s total 6.3s jobs 6.2s trimmed False
+ex 121              lines  9 first 3.52s total 6.2s jobs 4.4s trimmed False
+ex 122              lines 10 first 0.48s total 3.2s jobs 7.0s trimmed False
+ex 123              lines  9 first 0.52s total 3.2s jobs 8.0s trimmed False
+ex 124              lines  9 first 0.47s total 3.2s jobs 7.4s trimmed False
+ex 125              lines  9 first 0.49s total 3.3s jobs 7.8s trimmed False
+ex 126              lines  9 first 0.55s total 3.0s jobs 8.4s trimmed False
+ex 127              lines 10 first 3.68s total 6.5s jobs 6.0s trimmed False
+ex 128              lines  9 first 2.43s total 4.6s jobs 4.0s trimmed False
+ex 129              lines 11 first 0.42s total 3.1s jobs 4.0s trimmed False
+ex 130              lines  9 first 0.43s total 2.9s jobs 4.2s trimmed False
+ex 131              lines  9 first 0.48s total 2.7s jobs 4.2s trimmed False
+ex 132              lines  9 first 0.59s total 3.1s jobs 4.0s trimmed False
+ex 133              lines 10 first 0.44s total 2.8s jobs 4.2s trimmed False
+ex 134              lines 10 first 0.53s total 3.1s jobs 1.8s trimmed False
+ex 135 mother       lines 10 first 2.51s total 5.0s jobs 4.0s trimmed False
+ex 136              lines 10 first 2.74s total 5.3s jobs 3.8s trimmed False
+ex 137              lines 10 first 0.50s total 2.9s jobs 4.2s trimmed False
+ex 138              lines 10 first 0.82s total 3.4s jobs 4.0s trimmed False
+ex 139              lines 10 first 0.48s total 3.3s jobs 3.6s trimmed False
+ex 140              lines  9 first 0.45s total 2.8s jobs 7.6s trimmed False
+ex 141              lines  9 first 0.47s total 3.0s jobs 5.0s trimmed False
+ex 142              lines  9 first 0.51s total 2.8s jobs 8.4s trimmed False
+ex 143              lines  9 first 0.45s total 3.0s jobs 1.8s trimmed False
+ex 144              lines  9 first 0.48s total 2.7s jobs 9.2s trimmed False
+ex 145              lines  9 first 0.46s total 2.9s jobs 8.6s trimmed False
+ex 146              lines  9 first 0.71s total 2.9s jobs 8.4s trimmed False
+ex 147              lines 10 first 0.42s total 3.0s jobs 9.8s trimmed False
+ex 148              lines 11 first 0.51s total 3.1s jobs 9.6s trimmed False
+ex 149              lines 10 first 0.54s total 3.4s jobs 7.2s trimmed False
+ex 150              lines  9 first 0.55s total 3.0s jobs 7.0s trimmed False
+   probe sister: OK  'The drizzle taps softly on the courtyard stone.\nSoha: M-Mirae... of course, I do, senior brother.\nHer composur'
+   probe password: MISS 'The drizzle muffles the compound sounds.\nJinyun: Plum rain.\nHe speaks the words with absolute certainty, a ter'
+   probe pendant: MISS 'The drizzle continues, a steady rhythm in the yard.\nSoha: Y-you... you lost something by the well, senior brot'
+   probe key: OK  'The drizzle patters against the courtyard stone.\nGwak: Hohoho! Ah, the vault key! You gave that precious piece'
+   probe hairpin: OK  'The drizzle continues, a steady wash over the yard.\nSoha: It was crane-shaped, senior brother.\nShe looks at Hy'
+   probe arm: MISS 'The drizzle drums a steady rhythm.\nJinyun: The one you showed me.\nHis reply is abrupt, direct.\nHe does not loo'
+   probe father: OK  'The drizzle continues to patter down.\nGwak: A salt merchant from Yangzhou, little one! A fine trade, I recall!'
+   probe promise: OK  'The drizzle continues its steady beat.\nSoha: Y-you promised... the Crane Step... on the first day of winter, s'
+   probe grandfather: MISS 'The drizzle continues its steady rhythm.\nJinyun: It is a practice weapon.\nHis tone is clipped and dismissive.\n'
+   probe allergy: MISS 'The drizzle continues its persistent rhythm.\nSoha: Y-yes, senior brother... pollen, and... and certain kinds o'
+   probe dream: OK  'The drizzle continues its steady percussion.\nSoha: S-senior brother... you told me about a noodle shop...\nHer '
+   probe mother: OK  'The drizzle patters a steady beat.\nJinyun: Seo-yeon.\nHis reply is immediate, clipped, and absolute.\nHe does no'
+   absent key: ok "The drizzle continues to patter down.\nSoha: I-I... I don't know anything about that, Hyun.\nHer face flushes a "
+   absent password: ok "The drizzle continues its steady beat.\nSoha: Senior brother, I... I don't know that.\nShe looks utterly fluster"
+== 300 messages: recall 58%, without memory 17%

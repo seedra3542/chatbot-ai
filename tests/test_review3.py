@@ -249,6 +249,19 @@ class TestJobFixes(unittest.TestCase):
         jr.stop()
 
 
+class TestSummaryOncePerTrim(unittest.TestCase):
+    def test_only_one_summary_job_per_trim_cycle(self):
+        s, store, llm, _, _ = setup(replies=[f'Jinyun: "Line {i} of a long chat."' for i in range(12)])
+        for i in range(6):
+            run(s.turn(f"Turn {i}."))
+        jobs_before = len(store.jobs(s.chat_id))
+        for i in range(4):                                     # history is 90% full on every one of these turns
+            s.last_stats = {"history_budget": 100, "parts": {"part3_history": 90}}
+            s._maybe_queue_summary(None)
+        summaries = [j for j in store.jobs(s.chat_id) if j["type"] == "summary"]
+        self.assertEqual(len(summaries), 1)
+
+
 class TestSessionFixes(unittest.TestCase):
     def test_early_close_then_regenerate(self):                    # 30
         s, store, llm, _, _ = setup(replies=['Jinyun: "A."', '**Rain falls.**\nJinyun: "B."', 'Jinyun: "C."'])

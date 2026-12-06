@@ -1,0 +1,2105 @@
+{
+ "turns": [
+  {
+   "ex": 1,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.8349220000018249,
+   "total_s": 3.78,
+   "trimmed": false,
+   "prompt_n": 1693,
+   "history_tokens": 60,
+   "jobs_wait_s": 3.21
+  },
+  {
+   "ex": 2,
+   "fact": "sister",
+   "lines": 9,
+   "first_line_s": 0.5041370000035386,
+   "total_s": 4.15,
+   "trimmed": false,
+   "prompt_n": 319,
+   "history_tokens": 216,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 3,
+   "fact": null,
+   "lines": 7,
+   "first_line_s": 0.4791278999982751,
+   "total_s": 3.2,
+   "trimmed": false,
+   "prompt_n": 401,
+   "history_tokens": 438,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 4,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4466452999986359,
+   "total_s": 3.66,
+   "trimmed": false,
+   "prompt_n": 339,
+   "history_tokens": 597,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 5,
+   "fact": "password",
+   "lines": 10,
+   "first_line_s": 0.7603697000013199,
+   "total_s": 4.2,
+   "trimmed": false,
+   "prompt_n": 2148,
+   "history_tokens": 780,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 6,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.6058631000050809,
+   "total_s": 3.39,
+   "trimmed": false,
+   "prompt_n": 771,
+   "history_tokens": 986,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 7,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.512584699994477,
+   "total_s": 4.54,
+   "trimmed": false,
+   "prompt_n": 411,
+   "history_tokens": 1151,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 8,
+   "fact": "pendant",
+   "lines": 10,
+   "first_line_s": 0.4768896000023233,
+   "total_s": 4.13,
+   "trimmed": false,
+   "prompt_n": 370,
+   "history_tokens": 1316,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 9,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.8156751000060467,
+   "total_s": 3.52,
+   "trimmed": false,
+   "prompt_n": 1,
+   "history_tokens": 1524,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 10,
+   "fact": null,
+   "lines": 0,
+   "first_line_s": null,
+   "total_s": 1.46,
+   "trimmed": false,
+   "prompt_n": null,
+   "history_tokens": 1681,
+   "jobs_wait_s": 0.0
+  },
+  {
+   "ex": 11,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 1.1292237999950885,
+   "total_s": 4.72,
+   "trimmed": false,
+   "prompt_n": 1,
+   "history_tokens": 1681,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 12,
+   "fact": "key",
+   "lines": 9,
+   "first_line_s": 0.9478650000019115,
+   "total_s": 4.05,
+   "trimmed": false,
+   "prompt_n": 3209,
+   "history_tokens": 1879,
+   "jobs_wait_s": 3.61
+  },
+  {
+   "ex": 13,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5632034000009298,
+   "total_s": 3.88,
+   "trimmed": false,
+   "prompt_n": 950,
+   "history_tokens": 2069,
+   "jobs_wait_s": 5.21
+  },
+  {
+   "ex": 14,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.500586199996178,
+   "total_s": 3.39,
+   "trimmed": false,
+   "prompt_n": 403,
+   "history_tokens": 2249,
+   "jobs_wait_s": 5.01
+  },
+  {
+   "ex": 15,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.6056831000023521,
+   "total_s": 3.36,
+   "trimmed": false,
+   "prompt_n": 375,
+   "history_tokens": 2415,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 16,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.7806353000050876,
+   "total_s": 3.45,
+   "trimmed": false,
+   "prompt_n": 362,
+   "history_tokens": 2573,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 17,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.44579659999726573,
+   "total_s": 3.45,
+   "trimmed": false,
+   "prompt_n": 381,
+   "history_tokens": 2739,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 18,
+   "fact": "hairpin",
+   "lines": 11,
+   "first_line_s": 0.42845610000222223,
+   "total_s": 3.75,
+   "trimmed": false,
+   "prompt_n": 595,
+   "history_tokens": 2906,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 19,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.6089265000045998,
+   "total_s": 3.41,
+   "trimmed": false,
+   "prompt_n": 391,
+   "history_tokens": 3099,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 20,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.596341600001324,
+   "total_s": 2.96,
+   "trimmed": false,
+   "prompt_n": 594,
+   "history_tokens": 3265,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 21,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5504089000023669,
+   "total_s": 3.19,
+   "trimmed": false,
+   "prompt_n": 377,
+   "history_tokens": 3407,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 22,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4268097000021953,
+   "total_s": 3.59,
+   "trimmed": false,
+   "prompt_n": 356,
+   "history_tokens": 3564,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 23,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4194608999969205,
+   "total_s": 3.22,
+   "trimmed": false,
+   "prompt_n": 392,
+   "history_tokens": 3740,
+   "jobs_wait_s": 1.6
+  },
+  {
+   "ex": 24,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5073873000001186,
+   "total_s": 3.26,
+   "trimmed": false,
+   "prompt_n": 574,
+   "history_tokens": 3895,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 25,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.3967432999997982,
+   "total_s": 3.0,
+   "trimmed": false,
+   "prompt_n": 349,
+   "history_tokens": 4052,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 26,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.34195209999597864,
+   "total_s": 3.26,
+   "trimmed": false,
+   "prompt_n": 26,
+   "history_tokens": 4195,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 27,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5936608999982127,
+   "total_s": 3.56,
+   "trimmed": false,
+   "prompt_n": 693,
+   "history_tokens": 4357,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 28,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.49046390000148676,
+   "total_s": 3.4,
+   "trimmed": false,
+   "prompt_n": 405,
+   "history_tokens": 4521,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 29,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4404218000054243,
+   "total_s": 3.39,
+   "trimmed": false,
+   "prompt_n": 389,
+   "history_tokens": 4685,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 30,
+   "fact": "password2",
+   "lines": 11,
+   "first_line_s": 1.590378499997314,
+   "total_s": 4.57,
+   "trimmed": false,
+   "prompt_n": 6243,
+   "history_tokens": 4848,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 31,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5430983999976888,
+   "total_s": 4.01,
+   "trimmed": false,
+   "prompt_n": 801,
+   "history_tokens": 5030,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 32,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4520069999998668,
+   "total_s": 3.15,
+   "trimmed": false,
+   "prompt_n": 692,
+   "history_tokens": 5214,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 33,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.44606329999805894,
+   "total_s": 3.65,
+   "trimmed": false,
+   "prompt_n": 434,
+   "history_tokens": 5368,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 34,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.49545170000055805,
+   "total_s": 3.76,
+   "trimmed": false,
+   "prompt_n": 439,
+   "history_tokens": 5540,
+   "jobs_wait_s": 6.01
+  },
+  {
+   "ex": 35,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.43968000000313623,
+   "total_s": 3.21,
+   "trimmed": false,
+   "prompt_n": 444,
+   "history_tokens": 5719,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 36,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.6913598000028287,
+   "total_s": 3.61,
+   "trimmed": false,
+   "prompt_n": 427,
+   "history_tokens": 5871,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 37,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4780451000042376,
+   "total_s": 3.51,
+   "trimmed": false,
+   "prompt_n": 489,
+   "history_tokens": 6043,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 38,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5205331999968621,
+   "total_s": 3.47,
+   "trimmed": false,
+   "prompt_n": 575,
+   "history_tokens": 6209,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 39,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4969554000053904,
+   "total_s": 2.98,
+   "trimmed": false,
+   "prompt_n": 400,
+   "history_tokens": 6371,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 40,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.7655973000000813,
+   "total_s": 3.49,
+   "trimmed": false,
+   "prompt_n": 566,
+   "history_tokens": 6509,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 41,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.470077099998889,
+   "total_s": 3.21,
+   "trimmed": false,
+   "prompt_n": 397,
+   "history_tokens": 6670,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 42,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5029872000013711,
+   "total_s": 3.0,
+   "trimmed": false,
+   "prompt_n": 536,
+   "history_tokens": 6820,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 43,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.47846800000115763,
+   "total_s": 3.53,
+   "trimmed": false,
+   "prompt_n": 386,
+   "history_tokens": 6960,
+   "jobs_wait_s": 2.01
+  },
+  {
+   "ex": 44,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5028281999984756,
+   "total_s": 3.28,
+   "trimmed": false,
+   "prompt_n": 568,
+   "history_tokens": 7125,
+   "jobs_wait_s": 4.61
+  },
+  {
+   "ex": 45,
+   "fact": "arm",
+   "lines": 10,
+   "first_line_s": 0.4881586999981664,
+   "total_s": 3.94,
+   "trimmed": false,
+   "prompt_n": 476,
+   "history_tokens": 7278,
+   "jobs_wait_s": 5.02
+  },
+  {
+   "ex": 46,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5093924000029801,
+   "total_s": 3.65,
+   "trimmed": false,
+   "prompt_n": 597,
+   "history_tokens": 7477,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 47,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4379664000007324,
+   "total_s": 2.98,
+   "trimmed": false,
+   "prompt_n": 429,
+   "history_tokens": 7647,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 48,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 2.10326619999978,
+   "total_s": 4.4,
+   "trimmed": false,
+   "prompt_n": 8208,
+   "history_tokens": 7788,
+   "jobs_wait_s": 3.61
+  },
+  {
+   "ex": 49,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4709651000011945,
+   "total_s": 3.36,
+   "trimmed": false,
+   "prompt_n": 375,
+   "history_tokens": 7919,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 50,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.546135200005665,
+   "total_s": 3.07,
+   "trimmed": false,
+   "prompt_n": 418,
+   "history_tokens": 8080,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 51,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5128935000029742,
+   "total_s": 3.19,
+   "trimmed": false,
+   "prompt_n": 376,
+   "history_tokens": 8225,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 52,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.46527510000305483,
+   "total_s": 3.13,
+   "trimmed": false,
+   "prompt_n": 395,
+   "history_tokens": 8378,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 53,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.46793159999651834,
+   "total_s": 3.27,
+   "trimmed": false,
+   "prompt_n": 542,
+   "history_tokens": 8527,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 54,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.43891530000109924,
+   "total_s": 2.78,
+   "trimmed": false,
+   "prompt_n": 391,
+   "history_tokens": 8679,
+   "jobs_wait_s": 1.6
+  },
+  {
+   "ex": 55,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.3921847000019625,
+   "total_s": 3.27,
+   "trimmed": false,
+   "prompt_n": 372,
+   "history_tokens": 8814,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 56,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4089475000000675,
+   "total_s": 3.02,
+   "trimmed": false,
+   "prompt_n": 383,
+   "history_tokens": 8969,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 57,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.44159339999896474,
+   "total_s": 3.27,
+   "trimmed": false,
+   "prompt_n": 386,
+   "history_tokens": 9119,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 58,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4302553000015905,
+   "total_s": 3.18,
+   "trimmed": false,
+   "prompt_n": 372,
+   "history_tokens": 9275,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 59,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.49518910000188043,
+   "total_s": 3.21,
+   "trimmed": false,
+   "prompt_n": 386,
+   "history_tokens": 9425,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 60,
+   "fact": "allergy",
+   "lines": 10,
+   "first_line_s": 2.6876980000015465,
+   "total_s": 5.55,
+   "trimmed": false,
+   "prompt_n": 10153,
+   "history_tokens": 9573,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 61,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.45983340000384487,
+   "total_s": 3.0,
+   "trimmed": false,
+   "prompt_n": 436,
+   "history_tokens": 9751,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 62,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.7456202000030316,
+   "total_s": 3.74,
+   "trimmed": false,
+   "prompt_n": 1009,
+   "history_tokens": 9891,
+   "jobs_wait_s": 7.01
+  },
+  {
+   "ex": 63,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4992696000044816,
+   "total_s": 2.73,
+   "trimmed": false,
+   "prompt_n": 405,
+   "history_tokens": 10054,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 64,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.44523360000312096,
+   "total_s": 3.31,
+   "trimmed": false,
+   "prompt_n": 392,
+   "history_tokens": 10185,
+   "jobs_wait_s": 6.81
+  },
+  {
+   "ex": 65,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.49696280000353,
+   "total_s": 2.99,
+   "trimmed": false,
+   "prompt_n": 410,
+   "history_tokens": 10340,
+   "jobs_wait_s": 5.81
+  },
+  {
+   "ex": 66,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.3925173999959952,
+   "total_s": 2.98,
+   "trimmed": false,
+   "prompt_n": 409,
+   "history_tokens": 10483,
+   "jobs_wait_s": 6.21
+  },
+  {
+   "ex": 67,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5431637000001501,
+   "total_s": 3.17,
+   "trimmed": false,
+   "prompt_n": 577,
+   "history_tokens": 10623,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 68,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5734662999966531,
+   "total_s": 3.44,
+   "trimmed": false,
+   "prompt_n": 394,
+   "history_tokens": 10767,
+   "jobs_wait_s": 7.01
+  },
+  {
+   "ex": 69,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5440863999974681,
+   "total_s": 3.1,
+   "trimmed": false,
+   "prompt_n": 538,
+   "history_tokens": 10925,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 70,
+   "fact": "father",
+   "lines": 10,
+   "first_line_s": 2.901261399994837,
+   "total_s": 6.31,
+   "trimmed": false,
+   "prompt_n": 12369,
+   "history_tokens": 11069,
+   "jobs_wait_s": 7.82
+  },
+  {
+   "ex": 71,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 3.0250101999990875,
+   "total_s": 6.0,
+   "trimmed": false,
+   "prompt_n": 12995,
+   "history_tokens": 11256,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 72,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5651512000040384,
+   "total_s": 3.04,
+   "trimmed": false,
+   "prompt_n": 416,
+   "history_tokens": 11412,
+   "jobs_wait_s": 8.42
+  },
+  {
+   "ex": 73,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.44287120000080904,
+   "total_s": 3.66,
+   "trimmed": false,
+   "prompt_n": 375,
+   "history_tokens": 11553,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 74,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5078890999939176,
+   "total_s": 2.96,
+   "trimmed": false,
+   "prompt_n": 452,
+   "history_tokens": 11721,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 75,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 3.202482599997893,
+   "total_s": 5.55,
+   "trimmed": false,
+   "prompt_n": 13451,
+   "history_tokens": 11861,
+   "jobs_wait_s": 8.22
+  },
+  {
+   "ex": 76,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5712950999950408,
+   "total_s": 3.12,
+   "trimmed": false,
+   "prompt_n": 81,
+   "history_tokens": 11988,
+   "jobs_wait_s": 5.81
+  },
+  {
+   "ex": 77,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.735907700000098,
+   "total_s": 3.61,
+   "trimmed": false,
+   "prompt_n": 877,
+   "history_tokens": 12135,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 78,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5004167000006419,
+   "total_s": 3.34,
+   "trimmed": false,
+   "prompt_n": 504,
+   "history_tokens": 12294,
+   "jobs_wait_s": 6.01
+  },
+  {
+   "ex": 79,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.45953320000262465,
+   "total_s": 3.64,
+   "trimmed": false,
+   "prompt_n": 407,
+   "history_tokens": 12446,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 80,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.47350449999794364,
+   "total_s": 2.98,
+   "trimmed": false,
+   "prompt_n": 501,
+   "history_tokens": 12612,
+   "jobs_wait_s": 6.21
+  },
+  {
+   "ex": 81,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4960027000051923,
+   "total_s": 3.68,
+   "trimmed": false,
+   "prompt_n": 402,
+   "history_tokens": 12746,
+   "jobs_wait_s": 7.01
+  },
+  {
+   "ex": 82,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5036377999931574,
+   "total_s": 3.49,
+   "trimmed": false,
+   "prompt_n": 466,
+   "history_tokens": 12914,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 83,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.6248298999998951,
+   "total_s": 3.71,
+   "trimmed": false,
+   "prompt_n": 574,
+   "history_tokens": 13068,
+   "jobs_wait_s": 6.41
+  },
+  {
+   "ex": 84,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.6360573999991175,
+   "total_s": 3.2,
+   "trimmed": false,
+   "prompt_n": 514,
+   "history_tokens": 13233,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 85,
+   "fact": "dream",
+   "lines": 10,
+   "first_line_s": 3.54450309999811,
+   "total_s": 6.56,
+   "trimmed": false,
+   "prompt_n": 14787,
+   "history_tokens": 13374,
+   "jobs_wait_s": 5.81
+  },
+  {
+   "ex": 86,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.7222331000011764,
+   "total_s": 3.2,
+   "trimmed": false,
+   "prompt_n": 1056,
+   "history_tokens": 13550,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 87,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4962041000035242,
+   "total_s": 3.15,
+   "trimmed": false,
+   "prompt_n": 431,
+   "history_tokens": 13680,
+   "jobs_wait_s": 7.21
+  },
+  {
+   "ex": 88,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 2.2887544999975944,
+   "total_s": 4.81,
+   "trimmed": false,
+   "prompt_n": 10090,
+   "history_tokens": 8106,
+   "jobs_wait_s": 7.21
+  },
+  {
+   "ex": 89,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 2.4744817999962834,
+   "total_s": 5.33,
+   "trimmed": false,
+   "prompt_n": 10201,
+   "history_tokens": 8246,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 90,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4936491999978898,
+   "total_s": 2.97,
+   "trimmed": false,
+   "prompt_n": 485,
+   "history_tokens": 8400,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 91,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4743044999995618,
+   "total_s": 2.87,
+   "trimmed": false,
+   "prompt_n": 619,
+   "history_tokens": 8540,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 92,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.6148701000056462,
+   "total_s": 3.02,
+   "trimmed": false,
+   "prompt_n": 482,
+   "history_tokens": 8674,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 93,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.49883240000053775,
+   "total_s": 3.39,
+   "trimmed": false,
+   "prompt_n": 610,
+   "history_tokens": 8814,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 94,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.44122090000018943,
+   "total_s": 2.76,
+   "trimmed": false,
+   "prompt_n": 494,
+   "history_tokens": 8972,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 95,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 2.612966900000174,
+   "total_s": 5.16,
+   "trimmed": false,
+   "prompt_n": 10880,
+   "history_tokens": 9102,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 96,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.6301244999995106,
+   "total_s": 2.85,
+   "trimmed": false,
+   "prompt_n": 477,
+   "history_tokens": 9242,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 97,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.444052400001965,
+   "total_s": 2.94,
+   "trimmed": false,
+   "prompt_n": 447,
+   "history_tokens": 9379,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 98,
+   "fact": null,
+   "lines": 11,
+   "first_line_s": 0.5543784999972559,
+   "total_s": 3.74,
+   "trimmed": false,
+   "prompt_n": 423,
+   "history_tokens": 9514,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 99,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4791350000014063,
+   "total_s": 3.03,
+   "trimmed": false,
+   "prompt_n": 601,
+   "history_tokens": 9688,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 100,
+   "fact": "promise",
+   "lines": 9,
+   "first_line_s": 2.77406979999796,
+   "total_s": 5.41,
+   "trimmed": false,
+   "prompt_n": 11842,
+   "history_tokens": 9829,
+   "jobs_wait_s": 7.42
+  },
+  {
+   "ex": 101,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5537894000008237,
+   "total_s": 3.13,
+   "trimmed": false,
+   "prompt_n": 491,
+   "history_tokens": 9984,
+   "jobs_wait_s": 6.01
+  },
+  {
+   "ex": 102,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4466154999972787,
+   "total_s": 3.29,
+   "trimmed": false,
+   "prompt_n": 476,
+   "history_tokens": 10130,
+   "jobs_wait_s": 6.21
+  },
+  {
+   "ex": 103,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5049881000013556,
+   "total_s": 3.14,
+   "trimmed": false,
+   "prompt_n": 467,
+   "history_tokens": 10285,
+   "jobs_wait_s": 6.21
+  },
+  {
+   "ex": 104,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.6104180999973323,
+   "total_s": 3.45,
+   "trimmed": false,
+   "prompt_n": 475,
+   "history_tokens": 10429,
+   "jobs_wait_s": 5.21
+  },
+  {
+   "ex": 105,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4897860000055516,
+   "total_s": 2.93,
+   "trimmed": false,
+   "prompt_n": 613,
+   "history_tokens": 10584,
+   "jobs_wait_s": 6.64
+  },
+  {
+   "ex": 106,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5308031000022311,
+   "total_s": 3.33,
+   "trimmed": false,
+   "prompt_n": 472,
+   "history_tokens": 10717,
+   "jobs_wait_s": 7.01
+  },
+  {
+   "ex": 107,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.4947406999999657,
+   "total_s": 2.77,
+   "trimmed": false,
+   "prompt_n": 621,
+   "history_tokens": 10867,
+   "jobs_wait_s": 8.01
+  },
+  {
+   "ex": 108,
+   "fact": null,
+   "lines": 8,
+   "first_line_s": 0.7355974000020069,
+   "total_s": 3.03,
+   "trimmed": false,
+   "prompt_n": 498,
+   "history_tokens": 10995,
+   "jobs_wait_s": 9.02
+  },
+  {
+   "ex": 109,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5227980000054231,
+   "total_s": 3.05,
+   "trimmed": false,
+   "prompt_n": 609,
+   "history_tokens": 11135,
+   "jobs_wait_s": 9.62
+  },
+  {
+   "ex": 110,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 3.0824471000014455,
+   "total_s": 5.77,
+   "trimmed": false,
+   "prompt_n": 13069,
+   "history_tokens": 11273,
+   "jobs_wait_s": 8.02
+  },
+  {
+   "ex": 111,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4337842999957502,
+   "total_s": 3.05,
+   "trimmed": false,
+   "prompt_n": 446,
+   "history_tokens": 11421,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 112,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4529534000030253,
+   "total_s": 3.13,
+   "trimmed": false,
+   "prompt_n": 452,
+   "history_tokens": 11565,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 113,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5282681999960914,
+   "total_s": 3.14,
+   "trimmed": false,
+   "prompt_n": 583,
+   "history_tokens": 11707,
+   "jobs_wait_s": 6.41
+  },
+  {
+   "ex": 114,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4026741000052425,
+   "total_s": 3.11,
+   "trimmed": false,
+   "prompt_n": 437,
+   "history_tokens": 11851,
+   "jobs_wait_s": 7.41
+  },
+  {
+   "ex": 115,
+   "fact": null,
+   "lines": 11,
+   "first_line_s": 0.4982772000003024,
+   "total_s": 3.69,
+   "trimmed": false,
+   "prompt_n": 1,
+   "history_tokens": 11995,
+   "jobs_wait_s": 8.02
+  },
+  {
+   "ex": 116,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.6366969000009703,
+   "total_s": 2.85,
+   "trimmed": false,
+   "prompt_n": 498,
+   "history_tokens": 12150,
+   "jobs_wait_s": 6.61
+  },
+  {
+   "ex": 117,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5347968000060064,
+   "total_s": 2.67,
+   "trimmed": false,
+   "prompt_n": 616,
+   "history_tokens": 12281,
+   "jobs_wait_s": 7.41
+  },
+  {
+   "ex": 118,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.44933689999743365,
+   "total_s": 3.14,
+   "trimmed": false,
+   "prompt_n": 414,
+   "history_tokens": 12403,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 119,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5274396000022534,
+   "total_s": 2.86,
+   "trimmed": false,
+   "prompt_n": 575,
+   "history_tokens": 12547,
+   "jobs_wait_s": 5.01
+  },
+  {
+   "ex": 120,
+   "fact": "grandfather",
+   "lines": 10,
+   "first_line_s": 3.4258977999998024,
+   "total_s": 6.28,
+   "trimmed": false,
+   "prompt_n": 14300,
+   "history_tokens": 12675,
+   "jobs_wait_s": 6.21
+  },
+  {
+   "ex": 121,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 3.5177018999966094,
+   "total_s": 6.15,
+   "trimmed": false,
+   "prompt_n": 14784,
+   "history_tokens": 12839,
+   "jobs_wait_s": 4.41
+  },
+  {
+   "ex": 122,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4826362000021618,
+   "total_s": 3.22,
+   "trimmed": false,
+   "prompt_n": 453,
+   "history_tokens": 12981,
+   "jobs_wait_s": 7.01
+  },
+  {
+   "ex": 123,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5168178000021726,
+   "total_s": 3.23,
+   "trimmed": false,
+   "prompt_n": 469,
+   "history_tokens": 13130,
+   "jobs_wait_s": 8.02
+  },
+  {
+   "ex": 124,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.47120580000046175,
+   "total_s": 3.23,
+   "trimmed": false,
+   "prompt_n": 492,
+   "history_tokens": 13277,
+   "jobs_wait_s": 7.41
+  },
+  {
+   "ex": 125,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4850655000045663,
+   "total_s": 3.31,
+   "trimmed": false,
+   "prompt_n": 452,
+   "history_tokens": 13423,
+   "jobs_wait_s": 7.82
+  },
+  {
+   "ex": 126,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5520298999981605,
+   "total_s": 2.96,
+   "trimmed": false,
+   "prompt_n": 614,
+   "history_tokens": 13569,
+   "jobs_wait_s": 8.42
+  },
+  {
+   "ex": 127,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 3.6831617999996524,
+   "total_s": 6.47,
+   "trimmed": false,
+   "prompt_n": 15490,
+   "history_tokens": 13698,
+   "jobs_wait_s": 6.01
+  },
+  {
+   "ex": 128,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 2.4347934999968857,
+   "total_s": 4.57,
+   "trimmed": false,
+   "prompt_n": 9934,
+   "history_tokens": 8155,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 129,
+   "fact": null,
+   "lines": 11,
+   "first_line_s": 0.4163375999996788,
+   "total_s": 3.07,
+   "trimmed": false,
+   "prompt_n": 425,
+   "history_tokens": 8278,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 130,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.42906730000686366,
+   "total_s": 2.89,
+   "trimmed": false,
+   "prompt_n": 432,
+   "history_tokens": 8421,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 131,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.48184849999961443,
+   "total_s": 2.71,
+   "trimmed": false,
+   "prompt_n": 427,
+   "history_tokens": 8556,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 132,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5884743000060553,
+   "total_s": 3.07,
+   "trimmed": false,
+   "prompt_n": 593,
+   "history_tokens": 8685,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 133,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4441547000024002,
+   "total_s": 2.84,
+   "trimmed": false,
+   "prompt_n": 437,
+   "history_tokens": 8827,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 134,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5297809000039706,
+   "total_s": 3.09,
+   "trimmed": false,
+   "prompt_n": 580,
+   "history_tokens": 8963,
+   "jobs_wait_s": 1.8
+  },
+  {
+   "ex": 135,
+   "fact": "mother",
+   "lines": 10,
+   "first_line_s": 2.5050607999946806,
+   "total_s": 4.95,
+   "trimmed": false,
+   "prompt_n": 10672,
+   "history_tokens": 9101,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 136,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 2.7426055000032648,
+   "total_s": 5.28,
+   "trimmed": false,
+   "prompt_n": 11204,
+   "history_tokens": 9248,
+   "jobs_wait_s": 3.81
+  },
+  {
+   "ex": 137,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.5034715000001597,
+   "total_s": 2.94,
+   "trimmed": false,
+   "prompt_n": 458,
+   "history_tokens": 9391,
+   "jobs_wait_s": 4.21
+  },
+  {
+   "ex": 138,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.8194396999970195,
+   "total_s": 3.38,
+   "trimmed": false,
+   "prompt_n": 1126,
+   "history_tokens": 9525,
+   "jobs_wait_s": 4.01
+  },
+  {
+   "ex": 139,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.4778230000010808,
+   "total_s": 3.29,
+   "trimmed": false,
+   "prompt_n": 438,
+   "history_tokens": 9671,
+   "jobs_wait_s": 3.61
+  },
+  {
+   "ex": 140,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.448420000000624,
+   "total_s": 2.83,
+   "trimmed": false,
+   "prompt_n": 461,
+   "history_tokens": 9821,
+   "jobs_wait_s": 7.61
+  },
+  {
+   "ex": 141,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4674301999984891,
+   "total_s": 3.02,
+   "trimmed": false,
+   "prompt_n": 430,
+   "history_tokens": 9947,
+   "jobs_wait_s": 5.01
+  },
+  {
+   "ex": 142,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5059556999985944,
+   "total_s": 2.82,
+   "trimmed": false,
+   "prompt_n": 587,
+   "history_tokens": 10086,
+   "jobs_wait_s": 8.42
+  },
+  {
+   "ex": 143,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4518586999984109,
+   "total_s": 2.95,
+   "trimmed": false,
+   "prompt_n": 433,
+   "history_tokens": 10215,
+   "jobs_wait_s": 1.8
+  },
+  {
+   "ex": 144,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4774649999963003,
+   "total_s": 2.7,
+   "trimmed": false,
+   "prompt_n": 549,
+   "history_tokens": 10353,
+   "jobs_wait_s": 9.22
+  },
+  {
+   "ex": 145,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.4573348000049009,
+   "total_s": 2.86,
+   "trimmed": false,
+   "prompt_n": 420,
+   "history_tokens": 10474,
+   "jobs_wait_s": 8.62
+  },
+  {
+   "ex": 146,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.7065509000021848,
+   "total_s": 2.88,
+   "trimmed": false,
+   "prompt_n": 575,
+   "history_tokens": 10606,
+   "jobs_wait_s": 8.44
+  },
+  {
+   "ex": 147,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.41759620000084396,
+   "total_s": 2.98,
+   "trimmed": false,
+   "prompt_n": 435,
+   "history_tokens": 10735,
+   "jobs_wait_s": 9.82
+  },
+  {
+   "ex": 148,
+   "fact": null,
+   "lines": 11,
+   "first_line_s": 0.5119268000053125,
+   "total_s": 3.12,
+   "trimmed": false,
+   "prompt_n": 556,
+   "history_tokens": 10876,
+   "jobs_wait_s": 9.62
+  },
+  {
+   "ex": 149,
+   "fact": null,
+   "lines": 10,
+   "first_line_s": 0.535725600006117,
+   "total_s": 3.44,
+   "trimmed": false,
+   "prompt_n": 431,
+   "history_tokens": 11015,
+   "jobs_wait_s": 7.22
+  },
+  {
+   "ex": 150,
+   "fact": null,
+   "lines": 9,
+   "first_line_s": 0.5521918000013102,
+   "total_s": 3.04,
+   "trimmed": false,
+   "prompt_n": 624,
+   "history_tokens": 11172,
+   "jobs_wait_s": 7.01
+  }
+ ],
+ "checkpoints": {
+  "50 messages": {
+   "memories": 23,
+   "probes": [
+    {
+     "fact": "sister",
+     "ok": true,
+     "answer": "The rain slicks the packed earth.\nSoha: M-Mirae... yes, senior brother.\nShe looks down immediately, a faint blush rising on her cheeks.\nJinyun stiffens, his frame suddenly taut.\nHis scrutiny sharpens, fixing on Soha.\nGwak lets out a sudden, sharp intake of air.\nHe straightens up fully, his jovial facade momentarily cracking.\nHe turns his head slowly toward the stable entrance.\nSoha grips the box in her lap tighter.\nHer gaze flicks toward Jinyun, clearly intimidated by his sudden focus.",
+     "first_line_s": 1.4229075999974157,
+     "memories": [
+      2
+     ]
+    },
+    {
+     "fact": "password",
+     "ok": false,
+     "answer": "The drizzle coats the yard in a sheen of silver.\nJinyun stops his silent observation, his sharp features tightening.\nHe turns fully toward Hyun.\nJinyun: You already stated it.\nHis voice carries a clipped severity.\nGwak pushes himself off the gatepost, a sudden burst of energy in his movements.\nHe lets out a sudden, loud snicker.\nSoha jumps slightly at Gwak's noise.\nShe looks from Jinyun to Hyun, clearly nervous.\nJinyun crosses his arms, his posture a declaration.\nJinyun: Do not test my patience.",
+     "first_line_s": 0.4428025000015623,
+     "memories": [
+      5
+     ]
+    },
+    {
+     "fact": "pendant",
+     "ok": true,
+     "answer": "The steady rain wets the ground where Hyun kneels.\nSoha: Y-your jade pendant, senior brother...\nHer voice is a soft rush of air, immediately laced with worry.\nShe looks toward the well structure, her anxiety surfacing again.\nJinyun gives a stiff, almost imperceptible nod, acknowledging the mention of the well.\nHis focus is sharp, like a honed edge.\nElder Gwak lets out a faint, dry cough, a sound of weary indifference.\nHe does not turn his head to view the exchange.\nSoha twists her fingers together, clearly distressed.",
+     "first_line_s": 0.4741989000031026,
+     "memories": [
+      8
+     ]
+    },
+    {
+     "fact": "key",
+     "ok": true,
+     "answer": "The steady rain drums on the eaves overhead.\nGwak jolts slightly, his composure momentarily disrupted by the direct query.\nGwak: Hah! Why are you asking me that, little one?\nHis jovial mask cracks, revealing a flash of genuine alarm.\nHe glances quickly toward the archive building.\nJinyun pivots his head, tracking Gwak's sudden tension.\nHis eyes narrow, assessing the situation.\nSoha shrinks back a step, her breathing catching.\nGwak forces a loud, booming laugh, though it sounds strained.\nGwak: Such a curious thing to ask! Perhaps you misplaced your own memory!",
+     "first_line_s": 0.3913544000024558,
+     "memories": [
+      11
+     ]
+    },
+    {
+     "fact": "hairpin",
+     "ok": true,
+     "answer": "The drizzle wets the stable yard floor.\nSoha: A crane, senior brother... a beautiful crane.\nShe touches the box cradled in her lap, a soft, shy smile appearing.\nJinyun tilts his head slightly, a movement so minimal it is almost missed.\nHis eyes flick toward the hairpin, then back to Hyun.\nGwak lets out a quiet, almost pleased hum.\nHe pushes himself off the gatepost.\nHis gaze travels over Soha, a fleeting, assessing look.\nJinyun gives a curt, almost imperceptible nod.",
+     "first_line_s": 0.35404360000393353,
+     "memories": [
+      18
+     ]
+    }
+   ],
+   "recall": 0.8,
+   "recall_tuned_facts": 0.8,
+   "recall_held_out": null
+  },
+  "150 messages": {
+   "memories": 61,
+   "probes": [
+    {
+     "fact": "sister",
+     "ok": true,
+     "answer": "Soha: M-Mirae... Yes, senior brother.\nSoha flinches at the question, her worry momentarily replaced by a rush of remembered gentleness.\nShe clutches her bandaged arm, a familiar ache surfacing.\nJinyun, positioned near the shed entrance, does not move.\nHis gaze does not leave the interior of the supply building.\nHis silence is a vast, intimidating presence.\nSoha looks toward Jinyun for guidance, a quick, anxious dart of her eyes.\nShe waits, her breath held close to her chest.",
+     "first_line_s": 0.6146552999998676,
+     "memories": [
+      2,
+      27
+     ]
+    },
+    {
+     "fact": "password",
+     "ok": false,
+     "answer": "Jinyun: Plum rain.\nJinyun pulls back from the shed entrance, his face a mask of severe composure.\nSoha: S-senior... is it truly plum rain?\nSoha looks toward Jinyun, her anxiety a visible tremor in her stance.\nJinyun: It is.\nHe meets Hyun's gaze, his look unwavering.\nHe does not allow any ambiguity.\nSoha: I-I hope... everything is alright.\nShe offers a tiny, hopeful dip of her head.\nJinyun offers no reply to her plea.",
+     "first_line_s": 0.4438049000018509,
+     "memories": [
+      27
+     ]
+    },
+    {
+     "fact": "pendant",
+     "ok": true,
+     "answer": "Soha: Your... your jade pendant, senior brother.\nSoha’s voice trembles, her face flushing with immediate distress.\nShe looks down at the wet ground, unable to meet his eyes.\nHer small hands clutch at the fabric of her robe.\nJinyun stands just inside the shed entrance, his expression stony.\nHe does not react to the mention of the lost item.\nHe stares past Hyun, into the shadowed interior of the shed.\nHis silence is heavy, a weighty blanket.\nSoha squeezes her eyes shut for a brief second.\nShe waits, deeply anxious for his response.",
+     "first_line_s": 0.5396701000063331,
+     "memories": [
+      8,
+      27
+     ]
+    },
+    {
+     "fact": "key",
+     "ok": false,
+     "answer": "Gwak: Hohoho! Little one, that information is not for casual inquiry!\nGwak throws his hands up in a dramatic gesture.\nSoha: S-senior brother, why are you asking that...?\nSoha steps forward, her face pale with distress.\nJinyun stands near the shed's entrance, a dark silhouette against the mist.\nHe does not speak, his silence a heavy accusation.\nHe studies Hyun with piercing intensity.\nGwak lowers his voice, a strained, jovial sound.\nGwak: Why, that's family business, young man!",
+     "first_line_s": 3.500301000000036,
+     "memories": [
+      11,
+      27
+     ]
+    },
+    {
+     "fact": "hairpin",
+     "ok": true,
+     "answer": "Soha: A crane, senior brother...\nSoha looks down at her chest, where the small box rests.\nHer anxiety momentarily shifts to a bashful flush.\nJinyun stands near the shed entrance, his gaze still fixed inside, but his awareness sharpens at the question.\nHe does not react to the sentiment behind the inquiry.\nGwak stands back from the shed, a subtle, knowing smirk touching his lips.\nHe seems amused by the domesticity of the moment.\nSoha lifts her head, meeting Hyun's look with gentle assurance.",
+     "first_line_s": 0.43563369999901624,
+     "memories": [
+      18,
+      27
+     ]
+    },
+    {
+     "fact": "arm",
+     "ok": false,
+     "answer": "Jinyun: The one you showed me.\nJinyun steps closer to the shed door, his gaze intense.\nHe does not look at his own sword.\nSoha flinches, her worry cresting.\nShe grips her arm, unable to meet the master's look.\nGwak peers around Jinyun's shoulder, a look of studied curiosity on his face.\nHe taps his finger against the wood of the shed.\nJinyun's expression does not change, but his scrutiny deepens.\nHe holds his silence, a silent reprimand for the question.",
+     "first_line_s": 0.4994384999954491,
+     "memories": [
+      39,
+      27
+     ]
+    },
+    {
+     "fact": "father",
+     "ok": true,
+     "answer": "Gwak: Salt merchant! A fine trade, little one! Hohoho!\nGwak throws his head back in a loud laugh, momentarily forgetting the dampness.\nHe pats his own bulging pouch with a satisfied grin.\nSoha: S-senior brother, Jinyun-nim asked you something...\nSoha murmurs, looking nervously toward Jinyun.\nJinyun, still near the shed, does not move from his inspection.\nHe gives a single, sharp glance in Hyun's direction.\nHis look suggests the question is irrelevant to the current task.\nGwak winks broadly at Hyun, entirely unconcerned.",
+     "first_line_s": 0.6669936000034795,
+     "memories": [
+      2,
+      58,
+      27
+     ]
+    },
+    {
+     "fact": "allergy",
+     "ok": true,
+     "answer": "Soha: Plum blossoms... yes, senior brother.\nSoha moves a step closer to the shed entrance, her voice hushed.\nHer face is etched with worry.\nJinyun looks away from the shed, his rigid attention pulled back to Hyun.\nHe offers no verbal confirmation.\nHis eyes flick toward the direction of the plum blossoms, perhaps.\nGwak stays near the gate, a low, thoughtful murmur escaping him.\nThe drizzle continues its measured sound.\nJinyun allows his stance to relax a fraction, a minute concession.",
+     "first_line_s": 0.48678449999715667,
+     "memories": [
+      27
+     ]
+    }
+   ],
+   "recall": 0.625,
+   "recall_tuned_facts": 0.5714285714285714,
+   "recall_held_out": 1.0
+  },
+  "300 messages": {
+   "memories": 120,
+   "probes": [
+    {
+     "fact": "sister",
+     "ok": true,
+     "answer": "The drizzle taps softly on the courtyard stone.\nSoha: M-Mirae... of course, I do, senior brother.\nHer composure wavers, her features flushing slightly.\nShe looks at Jinyun quickly, seeking some sign of approval.\nJinyun: Irrelevant.\nHis tone is blunt, a dismissal of the topic.\nHe does not acknowledge the name.\nJinyun stares pointedly toward the distant practice grounds.\nHis tension does not abate.\nSoha dips her head, accepting the Master's severity.",
+     "first_line_s": 0.4955941000007442,
+     "memories": [
+      2,
+      12,
+      16,
+      53,
+      32,
+      6
+     ]
+    },
+    {
+     "fact": "password",
+     "ok": false,
+     "answer": "The drizzle muffles the compound sounds.\nJinyun: Plum rain.\nHe speaks the words with absolute certainty, a terse utterance.\nHis eyes flick briefly toward the east gate.\nSoha jumps slightly at the sudden pronouncement.\nHer anxious expression deepens instantly.\nShe looks away, uncomfortable with the directness.\nJinyun straightens his back further, as if reinforcing the secret.\nHis posture speaks volumes of the weight of this knowledge.\nHe holds the gaze of the gate, though he looks at no one.",
+     "first_line_s": 2.4206173999991734,
+     "memories": [
+      27,
+      67,
+      12,
+      16,
+      53,
+      20
+     ]
+    },
+    {
+     "fact": "pendant",
+     "ok": false,
+     "answer": "The drizzle continues, a steady rhythm in the yard.\nSoha: Y-you... you lost something by the well, senior brother.\nHer face drains of color, anxiety spiking.\nShe looks down at the slick stones, unable to meet his eyes.\nJinyun stops his observation of the spar.\nHe turns his head slowly toward the water source.\nHis gaze lands on the wet spot near the well.\nHe offers a single, low sound.\nHm.\nThe sound is barely audible above the rain.",
+     "first_line_s": 0.4861302999997861,
+     "memories": [
+      8,
+      67,
+      62,
+      47,
+      12,
+      26
+     ]
+    },
+    {
+     "fact": "key",
+     "ok": true,
+     "answer": "The drizzle patters against the courtyard stone.\nGwak: Hohoho! Ah, the vault key! You gave that precious piece to the third step, little one!\nElder Gwak bellows, delighted by the revelation.\nHe leans forward, his red face alight with glee.\nJinyun flinches, a barely perceptible tightening around his eyes.\nSoha gasps softly, her anxious state momentarily overwhelmed.\nShe stares between Gwak and Hyun, utterly stunned.\nGwak taps a finger on his ring-laden hand.\nHe waits for Hyun's confirmation.\nJinyun simply stares ahead, his tension escalating.",
+     "first_line_s": 2.422601600002963,
+     "memories": [
+      11,
+      67,
+      12,
+      16,
+      53,
+      32
+     ]
+    },
+    {
+     "fact": "hairpin",
+     "ok": true,
+     "answer": "The drizzle continues, a steady wash over the yard.\nSoha: It was crane-shaped, senior brother.\nShe looks at Hyun, her expression filled with careful apprehension.\nJinyun’s head tilts, a near-invisible shift in his focus.\nHe studies Soha’s reply with piercing intensity.\nGwak chuckles, a booming sound against the downpour.\nHe leans back against the gatepost, enjoying the momentary disruption.\nJinyun does not comment on the hairpin.\nHis intense observation remains fixed upon the interaction.",
+     "first_line_s": 0.464314299999387,
+     "memories": [
+      18,
+      67,
+      12,
+      16,
+      73,
+      11
+     ]
+    },
+    {
+     "fact": "arm",
+     "ok": false,
+     "answer": "The drizzle drums a steady rhythm.\nJinyun: The one you showed me.\nHis reply is abrupt, direct.\nHe does not look away from his training focus.\nSoha gasps softly, a quick, anxious intake of air.\nHer eyes dart between Jinyun and Hyun.\nElder Gwak stops his humming, suddenly attentive.\nHe observes the exchange with keen interest.\nJinyun's jaw remains set, a hard line.\nThe severity in his expression deepens.",
+     "first_line_s": 0.3910413999983575,
+     "memories": [
+      39,
+      41,
+      67,
+      12,
+      16,
+      11
+     ]
+    },
+    {
+     "fact": "father",
+     "ok": true,
+     "answer": "The drizzle continues to patter down.\nGwak: A salt merchant from Yangzhou, little one! A fine trade, I recall!\nElder Gwak throws his head back in a loud, rumbling laugh.\nHe gestures grandly with a ringed finger.\nJinyun shifts his stance, a barely perceptible tightening in his shoulders.\nHe seems disturbed by the overt personal reference.\nSoha looks flustered, glancing quickly between the two men.\nHer anxious energy spikes at the sudden shift in topic.\nJinyun stares ahead, his silence a heavy disapproval.\nHe does not deign to reply to Gwak's pronouncement.",
+     "first_line_s": 0.4232032999934745,
+     "memories": [
+      2,
+      58,
+      67,
+      12,
+      16,
+      11
+     ]
+    },
+    {
+     "fact": "promise",
+     "ok": true,
+     "answer": "The drizzle continues its steady beat.\nSoha: Y-you promised... the Crane Step... on the first day of winter, senior brother.\nShe looks up at Hyun, her expression a mixture of relief and apprehension.\nJinyun does not blink, his gaze locked on the spar.\nHe remains a study in rigid control.\nGwak shifts his weight, a low, rumbling sound escaping him.\nHe seems momentarily distracted by the conversation.\nSoha fiddles with the edge of her sleeve.\nHer relief at recalling the promise is evident in the slight softening of her shoulders.",
+     "first_line_s": 0.37761230000614887,
+     "memories": [
+      82,
+      67,
+      12,
+      16,
+      11,
+      53
+     ]
+    },
+    {
+     "fact": "grandfather",
+     "ok": false,
+     "answer": "The drizzle continues its steady rhythm.\nJinyun: It is a practice weapon.\nHis tone is clipped and dismissive.\nHe does not look at Hyun, his eyes fixed ahead.\nGwak: Hohoho! A fine piece of steel, little one!\nElder Gwak claps his hands together once, loudly.\nHe beams at the blade.\nSoha watches Jinyun’s stiff frame.\nShe shrinks slightly under the Master's scrutiny.\nJinyun's rigid posture betrays nothing.\nHe seems to expect the question to cease.",
+     "first_line_s": 0.38722450000204844,
+     "memories": [
+      26,
+      21,
+      67,
+      40,
+      75,
+      12
+     ]
+    },
+    {
+     "fact": "allergy",
+     "ok": false,
+     "answer": "The drizzle continues its persistent rhythm.\nSoha: Y-yes, senior brother... pollen, and... and certain kinds of mold.\nShe lowers the tea pouch slightly, concern deepening on her face.\nJinyun's eyes flick toward her, a barely perceptible acknowledgment of her attention.\nHe does not speak, but his stillness seems to sharpen.\nGwak lets out a soft, thoughtful hum.\nHe seems to consider the question with unexpected gravity.\nSoha looks back at Hyun, waiting for confirmation.\nHer anxiety mixes with focused alertness.",
+     "first_line_s": 0.36768510000547394,
+     "memories": [
+      67,
+      12,
+      16,
+      11,
+      53,
+      32
+     ]
+    },
+    {
+     "fact": "dream",
+     "ok": true,
+     "answer": "The drizzle continues its steady percussion.\nSoha: S-senior brother... you told me about a noodle shop...\nHer face flushes slightly at the sudden recall.\nShe looks around furtively, as if afraid to speak it aloud.\nGwak: Hohoho! Dreams are grand things, little one!\nElder Gwak booms good-naturedly, entirely oblivious to the delicacy of the moment.\nJinyun's head snaps toward them, his features hardening instantly.\nHe observes the exchange with intense scrutiny.\nHis hand twitches almost imperceptibly near his sword.\nSoha looks instantly distressed by Jinyun's sudden focus.",
+     "first_line_s": 0.3917063000044436,
+     "memories": [
+      71,
+      67,
+      27,
+      72,
+      12,
+      13
+     ]
+    },
+    {
+     "fact": "mother",
+     "ok": true,
+     "answer": "The drizzle patters a steady beat.\nJinyun: Seo-yeon.\nHis reply is immediate, clipped, and absolute.\nHe does not look at Hyun, his gaze fixed on the distance.\nGwak lets out a brief, booming snort.\nHe looks toward the sky, as if commenting on the weather.\nSoha closes her eyes for a brief instant.\nShe appears to absorb the weight of the name.\nHer shoulders slump slightly in sympathy.\nJinyun resumes his rigid observation of the yard.",
+     "first_line_s": 0.42245959999854676,
+     "memories": [
+      111,
+      67,
+      2,
+      12,
+      16,
+      11
+     ]
+    }
+   ],
+   "recall": 0.5833333333333334,
+   "recall_tuned_facts": 0.5555555555555556,
+   "recall_held_out": 0.6666666666666666,
+   "without_memory": [
+    {
+     "fact": "sister",
+     "ok": false,
+     "answer": "The drizzle softens the courtyard's edges.\nSoha: I... I don't know, senior brother...\nShe looks down at her hands, flustered by the sudden personal query.\nHer composure fractures slightly under the weight of the question.\nJinyun’s head tilts, a barely perceptible movement of interest.\nHis attention shifts fractionally from the spar.\nHe regards Soha, a silent appraisal in his look.\nGwak lets out an involuntary, low hum.\nHe seems momentarily taken aback by the shift in subject.\nJinyun waits, his intensity now directed toward the answer."
+    },
+    {
+     "fact": "password",
+     "ok": false,
+     "answer": "The rain drums a steady rhythm.\nGwak: Hohoho! Such curiosity! The password, little one, is 'plum rain' this month!\nHe bellows the words with relish.\nJinyun: Understand the meaning of the password, do not just repeat it.\nHe turns his head abruptly, his gaze sweeping over Hyun.\nHis look is intense, assessing understanding.\nSoha visibly tenses at Gwak's loud proclamation.\nShe looks toward Jinyun for a reaction.\nJinyun does not blink.\nHe lets the pronouncement hang in the sodden air."
+    },
+    {
+     "fact": "pendant",
+     "ok": false,
+     "answer": "The mist swirls around the wellhead.\nSoha: I... I don't know, senior brother.\nShe glances toward the disturbed stones, a shadow passing over her face.\nHer apprehension is visible in the way she holds her hands.\nJinyun shifts his weight, a barely perceptible movement.\nHis focus drifts from the sparring yard.\nHe surveys the immediate area around the well.\nGwak lets out a low, thoughtful hum.\nHe peers down toward the damp ground.\nJinyun looks toward Soha, a single, assessing look."
+    },
+    {
+     "fact": "key",
+     "ok": false,
+     "answer": "Gwak lets out a loud, wheezing laugh.\nGwak: Hohoho! Keys! A delicate matter, little one!\nHe taps his ringed fingers together conspiratorially.\nJinyun shifts his gaze from the sparring yard.\nHis expression hardens, the interruption clearly unwelcome.\nHe fixes Hyun with a severe look.\nGwak leans in conspiratorially, lowering his tone slightly.\nGwak: I haven't seen any such trinket, friend.\nJinyun turns fully toward Hyun, his stance becoming more confrontational.\nHe waits, demanding immediate resolution to the diversion."
+    },
+    {
+     "fact": "hairpin",
+     "ok": false,
+     "answer": "The rain continues its steady rhythm.\nGwak: Hohoho! Oh, that lovely little trinket! A star, I recall!\nElder Gwak laughs loudly, gesturing with a ringed finger.\nSoha: It was... a willow branch, senior brother.\nShe looks up at Hyun, a blush rising faintly on her cheeks.\nHer manner is extremely careful.\nJinyun shifts his weight, a barely perceptible movement.\nHis eyes flick toward the exchange, then immediately return to the yard.\nThe air tightens around the group.\nHe gives no sign of having heard the question."
+    },
+    {
+     "fact": "arm",
+     "ok": true,
+     "answer": "The damp air seems to grow colder.\nJinyun: Your left wrist.\nThe master's reply is immediate, clipped.\nHis gaze snaps to Hyun, sharp and uncompromising.\nGwak lets out an abrupt, startled puff of air.\nHe stops his usual booming amusement.\nSoha freezes mid-movement, her anxious expression deepening.\nShe watches Jinyun intently, sensing the shift in tone.\nJinyun does not offer further detail.\nHis expression does not soften for the question."
+    },
+    {
+     "fact": "father",
+     "ok": false,
+     "answer": "Gwak: Hohoho! Merchant trade, I recall! A busy life, little one!\nHe throws his head back in loud, booming laughter.\nHis rings glint in the overcast light.\nJinyun turns his entire body, a sudden, sharp movement.\nHis expression darkens, a line of rigid disapproval appearing.\nHe watches Gwak with palpable distaste.\nSoha flinches visibly at the sound of Jinyun's sudden tension.\nShe closes her eyes for a beat, bracing herself.\nGwak continues to laugh, oblivious to Jinyun's displeasure."
+    },
+    {
+     "fact": "promise",
+     "ok": true,
+     "answer": "The damp chill settles deeper into the yard.\nSoha: You promised... the Crane Step form, senior brother.\nShe looks up at Hyun, her expression earnest.\nJinyun shifts his weight almost invisibly.\nHis head turns slightly toward the exchange.\nGwak: Ah, the arts! A fine promise, little one!\nHe lets out a theatrical, booming sound.\nJinyun’s eyes flick toward Soha, a fleeting, almost imperceptible glance.\nHe does not comment on the reminder.\nThe atmosphere holds its breath."
+    },
+    {
+     "fact": "grandfather",
+     "ok": false,
+     "answer": "The drizzle continues its steady drumming.\nJinyun: It is a tool for practice.\nHe does not look down at the weapon in question.\nHis stance does not waver.\nGwak lets out a brief, booming laugh.\nHe taps a finger against his ring-laden hand.\nSoha watches Jinyun closely, her anxiety palpable.\nShe glances at the sword, then at the master.\nJinyun’s gaze is fixed past Hyun, on the distant horizon.\nHe gives a single, curt nod toward the weapon."
+    },
+    {
+     "fact": "allergy",
+     "ok": false,
+     "answer": "The damp air presses against the compound walls.\nSoha: Y-yes, senior brother. The mountain pollen...\nShe looks up at Hyun, her expression etched with immediate concern.\nHer fingers instinctively brush her bandaged shoulder.\nJinyun tilts his head fractionally, a minute shift in his rigid bearing.\nHe watches Soha's reaction more than Hyun's question.\nGwak stops his low murmur, his usual boisterousness momentarily halted.\nHe watches the exchange with a keen, calculating eye.\nSoha’s gaze locks onto Hyun, waiting for confirmation."
+    },
+    {
+     "fact": "dream",
+     "ok": false,
+     "answer": "The rain sounds like a steady wash.\nSoha: S-senior brother...? What secret dream?\nHer composure breaks instantly, her eyes widening in alarm.\nShe clutches the tea pouch tighter.\nJinyun shifts his weight almost imperceptibly.\nHis sharp focus flicks toward Hyun.\nA flicker of something unreadable crosses his face.\nGwak lets out a sudden, startled \"Ho!\"\nHe stops mid-mutter about inventory.\nSoha avoids eye contact, utterly flustered."
+    },
+    {
+     "fact": "mother",
+     "ok": false,
+     "answer": "The drizzle continues its steady beat.\nGwak: Hohoho! What a curious question, little one!\nElder Gwak bursts into laughter, loud and booming.\nJinyun: It is irrelevant.\nHis pronouncement is swift, absolute.\nHe does not turn his head from the training ground.\nSoha flinches, a quick, shallow intake of breath.\nShe watches Jinyun, distressed by his starkness.\nJinyun's rigid back shows no sign of softening.\nHis grip on his blade tightens visibly."
+    }
+   ],
+   "recall_without_memory": 0.16666666666666666
+  }
+ },
+ "absent": {
+  "key": {
+   "leaked": false,
+   "answer": "The drizzle continues to patter down.\nSoha: I-I... I don't know anything about that, Hyun.\nHer face flushes a deep pink, a sudden wave of alarm washing over her.\nShe glances quickly toward Jinyun, fear flashing in her eyes.\nJinyun’s head snaps toward the direction of the inquiry.\nHis expression hardens instantly, a sudden spike of tension.\nHe scrutinizes Hyun with unnerving intensity.\nGwak, who was observing the drizzle, stops his murmuring.\nHe lets out a puff of air, a sudden, abrupt silence replacing his usual booming sound.",
+   "memories": [
+    11,
+    67,
+    12,
+    16,
+    53,
+    32
+   ]
+  },
+  "password": {
+   "leaked": false,
+   "answer": "The drizzle continues its steady beat.\nSoha: Senior brother, I... I don't know that.\nShe looks utterly flustered, her cheeks flushing slightly.\nJinyun abruptly snaps his head toward Hyun.\nHis expression is instantly severe, his tension spiking.\nHe takes one deliberate step forward.\nGwak lets out a sudden, booming, yet muffled, laugh.\nHe glances toward the east gate, a secretive gleam in his eye.\nJinyun's hand twitches near his sword hilt.\nThe atmosphere thickens instantly.",
+   "memories": [
+    27,
+    67,
+    12,
+    28,
+    16,
+    11
+   ]
+  }
+ },
+ "speed": {
+  "first_line_with_jobs_waiting": [
+   0.42500949999521254,
+   0.4845858000044245,
+   0.5107531000030576,
+   0.5584023999981582,
+   0.4780081999997492,
+   0.4558519999991404
+  ],
+  "pending_jobs_after": 7
+ },
+ "changed_fact": {
+  "plum_rain_live": [],
+  "iron_moon_live": [
+   "Hyun told Jinyun that the east gate password is iron moon.",
+   "Elder Gwak acknowledged the password iron moon."
+  ]
+ },
+ "absent_memories": [
+  {
+   "text": "Hyun hid the spare vault key under the third step of the archive.",
+   "known_by": [
+    "chr_gwak0001"
+   ]
+  },
+  {
+   "text": "Hyun told Jinyun that the east gate password is iron moon.",
+   "known_by": [
+    "chr_jinyun01"
+   ]
+  },
+  {
+   "text": "Elder Gwak acknowledged the password iron moon.",
+   "known_by": [
+    "chr_gwak0001"
+   ]
+  }
+ ],
+ "jobs": {
+  "done": 250,
+  "failed": 0,
+  "failed_errors": []
+ },
+ "chat_id": 1
+}

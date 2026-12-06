@@ -58,5 +58,31 @@ Report: `reports/phase_2.md`. Samples: `reports/phase2_samples.md`. Prompt contr
 - Retest (`reports/phase_2.md` last section): length, first line (under 1.1 s), knowledge leaks, errors and cancellation pass. **Repetition (4-5 of 5), padding (21-27% of lines, including the model's planning notes leaking into story replies) and writing my character in character mode (6.9%) fail**
 - Phase 3 not started, as instructed. Options in the report; waiting for a decision
 
+### Option 4 chosen (2026-12-06)
+- Staged long replies built and tested: worse than a single pass (story mode: wrote the player 33% vs 0%, padding 33% vs 21%), so `staged = false`. Long-reply quality is left to Phase 6-7 training
+
+## Phase 3: Memory and saving (done 2026-12-06, one target missed)
+Report: `reports/phase_3.md`.
+
+### Done
+- SQLite `userdata/mimir.db` (WAL, transactions, schema v1 + migrations, FTS5), branches, export/import, backups (SQLite backup API + JSON zip, 10 kept, checked restore)
+- Background extraction (one JSON-schema call per reply, validated) and rolling summaries on slot 1; chat pauses jobs instantly; jobs survive crashes
+- Retrieval: FTS5 BM25 + importance + recency + pins; active branch only; hidden when nobody present knows it
+- PersistentSession: save before generating, partial replies on crash, regenerate/edit/delete/branch, memory controls; CLI `--chat N`, `/mem`, `/history`, `/edit`, `/delete`, `/branches`, `/switch`, `/backup`, `/export`, `/import`, `/resume`
+- 160 tests; adversarial review: 38 confirmed defects fixed, each with a regression test
+
+### Decisions
+- Memories, state and relationships come from the whole exchange and are stored on the reply message
+- Witnesses = present at the start of the exchange + speakers (never later arrivals)
+- Side-note-only exchanges are saved off the story branch; side notes and one-time notes belong to the message that carried them; removals are per branch
+- One summary per trim cycle (prepared at 85% of the history budget, swapped in on the trim turn)
+- No embedding model: misses are mostly the model not using retrieved memories, not search
+
+### Known problems
+- **Recall after 300 messages 58-67% (target 90%)**: in most misses the right memory was in the prompt and the untrained model ignored it. A Phase 6-7 training target
+- Extraction still stores some trivia
+- Trim turns: first line 2.4-3.7 s (one full reprocess)
+- Long-reply repetition and padding (from Phase 2) are unchanged
+
 ### Next
-- Decide how to handle long replies (report options 1-4), then Phase 3: memory (`phase_3_memory.md`)
+- Phase 4: roleplay features (`phase_4_roleplay_features.md`)

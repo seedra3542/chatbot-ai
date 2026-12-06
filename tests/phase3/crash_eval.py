@@ -165,6 +165,9 @@ def main():
         r["regenerated_is_sibling"] = store.message(regen_reply)["parent_id"] == store.message(plant_reply)["parent_id"]
         r["after_regenerate"] = has("plum rain")       # re-extracted from the new reply only
         r["old_reply_memories_hidden"] = all(m["source_message_id"] != plant_reply for m in store.memories(chat_id))
+        s.switch_to(plant_reply)                         # the first branch still exists, with its own memory
+        r["switch_back_to_first_branch"] = has("plum rain")
+        s.switch_to(regen_reply)
         say("*I nod and step back*")
         user_plant = store.message(regen_reply)["parent_id"]
         for _ in s.edit_message(user_plant, "*I lean close to Jinyun* Master, the east gate password this month is "
@@ -177,8 +180,6 @@ def main():
                                              (user_plant,))[0]
         s.delete_from(user_plant)
         r["after_delete"] = has("willow smoke") + has("plum rain")
-        s.switch_to(plant_reply)                         # the first branch still exists, with its own memory
-        r["switch_back_to_first_branch"] = has("plum rain")
         res["branches"] = r
         print("branches:", r, flush=True)
         jr.stop()

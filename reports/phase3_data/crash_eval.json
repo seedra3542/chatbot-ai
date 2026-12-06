@@ -1,0 +1,43 @@
+{
+ "mid_reply": {
+  "lines_seen_before_kill": 3,
+  "user_saved": "*I join the line next to Soha* Morning, everyone. Any news about the tournament?",
+  "reply_status": "pending",
+  "reply_lines": 3,
+  "status_after_restart": "partial",
+  "partial_kept_lines": 3,
+  "history_has_partial": true,
+  "regenerated_lines": 42,
+  "jobs_queued": 1
+ },
+ "mid_job": {
+  "kill": "killed while running",
+  "pending_after_restart": 1,
+  "done": 2,
+  "failed": 0,
+  "memories": 2,
+  "memories_after_rerun": 1,
+  "memory_texts": [
+   "Jinyun commanded the group to begin foundational movements at the training grounds."
+  ]
+ },
+ "branches": {
+  "after_plant": [
+   "Hyun told Jinyun the east gate password for the month is plum rain."
+  ],
+  "regenerated_is_sibling": true,
+  "after_regenerate": [
+   "Hyun told Jinyun the east gate password for the month is plum rain."
+  ],
+  "old_reply_memories_hidden": true,
+  "switch_back_to_first_branch": [
+   "Hyun told Jinyun the east gate password for the month is plum rain."
+  ],
+  "after_edit_plum": [],
+  "after_edit_willow": [
+   "Hyun told Jinyun the east gate password for the month is willow smoke."
+  ],
+  "message_versions": 1,
+  "after_delete": []
+ }
+}

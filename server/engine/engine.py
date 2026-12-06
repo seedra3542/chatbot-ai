@@ -277,9 +277,11 @@ class Session:
         new_summary = self._summary_for(bp.history_start)
         if new_summary != self.summary:
             self.summary = new_summary
+            was_trimmed = bp.trimmed
             bp = self.builder.build(history=self.history, history_start=bp.history_start, present_ids=self.present,
                                     part4=part4, newest=prompt_newest, summary=self.summary,
                                     keep_state=self.keep_state, reply_budget=length["max_reply_tokens"])
+            bp.trimmed = bp.trimmed or was_trimmed
         validator = LineValidator(speakers=allowed, player_name=self.player.name,
                                   minors_present=self.minors_present(), recent_lines=self.recent_model_lines(),
                                   max_speakers=cap, no_short_runs=length.get("min_lines", 1) >= 8)

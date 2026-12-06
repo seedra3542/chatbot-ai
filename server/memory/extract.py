@@ -28,9 +28,12 @@ def story_state(state, panel_keys=()):
 SYSTEM = """You keep the memory of an interactive story. Read the newest exchange and write down only what matters
 for later. Output JSON only.
 
-- facts: new or changed facts worth remembering later (names, promises, secrets told, injuries, possessions,
-  plans, places, debts, passwords, who did what). One short sentence each, third person, use names, not pronouns.
-  Skip small talk and things already listed under "Known facts" unless they changed. At most 6.
+- facts: new or changed facts that will still matter later (names, family, promises, secrets told, injuries,
+  possessions, gifts, plans, places, debts, passwords, hiding places, important events). One short sentence each,
+  third person, names instead of pronouns. Do NOT record routine actions (training, chores, orders, glances,
+  gestures, moods of the moment, small talk). For a change, write only the new fact ("The east gate password is now
+  iron moon.") and set replaces. Skip facts already listed under "Known facts" unless they changed. Often there is
+  nothing worth recording: then return no facts. At most 4.
 - known_by: the characters who saw it happen or were told in this exchange. Only characters who were there.
 - replaces: if a fact changes an older one in "Known facts", give that fact's number; otherwise null.
 - importance: 1 (minor detail) to 5 (crucial to the story).
