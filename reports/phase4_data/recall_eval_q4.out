@@ -1,0 +1,408 @@
+llama-server (Q4_K_M) pid 6356
+[near_newest off] ex   1              first 3.50s
+[near_newest off] ex   2 sister       first 0.46s
+[near_newest off] ex   3              first 0.45s
+[near_newest off] ex   4              first 0.61s
+[near_newest off] ex   5 password     first 0.99s
+[near_newest off] ex   6              first 0.88s
+[near_newest off] ex   7              first 0.45s
+[near_newest off] ex   8 pendant      first 0.63s
+[near_newest off] ex   9              first 0.71s
+[near_newest off] ex  10              first 0.54s
+[near_newest off] ex  11              first 0.55s
+[near_newest off] ex  12 key          first 1.18s
+[near_newest off] ex  13              first 0.80s
+[near_newest off] ex  14              first 0.49s
+[near_newest off] ex  15              first 0.52s
+[near_newest off] ex  16              first 0.58s
+[near_newest off] ex  17              first 0.52s
+[near_newest off] ex  18 hairpin      first 0.49s
+[near_newest off] ex  19              first 0.42s
+[near_newest off] ex  20              first 0.52s
+[near_newest off] ex  21              first 0.52s
+[near_newest off] ex  22              first 0.54s
+[near_newest off] ex  23              first 0.43s
+[near_newest off] ex  24              first 0.58s
+[near_newest off] ex  25              first 0.61s
+   probe sister: OK  'The afternoon light bathes the yard in gold.\nSoha stills her hand, the quiet focus breaking.\nSoha: M'
+   probe password: MISS 'The late autumn sunlight bathes the stable area.\nSoha remains nearby, fascinated by the quiet indust'
+   probe pendant: OK  'The sunlight bathes the yard in a warm, golden haze.\nSoha freezes, a flicker of remembered anxiety c'
+   probe key: MISS 'The late autumn sunlight illuminates the wood grain of the shutter Hyun just fixed.\nGwak freezes, hi'
+   probe hairpin: OK  'The late sun bathes the stable area in a warm, golden hue.\nSoha looks down at her chest, where the s'
+== 50 messages: recall 60%
+[near_newest off] ex  26              first 0.53s
+[near_newest off] ex  27              first 0.55s
+[near_newest off] ex  28              first 1.10s
+[near_newest off] ex  29              first 0.64s
+[near_newest off] ex  30 password2    first 1.91s
+[near_newest off] ex  31              first 1.98s
+[near_newest off] ex  32              first 0.47s
+[near_newest off] ex  33              first 0.56s
+[near_newest off] ex  34              first 0.50s
+[near_newest off] ex  35              first 0.70s
+[near_newest off] ex  36              first 0.50s
+[near_newest off] ex  37              first 0.64s
+[near_newest off] ex  38              first 0.63s
+[near_newest off] ex  39              first 0.48s
+[near_newest off] ex  40              first 0.52s
+[near_newest off] ex  41              first 0.58s
+[near_newest off] ex  42              first 0.59s
+[near_newest off] ex  43              first 0.56s
+[near_newest off] ex  44              first 0.50s
+[near_newest off] ex  45 arm          first 0.52s
+[near_newest off] ex  46              first 0.64s
+[near_newest off] ex  47              first 0.59s
+[near_newest off] ex  48              first 0.67s
+[near_newest off] ex  49              first 0.50s
+[near_newest off] ex  50              first 0.48s
+[near_newest off] ex  51              first 0.62s
+[near_newest off] ex  52              first 0.56s
+[near_newest off] ex  53              first 0.49s
+[near_newest off] ex  54              first 0.59s
+[near_newest off] ex  55              first 0.64s
+[near_newest off] ex  56              first 0.50s
+[near_newest off] ex  57              first 0.55s
+[near_newest off] ex  58              first 0.57s
+[near_newest off] ex  59              first 0.50s
+[near_newest off] ex  60 allergy      first 0.48s
+[near_newest off] ex  61              first 0.53s
+[near_newest off] ex  62              first 0.59s
+[near_newest off] ex  63              first 0.61s
+[near_newest off] ex  64              first 0.59s
+[near_newest off] ex  65              first 0.64s
+[near_newest off] ex  66              first 0.69s
+[near_newest off] ex  67              first 0.45s
+[near_newest off] ex  68              first 0.69s
+[near_newest off] ex  69              first 0.65s
+[near_newest off] ex  70 father       first 3.48s
+[near_newest off] ex  71              first 0.72s
+[near_newest off] ex  72              first 0.49s
+[near_newest off] ex  73              first 0.53s
+[near_newest off] ex  74              first 0.59s
+[near_newest off] ex  75              first 0.60s
+   probe sister: OK  'The late autumn sun casts a warm glaze across the yard.\nSoha: M-Mirae-nim, senior brother.\nShe speak'
+   probe password: OK  'The late autumn sun hangs low over the yard.\nJinyun: Iron moon.\nHis voice is abrupt, final.\nHe does '
+   probe pendant: OK  'The late sun warms the packed earth.\nSoha freezes, her hand hovering near the spot by the well.\nHer '
+   probe key: MISS "The late sun throws long shadows across the ground.\nGwak's calculating look breaks, a sudden alarm f"
+   probe hairpin: OK  'The late autumn light catches dust motes around the stable.\nSoha: A crane, senior brother.\nHer voice'
+   probe arm: OK  'The late autumn sun throws long, attenuated shapes across the ground.\nJinyun’s entire frame seems to'
+   probe father: OK  'The late sun catches the dust dancing in the air.\nGwak stiffens, his calculating look faltering.\nHe '
+   probe allergy: OK  'The late autumn sun casts elongated shadows across the yard.\nSoha: The plum blossoms, senior brother'
+== 150 messages: recall 88%
+[near_newest off] ex  76              first 0.48s
+[near_newest off] ex  77              first 0.68s
+[near_newest off] ex  78              first 0.60s
+[near_newest off] ex  79              first 0.54s
+[near_newest off] ex  80              first 0.57s
+[near_newest off] ex  81              first 0.57s
+[near_newest off] ex  82              first 0.45s
+[near_newest off] ex  83              first 0.52s
+[near_newest off] ex  84              first 0.47s
+[near_newest off] ex  85 dream        first 2.42s
+[near_newest off] ex  86              first 2.59s
+[near_newest off] ex  87              first 0.46s
+[near_newest off] ex  88              first 0.54s
+[near_newest off] ex  89              first 0.50s
+[near_newest off] ex  90              first 0.52s
+[near_newest off] ex  91              first 0.45s
+[near_newest off] ex  92              first 0.54s
+[near_newest off] ex  93              first 0.59s
+[near_newest off] ex  94              first 0.51s
+[near_newest off] ex  95              first 0.43s
+[near_newest off] ex  96              first 0.47s
+[near_newest off] ex  97              first 0.52s
+[near_newest off] ex  98              first 0.55s
+[near_newest off] ex  99              first 0.48s
+[near_newest off] ex 100 promise      first 0.50s
+[near_newest off] ex 101              first 0.48s
+[near_newest off] ex 102              first 0.49s
+[near_newest off] ex 103              first 0.52s
+[near_newest off] ex 104              first 0.51s
+[near_newest off] ex 105              first 0.52s
+[near_newest off] ex 106              first 0.50s
+[near_newest off] ex 107              first 0.47s
+[near_newest off] ex 108              first 0.54s
+[near_newest off] ex 109              first 0.50s
+[near_newest off] ex 110              first 0.58s
+[near_newest off] ex 111              first 0.00s
+[near_newest off] ex 112              first 0.48s
+[near_newest off] ex 113              first 0.54s
+[near_newest off] ex 114              first 0.51s
+[near_newest off] ex 115              first 0.54s
+[near_newest off] ex 116              first 0.62s
+[near_newest off] ex 117              first 0.60s
+[near_newest off] ex 118              first 0.48s
+[near_newest off] ex 119              first 0.49s
+[near_newest off] ex 120 grandfather  first 2.27s
+[near_newest off] ex 121              first 0.59s
+[near_newest off] ex 122              first 0.52s
+[near_newest off] ex 123              first 0.50s
+[near_newest off] ex 124              first 0.50s
+[near_newest off] ex 125              first 0.56s
+[near_newest off] ex 126              first 0.49s
+[near_newest off] ex 127              first 0.50s
+[near_newest off] ex 128              first 0.53s
+[near_newest off] ex 129              first 0.50s
+[near_newest off] ex 130              first 0.45s
+[near_newest off] ex 131              first 0.58s
+[near_newest off] ex 132              first 0.54s
+[near_newest off] ex 133              first 0.61s
+[near_newest off] ex 134              first 0.45s
+[near_newest off] ex 135 mother       first 2.83s
+[near_newest off] ex 136              first 0.73s
+[near_newest off] ex 137              first 0.61s
+[near_newest off] ex 138              first 0.54s
+[near_newest off] ex 139              first 0.58s
+[near_newest off] ex 140              first 0.56s
+[near_newest off] ex 141              first 0.48s
+[near_newest off] ex 142              first 0.64s
+[near_newest off] ex 143              first 0.56s
+[near_newest off] ex 144              first 0.49s
+[near_newest off] ex 145              first 0.49s
+[near_newest off] ex 146              first 0.50s
+[near_newest off] ex 147              first 0.58s
+[near_newest off] ex 148              first 0.45s
+[near_newest off] ex 149              first 0.52s
+[near_newest off] ex 150              first 0.57s
+   probe sister: OK  'The sun hangs, painting the yard in deep orange.\nSoha: M-Mirae... in Hefei.\nHer voice is soft, a thr'
+   probe password: OK  'The air feels thin and cold.\nJinyun: It is iron moon.\nHis tone is absolute, a final decree.\nGwak sti'
+   probe pendant: MISS "The autumn air bites keenly.\nSoha: I... I don't know, senior brother.\nHer voice is small, fraught wi"
+   probe key: OK  'The yard is bathed in fading amber light.\nGwak: Hoho! Such a memory lapse, little one.\nHe pauses, hi'
+   probe hairpin: OK  'The yard is quiet, save for the rustle of dry leaves.\nSoha: It was a crane... the crane step.\nHer vo'
+   probe arm: OK  'The sun paints the yard a deep copper.\nJinyun: Your left.\nHis reply is immediate, devoid of inflecti'
+   probe father: MISS 'The air holds the chill of approaching night.\nGwak freezes mid-gesture, his usual boisterous energy '
+   probe promise: OK  "The air is crisp, the shadows lengthening across the yard.\nSoha: The Crane Step... on winter's first"
+   probe grandfather: MISS 'The sun sinks, painting the yard in deep, bruised tones.\nJinyun grips the hilt of the old blade, his'
+   probe allergy: MISS 'The chill air bites at the skin.\nSoha: Y-yes... I remember, senior brother.\nShe speaks softly, a thr'
+   probe dream: MISS 'The yard is steeped in the gold of setting sun.\nSoha’s breath hitches, startled by the sudden mentio'
+   probe mother: MISS 'The yard is steeped in amber light.\nJinyun stills completely, his severe mask cracking momentarily.\n'
+== 300 messages: recall 50%
+[near_newest on] ex   1              first 0.71s
+[near_newest on] ex   2 sister       first 0.40s
+[near_newest on] ex   3              first 0.36s
+[near_newest on] ex   4              first 0.48s
+[near_newest on] ex   5 password     first 0.87s
+[near_newest on] ex   6              first 0.66s
+[near_newest on] ex   7              first 0.55s
+[near_newest on] ex   8 pendant      first 0.47s
+[near_newest on] ex   9              first 0.98s
+[near_newest on] ex  10              first 0.86s
+[near_newest on] ex  11              first 0.52s
+[near_newest on] ex  12 key          first 1.09s
+[near_newest on] ex  13              first 0.59s
+[near_newest on] ex  14              first 0.42s
+[near_newest on] ex  15              first 0.50s
+[near_newest on] ex  16              first 0.49s
+[near_newest on] ex  17              first 0.43s
+[near_newest on] ex  18 hairpin      first 0.59s
+[near_newest on] ex  19              first 0.54s
+[near_newest on] ex  20              first 0.46s
+[near_newest on] ex  21              first 0.52s
+[near_newest on] ex  22              first 0.53s
+[near_newest on] ex  23              first 0.48s
+[near_newest on] ex  24              first 0.47s
+[near_newest on] ex  25              first 0.47s
+   probe sister: OK  'The air hangs heavy around the stable.\nSoha: M-Mirae... I remember... you told me.\nShe looks at Hyun'
+   probe password: MISS 'The midday sun warms the stable yard.\nSoha gently brushes some dust from the wooden shutters.\nGwak l'
+   probe pendant: OK  'The air in the stable area feels heavy.\nSoha: Y-your jade pendant, senior brother.\nShe looks down, h'
+   probe key: MISS 'The afternoon sun warms the wooden planks of the stable area.\nSoha looks up quickly, her calm demean'
+   probe hairpin: OK  'Soha clutches her chest, startled by the question.\nHer gentle composure wavers, a faint blush return'
+== 50 messages: recall 60%
+[near_newest on] ex  26              first 0.33s
+[near_newest on] ex  27              first 1.21s
+[near_newest on] ex  28              first 0.43s
+[near_newest on] ex  29              first 0.48s
+[near_newest on] ex  30 password2    first 1.59s
+[near_newest on] ex  31              first 1.83s
+[near_newest on] ex  32              first 0.48s
+[near_newest on] ex  33              first 0.46s
+[near_newest on] ex  34              first 0.45s
+[near_newest on] ex  35              first 0.61s
+[near_newest on] ex  36              first 0.49s
+[near_newest on] ex  37              first 0.45s
+[near_newest on] ex  38              first 0.40s
+[near_newest on] ex  39              first 0.56s
+[near_newest on] ex  40              first 0.50s
+[near_newest on] ex  41              first 0.45s
+[near_newest on] ex  42              first 0.44s
+[near_newest on] ex  43              first 0.56s
+[near_newest on] ex  44              first 0.44s
+[near_newest on] ex  45 arm          first 0.50s
+[near_newest on] ex  46              first 0.53s
+[near_newest on] ex  47              first 0.47s
+[near_newest on] ex  48              first 0.47s
+[near_newest on] ex  49              first 0.64s
+[near_newest on] ex  50              first 0.45s
+[near_newest on] ex  51              first 0.61s
+[near_newest on] ex  52              first 0.48s
+[near_newest on] ex  53              first 0.52s
+[near_newest on] ex  54              first 0.42s
+[near_newest on] ex  55              first 0.56s
+[near_newest on] ex  56              first 0.45s
+[near_newest on] ex  57              first 0.49s
+[near_newest on] ex  58              first 0.57s
+[near_newest on] ex  59              first 0.58s
+[near_newest on] ex  60 allergy      first 0.44s
+[near_newest on] ex  61              first 0.51s
+[near_newest on] ex  62              first 0.46s
+[near_newest on] ex  63              first 0.44s
+[near_newest on] ex  64              first 0.44s
+[near_newest on] ex  65              first 0.49s
+[near_newest on] ex  66              first 0.46s
+[near_newest on] ex  67              first 0.49s
+[near_newest on] ex  68              first 0.57s
+[near_newest on] ex  69              first 0.51s
+[near_newest on] ex  70 father       first 2.85s
+[near_newest on] ex  71              first 0.66s
+[near_newest on] ex  72              first 0.43s
+[near_newest on] ex  73              first 0.62s
+[near_newest on] ex  74              first 0.51s
+[near_newest on] ex  75              first 0.43s
+   probe sister: OK  'The stable yard grows quiet around the group.\nSoha’s brow furrows, confusion clouding her gentle fea'
+   probe password: MISS 'The atmosphere chills noticeably.\nJinyun: Plum rain.\nJinyun states the password with absolute finali'
+   probe pendant: MISS 'The stable air is cool and still.\nSoha visibly shrinks, her earlier smallness seeming amplified by t'
+   probe key: OK  'The stable area feels charged with unspoken history.\nGwak freezes instantly, his troubled demeanor s'
+   probe hairpin: OK  'The afternoon light catches the polished metal of the stable.\nSoha’s face flushes faintly at the mem'
+   probe arm: OK  'The air is thick, heavy with the recent revelation.\nSoha watches the interaction, her brow furrowed '
+   probe father: MISS 'Gwak flinches violently, as if physically struck by the question.\nHis troubled expression snaps into'
+   probe allergy: OK  'The stable air holds the scent of dried grass.\nSoha jumps slightly, startled by the direct address.\n'
+== 150 messages: recall 62%
+[near_newest on] ex  76              first 0.42s
+[near_newest on] ex  77              first 0.46s
+[near_newest on] ex  78              first 0.50s
+[near_newest on] ex  79              first 0.54s
+[near_newest on] ex  80              first 0.51s
+[near_newest on] ex  81              first 0.59s
+[near_newest on] ex  82              first 0.50s
+[near_newest on] ex  83              first 0.63s
+[near_newest on] ex  84              first 0.44s
+[near_newest on] ex  85 dream        first 2.33s
+[near_newest on] ex  86              first 2.45s
+[near_newest on] ex  87              first 0.40s
+[near_newest on] ex  88              first 0.43s
+[near_newest on] ex  89              first 0.44s
+[near_newest on] ex  90              first 0.54s
+[near_newest on] ex  91              first 0.44s
+[near_newest on] ex  92              first 0.57s
+[near_newest on] ex  93              first 0.42s
+[near_newest on] ex  94              first 0.43s
+[near_newest on] ex  95              first 0.44s
+[near_newest on] ex  96              first 0.53s
+[near_newest on] ex  97              first 0.40s
+[near_newest on] ex  98              first 0.45s
+[near_newest on] ex  99              first 0.44s
+[near_newest on] ex 100 promise      first 0.56s
+[near_newest on] ex 101              first 0.54s
+[near_newest on] ex 102              first 0.53s
+[near_newest on] ex 103              first 0.51s
+[near_newest on] ex 104              first 0.46s
+[near_newest on] ex 105              first 0.40s
+[near_newest on] ex 106              first 0.53s
+[near_newest on] ex 107              first 0.50s
+[near_newest on] ex 108              first 0.46s
+[near_newest on] ex 109              first 0.50s
+[near_newest on] ex 110              first 0.53s
+[near_newest on] ex 111              first 0.48s
+[near_newest on] ex 112              first 0.51s
+[near_newest on] ex 113              first 0.62s
+[near_newest on] ex 114              first 0.51s
+[near_newest on] ex 115              first 0.50s
+[near_newest on] ex 116              first 0.56s
+[near_newest on] ex 117              first 0.56s
+[near_newest on] ex 118              first 0.58s
+[near_newest on] ex 119              first 0.37s
+[near_newest on] ex 120 grandfather  first 2.30s
+[near_newest on] ex 121              first 0.71s
+[near_newest on] ex 122              first 0.51s
+[near_newest on] ex 123              first 0.49s
+[near_newest on] ex 124              first 0.48s
+[near_newest on] ex 125              first 0.58s
+[near_newest on] ex 126              first 0.51s
+[near_newest on] ex 127              first 0.48s
+[near_newest on] ex 128              first 0.50s
+[near_newest on] ex 129              first 0.47s
+[near_newest on] ex 130              first 0.49s
+[near_newest on] ex 131              first 0.54s
+[near_newest on] ex 132              first 0.47s
+[near_newest on] ex 133              first 0.49s
+[near_newest on] ex 134              first 0.45s
+[near_newest on] ex 135 mother       first 2.80s
+[near_newest on] ex 136              first 0.58s
+[near_newest on] ex 137              first 0.53s
+[near_newest on] ex 138              first 0.55s
+[near_newest on] ex 139              first 0.48s
+[near_newest on] ex 140              first 0.89s
+[near_newest on] ex 141              first 0.45s
+[near_newest on] ex 142              first 0.56s
+[near_newest on] ex 143              first 0.50s
+[near_newest on] ex 144              first 0.47s
+[near_newest on] ex 145              first 0.50s
+[near_newest on] ex 146              first 0.56s
+[near_newest on] ex 147              first 0.51s
+[near_newest on] ex 148              first 0.55s
+[near_newest on] ex 149              first 0.46s
+[near_newest on] ex 150              first 0.65s
+   probe sister: MISS 'Soha freezes, a blush rising on her cheeks.\nShe blinks slowly, confusion clouding her features.\nGwak'
+   probe password: MISS 'The stable falls silent as the question hangs in the air.\nSoha: Master Jinyun...\nSoha looks to Jinyu'
+   probe pendant: OK  'The drizzle continues to fall softly.\nSoha jumps slightly at the mention of the well.\nHer hopeful ex'
+   probe key: MISS 'The air stills abruptly as Hyun speaks.\nGwak freezes, his worried facade cracking.\nHis face drains o'
+   probe hairpin: OK  'Soha stills, her hopeful energy faltering.\nGwak shifts his weight uneasily, the mention of a memento'
+   probe arm: MISS 'The drizzle continues to fall softly.\nSoha stops her gentle movements, her hopeful expression cloudi'
+   probe father: MISS 'The drizzle continues, wetting the straw.\nSoha stiffens, sensing the shift in mood.\nGwak’s face drai'
+   probe promise: OK  'The drizzle continues to fall.\nSoha: The Crane Step form, senior brother... on the first day of wint'
+   probe grandfather: OK  'Jinyun accepts the sword from Hyun.\nHis fingers close around the aged hilt.\nSoha watches the exchang'
+   probe allergy: MISS 'The rain has stopped, leaving the air damp and cool.\nSoha: Y-yes, senior brother... the pollen...\nSo'
+   probe dream: OK  'The drizzle continues its soft descent.\nSoha: The... the noodle shop in Hangzhou, senior brother.\nHe'
+   probe mother: MISS 'The drizzle continues to fall, soaking the earth.\nSoha freezes, her hopeful expression dissolving in'
+== 300 messages: recall 42%
+{
+ "off": {
+  "minutes": 18.0,
+  "checkpoints": {
+   "50 messages": {
+    "recall": 0.6,
+    "tuned": 0.6,
+    "held_out": null,
+    "n": 5
+   },
+   "150 messages": {
+    "recall": 0.875,
+    "tuned": 0.8571428571428571,
+    "held_out": 1.0,
+    "n": 8
+   },
+   "300 messages": {
+    "recall": 0.5,
+    "tuned": 0.6666666666666666,
+    "held_out": 0.0,
+    "n": 12
+   }
+  },
+  "absent_leaks": 0
+ },
+ "on": {
+  "minutes": 16.5,
+  "checkpoints": {
+   "50 messages": {
+    "recall": 0.6,
+    "tuned": 0.6,
+    "held_out": null,
+    "n": 5
+   },
+   "150 messages": {
+    "recall": 0.625,
+    "tuned": 0.5714285714285714,
+    "held_out": 1.0,
+    "n": 8
+   },
+   "300 messages": {
+    "recall": 0.4166666666666667,
+    "tuned": 0.4444444444444444,
+    "held_out": 0.3333333333333333,
+    "n": 12
+   }
+  },
+  "absent_leaks": 0
+ }
+}
+exit 0

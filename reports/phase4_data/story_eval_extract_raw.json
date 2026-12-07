@@ -1,0 +1,1062 @@
+[
+ {
+  "player": "*I join the line next to Soha*\n\"Good morning, everyone.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A messenger reported an unusual gathering of cultivators from the northern pass.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    },
+    {
+     "text": "The cultivators are there for a regional assessment before the spring tournament.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    },
+    {
+     "text": "Jinyun commanded Hyun to accompany him.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 5
+    }
+   ],
+   "enters": [
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun"
+   ],
+   "leaves": [
+    "Soha",
+    "Gwak",
+    "Jinyun"
+   ],
+   "state": [
+    {
+     "key": "location",
+     "value": "stone courtyard"
+    },
+    {
+     "key": "weather",
+     "value": "heavy mist"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I lean toward Soha and ask quietly*\n\"How is your shoulder today?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "The assessment group is closer than the Messenger first thought.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun",
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Jinyun"
+   ],
+   "leaves": [
+    "Gwak"
+   ],
+   "state": [
+    {
+     "key": "weather",
+     "value": "heavy mist"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Elder Gwak, why are you counting coins out here in the yard?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "The assessment group for the regional tournament is approaching the compound.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha"
+   ],
+   "leaves": [
+    "Gwak"
+   ],
+   "state": [
+    {
+     "key": "weather",
+     "value": "heavy mist"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is approaching the compound."
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I stay quiet and watch Teacher Jinyun and Elder Gwak argue about the training budget*",
+  "data": {
+   "facts": [
+    {
+     "text": "The assessment group for the regional tournament has arrived.",
+     "known_by": [
+      "Gwak",
+      "Hyun",
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun",
+      "Jinyun",
+      "Soha"
+     ],
+     "replaces": null,
+     "importance": 5
+    }
+   ],
+   "enters": [
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "heavy mist"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament has arrived."
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Teacher, may I spar with Soha today? I'll go easy on her shoulder.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Jinyun forbade Soha from sparring due to her shoulder injury.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Hyun",
+      "Gwak"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "heavy mist"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I bow to Jinyun*\n\"I understand. I'll practise the first stance until it's right.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Jinyun's approval was grudgingly granted by Hyun's demonstration of obedience.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament has arrived."
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*A bell rings at the main gate.*\n\"Who could that be at this hour?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A courier arrived at the main gate.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Elder Gwak, aren't you needed at the treasury? You should go before the patriarch notices.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A messenger reported that the secondary contingent was approaching the outer perimeter.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    },
+    {
+     "text": "A messenger reported that the first candidate was ready for inspection.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "anxious"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I watch Elder Gwak waddle off toward the treasury*\n\"Is he always like that?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A courier informed Master Jinyun that another envoy had arrived at the secondary gate.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I hand Soha my water flask*\n\"Here, keep it. You need it more than I do.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Hyun gave Soha the water flask.",
+     "known_by": [
+      "Hyun",
+      "Soha",
+      "Jinyun",
+      "Gwak"
+     ],
+     "replaces": null,
+     "importance": 2
+    }
+   ],
+   "enters": [],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "anxious"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*Hours pass. The sun sets and cold rain starts to fall.*\n\"We should go inside, shouldn't we?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "The demonstrations will commence at first light.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun",
+      "Gwak",
+      "Soha",
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun"
+   ],
+   "leaves": [
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Jinyun"
+   ],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "vulnerable"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I follow everyone into the dining hall and shake the rain off my robe*",
+  "data": {
+   "facts": [
+    {
+     "text": "The assessment group for the regional tournament is present in the dining hall.",
+     "known_by": [
+      "Jinyun",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Jinyun",
+    "Gwak",
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I sit down at the long table and eat my rice quietly*",
+  "data": {
+   "facts": [
+    {
+     "text": "A runner from the capital arrived regarding the northern border patrols.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Gwak",
+    "Jinyun"
+   ],
+   "leaves": [
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "distressed"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Teacher, the guard at the gate said the patriarch wants to see you right away.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A high-ranking party is arriving at the gate.",
+     "known_by": [
+      "Jinyun",
+      "Gwak",
+      "Soha",
+      "Hyun",
+      "Jinyun"
+     ],
+     "replaces": null,
+     "importance": 5
+    }
+   ],
+   "enters": [
+    "Jinyun"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I watch Teacher Jinyun leave the hall*\n\"Soha, do you think he's angry with me?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A dispatch from the Northern Command arrived for Jinyun.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 5
+    }
+   ],
+   "enters": [
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Jinyun",
+    "Jinyun",
+    "Jinyun",
+    "Jinyun",
+    "Jinyun",
+    "Jinyun"
+   ],
+   "leaves": [
+    "Jinyun"
+   ],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*Someone stamps rain off their boots at the door. It's Elder Gwak, back from the treasury.*\n\"Elder! You're back.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Elder Gwak returned from the treasury.",
+     "known_by": [
+      "Hyun",
+      "Soha"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Gwak",
+    "Soha",
+    "Jinyun",
+    "Gwak"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "deluge"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "fearful"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Elder Gwak, can I ask you something about how the sect pays for things?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "A servant reported that the junior disciples were ready to begin the demonstration sequence.",
+     "known_by": [
+      "Hyun",
+      "Gwak",
+      "Soha",
+      "Jinyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    },
+    {
+     "text": "A servant reported that the weather was beginning to clear.",
+     "known_by": [
+      "Hyun",
+      "Gwak",
+      "Soha",
+      "Jinyun"
+     ],
+     "replaces": null,
+     "importance": 2
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I thank Soha for keeping me company and stretch*\n\"I think I'll train a little more before bed.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Jinyun ordered the assessment to begin.",
+     "known_by": [
+      "Gwak",
+      "Soha",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*Teacher Jinyun walks back into the hall, his robe dark with rain*\n\"Teacher, welcome back. What did the patriarch want?\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Jinyun required a full accounting of the compound's preparedness for the upcoming assessment.",
+     "known_by": [
+      "Gwak",
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 4
+    },
+    {
+     "text": "Jinyun stated that preparedness requires structural and martial focus, not just monetary resources.",
+     "known_by": [
+      "Gwak",
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    },
+    {
+     "text": "Jinyun warned Gwak not to touch the roster scroll.",
+     "known_by": [
+      "Gwak",
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    },
+    {
+     "text": "Jinyun informed the servant that the northern runner delivered a dispatch detailing unusual military mobilization near the Southern Pass.",
+     "known_by": [
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 5
+    }
+   ],
+   "enters": [
+    "Jinyun"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "\"Teacher, will you show me the second stance? I want to be ready for the spring tournament.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "Jinyun disapproved of Hyun's request for a demonstration during the assessment briefing.",
+     "known_by": [
+      "Jinyun",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I try the second stance on the wet floor and slip, landing hard on my back*",
+  "data": {
+   "facts": [
+    {
+     "text": "Hyun slipped and landed hard on his back during practice.",
+     "known_by": [
+      "Gwak",
+      "Jinyun",
+      "Soha",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "anxious"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I get up, rubbing my back*\n\"Thank you, Teacher. And thank you, Soha.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "The supplementary materials detailing the Hefei tournament regulations were prepared for Jinyun's review.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "alarmed"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*I yawn*\n\"It's late. Good night, everyone.\"",
+  "data": {
+   "facts": [
+    {
+     "text": "The perimeter intrusion was confirmed to be a small patrol group from the border watch.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun",
+      "Soha"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ },
+ {
+  "player": "*The next morning, I arrive at the training yard before the bells*",
+  "data": {
+   "facts": [
+    {
+     "text": "Hyun arrived at the training yard before the bells.",
+     "known_by": [
+      "Jinyun",
+      "Soha",
+      "Gwak",
+      "Hyun"
+     ],
+     "replaces": null,
+     "importance": 3
+    }
+   ],
+   "enters": [
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha"
+   ],
+   "leaves": [],
+   "state": [
+    {
+     "key": "weather",
+     "value": "clearing"
+    },
+    {
+     "key": "situation",
+     "value": "The assessment group for the regional tournament is present and awaiting formal/"
+    },
+    {
+     "key": "mood:Soha",
+     "value": "determined"
+    }
+   ],
+   "relationships": [],
+   "lists": []
+  }
+ }
+]

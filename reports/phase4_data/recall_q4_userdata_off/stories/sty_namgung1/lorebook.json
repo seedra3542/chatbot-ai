@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "entries": [
+  {
+   "id": "lor_tourn001",
+   "keywords": [
+    "tournament"
+   ],
+   "text": "The Spring Tournament is held in Hefei; only inner disciples may enter.",
+   "always_on": false,
+   "known_by": "everyone"
+  },
+  {
+   "id": "lor_gate0001",
+   "keywords": [
+    "east gate",
+    "password"
+   ],
+   "text": "The east gate password this month is 'plum rain'.",
+   "always_on": false,
+   "known_by": [
+    "chr_jinyun01",
+    "chr_gwak0001"
+   ]
+  },
+  {
+   "id": "lor_sect0001",
+   "keywords": [],
+   "text": "The Namgung Family is one of the Five Great Families, famous for the Heavenly Sword.",
+   "always_on": true,
+   "known_by": "everyone"
+  }
+ ]
+}

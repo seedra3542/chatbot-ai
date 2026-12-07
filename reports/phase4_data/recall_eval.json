@@ -1,0 +1,50 @@
+{
+ "off": {
+  "minutes": 21.2,
+  "checkpoints": {
+   "50 messages": {
+    "recall": 0.8,
+    "tuned": 0.8,
+    "held_out": null,
+    "n": 5
+   },
+   "150 messages": {
+    "recall": 0.625,
+    "tuned": 0.5714285714285714,
+    "held_out": 1.0,
+    "n": 8
+   },
+   "300 messages": {
+    "recall": 0.6666666666666666,
+    "tuned": 0.7777777777777778,
+    "held_out": 0.3333333333333333,
+    "n": 12
+   }
+  },
+  "absent_leaks": 1
+ },
+ "on": {
+  "minutes": 20.3,
+  "checkpoints": {
+   "50 messages": {
+    "recall": 0.8,
+    "tuned": 0.8,
+    "held_out": null,
+    "n": 5
+   },
+   "150 messages": {
+    "recall": 0.625,
+    "tuned": 0.5714285714285714,
+    "held_out": 1.0,
+    "n": 8
+   },
+   "300 messages": {
+    "recall": 0.5,
+    "tuned": 0.5555555555555556,
+    "held_out": 0.3333333333333333,
+    "n": 12
+   }
+  },
+  "absent_leaks": 0
+ }
+}

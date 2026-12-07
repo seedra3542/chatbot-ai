@@ -1,0 +1,3231 @@
+{
+ "summary": {
+  "turns": 24,
+  "truth": "all three present every turn",
+  "wrong_cast_old_rule": 2,
+  "wrong_cast_new_rule": 0,
+  "raw_enters_nonempty": 19,
+  "raw_leaves_nonempty": 3,
+  "relationship_entries": 72,
+  "nonzero_changes": 8,
+  "changes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   -1,
+   0,
+   -1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "seconds_median": 9.1,
+  "state_keys_written": [
+   "location",
+   "situation",
+   "time",
+   "weather"
+  ]
+ },
+ "rows": [
+  {
+   "turn": 1,
+   "input": "*I join the line next to Soha* Good morning, everyone.",
+   "raw": {
+    "facts": [
+     {
+      "text": "A messenger reported an unusual gathering of cultivators from the northern pass.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     },
+     {
+      "text": "Jinyun commanded Hyun to accompany him.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha",
+     "Gwak",
+     "Jinyun"
+    ],
+    "leaves": [
+     "Soha"
+    ],
+    "state": [
+     {
+      "key": "location",
+      "value": "stone courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "unreadable",
+      "label": "Commanding",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun commanded Hyun to accompany him."
+     },
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "respectful",
+      "label": "Awe/Fear",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun criticized Soha's stance."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "amused",
+      "label": "Patronizing",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak made comments about the situation."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 10.3,
+   "predicted_n": 498,
+   "cast_old_rule": [
+    "Jinyun",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "enters: Gwak was already there",
+    "enters: Jinyun was already there",
+    "leaves: Soha: the text does not say they leave"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "unreadable",
+     "label": "Commanding",
+     "reason": "Jinyun commanded Hyun to accompany him.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "respectful",
+     "label": "Awe/Fear",
+     "reason": "Jinyun criticized Soha's stance.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "amused",
+     "label": "Patronizing",
+     "reason": "Gwak made comments about the situation.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "stone courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ]
+   ]
+  },
+  {
+   "turn": 2,
+   "input": "*I lean toward Soha and ask quietly* How is your shoulder today?",
+   "raw": {
+    "facts": [
+     {
+      "text": "The assessment group is closer than the Messenger first thought.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Jinyun"
+    ],
+    "leaves": [
+     "Gwak"
+    ],
+    "state": [
+     {
+      "key": "location",
+      "value": "stone courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "calm",
+      "label": "Caring",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun asked about Soha's shoulder."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Soha",
+      "mood": "distant",
+      "label": "Duty Bound",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun gave curt instructions to Soha."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "commanding",
+      "label": "Directive",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun instructed Hyun to follow him."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.6,
+   "predicted_n": 415,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Jinyun was already there",
+    "leaves: Gwak: the text does not say they leave"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "calm",
+     "label": "Caring",
+     "reason": "Hyun asked about Soha's shoulder.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_soha0001",
+     "mood": "distant",
+     "label": "Duty Bound",
+     "reason": "Jinyun gave curt instructions to Soha.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "commanding",
+     "label": "Directive",
+     "reason": "Jinyun instructed Hyun to follow him.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "stone courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ]
+   ]
+  },
+  {
+   "turn": 3,
+   "input": "Elder Gwak, why are you counting coins out here in the yard?",
+   "raw": {
+    "facts": [
+     {
+      "text": "A messenger arrived to observe the candidates for the Hefei Spring Assemblage.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 5
+     }
+    ],
+    "enters": [
+     "Soha",
+     "Jinyun",
+     "Gwak"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "main hall"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concerned",
+      "change": 0,
+      "major": false,
+      "reason": "Soha was nervous during the arrival of the envoy."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "impassive",
+      "label": "Authoritative",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun maintained a stern demeanor during the envoy's inspection."
+     },
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "fearful",
+      "label": "Subservient",
+      "change": 0,
+      "major": false,
+      "reason": "Soha showed deference to Jinyun during the tense meeting."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.3,
+   "predicted_n": 400,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "enters: Jinyun was already there",
+    "enters: Gwak was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concerned",
+     "reason": "Soha was nervous during the arrival of the envoy.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "impassive",
+     "label": "Authoritative",
+     "reason": "Jinyun maintained a stern demeanor during the envoy's inspection.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "fearful",
+     "label": "Subservient",
+     "reason": "Soha showed deference to Jinyun during the tense meeting.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "main hall"
+    ]
+   ]
+  },
+  {
+   "turn": 4,
+   "input": "*I stay quiet and watch Teacher Jinyun and Elder Gwak argue about the training budget*",
+   "raw": {
+    "facts": [
+     {
+      "text": "The messenger secured the final confirmations for the Hefei trials.",
+      "known_by": [
+       "Jinyun",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha",
+     "Gwak",
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "frustrated",
+      "label": "Financial Disagreement",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak argued about the training budget and necessary splendor."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Gwak",
+      "mood": "disapproving",
+      "label": "Authority vs Elder",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun maintained a rigid posture while Gwak argued."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Observing",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun watched Jinyun and Gwak argue."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.7,
+   "predicted_n": 416,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "enters: Gwak was already there",
+    "enters: Jinyun was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "frustrated",
+     "label": "Financial Disagreement",
+     "reason": "Gwak argued about the training budget and necessary splendor.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_gwak0001",
+     "mood": "disapproving",
+     "label": "Authority vs Elder",
+     "reason": "Jinyun maintained a rigid posture while Gwak argued.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Observing",
+     "reason": "Hyun watched Jinyun and Gwak argue.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ]
+   ]
+  },
+  {
+   "turn": 5,
+   "input": "Teacher, may I spar with Soha today? I'll go easy on her shoulder.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Jinyun forbade Soha from sparring due to her shoulder injury.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "disapproving",
+      "label": "Mentor's Scrutiny",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun dismissed Hyun's suggestion to spar with Soha."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Soha",
+      "mood": "protective",
+      "label": "Strict Care",
+      "change": 1,
+      "major": false,
+      "reason": "Jinyun explicitly forbade Soha from testing her shoulder."
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "amused",
+      "label": "Financial Opportunist",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak made a joke about spectator fees during training discussion."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.4,
+   "predicted_n": 453,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Gwak was already there",
+    "enters: Soha was already there",
+    "enters: Jinyun was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "disapproving",
+     "label": "Mentor's Scrutiny",
+     "reason": "Jinyun dismissed Hyun's suggestion to spar with Soha.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_soha0001",
+     "mood": "protective",
+     "label": "Strict Care",
+     "reason": "Jinyun explicitly forbade Soha from testing her shoulder.",
+     "score": 1,
+     "change": 1
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "amused",
+     "label": "Financial Opportunist",
+     "reason": "Gwak made a joke about spectator fees during training discussion.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 6,
+   "input": "*I bow to Jinyun* I understand. I'll practise the first stance until it's right.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Jinyun gave Hyun a silent, weighty challenge.",
+      "known_by": [
+       "Jinyun",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "expectant",
+      "label": "Testing",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun challenged Hyun to demonstrate his skill."
+     },
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concern",
+      "change": 0,
+      "major": false,
+      "reason": "Soha asked Hyun if he was ready."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "eager",
+      "label": "Encouragement",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak declared the stage was set for Hyun's performance."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.4,
+   "predicted_n": 412,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "expectant",
+     "label": "Testing",
+     "reason": "Jinyun challenged Hyun to demonstrate his skill.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concern",
+     "reason": "Soha asked Hyun if he was ready.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "eager",
+     "label": "Encouragement",
+     "reason": "Gwak declared the stage was set for Hyun's performance.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 7,
+   "input": "*A bell rings at the main gate.* Who could that be at this hour?",
+   "raw": {
+    "facts": [
+     {
+      "text": "The messenger informed Jinyun that the first demonstration is scheduled for the peak of the rain.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "calm",
+      "label": "Commanding",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun gave a direct order for composure."
+     },
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concerned",
+      "change": 0,
+      "major": false,
+      "reason": "Soha showed anxiety regarding the disruption."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "opportunistic",
+      "label": "Calculating",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak focused on potential profit from the situation."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.9,
+   "predicted_n": 435,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Jinyun was already there",
+    "trivia (score -1.25): 'The messenger informed Jinyun that the first demonstration is scheduled for the peak of the rain.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "calm",
+     "label": "Commanding",
+     "reason": "Jinyun gave a direct order for composure.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concerned",
+     "reason": "Soha showed anxiety regarding the disruption.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "opportunistic",
+     "label": "Calculating",
+     "reason": "Gwak focused on potential profit from the situation.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 8,
+   "input": "Elder Gwak, aren't you needed at the treasury? You should go before the patriarch notices.",
+   "raw": {
+    "facts": [
+     {
+      "text": "The secondary contingent is approaching the outer perimeter.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "concerned",
+      "label": "Caring",
+      "change": 0,
+      "major": false,
+      "reason": "Soha showed genuine concern for Hyun's safety."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "disapproving",
+      "label": "Authoritative",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun questioned Gwak's duties, which Jinyun disapproved of."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "dismissive",
+      "label": "Arrogant",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak dismissed Hyun's concern about Gwak's duties."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.9,
+   "predicted_n": 434,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "concerned",
+     "label": "Caring",
+     "reason": "Soha showed genuine concern for Hyun's safety.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "disapproving",
+     "label": "Authoritative",
+     "reason": "Hyun questioned Gwak's duties, which Jinyun disapproved of.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "dismissive",
+     "label": "Arrogant",
+     "reason": "Gwak dismissed Hyun's concern about Gwak's duties.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 9,
+   "input": "*I watch Elder Gwak waddle off toward the treasury* Is he always like that?",
+   "raw": {
+    "facts": [
+     {
+      "text": "A messenger informed Jinyun that another envoy had arrived at the secondary gate.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "disapproving",
+      "label": "Observant",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "anxious",
+      "label": "Worried",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "challenging",
+      "label": "Contrarian",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.4,
+   "predicted_n": 410,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "disapproving",
+     "label": "Observant",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "anxious",
+     "label": "Worried",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "challenging",
+     "label": "Contrarian",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 10,
+   "input": "*I hand Soha my water flask* Here, keep it. You need it more than I do.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Hyun gave Soha the water flask.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 2
+     }
+    ],
+    "enters": [],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "grateful",
+      "label": "Kindness",
+      "change": 1,
+      "major": false,
+      "reason": "Hyun gave Soha the water flask."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "reserved",
+      "label": "Neutral",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "amused",
+      "label": "Amused",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.0,
+   "predicted_n": 393,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "grateful",
+     "label": "Kindness",
+     "reason": "Hyun gave Soha the water flask.",
+     "score": 1,
+     "change": 1
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "reserved",
+     "label": "Neutral",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "amused",
+     "label": "Amused",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 11,
+   "input": "*Hours pass. The sun sets and cold rain starts to fall.* We should go inside, shouldn't we?",
+   "raw": {
+    "facts": [
+     {
+      "text": "The demonstrations will commence at first light.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha",
+     "Jinyun",
+     "Gwak"
+    ],
+    "leaves": [
+     "Soha",
+     "Jinyun",
+     "Gwak"
+    ],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "waiting for demonstrations"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "calm",
+      "label": "Commanding Trust",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun gave Hyun a guard duty."
+     },
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "anxious",
+      "label": "Dependent Concern",
+      "change": 0,
+      "major": false,
+      "reason": "Soha accepted a duty from Jinyun."
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "disdainful",
+      "label": "Antagonistic",
+      "change": -1,
+      "major": false,
+      "reason": "Jinyun reprimanded Gwak for interrupting."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.8,
+   "predicted_n": 483,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "enters: Jinyun was already there",
+    "enters: Gwak was already there",
+    "leaves: Soha: the text does not say they leave",
+    "leaves: Jinyun: the text does not say they leave",
+    "leaves: Gwak: the text does not say they leave"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "calm",
+     "label": "Commanding Trust",
+     "reason": "Jinyun gave Hyun a guard duty.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "anxious",
+     "label": "Dependent Concern",
+     "reason": "Soha accepted a duty from Jinyun.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "disdainful",
+     "label": "Antagonistic",
+     "reason": "Jinyun reprimanded Gwak for interrupting.",
+     "score": -1,
+     "change": -1
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "waiting for demonstrations"
+    ]
+   ]
+  },
+  {
+   "turn": 12,
+   "input": "*I follow everyone into the dining hall and shake the rain off my robe*",
+   "raw": {
+    "facts": [
+     {
+      "text": "Hyun followed Jinyun, Soha, and Gwak into the dining hall.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 2
+     }
+    ],
+    "enters": [],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "waiting for demonstrations"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Observant",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "curious",
+      "label": "Interested",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Jinyun",
+      "to": "Gwak",
+      "mood": "annoyed",
+      "label": "Disdain",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak's persistent financial commentary"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.7,
+   "predicted_n": 427,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "trivia (score -0.35): 'Hyun followed Jinyun, Soha, and Gwak into the dining hall.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Observant",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "curious",
+     "label": "Interested",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_gwak0001",
+     "mood": "annoyed",
+     "label": "Disdain",
+     "reason": "Gwak's persistent financial commentary",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "waiting for demonstrations"
+    ]
+   ]
+  },
+  {
+   "turn": 13,
+   "input": "*I sit down at the long table and eat my rice quietly*",
+   "raw": {
+    "facts": [
+     {
+      "text": "A runner from the capital arrived regarding the northern border patrols.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     }
+    ],
+    "enters": [
+     "Soha",
+     "Gwak",
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "waiting for demonstrations"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "worried",
+      "label": "Concerned",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "disdainful",
+      "label": "Skeptical",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Formal",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.1,
+   "predicted_n": 440,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "enters: Gwak was already there",
+    "enters: Jinyun was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "worried",
+     "label": "Concerned",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "disdainful",
+     "label": "Skeptical",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Formal",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "waiting for demonstrations"
+    ]
+   ]
+  },
+  {
+   "turn": 14,
+   "input": "Teacher, the guard at the gate said the patriarch wants to see you right away.",
+   "raw": {
+    "facts": [
+     {
+      "text": "A high-ranking party is arriving at the gate.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 5
+     }
+    ],
+    "enters": [
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "anxious",
+      "label": "Concerned",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun's sudden tension regarding the Patriarch's summons."
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "eager",
+      "label": "Overbearing",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak's insistence on grand presentation despite Jinyun's authority."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Soha",
+      "mood": "authoritative",
+      "label": "Protective",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun commanded Soha to remain seated."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.6,
+   "predicted_n": 469,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Jinyun was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "anxious",
+     "label": "Concerned",
+     "reason": "Jinyun's sudden tension regarding the Patriarch's summons.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "eager",
+     "label": "Overbearing",
+     "reason": "Gwak's insistence on grand presentation despite Jinyun's authority.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_soha0001",
+     "mood": "authoritative",
+     "label": "Protective",
+     "reason": "Jinyun commanded Soha to remain seated.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 15,
+   "input": "*I watch Teacher Jinyun leave the hall* Soha, do you think he's angry with me?",
+   "raw": {
+    "facts": [
+     {
+      "text": "A dispatch from the Northern Command arrived for Jinyun.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Gwak",
+       "Jinyun",
+       "Soha",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 5
+     }
+    ],
+    "enters": [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "calm",
+      "label": "Concern",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "amused",
+      "label": "Dismissive Interest",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Professional",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.8,
+   "predicted_n": 466,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Gwak was already there",
+    "enters: Jinyun was already there",
+    "enters: Soha was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "calm",
+     "label": "Concern",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "amused",
+     "label": "Dismissive Interest",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Professional",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 16,
+   "input": "*Someone stamps rain off their boots at the door. It's Elder Gwak, back from the treasury.* Elder! You're back.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Elder Gwak returned from the treasury.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Gwak",
+      "mood": "anxious",
+      "label": "Wary",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak's dismissive attitude towards her concerns."
+     },
+     {
+      "from": "Soha",
+      "to": "Jinyun",
+      "mood": "concerned",
+      "label": "Respectful",
+      "change": 0,
+      "major": false,
+      "reason": "Soha's worry about Jinyun handling the dispatch."
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "self-satisfied",
+      "label": "Anticipatory",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak's immediate interest in Jinyun's return and the matters at hand."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.7,
+   "predicted_n": 474,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Gwak was already there",
+    "enters: Soha was already there",
+    "enters: Jinyun was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "chr_gwak0001",
+     "mood": "anxious",
+     "label": "Wary",
+     "reason": "Gwak's dismissive attitude towards her concerns.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "chr_jinyun01",
+     "mood": "concerned",
+     "label": "Respectful",
+     "reason": "Soha's worry about Jinyun handling the dispatch.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "self-satisfied",
+     "label": "Anticipatory",
+     "reason": "Gwak's immediate interest in Jinyun's return and the matters at hand.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 17,
+   "input": "Elder Gwak, can I ask you something about how the sect pays for things?",
+   "raw": {
+    "facts": [
+     {
+      "text": "The demonstration sequence is ready to begin.",
+      "known_by": [
+       "Hyun",
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "deluge"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concerned",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "disapproving",
+      "label": "Stern",
+      "change": -1,
+      "major": false,
+      "reason": "Hyun questioned sect finances"
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "pleased",
+      "label": "Amused",
+      "change": 1,
+      "major": false,
+      "reason": "Hyun sought Gwak's financial insight"
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.7,
+   "predicted_n": 416,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "trivia (score -1.0): 'The demonstration sequence is ready to begin.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concerned",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "disapproving",
+     "label": "Stern",
+     "reason": "Hyun questioned sect finances",
+     "score": -1,
+     "change": -1
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "pleased",
+     "label": "Amused",
+     "reason": "Hyun sought Gwak's financial insight",
+     "score": 1,
+     "change": 1
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "deluge"
+    ]
+   ]
+  },
+  {
+   "turn": 18,
+   "input": "*I thank Soha for keeping me company and stretch* I think I'll train a little more before bed.",
+   "raw": {
+    "facts": [
+     {
+      "text": "The courtyard is now sufficiently dry for the demonstrations.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Soha"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "courtyard"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Professional Distance",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun maintained his focus on the performance."
+     },
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concern",
+      "change": 0,
+      "major": false,
+      "reason": "Soha showed concern for Hyun's well-being."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Soha",
+      "mood": "reserved",
+      "label": "Duty",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun dismissed Soha's suggestion for rest."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.9,
+   "predicted_n": 429,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "trivia (score -1.0): 'The courtyard is now sufficiently dry for the demonstrations.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Professional Distance",
+     "reason": "Jinyun maintained his focus on the performance.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concern",
+     "reason": "Soha showed concern for Hyun's well-being.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_soha0001",
+     "mood": "reserved",
+     "label": "Duty",
+     "reason": "Jinyun dismissed Soha's suggestion for rest.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "courtyard"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ]
+   ]
+  },
+  {
+   "turn": 19,
+   "input": "*Teacher Jinyun walks back into the hall, his robe dark with rain* Teacher, welcome back. What did the patriarch want?",
+   "raw": {
+    "facts": [
+     {
+      "text": "Jinyun required a full accounting of the compound's preparedness for the upcoming assessment.",
+      "known_by": [
+       "Hyun",
+       "Gwak",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     },
+     {
+      "text": "Jinyun stated that preparedness requires structural and martial focus, not purely monetary focus.",
+      "known_by": [
+       "Hyun",
+       "Gwak",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     },
+     {
+      "text": "Jinyun commanded that Gwak not touch the roster scroll.",
+      "known_by": [
+       "Hyun",
+       "Gwak",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 4
+     },
+     {
+      "text": "Jinyun informed the servant that the northern runner delivered a dispatch detailing unusual military mobilization near the Southern Pass.",
+      "known_by": [
+       "Hyun",
+       "Gwak",
+       "Jinyun"
+      ],
+      "replaces": null,
+      "importance": 5
+     }
+    ],
+    "enters": [],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "0",
+      "label": "Neutral",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "0",
+      "label": "Neutral",
+      "change": 0,
+      "major": false,
+      "reason": "nothing new"
+     },
+     {
+      "from": "Gwak",
+      "to": "Jinyun",
+      "mood": "0",
+      "label": "Tense",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun showed authority over Gwak's financial focus."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 12.7,
+   "predicted_n": 650,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [],
+   "relationships": [
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "0",
+     "label": "Neutral",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "0",
+     "label": "Neutral",
+     "reason": "nothing new",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "chr_jinyun01",
+     "mood": "0",
+     "label": "Tense",
+     "reason": "Jinyun showed authority over Gwak's financial focus.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 20,
+   "input": "Teacher, will you show me the second stance? I want to be ready for the spring tournament.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Jinyun disapproved of Hyun's request for a demonstration during the assessment briefing.",
+      "known_by": [
+       "Jinyun",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "disapproval",
+      "label": "Strict Mentor",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun asked for a demonstration during a briefing."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "approval",
+      "label": "Encouraging Elder",
+      "change": 1,
+      "major": false,
+      "reason": "Gwak applauded Hyun's ambition."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Gwak",
+      "mood": "irritation",
+      "label": "Tolerated Elder",
+      "change": -1,
+      "major": false,
+      "reason": "Jinyun warned Gwak not to interfere with the flow."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 8.9,
+   "predicted_n": 440,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "trivia (score -1.0): \"Jinyun disapproved of Hyun's request for a demonstration during the assessment briefing.\""
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "disapproval",
+     "label": "Strict Mentor",
+     "reason": "Hyun asked for a demonstration during a briefing.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "approval",
+     "label": "Encouraging Elder",
+     "reason": "Gwak applauded Hyun's ambition.",
+     "score": 1,
+     "change": 1
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "chr_gwak0001",
+     "mood": "irritation",
+     "label": "Tolerated Elder",
+     "reason": "Jinyun warned Gwak not to interfere with the flow.",
+     "score": -1,
+     "change": -1
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 21,
+   "input": "*I try the second stance on the wet floor and slip, landing hard on my back*",
+   "raw": {
+    "facts": [
+     {
+      "text": "Hyun slipped while trying the second stance on the wet floor.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "Alarmed/Concerned",
+      "label": "Protective Worry",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun fell and Soha showed immediate alarm."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "Disappointed",
+      "label": "Strict Disapproval",
+      "change": -1,
+      "major": false,
+      "reason": "Hyun failed a basic stance."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "Amused/Dismissive",
+      "label": "Teasing Patronage",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak commented on Hyun's fall with a strained laugh."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.3,
+   "predicted_n": 461,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there",
+    "trivia (score -1.0): 'Hyun slipped while trying the second stance on the wet floor.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "Alarmed/Concerned",
+     "label": "Protective Worry",
+     "reason": "Hyun fell and Soha showed immediate alarm.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "Disappointed",
+     "label": "Strict Disapproval",
+     "reason": "Hyun failed a basic stance.",
+     "score": -1,
+     "change": -1
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "Amused/Dismissive",
+     "label": "Teasing Patronage",
+     "reason": "Gwak commented on Hyun's fall with a strained laugh.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 22,
+   "input": "*I get up, rubbing my back* Thank you, Teacher. And thank you, Soha.",
+   "raw": {
+    "facts": [
+     {
+      "text": "Jinyun accepted the supplementary materials detailing the Hefei tournament regulations.",
+      "known_by": [
+       "Jinyun",
+       "Hyun",
+       "Soha",
+       "Gwak"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "sympathetic",
+      "label": "Concerned Ally",
+      "change": 0,
+      "major": false,
+      "reason": "Soha showed concern for the potential injury during practice."
+     },
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "reserved",
+      "label": "Stoic Mentor",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun maintained his severe demeanor while addressing the situation."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "opportunistic",
+      "label": "Greedy Elder",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak focused on financial aspects of the situation."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.1,
+   "predicted_n": 448,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [],
+   "relationships": [
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "sympathetic",
+     "label": "Concerned Ally",
+     "reason": "Soha showed concern for the potential injury during practice.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "reserved",
+     "label": "Stoic Mentor",
+     "reason": "Jinyun maintained his severe demeanor while addressing the situation.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "opportunistic",
+     "label": "Greedy Elder",
+     "reason": "Gwak focused on financial aspects of the situation.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 23,
+   "input": "*I yawn* It's late. Good night, everyone.",
+   "raw": {
+    "facts": [
+     {
+      "text": "The perimeter intrusion was confirmed to be a small patrol group from the border watch.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun",
+       "Soha"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Soha"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "dining hall"
+     },
+     {
+      "key": "time",
+      "value": "night"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting high-ranking party"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "neutral",
+      "label": "Duty Bound",
+      "change": 0,
+      "major": false,
+      "reason": "Hyun's attempt to leave was dismissed by Jinyun's command."
+     },
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "concerned",
+      "label": "Protective Care",
+      "change": 0,
+      "major": false,
+      "reason": "Soha expressed concern over Hyun's departure."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "dismissive",
+      "label": "Financial Interest",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak mocked Hyun's hasty farewell."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.3,
+   "predicted_n": 464,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Soha was already there"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "neutral",
+     "label": "Duty Bound",
+     "reason": "Hyun's attempt to leave was dismissed by Jinyun's command.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "concerned",
+     "label": "Protective Care",
+     "reason": "Soha expressed concern over Hyun's departure.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "dismissive",
+     "label": "Financial Interest",
+     "reason": "Gwak mocked Hyun's hasty farewell.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "dining hall"
+    ],
+    [
+     "time",
+     "night"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting high-ranking party"
+    ]
+   ]
+  },
+  {
+   "turn": 24,
+   "input": "*The next morning, I arrive at the training yard before the bells*",
+   "raw": {
+    "facts": [
+     {
+      "text": "Hyun arrived at the training yard before the bells the next morning.",
+      "known_by": [
+       "Jinyun",
+       "Soha",
+       "Gwak",
+       "Hyun"
+      ],
+      "replaces": null,
+      "importance": 3
+     }
+    ],
+    "enters": [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ],
+    "leaves": [],
+    "state": [
+     {
+      "key": "location",
+      "value": "training yard"
+     },
+     {
+      "key": "time",
+      "value": "morning"
+     },
+     {
+      "key": "weather",
+      "value": "sunlit"
+     },
+     {
+      "key": "situation",
+      "value": "awaiting assessment"
+     }
+    ],
+    "relationships": [
+     {
+      "from": "Jinyun",
+      "to": "Hyun",
+      "mood": "expectant",
+      "label": "Assessment Focus",
+      "change": 0,
+      "major": false,
+      "reason": "Jinyun commanded Hyun to begin the second stance."
+     },
+     {
+      "from": "Soha",
+      "to": "Hyun",
+      "mood": "anxious",
+      "label": "Concern",
+      "change": 0,
+      "major": false,
+      "reason": "Soha was generally anxious about the assessment."
+     },
+     {
+      "from": "Gwak",
+      "to": "Hyun",
+      "mood": "calculating",
+      "label": "Opportunistic Interest",
+      "change": 0,
+      "major": false,
+      "reason": "Gwak was focused on the tournament's financial implications."
+     }
+    ],
+    "lists": []
+   },
+   "seconds": 9.4,
+   "predicted_n": 464,
+   "cast_old_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_new_rule": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "rejected_new": [
+    "enters: Jinyun was already there",
+    "enters: Soha was already there",
+    "enters: Gwak was already there",
+    "trivia (score -1.0): 'Hyun arrived at the training yard before the bells the next morning.'"
+   ],
+   "relationships": [
+    {
+     "from": "chr_jinyun01",
+     "to": "ply_hyun0001",
+     "mood": "expectant",
+     "label": "Assessment Focus",
+     "reason": "Jinyun commanded Hyun to begin the second stance.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_soha0001",
+     "to": "ply_hyun0001",
+     "mood": "anxious",
+     "label": "Concern",
+     "reason": "Soha was generally anxious about the assessment.",
+     "score": 0,
+     "change": 0
+    },
+    {
+     "from": "chr_gwak0001",
+     "to": "ply_hyun0001",
+     "mood": "calculating",
+     "label": "Opportunistic Interest",
+     "reason": "Gwak was focused on the tournament's financial implications.",
+     "score": 0,
+     "change": 0
+    }
+   ],
+   "state": [
+    [
+     "location",
+     "training yard"
+    ],
+    [
+     "time",
+     "morning"
+    ],
+    [
+     "weather",
+     "sunlit"
+    ],
+    [
+     "situation",
+     "awaiting assessment"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1992 @@
+{
+ "settings": {
+  "off": {
+   "extract_filter": false,
+   "exchanges": 155,
+   "stored": 139,
+   "live": 137,
+   "rubric": {
+    "lasting": 44,
+    "trivia": 55,
+    "unclear": 40
+   },
+   "trivia_share": 0.396,
+   "planted_found": {
+    "sister": true,
+    "password": true,
+    "pendant": true,
+    "key": true,
+    "hairpin": true,
+    "password2": true,
+    "arm": true,
+    "father": true,
+    "promise": true,
+    "grandfather": true,
+    "allergy": true,
+    "dream": true,
+    "mother": true
+   },
+   "planted_found_n": 13,
+   "dropped_by_filter": [],
+   "rejected_other": [
+    "known_by: Gwak not present: removed",
+    "known_by: Jinyun not present: removed",
+    "fact already known: 'Hyun feeds the stable horses.'",
+    "fact already known: 'Hyun feeds the stable horses.'",
+    "fact already known: \"Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity.\"",
+    "fact already known: 'Soha offered Hyun a small pouch of herbal infusion.'",
+    "fact already known: 'Hyun copied a page of the sword manual.'",
+    "fact already known: 'Hyun copied a page of the sword manual.'",
+    "fact already known: 'Hyun copied a page of the sword manual.'",
+    "fact already known: 'Hyun practiced the first form in the yard.'",
+    "fact already known: 'Jinyun stated that they should practice in the afternoon.'",
+    "known_by: Gwak not present: removed",
+    "fact already known: 'Jinyun reacted intensely to Hyun humming.'",
+    "known_by: Jinyun, Gwak not present: removed",
+    "fact already known: 'Hyun swept fallen leaves by the gate.'",
+    "fact already known: 'Hyun fed the stable horses.'",
+    "fact already known: 'Jinyun did not acknowledge Hyun sitting on the steps.'",
+    "fact already known: 'Hyun swept fallen leaves by the gate.'",
+    "fact already known: 'Hyun swept fallen leaves by the gate.'",
+    "fact already known: 'Jinyun demanded to know what was inside the supply shed.'",
+    "fact already known: 'Jinyun stated that the new disciples are adequate.'",
+    "state mood:Soha: that character was not there",
+    "fact already known: 'Hyun practiced the first form in the yard.'",
+    "fact already known: 'Jinyun did not acknowledge Hyun sitting on the steps.'",
+    "fact already known: 'Jinyun demanded Hyun practice the first form again.'",
+    "fact already known: 'Hyun swept fallen leaves by the gate.'"
+   ],
+   "seconds_per_job": {
+    "median": 4.361382699993555,
+    "max": 8.1465704000002
+   },
+   "memories": [
+    {
+     "id": 1,
+     "text": "Jinyun stared at Hyun for a long moment before speaking.",
+     "importance": 2,
+     "exchange": 1,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 2,
+     "text": "Hyun has a younger sister named Mirae who lives in Hefei.",
+     "importance": 3,
+     "exchange": 2,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship",
+      "place, name or history"
+     ]
+    },
+    {
+     "id": 3,
+     "text": "Hyun feeds the stable horses.",
+     "importance": 2,
+     "exchange": 3,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 4,
+     "text": "Gwak stopped fiddling with his accounting tools and looked towards the sky.",
+     "importance": 2,
+     "exchange": 4,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 5,
+     "text": "Hyun told Jinyun that the east gate password this month is plum rain.",
+     "importance": 5,
+     "exchange": 5,
+     "live": false,
+     "replaced": true,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password"
+     ]
+    },
+    {
+     "id": 6,
+     "text": "Jinyun gave a harsh, barely perceptible nod.",
+     "importance": 3,
+     "exchange": 6,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 7,
+     "text": "Jinyun did not acknowledge Soha's offering.",
+     "importance": 3,
+     "exchange": 7,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 8,
+     "text": "Hyun asked Soha if she had seen his jade pendant near the well.",
+     "importance": 3,
+     "exchange": 8,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 9,
+     "text": "Jinyun told Hyun to focus on the blade instead of lost trinkets.",
+     "importance": 3,
+     "exchange": 9,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 10,
+     "text": "Soha smiled while watching Hyun stack firewood.",
+     "importance": 2,
+     "exchange": 10,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 11,
+     "text": "Hyun hid the spare vault key under the third step of the archive.",
+     "importance": 5,
+     "exchange": 11,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "possession"
+     ]
+    },
+    {
+     "id": 12,
+     "text": "Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity.",
+     "importance": 3,
+     "exchange": 12,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 13,
+     "text": "Soha hovered near the firewood, twisting the damp cloth in her fingers.",
+     "importance": 2,
+     "exchange": 12,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 14,
+     "text": "Jinyun told Hyun not to waste time on trivialities.",
+     "importance": 3,
+     "exchange": 12,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 15,
+     "text": "Gwak stared fixedly at the vault key's location.",
+     "importance": 2,
+     "exchange": 12,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 16,
+     "text": "Gwak expressed a desire for coin.",
+     "importance": 2,
+     "exchange": 13,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 17,
+     "text": "Soha offered Hyun a small pouch of herbal infusion.",
+     "importance": 2,
+     "exchange": 15,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 18,
+     "text": "Soha set the pouch of tea down near the logs.",
+     "importance": 2,
+     "exchange": 16,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 19,
+     "text": "Hyun gave Soha a hairpin shaped like a crane.",
+     "importance": 4,
+     "exchange": 17,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 20,
+     "text": "Jinyun regarded the crane hairpin.",
+     "importance": 3,
+     "exchange": 18,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 21,
+     "text": "Hyun swept fallen leaves by the gate.",
+     "importance": 2,
+     "exchange": 20,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 22,
+     "text": "Hyun copied a page of the sword manual.",
+     "importance": 3,
+     "exchange": 21,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 23,
+     "text": "Jinyun observed Hyun polishing the practice sword.",
+     "importance": 3,
+     "exchange": 22,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 24,
+     "text": "Hyun asked Soha if Hyun should go to the market tomorrow.",
+     "importance": 2,
+     "exchange": 23,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 25,
+     "text": "Hyun fixed a loose shutter.",
+     "importance": 2,
+     "exchange": 24,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 26,
+     "text": "Jinyun held his position while observing the sword.",
+     "importance": 3,
+     "exchange": 25,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 27,
+     "text": "Jinyun eased his scrutiny from the blade by the slightest degree.",
+     "importance": 3,
+     "exchange": 26,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 28,
+     "text": "Hyun carries water from the well.",
+     "importance": 2,
+     "exchange": 27,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 29,
+     "text": "Soha warned Hyun to be cautious with where he tread.",
+     "importance": 2,
+     "exchange": 28,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 30,
+     "text": "Hyun told Jinyun that the east gate password is iron moon.",
+     "importance": 5,
+     "exchange": 29,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password"
+     ]
+    },
+    {
+     "id": 31,
+     "text": "Gwak acknowledged the password iron moon.",
+     "importance": 3,
+     "exchange": 30,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password"
+     ]
+    },
+    {
+     "id": 32,
+     "text": "Jinyun commanded Hyun to stop.",
+     "importance": 3,
+     "exchange": 31,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 33,
+     "text": "Jinyun stated that the new disciples are adequate and that Hyun should not waste breath on opinions.",
+     "importance": 3,
+     "exchange": 33,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 34,
+     "text": "Soha expressed hope for the safety of the sparring disciples.",
+     "importance": 2,
+     "exchange": 36,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 35,
+     "text": "Jinyun acknowledged Hyun's comment about the cold.",
+     "importance": 2,
+     "exchange": 37,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 36,
+     "text": "Jinyun suggested they practice in the afternoon.",
+     "importance": 3,
+     "exchange": 38,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 37,
+     "text": "Elder Gwak suggested reviewing the family ledgers.",
+     "importance": 3,
+     "exchange": 39,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 38,
+     "text": "Jinyun commanded Hyun to complete the shutter repair swiftly.",
+     "importance": 3,
+     "exchange": 40,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 39,
+     "text": "Soha offered Hyun a small amount of tea.",
+     "importance": 3,
+     "exchange": 41,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 40,
+     "text": "Jinyun did not acknowledge Hyun sitting on the steps.",
+     "importance": 3,
+     "exchange": 42,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 41,
+     "text": "Jinyun insisted that they practice in the afternoon.",
+     "importance": 4,
+     "exchange": 43,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 42,
+     "text": "Hyun showed Jinyun and Soha his bandaged left arm, claiming a bandit cut it on the road to the market.",
+     "importance": 4,
+     "exchange": 44,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "injury or health"
+     ]
+    },
+    {
+     "id": 43,
+     "text": "Jinyun gestured toward the sword manual, commanding Hyun to continue.",
+     "importance": 3,
+     "exchange": 46,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 44,
+     "text": "Jinyun observed Hyun's bandaged left arm.",
+     "importance": 4,
+     "exchange": 47,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 45,
+     "text": "Soha expressed concern for Hyun's arm.",
+     "importance": 3,
+     "exchange": 48,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 46,
+     "text": "Jinyun stated that they should practice in the afternoon.",
+     "importance": 3,
+     "exchange": 49,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 47,
+     "text": "Hyun practiced the first form in the yard.",
+     "importance": 2,
+     "exchange": 50,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 48,
+     "text": "Jinyun commanded Hyun to start the sword practice again from the beginning.",
+     "importance": 4,
+     "exchange": 51,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 49,
+     "text": "The mist settled around the gate.",
+     "importance": 2,
+     "exchange": 52,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 50,
+     "text": "Jinyun reacted intensely to Hyun humming.",
+     "importance": 4,
+     "exchange": 54,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 51,
+     "text": "Jinyun remained rigidly still while watching Hyun.",
+     "importance": 3,
+     "exchange": 55,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 52,
+     "text": "Soha watches Hyun move to the well with genuine apprehension.",
+     "importance": 3,
+     "exchange": 57,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 53,
+     "text": "Jinyun commanded Hyun to hurry with the shutter repair.",
+     "importance": 3,
+     "exchange": 58,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 54,
+     "text": "Hyun mentioned an allergy to plum blossoms.",
+     "importance": 3,
+     "exchange": 59,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "injury or health"
+     ]
+    },
+    {
+     "id": 55,
+     "text": "Jinyun studies Hyun while watching the sparring disciples.",
+     "importance": 3,
+     "exchange": 60,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 56,
+     "text": "Jinyun acknowledged Hyun's action of feeding the stable horses.",
+     "importance": 3,
+     "exchange": 61,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 57,
+     "text": "Jinyun directed Hyun to practice the first form again.",
+     "importance": 3,
+     "exchange": 62,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 58,
+     "text": "Jinyun commanded Hyun to control his breathing.",
+     "importance": 3,
+     "exchange": 63,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 59,
+     "text": "Jinyun stated that the new disciples are adequate.",
+     "importance": 3,
+     "exchange": 64,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 60,
+     "text": "Jinyun insisted that Hyun practice in the afternoon.",
+     "importance": 4,
+     "exchange": 65,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 61,
+     "text": "Jinyun prioritized efficiency over comfort during the practice drills.",
+     "importance": 3,
+     "exchange": 67,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 62,
+     "text": "Jinyun commanded Hyun to focus on the weight during practice.",
+     "importance": 3,
+     "exchange": 68,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 63,
+     "text": "Hyun revealed that Hyun's father was a salt merchant in Yangzhou.",
+     "importance": 3,
+     "exchange": 69,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "family or relationship",
+      "place, name or history"
+     ]
+    },
+    {
+     "id": 64,
+     "text": "Soha saved a small portion of tea.",
+     "importance": 3,
+     "exchange": 70,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 65,
+     "text": "Jinyun demanded Hyun practice the first form again.",
+     "importance": 4,
+     "exchange": 71,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 66,
+     "text": "Jinyun's expression softened slightly while watching Hyun.",
+     "importance": 2,
+     "exchange": 72,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 67,
+     "text": "Jinyun demanded Hyun practice the first form deeper.",
+     "importance": 3,
+     "exchange": 73,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 68,
+     "text": "Jinyun moved to stand near the supply shed entrance.",
+     "importance": 3,
+     "exchange": 74,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 69,
+     "text": "Jinyun acknowledged Soha's offering with a nearly imperceptible dip of his head.",
+     "importance": 3,
+     "exchange": 75,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 70,
+     "text": "Gwak expressed that the new disciples possess spirit.",
+     "importance": 2,
+     "exchange": 76,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 71,
+     "text": "Gwak complimented Hyun's hard work.",
+     "importance": 2,
+     "exchange": 78,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 72,
+     "text": "Jinyun decreed that they should practice in the afternoon.",
+     "importance": 4,
+     "exchange": 79,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 73,
+     "text": "Gwak complimented Hyun's steady hand.",
+     "importance": 3,
+     "exchange": 80,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 74,
+     "text": "Jinyun offered Hyun the remaining tea.",
+     "importance": 3,
+     "exchange": 81,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 75,
+     "text": "Gwak complimented Hyun's reading of the ancient ways.",
+     "importance": 2,
+     "exchange": 82,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 76,
+     "text": "Jinyun directed Hyun toward the training grounds this afternoon.",
+     "importance": 4,
+     "exchange": 83,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 77,
+     "text": "Hyun shared a secret dream of opening a noodle shop in Hangzhou with Soha.",
+     "importance": 3,
+     "exchange": 84,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 78,
+     "text": "Jinyun told Hyun to drink the tea.",
+     "importance": 3,
+     "exchange": 85,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 79,
+     "text": "Jinyun gave no opinion on the young disciples.",
+     "importance": 3,
+     "exchange": 86,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship",
+      "possession"
+     ]
+    },
+    {
+     "id": 80,
+     "text": "Jinyun reprimanded Hyun with a sharp tone regarding the training.",
+     "importance": 3,
+     "exchange": 87,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 81,
+     "text": "Jinyun acknowledged Hyun's polishing of the practice sword.",
+     "importance": 3,
+     "exchange": 88,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 82,
+     "text": "Hyun fed the stable horses.",
+     "importance": 3,
+     "exchange": 89,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 83,
+     "text": "The mist wrapped around the shed.",
+     "importance": 2,
+     "exchange": 90,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 84,
+     "text": "Elder Gwak encouraged Hyun to rest briefly.",
+     "importance": 2,
+     "exchange": 92,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 85,
+     "text": "Soha expressed concern for Hyun.",
+     "importance": 2,
+     "exchange": 93,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 86,
+     "text": "Jinyun remained completely still while watching Hyun.",
+     "importance": 3,
+     "exchange": 95,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 87,
+     "text": "Jinyun stated that the disciples are what they are.",
+     "importance": 3,
+     "exchange": 97,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 88,
+     "text": "Hyun promised Soha that Hyun would teach Soha the Crane Step form on the first day of winter.",
+     "importance": 3,
+     "exchange": 99,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 89,
+     "text": "Gwak complimented the sparring disciples' form.",
+     "importance": 2,
+     "exchange": 100,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 90,
+     "text": "Jinyun mirrored Hyun's action of raising his practice sword.",
+     "importance": 3,
+     "exchange": 101,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 91,
+     "text": "Jinyun directed Hyun to bring the water to him.",
+     "importance": 3,
+     "exchange": 102,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 92,
+     "text": "Elder Gwak complimented the sheen of Hyun's well-kept blade.",
+     "importance": 2,
+     "exchange": 103,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 93,
+     "text": "Jinyun allowed the sound of Hyun feeding the stable horses to wash over him.",
+     "importance": 2,
+     "exchange": 104,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 94,
+     "text": "Jinyun demanded to know what was inside the supply shed.",
+     "importance": 3,
+     "exchange": 105,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 95,
+     "text": "Jinyun paused his watch over the yard when Hyun asked about the bell.",
+     "importance": 3,
+     "exchange": 107,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 96,
+     "text": "Jinyun stated that the new disciples are mere functionaries.",
+     "importance": 4,
+     "exchange": 110,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 97,
+     "text": "Jinyun commanded Hyun to drink the tea.",
+     "importance": 3,
+     "exchange": 111,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 98,
+     "text": "Jinyun refused to acknowledge Hyun's inquiry about the bell.",
+     "importance": 3,
+     "exchange": 112,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 99,
+     "text": "Jinyun's concentration remained fixed on the combat.",
+     "importance": 4,
+     "exchange": 113,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 100,
+     "text": "Jinyun commanded Hyun to focus on the forms.",
+     "importance": 3,
+     "exchange": 114,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 101,
+     "text": "Jinyun's gaze drifted toward the eastern gates.",
+     "importance": 3,
+     "exchange": 115,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 102,
+     "text": "Jinyun stated that Hyun should go to the market if necessary.",
+     "importance": 3,
+     "exchange": 116,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 103,
+     "text": "Jinyun did not acknowledge Soha's suggestion for light drills.",
+     "importance": 3,
+     "exchange": 117,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 104,
+     "text": "Jinyun does not glance at the sword manual while commanding Hyun to practice the first stance.",
+     "importance": 3,
+     "exchange": 118,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 105,
+     "text": "Hyun showed Jinyun his old sword which belonged to Baek Mun.",
+     "importance": 3,
+     "exchange": 119,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise",
+      "possession"
+     ]
+    },
+    {
+     "id": 106,
+     "text": "Elder Gwak suggested rigorous training for the afternoon.",
+     "importance": 3,
+     "exchange": 120,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 107,
+     "text": "Jinyun remains resolute in his disapproval of the new disciples.",
+     "importance": 4,
+     "exchange": 121,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 108,
+     "text": "Jinyun commanded Hyun to stop copying the sword manual.",
+     "importance": 3,
+     "exchange": 123,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 109,
+     "text": "Elder Gwak complimented Hyun's work attending to the stable horses.",
+     "importance": 2,
+     "exchange": 124,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 110,
+     "text": "Jinyun commanded Hyun to work quickly.",
+     "importance": 3,
+     "exchange": 125,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 111,
+     "text": "Soha expressed concern for Hyun's pace during the practice.",
+     "importance": 2,
+     "exchange": 126,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 112,
+     "text": "Jinyun did not acknowledge the completion of the shutter repair.",
+     "importance": 3,
+     "exchange": 127,
+     "live": false,
+     "replaced": true,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 113,
+     "text": "Jinyun did not take his eyes from the combat.",
+     "importance": 3,
+     "exchange": 128,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 114,
+     "text": "The mist blankets the training grounds.",
+     "importance": 2,
+     "exchange": 129,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 115,
+     "text": "Jinyun demanded Hyun bring the water to him.",
+     "importance": 4,
+     "exchange": 130,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 116,
+     "text": "Soha expressed concern for Hyun regarding going to the market.",
+     "importance": 3,
+     "exchange": 131,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 117,
+     "text": "Soha expressed care for Hyun while Hyun stacked firewood.",
+     "importance": 2,
+     "exchange": 133,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 118,
+     "text": "Hyun revealed that Hyun's mother's name is Seo-yeon.",
+     "importance": 3,
+     "exchange": 134,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 119,
+     "text": "Soha offered the tea pouch to Hyun.",
+     "importance": 3,
+     "exchange": 135,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 120,
+     "text": "The mist thickened around the training grounds.",
+     "importance": 3,
+     "exchange": 136,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 121,
+     "text": "Jinyun did not acknowledge Soha's suggestion for a warm drink.",
+     "importance": 3,
+     "exchange": 137,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 122,
+     "text": "The mist settled over the training yard.",
+     "importance": 3,
+     "exchange": 138,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 123,
+     "text": "Jinyun scanned the supply shed's dark interior.",
+     "importance": 3,
+     "exchange": 139,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 124,
+     "text": "Jinyun gave a curt reminder to Hyun.",
+     "importance": 3,
+     "exchange": 140,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 125,
+     "text": "Soha expressed concern for Hyun's fatigue to Jinyun.",
+     "importance": 3,
+     "exchange": 142,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 126,
+     "text": "Jinyun directed his stare to the training space.",
+     "importance": 3,
+     "exchange": 143,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 127,
+     "text": "Jinyun acknowledged the completion of the shutter repair.",
+     "importance": 3,
+     "exchange": 144,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 128,
+     "text": "Jinyun did not engage with Hyun's humming.",
+     "importance": 3,
+     "exchange": 145,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 129,
+     "text": "Hyun asked if anyone heard the bell ring earlier.",
+     "importance": 3,
+     "exchange": 146,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 130,
+     "text": "Jinyun directed Hyun to hurry.",
+     "importance": 3,
+     "exchange": 147,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 131,
+     "text": "Soha expressed concern for Hyun while carrying water.",
+     "importance": 3,
+     "exchange": 147,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 132,
+     "text": "Jinyun focused on efficiency while watching Hyun carry water.",
+     "importance": 3,
+     "exchange": 147,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 133,
+     "text": "Jinyun stated that the new disciples perform their duties.",
+     "importance": 3,
+     "exchange": 148,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 134,
+     "text": "Soha offered Hyun the remaining tea.",
+     "importance": 3,
+     "exchange": 149,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 135,
+     "text": "Elder Gwak complimented Hyun's form as solid as an ancient pine.",
+     "importance": 3,
+     "exchange": 150,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 136,
+     "text": "Jinyun commanded Hyun to drink the remaining tea.",
+     "importance": 4,
+     "exchange": 152,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 137,
+     "text": "Jinyun tracks the sparring exchange with fierce scrutiny.",
+     "importance": 4,
+     "exchange": 153,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 138,
+     "text": "Soha expressed worry about Hyun overdoing the training.",
+     "importance": 2,
+     "exchange": 154,
+     "live": true,
+     "replaced": false,
+     "rubric": "trivia",
+     "categories": []
+    },
+    {
+     "id": 139,
+     "text": "Jinyun commanded Hyun to stop polishing the practice sword.",
+     "importance": 3,
+     "exchange": 155,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    }
+   ]
+  },
+  "on": {
+   "extract_filter": true,
+   "exchanges": 155,
+   "stored": 27,
+   "live": 26,
+   "rubric": {
+    "lasting": 22,
+    "trivia": 0,
+    "unclear": 5
+   },
+   "trivia_share": 0.0,
+   "planted_found": {
+    "sister": true,
+    "password": true,
+    "pendant": true,
+    "key": true,
+    "hairpin": true,
+    "password2": true,
+    "arm": true,
+    "father": true,
+    "promise": true,
+    "grandfather": true,
+    "allergy": false,
+    "dream": true,
+    "mother": true
+   },
+   "planted_found_n": 12,
+   "dropped_by_filter": [
+    "trivia (score -1.35): 'Jinyun stared at Hyun for a long moment before speaking.'",
+    "trivia (score -0.35): 'Soha thought she heard a bell ring earlier.'",
+    "trivia (score -1.0): \"Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity.\"",
+    "trivia (score -0.35): 'Gwak believes that coin should always be made.'",
+    "trivia (score -0.35): 'Soha offered Hyun a small pouch of herbal infusion.'",
+    "trivia (score -0.35): 'Elder Gwak spoke to Hyun about resting.'",
+    "trivia (score -1.0): 'Jinyun directed Hyun to practice in the afternoon.'",
+    "trivia (score -2.4): 'Jinyun instructed Hyun to practice in the afternoon.'",
+    "trivia (score -0.35): 'Jinyun ignored the loose shutter Hyun was fixing.'",
+    "trivia (score -1.35): 'Jinyun remained rigidly still while watching Hyun.'",
+    "trivia (score -1.0): 'Jinyun prioritized efficiency over comfort during the practice session.'",
+    "trivia (score -1.35): 'Hyun practiced the first form in the yard.'",
+    "trivia (score -0.95): 'Soha saved a small portion of tea.'",
+    "trivia (score -1.0): 'Jinyun demanded Hyun repeat the first stance of training.'",
+    "trivia (score -1.0): 'Jinyun demanded Hyun practice the first form in the yard.'",
+    "trivia (score -1.3): 'Soha offered Hyun tea.'",
+    "trivia (score -0.35): 'Soha pleaded with Hyun to concentrate while working.'",
+    "trivia (score -1.35): \"Elder Gwak complimented Hyun's effort during practice.\"",
+    "trivia (score -1.15): 'Jinyun decided the afternoon would be dedicated to practice.'",
+    "trivia (score -0.35): \"Elder Gwak complimented Hyun's steady hand while fixing the shutter.\"",
+    "trivia (score -0.65): 'Jinyun directed Hyun toward the training grounds for the afternoon.'",
+    "trivia (score -1.0): 'Jinyun reprimanded Hyun regarding the training.'",
+    "trivia (score -1.0): 'Jinyun commanded Hyun to finish sweeping the leaves.'",
+    "trivia (score -0.35): 'Elder Gwak encouraged Hyun to take a moment of rest.'",
+    "trivia (score -0.35): 'Soha expressed concern for Jinyun.'",
+    "trivia (score -1.35): \"Soha showed concern for Hyun's training.\"",
+    "trivia (score -0.35): 'Jinyun waited for Hyun to respond to his statement.'",
+    "trivia (score -2.4): \"Jinyun instructed Hyun to watch the senior disciples' footwork.\"",
+    "trivia (score -1.35): 'Hyun carried water from the well for Jinyun.'",
+    "trivia (score -0.35): 'Jinyun observed Hyun feeding the stable horses.'",
+    "trivia (score -0.35): 'Hyun checked the supply shed.'",
+    "trivia (score -1.7): 'Hyun swept fallen leaves by the gate.'",
+    "trivia (score -1.35): 'Jinyun paused his watch over the yard when Hyun asked about a bell.'",
+    "trivia (score -0.5): 'Jinyun considered the new disciples mere functionaries.'",
+    "trivia (score -1.0): 'Jinyun observed the sparring match with grim appraisal.'",
+    "trivia (score -1.0): 'Jinyun demanded Hyun repeat the first stance.'",
+    "trivia (score -1.0): 'Elder Gwak suggested rigorous training for the afternoon.'",
+    "trivia (score -1.5): 'Jinyun focused on the blades when Hyun asked about the new disciples.'",
+    "trivia (score -1.35): 'Hyun practiced the first form in the training yard.'",
+    "trivia (score -0.8): 'Jinyun commanded Hyun to stop copying the sword manual.'",
+    "trivia (score -1.35): 'Hyun practiced the first form in the yard.'",
+    "trivia (score -0.35): 'Soha completed the task of fixing the loose shutter.'",
+    "trivia (score -2.35): 'Jinyun watched the senior disciples spar.'",
+    "trivia (score -0.35): 'Hyun asked Soha if Hyun should go to the market tomorrow.'",
+    "trivia (score -0.95): \"Elder Gwak expressed pleasure at Hyun's request for tea.\"",
+    "trivia (score -1.35): 'The mist thickened around the training grounds.'",
+    "trivia (score -1.6): 'Jinyun maintained his focus on the sparring match despite the cold weather.'",
+    "trivia (score -1.0): 'Jinyun directed Soha to watch the footing of the sparring disciples.'",
+    "trivia (score -1.6): 'Jinyun demanded Hyun practice the first form again.'",
+    "trivia (score -0.35): 'Soha expressed a desire for Hyun to rest.'",
+    "trivia (score -0.35): 'Soha felt a sound like a bell ringing.'",
+    "trivia (score -1.5): 'Jinyun demanded Hyun carry water from the well.'",
+    "trivia (score -0.95): 'Soha offered Hyun some tea.'",
+    "trivia (score -0.35): \"Elder Gwak praised Hyun's form as solid as an ancient pine.\"",
+    "trivia (score -0.6): 'Jinyun ordered Hyun to drink the tea.'",
+    "trivia (score -2.35): 'Elder Gwak expressed robust amusement while watching the senior disciples spar.'"
+   ],
+   "rejected_other": [
+    "fact already known: 'Jinyun considered the new disciples adequate.'",
+    "fact already known: 'Jinyun decided that the afternoon would be dedicated to practice.'",
+    "known_by: Gwak not present: removed",
+    "fact already known: 'Jinyun considered the new disciples adequate.'",
+    "fact already known: 'Hyun copied a page of the sword manual.'",
+    "known_by: Jinyun, Gwak not present: removed",
+    "state mood:Jinyun: that character was not there",
+    "state mood:Gwak: that character was not there",
+    "state mood:Gwak: that character was not there",
+    "fact already known: 'Hyun copied a page of the sword manual.'"
+   ],
+   "seconds_per_job": {
+    "median": 3.613412700011395,
+    "max": 5.7107664000068326
+   },
+   "memories": [
+    {
+     "id": 1,
+     "text": "Hyun has a younger sister named Mirae who lives in Hefei.",
+     "importance": 3,
+     "exchange": 2,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship",
+      "place, name or history"
+     ]
+    },
+    {
+     "id": 2,
+     "text": "Hyun told Jinyun that the east gate password this month is plum rain.",
+     "importance": 4,
+     "exchange": 5,
+     "live": false,
+     "replaced": true,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password"
+     ]
+    },
+    {
+     "id": 3,
+     "text": "Hyun lost a jade pendant near the well.",
+     "importance": 3,
+     "exchange": 8,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 4,
+     "text": "Hyun hid the spare vault key under the third step of the archive.",
+     "importance": 4,
+     "exchange": 11,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "possession"
+     ]
+    },
+    {
+     "id": 5,
+     "text": "Hyun gave Soha a hairpin shaped like a crane.",
+     "importance": 3,
+     "exchange": 17,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 6,
+     "text": "The east gate password is now iron moon.",
+     "importance": 5,
+     "exchange": 29,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password"
+     ]
+    },
+    {
+     "id": 7,
+     "text": "Jinyun stopped Hyun from speaking.",
+     "importance": 3,
+     "exchange": 31,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 8,
+     "text": "Jinyun considered the new disciples adequate.",
+     "importance": 3,
+     "exchange": 33,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 9,
+     "text": "Hyun copied a page of the sword manual.",
+     "importance": 2,
+     "exchange": 35,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 10,
+     "text": "Elder Gwak suggested reviewing the family ledgers.",
+     "importance": 3,
+     "exchange": 39,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 11,
+     "text": "Jinyun demanded Hyun complete the task swiftly.",
+     "importance": 3,
+     "exchange": 40,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 12,
+     "text": "Hyun showed Jinyun a bandaged arm, claiming a bandit cut it on the road to the market.",
+     "importance": 3,
+     "exchange": 44,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "injury or health"
+     ]
+    },
+    {
+     "id": 13,
+     "text": "Jinyun demanded Hyun maintain control of his breathing.",
+     "importance": 3,
+     "exchange": 63,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 14,
+     "text": "Jinyun decided that the afternoon would be dedicated to practice.",
+     "importance": 3,
+     "exchange": 65,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 15,
+     "text": "Hyun revealed that Hyun's father was a salt merchant in Yangzhou.",
+     "importance": 3,
+     "exchange": 69,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "family or relationship",
+      "place, name or history"
+     ]
+    },
+    {
+     "id": 16,
+     "text": "Hyun shared a secret dream of opening a noodle shop in Hangzhou with Soha.",
+     "importance": 2,
+     "exchange": 84,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "secret or password",
+      "decision or plan"
+     ]
+    },
+    {
+     "id": 17,
+     "text": "Jinyun gave no opinion on the new disciples.",
+     "importance": 3,
+     "exchange": 86,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship",
+      "possession"
+     ]
+    },
+    {
+     "id": 18,
+     "text": "Jinyun stated that the disciples are what they are.",
+     "importance": 3,
+     "exchange": 97,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 19,
+     "text": "Hyun promised Soha that Hyun would teach Soha the Crane Step form on the first day of winter.",
+     "importance": 3,
+     "exchange": 99,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise"
+     ]
+    },
+    {
+     "id": 20,
+     "text": "Jinyun focused on the forms when Hyun asked about the new disciples.",
+     "importance": 3,
+     "exchange": 114,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 21,
+     "text": "Jinyun gave a conditional approval for Hyun to go to the market.",
+     "importance": 3,
+     "exchange": 116,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 22,
+     "text": "Hyun showed Jinyun an old sword that belonged to Hyun's grandfather, Baek Mun.",
+     "importance": 3,
+     "exchange": 119,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise",
+      "family or relationship",
+      "possession"
+     ]
+    },
+    {
+     "id": 23,
+     "text": "Jinyun demanded Hyun bring the water to him.",
+     "importance": 3,
+     "exchange": 130,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 24,
+     "text": "Jinyun did not address Soha's request for repose.",
+     "importance": 3,
+     "exchange": 132,
+     "live": true,
+     "replaced": false,
+     "rubric": "unclear",
+     "categories": []
+    },
+    {
+     "id": 25,
+     "text": "Hyun revealed that Hyun's mother's name is Seo-yeon and that Seo-yeon taught Hyun the first sword form.",
+     "importance": 3,
+     "exchange": 134,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "promise",
+      "secret or password",
+      "family or relationship"
+     ]
+    },
+    {
+     "id": 26,
+     "text": "Jinyun gave a curt reminder to Hyun.",
+     "importance": 2,
+     "exchange": 140,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "possession"
+     ]
+    },
+    {
+     "id": 27,
+     "text": "Jinyun stated that the new disciples perform their duties.",
+     "importance": 3,
+     "exchange": 148,
+     "live": true,
+     "replaced": false,
+     "rubric": "lasting",
+     "categories": [
+      "family or relationship"
+     ]
+    }
+   ]
+  }
+ },
+ "input": {
+  "file": "reports\\phase4_data\\trivia_chats.json",
+  "source": "reports/phase3_data/userdata/mimir.db (Phase 3 memory test, main branch)",
+  "exchanges": 155
+ },
+ "change": {
+  "stored": -112,
+  "trivia_by_rubric": -55,
+  "lasting_by_rubric": -22,
+  "planted_found": -1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "schema_version": 1,
+ "id": "chr_minji001",
+ "name": "Namgung Minji",
+ "short_name": "Minji",
+ "age": 12,
+ "gender": "female",
+ "affiliation": "Namgung Family",
+ "rank": "",
+ "summary": "Jinyun's curious little sister",
+ "appearance": "short, ink-stained fingers",
+ "personality": "curious, cheeky, fearless",
+ "speaking_style": "fast questions, lots of 'why?'",
+ "backstory": "Follows the disciples around and copies their forms.",
+ "goals": "learn the sword before her brother allows it",
+ "secrets": "",
+ "example_lines": [],
+ "greeting": ""
+}

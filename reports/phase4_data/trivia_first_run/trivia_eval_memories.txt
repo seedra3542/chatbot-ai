@@ -1,0 +1,380 @@
+===== extract_filter off: 139 stored, rubric {'lasting': 44, 'trivia': 55, 'unclear': 40}, planted facts found 13/13
+[ex 1] [unclear] (imp 2) Jinyun stared at Hyun for a long moment before speaking.
+[ex 2] [lasting] (imp 3) Hyun has a younger sister named Mirae who lives in Hefei.
+[ex 3] [unclear] (imp 2) Hyun feeds the stable horses.
+[ex 4] [trivia ] (imp 2) Gwak stopped fiddling with his accounting tools and looked towards the sky.
+[ex 5] [lasting] (imp 5) (replaced) Hyun told Jinyun that the east gate password this month is plum rain.
+[ex 6] [lasting] (imp 3) Jinyun gave a harsh, barely perceptible nod.
+[ex 7] [unclear] (imp 3) Jinyun did not acknowledge Soha's offering.
+[ex 8] [lasting] (imp 3) Hyun asked Soha if she had seen his jade pendant near the well.
+[ex 9] [lasting] (imp 3) Jinyun told Hyun to focus on the blade instead of lost trinkets.
+[ex 10] [trivia ] (imp 2) Soha smiled while watching Hyun stack firewood.
+[ex 11] [lasting] (imp 5) Hyun hid the spare vault key under the third step of the archive.
+[ex 12] [trivia ] (imp 3) Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity.
+[ex 12] [unclear] (imp 2) Soha hovered near the firewood, twisting the damp cloth in her fingers.
+[ex 12] [trivia ] (imp 3) Jinyun told Hyun not to waste time on trivialities.
+[ex 12] [lasting] (imp 2) Gwak stared fixedly at the vault key's location.
+[ex 13] [unclear] (imp 2) Gwak expressed a desire for coin.
+[ex 15] [unclear] (imp 2) Soha offered Hyun a small pouch of herbal infusion.
+[ex 16] [trivia ] (imp 2) Soha set the pouch of tea down near the logs.
+[ex 17] [lasting] (imp 4) Hyun gave Soha a hairpin shaped like a crane.
+[ex 18] [lasting] (imp 3) Jinyun regarded the crane hairpin.
+[ex 20] [trivia ] (imp 2) Hyun swept fallen leaves by the gate.
+[ex 21] [lasting] (imp 3) Hyun copied a page of the sword manual.
+[ex 22] [lasting] (imp 3) Jinyun observed Hyun polishing the practice sword.
+[ex 23] [lasting] (imp 2) Hyun asked Soha if Hyun should go to the market tomorrow.
+[ex 24] [unclear] (imp 2) Hyun fixed a loose shutter.
+[ex 25] [lasting] (imp 3) Jinyun held his position while observing the sword.
+[ex 26] [unclear] (imp 3) Jinyun eased his scrutiny from the blade by the slightest degree.
+[ex 27] [trivia ] (imp 2) Hyun carries water from the well.
+[ex 28] [unclear] (imp 2) Soha warned Hyun to be cautious with where he tread.
+[ex 29] [lasting] (imp 5) Hyun told Jinyun that the east gate password is iron moon.
+[ex 30] [lasting] (imp 3) Gwak acknowledged the password iron moon.
+[ex 31] [trivia ] (imp 3) Jinyun commanded Hyun to stop.
+[ex 33] [lasting] (imp 3) Jinyun stated that the new disciples are adequate and that Hyun should not waste breath on opinions.
+[ex 36] [lasting] (imp 2) Soha expressed hope for the safety of the sparring disciples.
+[ex 37] [trivia ] (imp 2) Jinyun acknowledged Hyun's comment about the cold.
+[ex 38] [trivia ] (imp 3) Jinyun suggested they practice in the afternoon.
+[ex 39] [lasting] (imp 3) Elder Gwak suggested reviewing the family ledgers.
+[ex 40] [trivia ] (imp 3) Jinyun commanded Hyun to complete the shutter repair swiftly.
+[ex 41] [trivia ] (imp 3) Soha offered Hyun a small amount of tea.
+[ex 42] [trivia ] (imp 3) Jinyun did not acknowledge Hyun sitting on the steps.
+[ex 43] [trivia ] (imp 4) Jinyun insisted that they practice in the afternoon.
+[ex 44] [lasting] (imp 4) Hyun showed Jinyun and Soha his bandaged left arm, claiming a bandit cut it on the road to the market.
+[ex 46] [lasting] (imp 3) Jinyun gestured toward the sword manual, commanding Hyun to continue.
+[ex 47] [unclear] (imp 4) Jinyun observed Hyun's bandaged left arm.
+[ex 48] [unclear] (imp 3) Soha expressed concern for Hyun's arm.
+[ex 49] [trivia ] (imp 3) Jinyun stated that they should practice in the afternoon.
+[ex 50] [trivia ] (imp 2) Hyun practiced the first form in the yard.
+[ex 51] [lasting] (imp 4) Jinyun commanded Hyun to start the sword practice again from the beginning.
+[ex 52] [unclear] (imp 2) The mist settled around the gate.
+[ex 54] [unclear] (imp 4) Jinyun reacted intensely to Hyun humming.
+[ex 55] [trivia ] (imp 3) Jinyun remained rigidly still while watching Hyun.
+[ex 57] [trivia ] (imp 3) Soha watches Hyun move to the well with genuine apprehension.
+[ex 58] [trivia ] (imp 3) Jinyun commanded Hyun to hurry with the shutter repair.
+[ex 59] [lasting] (imp 3) Hyun mentioned an allergy to plum blossoms.
+[ex 60] [lasting] (imp 3) Jinyun studies Hyun while watching the sparring disciples.
+[ex 61] [unclear] (imp 3) Jinyun acknowledged Hyun's action of feeding the stable horses.
+[ex 62] [trivia ] (imp 3) Jinyun directed Hyun to practice the first form again.
+[ex 63] [trivia ] (imp 3) Jinyun commanded Hyun to control his breathing.
+[ex 64] [lasting] (imp 3) Jinyun stated that the new disciples are adequate.
+[ex 65] [trivia ] (imp 4) Jinyun insisted that Hyun practice in the afternoon.
+[ex 67] [trivia ] (imp 3) Jinyun prioritized efficiency over comfort during the practice drills.
+[ex 68] [trivia ] (imp 3) Jinyun commanded Hyun to focus on the weight during practice.
+[ex 69] [lasting] (imp 3) Hyun revealed that Hyun's father was a salt merchant in Yangzhou.
+[ex 70] [trivia ] (imp 3) Soha saved a small portion of tea.
+[ex 71] [trivia ] (imp 4) Jinyun demanded Hyun practice the first form again.
+[ex 72] [trivia ] (imp 2) Jinyun's expression softened slightly while watching Hyun.
+[ex 73] [trivia ] (imp 3) Jinyun demanded Hyun practice the first form deeper.
+[ex 74] [trivia ] (imp 3) Jinyun moved to stand near the supply shed entrance.
+[ex 75] [unclear] (imp 3) Jinyun acknowledged Soha's offering with a nearly imperceptible dip of his head.
+[ex 76] [lasting] (imp 2) Gwak expressed that the new disciples possess spirit.
+[ex 78] [unclear] (imp 2) Gwak complimented Hyun's hard work.
+[ex 79] [trivia ] (imp 4) Jinyun decreed that they should practice in the afternoon.
+[ex 80] [unclear] (imp 3) Gwak complimented Hyun's steady hand.
+[ex 81] [trivia ] (imp 3) Jinyun offered Hyun the remaining tea.
+[ex 82] [unclear] (imp 2) Gwak complimented Hyun's reading of the ancient ways.
+[ex 83] [trivia ] (imp 4) Jinyun directed Hyun toward the training grounds this afternoon.
+[ex 84] [lasting] (imp 3) Hyun shared a secret dream of opening a noodle shop in Hangzhou with Soha.
+[ex 85] [trivia ] (imp 3) Jinyun told Hyun to drink the tea.
+[ex 86] [lasting] (imp 3) Jinyun gave no opinion on the young disciples.
+[ex 87] [trivia ] (imp 3) Jinyun reprimanded Hyun with a sharp tone regarding the training.
+[ex 88] [lasting] (imp 3) Jinyun acknowledged Hyun's polishing of the practice sword.
+[ex 89] [unclear] (imp 3) Hyun fed the stable horses.
+[ex 90] [unclear] (imp 2) The mist wrapped around the shed.
+[ex 92] [unclear] (imp 2) Elder Gwak encouraged Hyun to rest briefly.
+[ex 93] [unclear] (imp 2) Soha expressed concern for Hyun.
+[ex 95] [trivia ] (imp 3) Jinyun remained completely still while watching Hyun.
+[ex 97] [lasting] (imp 3) Jinyun stated that the disciples are what they are.
+[ex 99] [lasting] (imp 3) Hyun promised Soha that Hyun would teach Soha the Crane Step form on the first day of winter.
+[ex 100] [lasting] (imp 2) Gwak complimented the sparring disciples' form.
+[ex 101] [lasting] (imp 3) Jinyun mirrored Hyun's action of raising his practice sword.
+[ex 102] [unclear] (imp 3) Jinyun directed Hyun to bring the water to him.
+[ex 103] [unclear] (imp 2) Elder Gwak complimented the sheen of Hyun's well-kept blade.
+[ex 104] [unclear] (imp 2) Jinyun allowed the sound of Hyun feeding the stable horses to wash over him.
+[ex 105] [unclear] (imp 3) Jinyun demanded to know what was inside the supply shed.
+[ex 107] [trivia ] (imp 3) Jinyun paused his watch over the yard when Hyun asked about the bell.
+[ex 110] [lasting] (imp 4) Jinyun stated that the new disciples are mere functionaries.
+[ex 111] [trivia ] (imp 3) Jinyun commanded Hyun to drink the tea.
+[ex 112] [lasting] (imp 3) Jinyun refused to acknowledge Hyun's inquiry about the bell.
+[ex 113] [unclear] (imp 4) Jinyun's concentration remained fixed on the combat.
+[ex 114] [trivia ] (imp 3) Jinyun commanded Hyun to focus on the forms.
+[ex 115] [unclear] (imp 3) Jinyun's gaze drifted toward the eastern gates.
+[ex 116] [unclear] (imp 3) Jinyun stated that Hyun should go to the market if necessary.
+[ex 117] [trivia ] (imp 3) Jinyun did not acknowledge Soha's suggestion for light drills.
+[ex 118] [lasting] (imp 3) Jinyun does not glance at the sword manual while commanding Hyun to practice the first stance.
+[ex 119] [lasting] (imp 3) Hyun showed Jinyun his old sword which belonged to Baek Mun.
+[ex 120] [trivia ] (imp 3) Elder Gwak suggested rigorous training for the afternoon.
+[ex 121] [lasting] (imp 4) Jinyun remains resolute in his disapproval of the new disciples.
+[ex 123] [lasting] (imp 3) Jinyun commanded Hyun to stop copying the sword manual.
+[ex 124] [unclear] (imp 2) Elder Gwak complimented Hyun's work attending to the stable horses.
+[ex 125] [trivia ] (imp 3) Jinyun commanded Hyun to work quickly.
+[ex 126] [trivia ] (imp 2) Soha expressed concern for Hyun's pace during the practice.
+[ex 127] [unclear] (imp 3) (replaced) Jinyun did not acknowledge the completion of the shutter repair.
+[ex 128] [unclear] (imp 3) Jinyun did not take his eyes from the combat.
+[ex 129] [trivia ] (imp 2) The mist blankets the training grounds.
+[ex 130] [unclear] (imp 4) Jinyun demanded Hyun bring the water to him.
+[ex 131] [lasting] (imp 3) Soha expressed concern for Hyun regarding going to the market.
+[ex 133] [trivia ] (imp 2) Soha expressed care for Hyun while Hyun stacked firewood.
+[ex 134] [lasting] (imp 3) Hyun revealed that Hyun's mother's name is Seo-yeon.
+[ex 135] [trivia ] (imp 3) Soha offered the tea pouch to Hyun.
+[ex 136] [trivia ] (imp 3) The mist thickened around the training grounds.
+[ex 137] [unclear] (imp 3) Jinyun did not acknowledge Soha's suggestion for a warm drink.
+[ex 138] [trivia ] (imp 3) The mist settled over the training yard.
+[ex 139] [unclear] (imp 3) Jinyun scanned the supply shed's dark interior.
+[ex 140] [lasting] (imp 3) Jinyun gave a curt reminder to Hyun.
+[ex 142] [unclear] (imp 3) Soha expressed concern for Hyun's fatigue to Jinyun.
+[ex 143] [trivia ] (imp 3) Jinyun directed his stare to the training space.
+[ex 144] [unclear] (imp 3) Jinyun acknowledged the completion of the shutter repair.
+[ex 145] [unclear] (imp 3) Jinyun did not engage with Hyun's humming.
+[ex 146] [unclear] (imp 3) Hyun asked if anyone heard the bell ring earlier.
+[ex 147] [unclear] (imp 3) Jinyun directed Hyun to hurry.
+[ex 147] [trivia ] (imp 3) Soha expressed concern for Hyun while carrying water.
+[ex 147] [trivia ] (imp 3) Jinyun focused on efficiency while watching Hyun carry water.
+[ex 148] [lasting] (imp 3) Jinyun stated that the new disciples perform their duties.
+[ex 149] [trivia ] (imp 3) Soha offered Hyun the remaining tea.
+[ex 150] [trivia ] (imp 3) Elder Gwak complimented Hyun's form as solid as an ancient pine.
+[ex 152] [trivia ] (imp 4) Jinyun commanded Hyun to drink the remaining tea.
+[ex 153] [trivia ] (imp 4) Jinyun tracks the sparring exchange with fierce scrutiny.
+[ex 154] [trivia ] (imp 2) Soha expressed worry about Hyun overdoing the training.
+[ex 155] [lasting] (imp 3) Jinyun commanded Hyun to stop polishing the practice sword.
+
+-- dropped by the filter:
+
+
+===== extract_filter on: 27 stored, rubric {'lasting': 22, 'trivia': 0, 'unclear': 5}, planted facts found 12/13
+[ex 2] [lasting] (imp 3) Hyun has a younger sister named Mirae who lives in Hefei.
+[ex 5] [lasting] (imp 4) (replaced) Hyun told Jinyun that the east gate password this month is plum rain.
+[ex 8] [lasting] (imp 3) Hyun lost a jade pendant near the well.
+[ex 11] [lasting] (imp 4) Hyun hid the spare vault key under the third step of the archive.
+[ex 17] [lasting] (imp 3) Hyun gave Soha a hairpin shaped like a crane.
+[ex 29] [lasting] (imp 5) The east gate password is now iron moon.
+[ex 31] [unclear] (imp 3) Jinyun stopped Hyun from speaking.
+[ex 33] [lasting] (imp 3) Jinyun considered the new disciples adequate.
+[ex 35] [lasting] (imp 2) Hyun copied a page of the sword manual.
+[ex 39] [lasting] (imp 3) Elder Gwak suggested reviewing the family ledgers.
+[ex 40] [unclear] (imp 3) Jinyun demanded Hyun complete the task swiftly.
+[ex 44] [lasting] (imp 3) Hyun showed Jinyun a bandaged arm, claiming a bandit cut it on the road to the market.
+[ex 63] [unclear] (imp 3) Jinyun demanded Hyun maintain control of his breathing.
+[ex 65] [lasting] (imp 3) Jinyun decided that the afternoon would be dedicated to practice.
+[ex 69] [lasting] (imp 3) Hyun revealed that Hyun's father was a salt merchant in Yangzhou.
+[ex 84] [lasting] (imp 2) Hyun shared a secret dream of opening a noodle shop in Hangzhou with Soha.
+[ex 86] [lasting] (imp 3) Jinyun gave no opinion on the new disciples.
+[ex 97] [lasting] (imp 3) Jinyun stated that the disciples are what they are.
+[ex 99] [lasting] (imp 3) Hyun promised Soha that Hyun would teach Soha the Crane Step form on the first day of winter.
+[ex 114] [lasting] (imp 3) Jinyun focused on the forms when Hyun asked about the new disciples.
+[ex 116] [lasting] (imp 3) Jinyun gave a conditional approval for Hyun to go to the market.
+[ex 119] [lasting] (imp 3) Hyun showed Jinyun an old sword that belonged to Hyun's grandfather, Baek Mun.
+[ex 130] [unclear] (imp 3) Jinyun demanded Hyun bring the water to him.
+[ex 132] [unclear] (imp 3) Jinyun did not address Soha's request for repose.
+[ex 134] [lasting] (imp 3) Hyun revealed that Hyun's mother's name is Seo-yeon and that Seo-yeon taught Hyun the first sword form.
+[ex 140] [lasting] (imp 2) Jinyun gave a curt reminder to Hyun.
+[ex 148] [lasting] (imp 3) Jinyun stated that the new disciples perform their duties.
+
+-- dropped by the filter:
+trivia (score -1.35): 'Jinyun stared at Hyun for a long moment before speaking.'
+trivia (score -0.35): 'Soha thought she heard a bell ring earlier.'
+trivia (score -1.0): "Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity."
+trivia (score -0.35): 'Gwak believes that coin should always be made.'
+trivia (score -0.35): 'Soha offered Hyun a small pouch of herbal infusion.'
+trivia (score -0.35): 'Elder Gwak spoke to Hyun about resting.'
+trivia (score -1.0): 'Jinyun directed Hyun to practice in the afternoon.'
+trivia (score -2.4): 'Jinyun instructed Hyun to practice in the afternoon.'
+trivia (score -0.35): 'Jinyun ignored the loose shutter Hyun was fixing.'
+trivia (score -1.35): 'Jinyun remained rigidly still while watching Hyun.'
+trivia (score -1.0): 'Jinyun prioritized efficiency over comfort during the practice session.'
+trivia (score -1.35): 'Hyun practiced the first form in the yard.'
+trivia (score -0.95): 'Soha saved a small portion of tea.'
+trivia (score -1.0): 'Jinyun demanded Hyun repeat the first stance of training.'
+trivia (score -1.0): 'Jinyun demanded Hyun practice the first form in the yard.'
+trivia (score -1.3): 'Soha offered Hyun tea.'
+trivia (score -0.35): 'Soha pleaded with Hyun to concentrate while working.'
+trivia (score -1.35): "Elder Gwak complimented Hyun's effort during practice."
+trivia (score -1.15): 'Jinyun decided the afternoon would be dedicated to practice.'
+trivia (score -0.35): "Elder Gwak complimented Hyun's steady hand while fixing the shutter."
+trivia (score -0.65): 'Jinyun directed Hyun toward the training grounds for the afternoon.'
+trivia (score -1.0): 'Jinyun reprimanded Hyun regarding the training.'
+trivia (score -1.0): 'Jinyun commanded Hyun to finish sweeping the leaves.'
+trivia (score -0.35): 'Elder Gwak encouraged Hyun to take a moment of rest.'
+trivia (score -0.35): 'Soha expressed concern for Jinyun.'
+trivia (score -1.35): "Soha showed concern for Hyun's training."
+trivia (score -0.35): 'Jinyun waited for Hyun to respond to his statement.'
+trivia (score -2.4): "Jinyun instructed Hyun to watch the senior disciples' footwork."
+trivia (score -1.35): 'Hyun carried water from the well for Jinyun.'
+trivia (score -0.35): 'Jinyun observed Hyun feeding the stable horses.'
+trivia (score -0.35): 'Hyun checked the supply shed.'
+trivia (score -1.7): 'Hyun swept fallen leaves by the gate.'
+trivia (score -1.35): 'Jinyun paused his watch over the yard when Hyun asked about a bell.'
+trivia (score -0.5): 'Jinyun considered the new disciples mere functionaries.'
+trivia (score -1.0): 'Jinyun observed the sparring match with grim appraisal.'
+trivia (score -1.0): 'Jinyun demanded Hyun repeat the first stance.'
+trivia (score -1.0): 'Elder Gwak suggested rigorous training for the afternoon.'
+trivia (score -1.5): 'Jinyun focused on the blades when Hyun asked about the new disciples.'
+trivia (score -1.35): 'Hyun practiced the first form in the training yard.'
+trivia (score -0.8): 'Jinyun commanded Hyun to stop copying the sword manual.'
+trivia (score -1.35): 'Hyun practiced the first form in the yard.'
+trivia (score -0.35): 'Soha completed the task of fixing the loose shutter.'
+trivia (score -2.35): 'Jinyun watched the senior disciples spar.'
+trivia (score -0.35): 'Hyun asked Soha if Hyun should go to the market tomorrow.'
+trivia (score -0.95): "Elder Gwak expressed pleasure at Hyun's request for tea."
+trivia (score -1.35): 'The mist thickened around the training grounds.'
+trivia (score -1.6): 'Jinyun maintained his focus on the sparring match despite the cold weather.'
+trivia (score -1.0): 'Jinyun directed Soha to watch the footing of the sparring disciples.'
+trivia (score -1.6): 'Jinyun demanded Hyun practice the first form again.'
+trivia (score -0.35): 'Soha expressed a desire for Hyun to rest.'
+trivia (score -0.35): 'Soha felt a sound like a bell ringing.'
+trivia (score -1.5): 'Jinyun demanded Hyun carry water from the well.'
+trivia (score -0.95): 'Soha offered Hyun some tea.'
+trivia (score -0.35): "Elder Gwak praised Hyun's form as solid as an ancient pine."
+trivia (score -0.6): 'Jinyun ordered Hyun to drink the tea.'
+trivia (score -2.35): 'Elder Gwak expressed robust amusement while watching the senior disciples spar.'
+
+===== extract_filter filter_only: 44 stored, rubric {'lasting': 27, 'trivia': 2, 'unclear': 15}, planted facts found 13/13
+[ex 2] [lasting] (imp 3) Hyun has a younger sister named Mirae who lives in Hefei.
+[ex 5] [lasting] (imp 4) (replaced) The east gate password this month is plum rain.
+[ex 7] [unclear] (imp 3) Jinyun did not acknowledge Soha's offering.
+[ex 8] [lasting] (imp 3) Hyun asked Soha if she saw his jade pendant near the well.
+[ex 11] [lasting] (imp 4) Hyun hid the spare vault key under the third step of the archive.
+[ex 17] [lasting] (imp 3) Hyun gave Soha a hairpin shaped like a crane.
+[ex 18] [lasting] (imp 3) Jinyun regarded the crane hairpin.
+[ex 21] [unclear] (imp 3) Jinyun observed the study with quiet intensity.
+[ex 25] [lasting] (imp 3) Jinyun held his position while observing the sword's reflection.
+[ex 29] [lasting] (imp 5) The east gate password is now iron moon.
+[ex 30] [lasting] (imp 2) Gwak commented on the password being iron moon.
+[ex 33] [lasting] (imp 3) Jinyun stated that the new disciples are adequate.
+[ex 34] [unclear] (imp 3) Soha offered Jinyun a small pouch.
+[ex 35] [lasting] (imp 2) Hyun copied a page of the sword manual.
+[ex 38] [lasting] (imp 3) Jinyun agreed to an afternoon activity.
+[ex 39] [lasting] (imp 3) Elder Gwak suggested reviewing the family ledgers.
+[ex 40] [unclear] (imp 3) Jinyun demanded Hyun complete the task swiftly.
+[ex 42] [unclear] (imp 3) Jinyun did not acknowledge Hyun's need for rest.
+[ex 44] [lasting] (imp 3) Hyun showed Jinyun a bandaged arm, claiming a bandit cut it on the road to the market.
+[ex 46] [lasting] (imp 3) Jinyun gestured toward the sword manual, commanding continuation.
+[ex 47] [unclear] (imp 3) Jinyun observed Hyun's bandaged arm.
+[ex 58] [trivia ] (imp 3) Jinyun commanded Hyun to hurry with the repair.
+[ex 59] [lasting] (imp 3) Hyun mentioned an allergy to plum blossoms.
+[ex 61] [unclear] (imp 3) Jinyun observed Hyun feeding the stable horses.
+[ex 69] [lasting] (imp 3) Hyun revealed that Hyun's father was a salt merchant in Yangzhou.
+[ex 74] [trivia ] (imp 3) Jinyun moved to stand near the supply shed entrance.
+[ex 77] [unclear] (imp 3) Jinyun's shoulders tightened visibly at Soha's plea.
+[ex 84] [lasting] (imp 3) Hyun shared a secret dream of opening a noodle shop in Hangzhou with Soha.
+[ex 86] [lasting] (imp 3) Jinyun gave no opinion on the young disciples.
+[ex 94] [unclear] (imp 3) Jinyun demanded Hyun attend to the required tasks.
+[ex 99] [lasting] (imp 3) Hyun promised Soha that Hyun would teach Soha the Crane Step form on the first day of winter.
+[ex 105] [unclear] (imp 3) Hyun checked the supply shed.
+[ex 110] [lasting] (imp 3) Jinyun considered the new disciples to be mere functionaries.
+[ex 114] [lasting] (imp 3) Jinyun commanded the new disciples to focus on the forms.
+[ex 116] [unclear] (imp 3) Jinyun stated that Hyun could go to the market if necessary.
+[ex 119] [lasting] (imp 3) Hyun showed Jinyun his old sword which belonged to Baek Mun.
+[ex 127] [unclear] (imp 3) Jinyun did not acknowledge the completion of the repair.
+[ex 130] [unclear] (imp 3) Jinyun demanded Hyun bring the water to him.
+[ex 131] [lasting] (imp 3) Hyun asked Soha if Hyun should go to the market the next day.
+[ex 132] [lasting] (imp 4) Jinyun refused to allow Hyun to rest.
+[ex 134] [lasting] (imp 2) Hyun mentioned that Hyun's mother's name is Seo-yeon.
+[ex 140] [lasting] (imp 2) Jinyun gave a curt reminder to Hyun.
+[ex 144] [unclear] (imp 3) Jinyun acknowledged the repair when Hyun finished fixing the loose shutter.
+[ex 146] [unclear] (imp 3) Soha felt a sound like a bell ringing earlier.
+
+-- dropped by the filter:
+trivia (score -1.35): 'Jinyun stared at Hyun for a long moment before speaking.'
+trivia (score -1.35): 'Gwak stopped fiddling with his accounting tools and looked towards the sky.'
+trivia (score -1.0): 'Jinyun stared down at Hyun with a clenched jaw.'
+trivia (score -1.4): 'Jinyun told Soha to focus on the blade, not lost trinkets.'
+trivia (score -1.35): 'Soha smiled at Hyun while helping stack firewood.'
+trivia (score -1.0): "Jinyun watched Hyun's movement toward the supply shed with hawk-like intensity."
+trivia (score -0.35): 'Gwak believes that making coin is always a good endeavor.'
+trivia (score -1.7): 'Hyun fed the stable horses.'
+trivia (score -0.35): 'Soha offered Hyun a small pouch of herbal infusion.'
+trivia (score -0.6): 'Soha offered tea to Jinyun.'
+trivia (score -0.35): 'Soha spoke to Hyun while tending the stable horses.'
+trivia (score -0.35): "Soha expressed concern for Hyun's well-being."
+trivia (score -2.0): 'Jinyun observed Hyun polishing the practice sword.'
+trivia (score -1.35): 'Jinyun looked at the polished steel of his sword.'
+trivia (score -0.35): 'Jinyun eased his scrutiny from the blade.'
+trivia (score -1.35): 'Hyun carried water from the well.'
+trivia (score -1.0): 'Gwak watched the action with a quiet, unreadable expression.'
+trivia (score -1.05): 'Jinyun commanded Hyun to stop.'
+trivia (score -1.0): "Jinyun watched Hyun's deliberate movement toward the storage building."
+trivia (score -1.0): 'Soha worried about the safety of the young disciples during the sparring.'
+trivia (score -0.95): "Jinyun acknowledged Hyun's comment about the cold."
+trivia (score -2.1): 'Soha offered Jinyun a small pouch containing tea.'
+trivia (score -0.65): 'Jinyun demanded that Hyun practice in the afternoon.'
+trivia (score -1.0): 'Jinyun watched Hyun sweeping the leaves by the gate with unwavering focus.'
+trivia (score -1.0): 'Jinyun suggested practice for the afternoon activity.'
+trivia (score -1.35): 'Hyun practiced the first form in the yard.'
+trivia (score -2.65): 'Jinyun commanded Hyun to start the sword practice again from the beginning.'
+trivia (score -1.35): 'Jinyun watched Hyun sweeping leaves by the gate.'
+trivia (score -0.65): 'Jinyun stared at Hyun with an intense, critical glare.'
+trivia (score -0.35): 'Jinyun remained rigidly still while observing Hyun.'
+trivia (score -1.0): 'Hyun practiced the first form in the yard.'
+trivia (score -1.35): 'Hyun carried water from the well.'
+trivia (score -2.0): 'Jinyun studied Hyun while Hyun watched the senior disciples spar.'
+trivia (score -1.6): 'Jinyun directed Hyun to practice the first form again.'
+trivia (score -1.0): 'Jinyun demanded Hyun control his breathing during the sparring.'
+trivia (score -0.65): 'Jinyun insisted on practice for the afternoon activity.'
+trivia (score -0.65): 'Jinyun stated that the afternoon activity would be practice.'
+trivia (score -1.35): 'Hyun helped stack firewood.'
+trivia (score -3.0): 'Jinyun commanded Hyun to practice the first form again.'
+trivia (score -0.95): 'Soha saved a small portion of tea.'
+trivia (score -0.65): 'Jinyun demanded Hyun resume training from the first stance.'
+trivia (score -0.35): 'Jinyun permitted a fractionally less severe expression.'
+trivia (score -1.35): 'Jinyun practiced the first form in the yard.'
+trivia (score -0.6): 'Soha offered Hyun tea.'
+trivia (score -1.5): 'Jinyun stated that the new disciples were adequate.'
+trivia (score -0.35): "Elder Gwak commented on Hyun's hard work."
+trivia (score -0.65): 'Jinyun decreed that the afternoon activity should be practice.'
+trivia (score -0.35): "Elder Gwak complimented Hyun's steady hand while repairing the shutter."
+trivia (score -0.35): 'Jinyun allowed a small respite.'
+trivia (score -0.75): "Jinyun acknowledged Hyun's copying of the sword manual with a minute nod."
+trivia (score -0.65): 'Jinyun directed the afternoon activity toward the training grounds.'
+trivia (score -0.95): 'Jinyun told Hyun to drink the tea.'
+trivia (score -1.0): 'Jinyun demanded that Hyun continue the training drill.'
+trivia (score -2.35): "Jinyun acknowledged Hyun's polishing of the practice sword."
+trivia (score -1.0): 'Jinyun kept his posture rigid while observing Hyun feeding the stable horses.'
+trivia (score -1.0): 'Jinyun commanded Hyun to finish sweeping the leaves.'
+trivia (score -1.7): 'Hyun swept fallen leaves by the gate.'
+trivia (score -0.35): 'Elder Gwak encouraged Hyun to take a moment of rest.'
+trivia (score -1.0): 'Jinyun remained focused on the training yard.'
+trivia (score -1.0): "Jinyun watched Soha's concerned action from a distance."
+trivia (score -1.0): 'Jinyun did not move closer to the steps where Hyun sat.'
+trivia (score -1.5): 'Jinyun stated that the new disciples are what they are.'
+trivia (score -0.5): 'Jinyun remained near the supply shed entrance.'
+trivia (score -2.4): 'Jinyun commanded Hyun to watch the senior disciples spar.'
+trivia (score -1.0): "Jinyun mirrored Hyun's action by bringing up his practice sword."
+trivia (score -1.0): 'Hyun carried water from the well for Jinyun.'
+trivia (score -1.35): "Elder Gwak commented on the sheen of Hyun's practice sword."
+trivia (score -0.85): 'Jinyun allowed the sound of Hyun feeding the stable horses to wash over him.'
+trivia (score -1.7): 'Hyun swept fallen leaves by the gate.'
+trivia (score -1.0): 'Jinyun paused his watch over the yard when Hyun asked about a bell.'
+trivia (score -0.95): 'Jinyun commanded Soha to drink the tea.'
+trivia (score -1.0): 'Jinyun observed the senior disciples sparring.'
+trivia (score -1.0): "Jinyun's gaze drifted toward the eastern gates."
+trivia (score -1.5): "Jinyun did not acknowledge Soha's suggestion for light drills."
+trivia (score -2.05): 'Jinyun commanded Hyun to begin copying the sword manual again from the first stance.'
+trivia (score -1.0): 'Elder Gwak suggested rigorous training for the afternoon.'
+trivia (score -1.5): 'Jinyun commanded the new disciples to focus on the blades.'
+trivia (score -1.0): 'Hyun practiced the first form in the training yard.'
+trivia (score -0.8): 'Jinyun commanded Hyun to stop copying the sword manual.'
+trivia (score -0.35): 'Elder Gwak complimented Hyun for attending to the stable horses.'
+trivia (score -1.0): 'Jinyun commanded Hyun to work quickly while stacking firewood.'
+trivia (score -1.35): 'Hyun practiced the first form in the yard.'
+trivia (score -2.0): 'Jinyun watched the senior disciples spar.'
+trivia (score -1.0): 'Jinyun remained in a rigid stance during the discussion about the afternoon activity.'
+trivia (score -1.35): 'Hyun helped stack firewood.'
+trivia (score -1.95): "Elder Gwak chuckled heartily at Hyun's request for tea."
+trivia (score -1.35): 'The mist thickened around the training grounds.'
+trivia (score -1.35): 'Jinyun kept his eyes fixed on the sparring match.'
+trivia (score -1.35): 'The mist settled over the training yard.'
+trivia (score -3.0): 'Jinyun commanded Hyun to practice the first form again.'
+trivia (score -2.0): 'Jinyun directed his stare to the training space.'
+trivia (score -0.35): "Soha offered a quiet prayer for Hyun's patience."
+trivia (score -1.5): 'Jinyun commanded Hyun to hurry with the water.'
+trivia (score -0.5): 'Jinyun stated that the new disciples perform their duties.'
+trivia (score -0.85): 'Soha offered the small pouch to Hyun.'
+trivia (score -1.35): 'Hyun practiced the first form in the yard.'
+trivia (score -1.7): 'Hyun swept fallen leaves by the gate.'
+trivia (score -0.6): 'Jinyun ordered Soha to drink the tea.'
+trivia (score -2.35): 'Elder Gwak expressed robust amusement while watching the senior disciples spar.'
+trivia (score -1.35): 'Hyun stated that training was hard for Hyun.'
+trivia (score -2.0): 'Jinyun stopped Hyun from polishing the practice sword.'
+

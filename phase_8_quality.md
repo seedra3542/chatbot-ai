@@ -6,6 +6,18 @@
 - Every target in `CLAUDE.md`, on a test set Mimir never trained on
 - Character consistency, repetition, pacing and creativity, rated by me
 
+## Target reply style (train for it, then test it)
+The untrained model can't hold this shape, so it is a training target (Phases 6-7). Build the training data on the assumption that this is the shape, and test it here.
+- **Narration** (`**...**`): one block of 200-300 words. It sets the scene: place, light, sounds, smells, what people do, small movements, what changed. Every block adds something new. No repeated weather, mood or gestures
+- **Speech lines**: 40-80 words each, with natural beats and reactions inside the line, not one-liners
+- **Dialogue in chunks**: 2-5 speech lines in a row (several speakers in story mode), then the next narration block. Not strict line-by-line alternation
+- A reply opens with a narration block, may end with one, and stops where I can respond
+- Never narrate or speak for my character
+- Narration is about half of the text in story mode and a third to a half in character mode
+- Total reply size is set per profile in `config.toml` `[length.*]`. Say what the time per reply is, and keep the first text within about 1 s
+- Test after training: narration share, block sizes, alternations, padding, repetition, writes-my-character rate, time per reply. Rate it by hand against OOC
+- Training data: reject strictly alternating short lines, mood-only narration, and narration that repeats earlier blocks (see `phase_6_training_data.md`)
+
 ## Compare with OOC
 Give me 10 scenarios to play by hand in both OOC and Mimir, with a score sheet. Do not scrape or automate OOC, and do not train on its replies.
 

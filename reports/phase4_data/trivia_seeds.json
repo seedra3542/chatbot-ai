@@ -1,0 +1,188 @@
+{
+ "exchange": 59,
+ "word": "allerg",
+ "runs": [
+  {
+   "extract_filter": false,
+   "seed": 1059,
+   "found": true,
+   "memories": [
+    "Hyun is allergic to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5001,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5002,
+   "found": true,
+   "memories": [
+    "Hyun is allergic to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5003,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5004,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5005,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5006,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5007,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5008,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5009,
+   "found": true,
+   "memories": [
+    "Hyun is allergic to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 1059,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5001,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5002,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5003,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5004,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5005,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5006,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5007,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5008,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5009,
+   "found": true,
+   "memories": [
+    "Hyun has an allergy to plum blossoms."
+   ],
+   "dropped_with_word": []
+  }
+ ],
+ "off": "10/10",
+ "on": "10/10"
+}

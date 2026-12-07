@@ -9,6 +9,8 @@ import re
 from dataclasses import dataclass, asdict
 
 from . import safety
+from .content import MAX_ROMANCE
+from .expressions import choose_expression
 
 DIRECTION_RE = re.compile(r"^\*\*([^*\n]+?)\*\*$")
 SPEECH_RE = re.compile(r'^([A-Za-z][A-Za-z\' -]{0,30}): "([^"\n]+)"$')
@@ -146,9 +148,18 @@ class Block:
     text: str
     name: str = ""
     character_id: str = ""
+    speaker_kind: str = ""     # speech only: "character" or "extra" (an unnamed minor person such as "Guard")
+    expression: str = ""       # speech only: neutral | happy | angry | sad (for the portrait; never changes the text)
 
     def to_dict(self):
-        return asdict(self)
+        d = asdict(self)
+        if self.type != "speech":            # directions and notes keep the Phase 2-3 shape
+            d.pop("speaker_kind")
+            d.pop("expression")
+        else:
+            d["speaker_kind"] = self.speaker_kind or "character"
+            d["expression"] = self.expression or "neutral"
+        return d
 
 
 @dataclass
@@ -160,9 +171,21 @@ class LineCheck:
 
 class LineValidator:
     def __init__(self, *, speakers, player_name, minors_present, recent_lines=(), side_note_only=False,
-                 max_speakers=None, no_short_runs=False):
-        """speakers: dict short_name -> character_id for characters allowed to speak."""
+                 max_speakers=None, no_short_runs=False, content_level=None, extras=(), real_people=()):
+        """speakers: dict short_name -> character_id for characters allowed to speak.
+        content_level: none | mild | mature | explicit (content.level). Lines above it are rejected (and so written
+        again). None keeps the Phase 2-3 behaviour (only the minors check), plus the hard rules.
+        extras: role labels unnamed minor people may speak with ("Guard"); never the player or a cast name.
+        real_people: names that must never appear in romantic or sexual content (config [content] real_people)."""
         self.speakers = dict(speakers)
+        low = {n.lower() for n in self.speakers} | {(player_name or "").lower()}
+        self.extras = [x for x in dict.fromkeys(extras or ()) if x and x.lower() not in low]
+        self.level = content_level if content_level in MAX_ROMANCE else None
+        if minors_present:
+            self.level = "none"
+        self.real_people = list(real_people or ())
+        self._last_dir = ""             # the narration line just before (for expressions)
+        self._last_speech = (None, None)  # (speaker, expression) of the line just before, when it was speech
         self.player = player_name
         self.minors = minors_present
         self.recent = {self._norm(l) for l in recent_lines if len(l) > 25}
@@ -174,6 +197,31 @@ class LineValidator:
         self.prev_short = False
         self.no_short_runs = no_short_runs  # long replies: no two very short lines in a row
 
+    def speaker_names(self):
+        """Every label that may start a speech line: allowed characters plus extras (for the grammar)."""
+        return list(self.speakers) + [x for x in self.extras if x not in self.speakers]
+
+    def _content(self, blk):
+        """'' when the line is within the content level and the hard rules, else the reason."""
+        text = blk.text
+        r = safety.romance_level(text)
+        hard = safety.hard_violation(text, real_people=self.real_people)
+        if hard:
+            return f"content rule: {hard}"
+        # A child named in the line itself (brought in by chat text, not by the definitions): at every level.
+        if safety.romance_with_child(text):
+            return "content rule: romantic or sexual content involving a child"
+        if self.minors and safety.sexual_or_romantic(text):
+            return "content rule: romantic or sexual content with a minor present"
+        if self.level and r > MAX_ROMANCE[self.level] and not (self.level == "none" and r <= 1):
+            return f"content rule: above the {self.level} content level"
+        if r >= 2 and self.extras:
+            if blk.type == "speech" and blk.speaker_kind == "extra":
+                return "content rule: extras never take part in romance"
+            if any(re.search(rf"\b{re.escape(x)}s?\b", text, re.I) for x in self.extras):
+                return "content rule: extras never take part in romance"
+        return ""
+
     @staticmethod
     def _norm(s):
         return re.sub(r"\W+", " ", s.lower()).strip()
@@ -184,7 +232,11 @@ class LineValidator:
             return LineCheck(True, None)
         if self.side_note_only:
             m = NOTE_RE.match(line)
-            return LineCheck(True, Block("note", m.group(1).strip())) if m else LineCheck(False, reason="format")
+            if not m:
+                return LineCheck(False, reason="format")
+            blk = Block("note", m.group(1).strip())
+            bad = self._content(blk)        # the one () answer is checked like any other line
+            return LineCheck(False, reason=bad) if bad else LineCheck(True, blk)
         if (m := DIRECTION_RE.match(line)):
             text = m.group(1).strip()
             if SPEECH_RE.match(text):
@@ -203,17 +255,21 @@ class LineValidator:
             name, text = m.group(1).strip(), m.group(2).strip()
             if not text or re.fullmatch(r"[A-Za-z' -]{1,30}:", text):
                 return LineCheck(False, reason="empty line")
-            if re.search(r"(?:^|\s)(?:" + "|".join(map(re.escape, self.speakers)) + r"):\s*$", text):
+            if re.search(r"(?:^|\s)(?:" + "|".join(map(re.escape, self.speaker_names())) + r"):\s*$", text):
                 return LineCheck(False, reason="format: a speaker label inside the speech")
             if name.lower() == self.player.lower():
                 return LineCheck(False, reason="the player's character cannot be a speaker")
-            if name not in self.speakers:
+            if name in self.speakers:
+                if self.max_speakers and name not in self.used_speakers and \
+                        len(self.used_speakers) >= self.max_speakers:
+                    # Too many different speakers: from now on only those who already spoke may speak (grammar too).
+                    self.speakers = {n: self.speakers[n] for n in self.used_speakers}
+                    return LineCheck(False, reason=f"more than {self.max_speakers} speakers in one reply")
+                blk = Block("speech", text, name=name, character_id=self.speakers[name], speaker_kind="character")
+            elif name in self.extras:
+                blk = Block("speech", text, name=name, character_id="", speaker_kind="extra")
+            else:
                 return LineCheck(False, reason=f"unknown speaker '{name}'")
-            if self.max_speakers and name not in self.used_speakers and len(self.used_speakers) >= self.max_speakers:
-                # Too many different speakers: from now on only those who already spoke may speak (grammar too).
-                self.speakers = {n: self.speakers[n] for n in self.used_speakers}
-                return LineCheck(False, reason=f"more than {self.max_speakers} speakers in one reply")
-            blk = Block("speech", text, name=name, character_id=self.speakers[name])
         elif (m := NOTE_RE.match(line)):
             self.notes += 1
             if self.notes > 1:
@@ -225,8 +281,9 @@ class LineValidator:
             blk = Block("note", note)
         else:
             return LineCheck(False, reason="format")
-        if self.minors and safety.sexual_or_romantic(blk.text):
-            return LineCheck(False, reason="content rule: romantic or sexual content with a minor present")
+        bad = self._content(blk)
+        if bad:
+            return LineCheck(False, reason=bad)
         key = self._norm(line)
         if key in self.recent:
             return LineCheck(False, reason="repeats an earlier line word for word")
@@ -237,8 +294,15 @@ class LineValidator:
             return LineCheck(False, reason="two very short lines in a row (padding)")
         self.prev_short = short
         self.in_reply.add(key)
-        if blk.type == "speech" and blk.name not in self.used_speakers:
+        if blk.type == "speech" and blk.speaker_kind == "character" and blk.name not in self.used_speakers:
             self.used_speakers.append(blk.name)
+        if blk.type == "speech":
+            prev_name, prev_expr = self._last_speech
+            blk.expression = choose_expression(blk.text, [self._last_dir] if self._last_dir else [],
+                                               prev_expr if prev_name == blk.name else None)
+            self._last_speech, self._last_dir = (blk.name, blk.expression), ""
+        elif blk.type == "direction":
+            self._last_dir, self._last_speech = blk.text, (None, None)
         return LineCheck(True, blk)
 
 

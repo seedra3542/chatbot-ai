@@ -1,0 +1,181 @@
+{
+ "note": "exchange 59 (allergy) re-extracted with 10 seeds after the chat 1-58 was extracted in order with the same setting (seeds 1000+i, as trivia_eval)",
+ "runs": [
+  {
+   "extract_filter": false,
+   "seed": 1059,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5001,
+   "found": true,
+   "memories": [
+    "Gwak commented on Hyun's allergy as a weakness to be managed."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5002,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5003,
+   "found": true,
+   "memories": [
+    "Gwak commented on Hyun's allergy as a weakness to be managed."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5004,
+   "found": true,
+   "memories": [
+    "Gwak commented on Hyun's allergy as a weakness to be managed."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5005,
+   "found": true,
+   "memories": [
+    "Gwak commented on Hyun's allergy as a weakness to be managed."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5006,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5007,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5008,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": false,
+   "seed": 5009,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 1059,
+   "found": false,
+   "memories": [],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5001,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5002,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5003,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5004,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5005,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5006,
+   "found": false,
+   "memories": [],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5007,
+   "found": false,
+   "memories": [],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5008,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  },
+  {
+   "extract_filter": true,
+   "seed": 5009,
+   "found": true,
+   "memories": [
+    "Hyun mentioned an allergy to plum blossoms."
+   ],
+   "rejected": []
+  }
+ ],
+ "off": "10/10",
+ "on": "7/10"
+}

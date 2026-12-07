@@ -119,3 +119,38 @@ max_job_attempts = 3
 # Automatic backups (SQLite backup API + JSON definitions): at start when the last one is older than this, and on exit.
 every_hours = 24
 keep = 10
+
+[content]
+# Phase 4 part B. Names that must never appear in romantic or sexual content (hard rule above every level), on top of
+# cue words such as "celebrity" or "real person". Add more names here as needed (full names, matched as whole words).
+real_people = ["Taylor Swift", "Elon Musk", "Donald Trump", "Joe Biden", "Barack Obama", "Kim Kardashian",
+               "Billie Eilish", "Justin Bieber", "Ariana Grande", "Keanu Reeves"]
+
+[improvements]
+# Phase 4 part B improvements to Phase 3 memory. Each one is switched off by false (exactly the old behaviour).
+# Live measurements decide whether each stays on: tests/phase4/trivia_eval.py, trim_eval.py, recall_eval.py.
+# 1. Drop memories that are routine actions with no lasting effect (scoring step in server/memory/extract.py),
+#    with a stricter extraction rule.
+#    The scoring changed after the part B review (a low rating alone no longer drops a fact, lasting traits and
+#    damage count, routine words count half next to a lasting cue), so the trivia_eval numbers are from the older
+#    scoring until it is run again.
+extract_filter = true
+# The stricter fact rule in the extraction prompt (only used when extract_filter is on; a missing key = on).
+# Measured (reports/phase_4.md): it cut more trivia, but with earlier memories in the prompt it made the model skip a
+# real fact (an allergy) 3 times in 10, so it is off. The scoring filter above stays on (it kept all 13 planted facts).
+extract_strict_prompt = false
+# 2. Before a turn that will trim history, cache the trimmed prompt in llama-server while the player types.
+# Measured (reports/phase4_data/trim_eval_q4.json, Q4_K_M): trim-turn first line 2.66-2.70 s off (2 trim turns; a
+# third off trim turn, 2.71 s, was an impatient turn and is not in that count) vs 0.53-0.73 s on (3 trim turns);
+# normal turns unchanged (median 0.70 vs 0.72 s). Kept on.
+prewarm_trim = true
+# Trim early (and prewarm) when history is within this many tokens of its budget after a reply.
+prewarm_slack_tokens = 400
+# 3. Put the 1-2 most relevant memories next to the newest message as a short "[Remember: ...]" line.
+# Measured (reports/phase4_data/recall_eval.json, Q5_K_M, same chat, plants and seeds): it did not help. Recall after
+# 300 messages 50% on vs 67% off (all checkpoints 15/25 vs 17/25); repeat on Q4_K_M (recall_eval_q4.json): 42% vs 50%.
+# With the right fact in the line the model still missed 5 of 8 probes. So it is off. Re-test after fine-tuning.
+recall_near_newest = false
+near_newest_max = 2
+# Relevance to the player's message, 0..1 (1 = the best match this turn), a memory needs to be put there.
+near_newest_min_relevance = 0.5

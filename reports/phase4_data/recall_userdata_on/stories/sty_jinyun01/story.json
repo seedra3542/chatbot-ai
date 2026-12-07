@@ -1,0 +1,17 @@
+{
+ "schema_version": 1,
+ "id": "sty_jinyun01",
+ "mode": "character",
+ "title": "The Sword Master",
+ "setting": "The Namgung Family compound in Anhui, a sect of sword cultivators. Late autumn.",
+ "rules": "",
+ "tone": "grounded martial drama, dry humour",
+ "opening_scene": "**Frost clings to the stones of the training yard. Jinyun does not look up from his blade.**\nJinyun: \"You are late. Stance. Now.\"",
+ "character_ids": [
+  "chr_jinyun01"
+ ],
+ "player_roles": {
+  "chr_jinyun01": "teacher"
+ },
+ "panel_fields": []
+}

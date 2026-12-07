@@ -91,7 +91,9 @@ class TestLines(unittest.TestCase):
         val = v()
         bl = [val.check(l).block for l in ["**Snow.**", 'Jinyun: "Up."']]
         self.assertEqual(bl[1].to_dict(), {"type": "speech", "text": "Up.", "name": "Jinyun",
-                                           "character_id": "chr_jinyun01"})
+                                           "character_id": "chr_jinyun01", "speaker_kind": "character",
+                                           "expression": "neutral"})     # Phase 4 part B: speech blocks only
+        self.assertEqual(bl[0].to_dict(), {"type": "direction", "text": "Snow.", "name": "", "character_id": ""})
         self.assertEqual(blocks_to_text(bl), '**Snow.**\nJinyun: "Up."')
 
 

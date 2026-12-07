@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "id": "sty_namgung1",
+ "mode": "story",
+ "title": "Autumn in Namgung",
+ "setting": "The Namgung Family compound in Anhui, a sect of sword cultivators. Late autumn; a tournament is coming in spring.",
+ "rules": "",
+ "tone": "grounded martial drama with warmth and humour",
+ "opening_scene": "**Morning bells echo across the training yard. Soha is stretching her good arm by the well while Elder Gwak counts coins on the steps.**\nJinyun: \"Disciples. Line up.\"",
+ "character_ids": [
+  "chr_jinyun01",
+  "chr_soha0001",
+  "chr_gwak0001"
+ ],
+ "player_roles": {
+  "chr_jinyun01": "teacher",
+  "chr_soha0001": "junior sister",
+  "chr_gwak0001": "elder"
+ },
+ "panel_fields": [
+  {
+   "key": "date",
+   "label": "Date",
+   "start": "Day 1, late autumn"
+  }
+ ]
+}

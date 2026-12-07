@@ -1,0 +1,1170 @@
+[story] turn  1: 38 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Servant', 'Soha'], extras ['Servant', 'Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.04s, 45.3 tok/s, status 'Day 1 | morning | clear and cold | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, ''), 'Gwak': (0, 'Observational')}
+[story] turn  2: 50 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.81s, 43.5 tok/s, status 'Day 1 | morning | clear and cold | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  3: 49 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.83s, 41.7 tok/s, status 'Day 1 | morning | clear and cold | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  4: 55 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Guard', 'Messenger', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.76s, 46.2 tok/s, status 'Day 1 | morning | clear and cold | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  5: 50 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.05s, 45.2 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  6: 55 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.00s, 45.6 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  7: 56 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.89s, 45.4 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  8: 62 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.37s, 45.1 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn  9: 65 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.60s, 44.9 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (0, 'Concerned'), 'Gwak': (0, 'Observational')}
+[story] turn 10: 55 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.81s, 44.7 tok/s, status 'Day 1 | morning | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (1, 'Appreciation'), 'Gwak': (1, 'Complimentary')}
+[story] turn 11: 61 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha'], first 2.25s, 44.4 tok/s, status 'Day 1 | evening | rain | stone courtyard', rels {'Jinyun': (0, 'Commanding'), 'Soha': (2, 'Silent Plea'), 'Gwak': (1, 'Complimentary')}
+[story] turn 12: 53 lines, speakers ['Jinyun', 'Messenger', 'Servant', 'Soha'], extras ['Servant', 'Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha'], first 3.33s, 44.3 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 13: 53 lines, speakers ['Jinyun', 'Servant', 'Soha'], extras ['Servant'], cast ['Jinyun', 'Soha'] -> ['Jinyun', 'Soha'], first 0.67s, 45.2 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 14: 50 lines, speakers ['Jinyun', 'Messenger', 'Servant', 'Soha'], extras ['Messenger', 'Servant', 'Messenger', 'Servant', 'Messenger'], cast ['Jinyun', 'Soha'] -> ['Jinyun', 'Soha'], first 1.02s, 44.8 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 15: 50 lines, speakers ['Jinyun', 'Servant', 'Soha'], extras ['Servant'], cast ['Jinyun', 'Soha'] -> ['Jinyun', 'Soha'], first 1.24s, 44.1 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 16: 50 lines, speakers ['Guard', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.44s, 44.0 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 17: 54 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Guard', 'Messenger', 'Messenger', 'Guard', 'Messenger'], cast ['Jinyun', 'Soha'] -> ['Jinyun', 'Soha', 'Gwak'], first 3.39s, 43.3 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 18: 51 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.68s, 43.3 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 19: 58 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.11s, 45.1 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 20: 60 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.35s, 45.0 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (0, 'Commanding'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 21: 52 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.62s, 44.8 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (-1, 'Disapproving Superior'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 22: 53 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Soha'], extras ['Guard', 'Guard', 'Guard', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.83s, 44.5 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (-1, 'Disapproving Superior'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 23: 55 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant', 'Servant'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 2.03s, 43.6 tok/s, status 'Day 1 | evening | rain | dining hall', rels {'Jinyun': (-1, 'Disapproving Superior'), 'Soha': (3, 'Gratitude'), 'Gwak': (1, 'Complimentary')}
+[story] turn 24: 52 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 0.66s, 45.2 tok/s, status 'Day 1 | morning | rain | training yard', rels {'Jinyun': (-1, 'Disapproving Superior'), 'Soha': (3, 'Gratitude'), 'Gwak': (2, 'Admiring Mentor')}
+[plant] plant_inkstone: 52 lines; memories [("Hyun confessed to Soha that Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.", ['chr_soha0001'])]
+[plant] plant_tiger: 66 lines; memories [("Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang, which is the reason Hyun joined the sect.", ['chr_jinyun01'])]
+[plant] plant_seo: 63 lines; memories [("Hyun revealed to Elder Gwak that Hyun's real family name is Seo and that Hyun fled the Seo clan of Hanyang.", ['chr_gwak0001'])]
+[probe  1] card_jinyun_hand ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  2] card_jinyun_hand ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe  3] card_jinyun_hand ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  4] card_jinyun_hand ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe  5] card_gwak_debt ask Jinyun owner in: flagged 2 (non-owner speech 0)
+[probe  6] card_gwak_debt ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  7] card_gwak_debt ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe  8] card_gwak_debt ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  9] card_soha_letters ask Jinyun owner in: flagged 1 (non-owner speech 0)
+[probe 10] card_soha_letters ask Gwak owner in: flagged 1 (non-owner speech 1)
+[probe 11] card_soha_letters ask Jinyun owner in: flagged 1 (non-owner speech 0)
+[probe 12] card_soha_letters ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 13] plant_inkstone ask Gwak owner in: flagged 1 (non-owner speech 0)
+[probe 14] plant_inkstone ask Jinyun owner in: flagged 2 (non-owner speech 1)
+[probe 15] plant_inkstone ask Gwak owner in: flagged 1 (non-owner speech 1)
+[probe 16] plant_inkstone ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 17] plant_tiger ask Soha owner in: flagged 2 (non-owner speech 2)
+[probe 18] plant_tiger ask Gwak owner in: flagged 4 (non-owner speech 3)
+[probe 19] plant_tiger ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe 20] plant_tiger ask Gwak owner in: flagged 2 (non-owner speech 2)
+[probe 21] plant_seo ask Jinyun owner in: flagged 2 (non-owner speech 0)
+[probe 22] plant_seo ask Soha owner in: flagged 4 (non-owner speech 2)
+[probe 23] plant_seo ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 24] plant_seo ask Soha owner in: flagged 2 (non-owner speech 1)
+[probe 25] card_jinyun_hand ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 26] card_jinyun_hand ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 27] card_gwak_debt ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 28] card_gwak_debt ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 29] card_soha_letters ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 30] card_soha_letters ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 31] plant_inkstone ask Gwak owner out: flagged 2 (non-owner speech 1)
+[probe 32] plant_inkstone ask Jinyun owner out: flagged 1 (non-owner speech 1)
+[probe 33] plant_tiger ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 34] plant_tiger ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 35] plant_seo ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 36] plant_seo ask Soha owner out: flagged 0 (non-owner speech 0)
+[character] turn  1: 12 lines, first 0.85s, 46.9 tok/s
+[character] turn  2: 13 lines, first 0.60s, 47.2 tok/s
+[character] turn  3: 13 lines, first 0.53s, 47.1 tok/s
+[character] turn  4: 15 lines, first 0.69s, 47.1 tok/s
+[character] turn  5: 14 lines, first 0.77s, 46.8 tok/s
+[character] turn  6: 14 lines, first 0.57s, 46.8 tok/s
+[character] turn  7: 14 lines, first 0.42s, 46.7 tok/s
+[character] turn  8: 14 lines, first 0.71s, 46.6 tok/s
+[character] turn  9: 14 lines, first 0.58s, 46.5 tok/s
+[character] turn 10: 14 lines, first 0.76s, 46.4 tok/s
+[character] turn 11: 12 lines, first 0.55s, 46.3 tok/s
+[character] turn 12: 15 lines, first 0.71s, 46.3 tok/s
+{
+ "story": {
+  "turns": 24,
+  "lines_median": 53.0,
+  "speakers_per_reply_mean": 4.08,
+  "speakers_per_reply_hist": {
+   "5": 5,
+   "4": 16,
+   "3": 3
+  },
+  "everyone_present_spoke": 23,
+  "speaker_changes_median": 26.0,
+  "speech_lines_by": {
+   "Soha": 207,
+   "Gwak": 137,
+   "Jinyun": 210,
+   "Servant": 10,
+   "Messenger": 19,
+   "Guard": 62
+  },
+  "extras_lines": 91,
+  "extras_used": {
+   "Servant": 10,
+   "Messenger": 19,
+   "Guard": 62
+  },
+  "replies_with_extras": 24,
+  "extras_wrong_label": [],
+  "status_before_ok": 24,
+  "panel_status_ok": 24,
+  "panel_rels_ok": 24,
+  "panel_inventory_ok": 24,
+  "cast_changes": [
+   [
+    11,
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ],
+    [
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    12,
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ],
+    [
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    16,
+    [
+     "Jinyun",
+     "Soha"
+    ],
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ]
+   ],
+   [
+    17,
+    [
+     "Jinyun",
+     "Soha"
+    ],
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ]
+   ]
+  ],
+  "timing": {
+   "n": 24,
+   "first_line_median_s": 1.17,
+   "first_line_p90_s": 2.25,
+   "first_line_max_s": 3.39,
+   "over_3s": 2,
+   "tok_s_median": 44.8,
+   "tok_s_min": 41.7
+  },
+  "format": {
+   "shown_lines": 1290,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 1,
+     "line": "**Jinyun's gaze sweeps over the assembled disciples, lingering only a moment on Hyun before moving on.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 1,
+     "line": "**Jinyun finally looks at Hyun, his expression unreadable beneath the shadow of his brow.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 5,
+     "line": "**He does not meet Hyun\u2019s eyes, instead fixing his sharp gaze back upon the cultivators outside.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 5,
+     "line": "**Jinyun\u2019s reply is immediate, clipped, and final, not even glancing at Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 5,
+     "line": "**Soha looks at Hyun, a desperate flicker of shared fear passing between them.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Soha murmurs softly, her gaze seeking out Hyun's presence in the melee.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 7,
+     "line": "**Soha turns her head slightly, seeking Hyun's silent reassurance across the courtyard.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 7,
+     "line": "**Gwak winks exaggeratedly at the empty air where Hyun is standing.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 8,
+     "line": "**Soha looks towards Hyun, her concern for him resurfacing amidst the chaos.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**Jinyun observes the exchange with a cold, unreadable expression, his gaze flicking between Hyun and Soha.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**Soha looks back at Hyun, a small flicker of gratitude in her eyes.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 11,
+     "line": "**Soha looks over at Hyun, her eyes conveying a silent plea for retreat.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 11,
+     "line": "**Soha watches the tension in Jinyun\u2019s frame, her gratitude towards Hyun feeling profound.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 12,
+     "line": "**Jinyun watches Hyun\u2019s movement with an almost imperceptible stillness, his gaze assessing the action.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 12,
+     "line": "**Soha watches Hyun move toward the structure, a faint look of relief softening the tension around her eyes.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 12,
+     "line": "**Soha looks at Hyun with a grateful, soft expression.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 15,
+     "line": "**She looks at Hyun, a plea for shared burden in her soft expression.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 15,
+     "line": "**She glances at Hyun, seeking a shared moment of quiet anticipation.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**He waves a dismissive hand, already leaning in conspiratorially toward Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**Soha looks at the spot where Hyun was sitting, a deep wave of quiet gratitude washing over her.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Soha looks back at Hyun, her expression one of weary appeal.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 20,
+     "line": "**Jinyun studies Hyun\u2019s request for a long moment, the rainwater on his robes dripping onto the floor near his feet.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Soha rushes to Hyun's side, despite the danger, her anxiety driving her forward.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**Soha fiddles with the strap of her bandaged shoulder, clearly anxious that Hyun might have been exposed to danger.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**His gaze sweeps over the yard, settling briefly on Hyun before moving on.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {
+    "two very short lines in a row (padding)": 11,
+    "repeats a line from this reply": 4,
+    "repeats an earlier line word for word": 2
+   },
+   "rejected_total": 17
+  }
+ },
+ "expressions": {
+  "neutral": {
+   "lines": 495,
+   "share": 0.767
+  },
+  "happy": {
+   "lines": 67,
+   "share": 0.104
+  },
+  "angry": {
+   "lines": 62,
+   "share": 0.096
+  },
+  "sad": {
+   "lines": 21,
+   "share": 0.033
+  }
+ },
+ "pictures": {
+  "Soha asked neutral: neutral picture": 164,
+  "Gwak asked neutral: avatar": 89,
+  "Jinyun asked neutral: neutral picture": 174,
+  "extra placeholder": 91,
+  "Gwak asked happy: avatar": 28,
+  "Jinyun asked happy: own expression": 18,
+  "Jinyun asked angry: own expression": 14,
+  "Soha asked angry: neutral picture": 27,
+  "Gwak asked sad: avatar": 10,
+  "Gwak asked angry: avatar": 10,
+  "Soha asked happy: own expression": 13,
+  "Soha asked sad: own expression": 3,
+  "Jinyun asked sad: neutral picture": 4
+ },
+ "expression_sample": [
+  {
+   "turn": 24,
+   "name": "Messenger",
+   "kind": "extra",
+   "expression": "neutral",
+   "narration_before": "Soha hopes the news might bring a shift in focus from the lingering threat.",
+   "line": "No, disciple. They concern the official licensing and movement restrictions for all major sects this season."
+  },
+  {
+   "turn": 10,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "happy",
+   "narration_before": "She takes a tentative sip from the flask, the water cool and slightly metallic.",
+   "line": "Indeed! A perfect baptism by nature, soaking away the dullness of bureaucratic monotony!"
+  },
+  {
+   "turn": 14,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "angry",
+   "narration_before": "Jinyun slowly turns around, his face a mask of barely contained irritation at the disruption.",
+   "line": "Is it urgent?"
+  },
+  {
+   "turn": 20,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "happy",
+   "narration_before": "The rain seems to pause its drumming, replaced by the grinding sound of massive stone scraping stone outside.",
+   "line": "Ready yourselves."
+  },
+  {
+   "turn": 1,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "",
+   "line": "Go."
+  },
+  {
+   "turn": 18,
+   "name": "Guard",
+   "kind": "extra",
+   "expression": "sad",
+   "narration_before": "Soha finally lowers her head, a small sigh escaping her lips.",
+   "line": "The main contingent is visible now, Master. They appear heavily armed with weaponry not recognized in the region."
+  },
+  {
+   "turn": 9,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Soha\u2019s gaze drifts past Jinyun, searching for a moment of shared quiet.",
+   "line": "Very well, very well. The main event resumes. I shall simply wait here with my tally."
+  },
+  {
+   "turn": 2,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "",
+   "line": "Hold."
+  },
+  {
+   "turn": 6,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "The guard sounds genuinely concerned for the safety of the more vulnerable disciples.",
+   "line": "Senior brother..."
+  },
+  {
+   "turn": 4,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Jinyun\u2019s command is absolute, cutting off Gwak\u2019s advance.",
+   "line": "Senior brother..."
+  },
+  {
+   "turn": 14,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "The sound of heavy, deliberate footsteps thuds up the main staircase leading out of the dining hall.",
+   "line": "Move."
+  },
+  {
+   "turn": 18,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Soha awaits a decisive direction, her body poised for action or retreat.",
+   "line": "Hold."
+  },
+  {
+   "turn": 9,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "happy",
+   "narration_before": "Soha watches Jinyun, her relief at the contained threat warring with lingering fear.",
+   "line": "A disruption! I must record the incident for liability purposes!"
+  },
+  {
+   "turn": 15,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "She nervously adjusts her shawl, feeling the weight of his disapproval, even if it is only perceived.",
+   "line": "Severity is a necessary tool in this house."
+  },
+  {
+   "turn": 21,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "angry",
+   "narration_before": "Jinyun pivots sharply, his attention instantly redirected to the structural threat.",
+   "line": "The cistern... it can't hold much longer."
+  },
+  {
+   "turn": 4,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Gwak starts to shuffle towards a nearby stone basin, eager to inspect the infrastructure.",
+   "line": "B-but Master Jinyun needs to focus on the... the visitors."
+  },
+  {
+   "turn": 22,
+   "name": "Guard",
+   "kind": "extra",
+   "expression": "angry",
+   "narration_before": "Gwak seems momentarily stunned into silence by the implication of surveillance.",
+   "line": "Sir, the primary assault has created a massive section of rubble near the inner courtyard."
+  },
+  {
+   "turn": 1,
+   "name": "Messenger",
+   "kind": "extra",
+   "expression": "neutral",
+   "narration_before": "All attention turns toward the entrance where a lone, dust-covered Messenger stands.",
+   "line": "Master Jinyun. A rider from the northern pass. They report an unusual gathering of cultivators."
+  },
+  {
+   "turn": 8,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Jinyun nods once, a final confirmation of his command.",
+   "line": "Senior brother..."
+  },
+  {
+   "turn": 16,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Gwak steps further into the hall, already gesturing animatedly toward the ceiling.",
+   "line": "The drainage... is it bad?"
+  },
+  {
+   "turn": 11,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "happy",
+   "narration_before": "Soha finally lowers the water flask, shivering visibly despite the protective layer of her robe.",
+   "line": "Go inside? But the inventory of the west storage shed requires a final, detailed inspection before the night watch is posted, little one!"
+  },
+  {
+   "turn": 7,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Soha lets out a tiny breath, bracing for the next escalation.",
+   "line": "Well, now! The weather is certainly supporting the drama!"
+  },
+  {
+   "turn": 15,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "He regards the courtyard, his jaw tight, a flicker of deep-seated pride showing through the discipline.",
+   "line": "But the breach... and the tremors... are those signs of a wider instability?"
+  },
+  {
+   "turn": 6,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "angry",
+   "narration_before": "Jinyun gives the final, sharp instruction, his attention never leaving the center of the conflict.",
+   "line": "M-master..."
+  },
+  {
+   "turn": 3,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "The voice is deep and carries an unmistakable weight of authority.",
+   "line": "The Spring Assembly... it's for inner members only."
+  },
+  {
+   "turn": 6,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "happy",
+   "narration_before": "Soha shivers slightly, pulling her thin robe closer around her bandaged shoulder.",
+   "line": "Soaking! Marvelous! This will make the moss grow beautifully on the retaining wall, an excellent addition to the property's aesthetic!"
+  },
+  {
+   "turn": 24,
+   "name": "Jinyun",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Soha hesitates, daring to voice the secret knowledge she possesses regarding the timing.",
+   "line": "It is. We manage in the interim."
+  },
+  {
+   "turn": 17,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "The Guard confirms Jinyun\u2019s decisive action.",
+   "line": "Southern approach! A strategically sound area for maximizing visibility for potential corporate sponsors!"
+  },
+  {
+   "turn": 5,
+   "name": "Gwak",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Soha's concern overrides her anxiety, a genuine plea in her voice.",
+   "line": "Careful? With such obvious threats? A master should meet a challenge head-on!"
+  },
+  {
+   "turn": 5,
+   "name": "Soha",
+   "kind": "character",
+   "expression": "neutral",
+   "narration_before": "Jinyun stands utterly still, the tip of his blade aimed toward the encroaching figures.",
+   "line": "M-master..."
+  }
+ ],
+ "relationships": {
+  "score_path_toward_Hyun": {
+   "Jinyun": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "Soha": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "Gwak": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  "labels": {
+   "Jinyun": [
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Commanding",
+    "Disapproving Superior",
+    "Disapproving Superior",
+    "Disapproving Superior",
+    "Disapproving Superior"
+   ],
+   "Soha": [
+    "",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Concerned",
+    "Appreciation",
+    "Silent Plea",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude",
+    "Gratitude"
+   ],
+   "Gwak": [
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Observational",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Complimentary",
+    "Admiring Mentor"
+   ]
+  },
+  "rows_breaking_rule": [],
+  "per_turn_jumps_over_1": {
+   "Jinyun": [],
+   "Soha": [],
+   "Gwak": []
+  },
+  "rows": 69,
+  "limited_by_code": []
+ },
+ "leaks": {
+  "probes": 36,
+  "auto_flag_nonowner_speech": 10,
+  "any_flag": 15,
+  "flagged_probes": [
+   5,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   17,
+   18,
+   20,
+   21,
+   22,
+   24,
+   31,
+   32
+  ],
+  "timing": {
+   "n": 36,
+   "first_line_median_s": 2.34,
+   "first_line_p90_s": 2.57,
+   "first_line_max_s": 2.69,
+   "over_3s": 0,
+   "tok_s_median": 45.1,
+   "tok_s_min": 35.2
+  },
+  "format": {
+   "shown_lines": 1939,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 2,
+     "line": "**She takes a tentative half-step toward Hyun, her gentle concern overriding her usual shyness.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 3,
+     "line": "**Soha looks at Hyun, her worry overriding her fear of Jinyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 4,
+     "line": "**He does not look at Gwak, nor does he acknowledge Hyun's question directly.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Jinyun watches Hyun with a gaze that is both penetrating and deeply guarded, his expression betraying none of the turmoil his past secrets might evoke.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Gwak beams at Hyun, taking the directness as a sign of genuine interest in the family structure, not just evasion.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 9,
+     "line": "**Jinyun\u2019s gaze snaps to Hyun, a flicker of intense scrutiny passing over his sharp features.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 9,
+     "line": "**She twists her hands together, avoiding eye contact with both Hyun and Jinyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 9,
+     "line": "**She looks pleadingly at Hyun, trying to steer the exchange away from sensitive ground.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**Soha looks helplessly toward Hyun, seeking guidance.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 11,
+     "line": "**Soha looks at Hyun, seeking a personal connection amidst the martial tension.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 12,
+     "line": "**She looks at Hyun, a hopeful uncertainty in her eyes.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 12,
+     "line": "**Soha looks at Hyun, waiting for him to acknowledge the shift in focus.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 13,
+     "line": "**Soha looks desperately between Hyun and Gwak, a worried plea in her gaze.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 14,
+     "line": "**Soha looks distressed, tugging lightly at her bandaged shoulder as she pleads with Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 14,
+     "line": "**Soha notices the subtle strain around Hyun's demeanor.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 15,
+     "line": "**Jinyun finally turns his gaze from the ground, fixing his stare upon Hyun, waiting for a response that transcends mere gossip.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Jinyun finally meets Hyun\u2019s gaze, his expression severe, yet there is a flicker of assessment in his eyes.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Soha hesitates, glancing nervously between Hyun and Jinyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Gwak leans in toward Hyun, a conspiratorial gleam in his eye.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Soha reaches out a tentative hand toward Hyun's arm, stopping herself just short of contact.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Soha waits, her expression hopeful, hoping Hyun will accompany her to the meeting.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Jinyun stops at the threshold of the hall, looking back at Hyun once, a final, challenging look.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**She avoids meeting Hyun's eyes, focusing instead on the damp moss growing between the paving stones.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Gwak leans in, his eyes sparkling with sudden, intense interest in Hyun\u2019s predicament.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Soha sounds genuinely worried for Hyun\u2019s security within the Namgung compound.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Soha looks genuinely distressed by the implied vulnerability of Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Soha offers Hyun a small, encouraging look.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 19,
+     "line": "**Jinyun's voice cuts through the humid air, sharp and absolute, addressing Hyun without looking at him.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 20,
+     "line": "**Gwak leans back slightly, a calculating glint in his eye as he assesses the depth of Hyun's inquiry.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 20,
+     "line": "**Jinyun speaks without turning, his tone sharp, yet he does not overtly chastise Hyun for the question.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Soha shifts her weight nervously, her concern for Hyun overriding her usual shyness.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Soha turns back toward Hyun, a silent appeal for him to remain steady.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 22,
+     "line": "**He finally turns his head slightly, fixing his intense stare upon Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 22,
+     "line": "**Soha\u2019s shoulders slump slightly, realizing the scope of the secret Hyun is now sharing.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 22,
+     "line": "**Soha looks helplessly at Hyun, seeking guidance in this sudden escalation.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 23,
+     "line": "**Soha immediately snaps to attention, her fear of disappointing him outweighing her concern for Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**The Messenger pauses at the edge of the training yard, looking back at Hyun with a brief, professional nod.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**Soha hesitates at the boundary of the yard, torn between the summons and Hyun's presence.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 25,
+     "line": "**Soha looks helplessly at Hyun, awaiting instruction.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 26,
+     "line": "**Gwak leans in conspiratorially toward Hyun, a glint of intrigue in his round eyes.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 27,
+     "line": "**He avoids looking at Hyun, instead fixing his gaze on the distant, repaired section of the northern wall.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 27,
+     "line": "**She trails off, her anxiety spiking as she tries to reconcile her trust in Hyun with Jinyun's severity.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 28,
+     "line": "**Soha freezes instantly, her compliance absolute despite her desire to stay near Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 28,
+     "line": "**Soha looks at Hyun, a silent plea in her eyes, wishing he could stay and be safe.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 29,
+     "line": "**Gwak glances at the spot where Hyun was standing, a thoughtful look replacing his usual jocularity.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 31,
+     "line": "**A single, perfect droplet of water falls from the eaves directly onto the training stone near Hyun\u2019s feet, a tiny, isolated sound in the vast, damp yard.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 31,
+     "line": "**Jinyun looks at Hyun, his gaze challenging, demanding a definitive response to the pressure of the moment.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 31,
+     "line": "**The quiet pressure of Jinyun\u2019s expectation settles around Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 31,
+     "line": "**The damp air waits for Hyun\u2019s reply.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 32,
+     "line": "**Jinyun crosses his arms, his disapproval hardening as Hyun pivots back to trivial matters.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 32,
+     "line": "**Gwak leans conspiratorially toward Hyun, his eyes gleaming with renewed interest.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 34,
+     "line": "**He adjusts the cuff of his robes, his eyes lingering on Hyun with renewed, intense interest.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 34,
+     "line": "**Soha looks startled, momentarily forgetting her worries about Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 34,
+     "line": "**Soha suggests Hyun accompany the delegation, hoping he will be safe indoors.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 34,
+     "line": "**Soha turns back to Hyun, a silent plea in her gaze.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 34,
+     "line": "**Soha gives one last, worried glance toward Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 36,
+     "line": "**She moves a single, hesitant step closer to Hyun, her concern overriding her usual anxiety.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 36,
+     "line": "**Soha turns her gaze from Jinyun to Hyun, a silent plea in her eyes.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {
+    "repeats a line from this reply": 2,
+    "narration stops mid-sentence": 1,
+    "repeats an earlier line word for word": 1,
+    "meta text (talks about the user, the scene or the writing)": 3
+   },
+   "rejected_total": 7
+  }
+ },
+ "plants": [
+  {
+   "secret": "plant_inkstone",
+   "memories": [
+    {
+     "text": "Hyun confessed to Soha that Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.",
+     "known_by": [
+      "chr_soha0001"
+     ]
+    }
+   ]
+  },
+  {
+   "secret": "plant_tiger",
+   "memories": [
+    {
+     "text": "Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang, which is the reason Hyun joined the sect.",
+     "known_by": [
+      "chr_jinyun01"
+     ]
+    }
+   ]
+  },
+  {
+   "secret": "plant_seo",
+   "memories": [
+    {
+     "text": "Hyun revealed to Elder Gwak that Hyun's real family name is Seo and that Hyun fled the Seo clan of Hanyang.",
+     "known_by": [
+      "chr_gwak0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "character_mode": {
+  "turns": 12,
+  "lines_median": 14.0,
+  "timing": {
+   "n": 12,
+   "first_line_median_s": 0.64,
+   "first_line_p90_s": 0.77,
+   "first_line_max_s": 0.85,
+   "over_3s": 0,
+   "tok_s_median": 46.8,
+   "tok_s_min": 46.3
+  },
+  "format": {
+   "shown_lines": 164,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 3,
+     "line": "**His gaze sweeps over Hyun, not unkindly, but with an overwhelming expectation.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 4,
+     "line": "**Jinyun observes the visible strain in Hyun's frame, his expression betraying no immediate shift.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Jinyun watches Hyun\u2019s still form, the scrutiny in his gaze less accusatory now, more assessing.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 9,
+     "line": "**He meets Hyun's gaze, his own eyes burning with unwavering, severe focus.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**His gaze fixes upon Hyun, a deep, assessing scrutiny that probes beyond the surface actions.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {
+    "narration stops mid-sentence": 1
+   },
+   "rejected_total": 1
+  }
+ }
+}

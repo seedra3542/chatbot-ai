@@ -1,0 +1,245 @@
+top processes before the run: [{"pid": 2576, "name": "MemCompression", "rss_mb": 614}, {"pid": 9376, "name": "claude.exe", "rss_mb": 493}, {"pid": 8092, "name": "explorer.exe", "rss_mb": 474}, {"pid": 18128, "name": "claude.exe", "rss_mb": 406}, {"pid": 16000, "name": "ProtonVPN.Client.exe", "rss_mb": 399}, {"pid": 3996, "name": "MsMpEng.exe", "rss_mb": 226}, {"pid": 18804, "name": "claude.exe", "rss_mb": 182}, {"pid": 21912, "name": "copilotapphost.exe", "rss_mb": 159}] cpu 9.3
+ex 1/160 total RSS now 3331 MB
+ex 2/160 total RSS now 3432 MB
+ex 3/160 total RSS now 3604 MB
+ex 4/160 total RSS now 3781 MB
+ex 5/160 total RSS now 3962 MB
+ex 6/160 total RSS now 4145 MB
+ex 7/160 total RSS now 4273 MB
+ex 8/160 total RSS now 4462 MB
+ex 9/160 total RSS now 4564 MB
+ex 10/160 total RSS now 4545 MB
+ex 11/160 total RSS now 4526 MB
+ex 12/160 total RSS now 4462 MB
+ex 13/160 total RSS now 4492 MB
+ex 14/160 total RSS now 4395 MB
+ex 15/160 total RSS now 4413 MB
+ex 16/160 total RSS now 4445 MB
+ex 17/160 total RSS now 4364 MB
+ex 18/160 total RSS now 4419 MB
+ex 19/160 total RSS now 4278 MB
+ex 20/160 total RSS now 4391 MB
+ex 21/160 total RSS now 4422 MB
+ex 22/160 total RSS now 4413 MB
+ex 23/160 total RSS now 4440 MB
+ex 24/160 total RSS now 4360 MB
+ex 25/160 total RSS now 4407 MB
+ex 26/160 total RSS now 4413 MB
+ex 27/160 total RSS now 4454 MB
+ex 28/160 total RSS now 4487 MB
+ex 29/160 total RSS now 4533 MB
+ex 30/160 total RSS now 4578 MB
+ex 31/160 total RSS now 4623 MB
+ex 32/160 total RSS now 4566 MB
+ex 33/160 total RSS now 4656 MB
+ex 34/160 total RSS now 4660 MB
+ex 35/160 total RSS now 4581 MB
+ex 36/160 total RSS now 4586 MB
+ex 37/160 total RSS now 4594 MB
+ex 38/160 total RSS now 4617 MB
+ex 39/160 total RSS now 4623 MB
+ex 40/160 total RSS now 4627 MB
+ex 41/160 total RSS now 4632 MB
+ex 42/160 total RSS now 4638 MB
+ex 43/160 total RSS now 4643 MB
+ex 44/160 total RSS now 4648 MB
+ex 45/160 total RSS now 4635 MB
+ex 46/160 total RSS now 4645 MB
+ex 47/160 total RSS now 4649 MB
+ex 48/160 total RSS now 4653 MB
+ex 49/160 total RSS now 4661 MB
+ex 50/160 total RSS now 4667 MB
+ex 51/160 total RSS now 4671 MB
+ex 52/160 total RSS now 4670 MB
+ex 53/160 total RSS now 4659 MB
+ex 54/160 total RSS now 4664 MB
+ex 55/160 total RSS now 4674 MB
+ex 56/160 total RSS now 4681 MB
+ex 57/160 total RSS now 4706 MB
+ex 58/160 total RSS now 4712 MB
+ex 59/160 total RSS now 4718 MB
+ex 60/160 total RSS now 4729 MB
+ex 61/160 total RSS now 4736 MB
+ex 62/160 total RSS now 4780 MB
+ex 63/160 total RSS now 4784 MB
+ex 64/160 total RSS now 4789 MB
+ex 65/160 total RSS now 4794 MB
+ex 66/160 total RSS now 4798 MB
+ex 67/160 total RSS now 4804 MB
+ex 68/160 total RSS now 4809 MB
+ex 69/160 total RSS now 4816 MB
+ex 70/160 total RSS now 4821 MB
+ex 71/160 total RSS now 4635 MB
+ex 72/160 total RSS now 4671 MB
+ex 73/160 total RSS now 4836 MB
+ex 74/160 total RSS now 4846 MB
+ex 75/160 total RSS now 4567 MB
+ex 76/160 total RSS now 4569 MB
+ex 77/160 total RSS now 4573 MB
+ex 78/160 total RSS now 4575 MB
+ex 79/160 total RSS now 4706 MB
+ex 80/160 total RSS now 4954 MB
+ex 81/160 total RSS now 5256 MB
+ex 82/160 total RSS now 4670 MB
+ex 83/160 total RSS now 4690 MB
+ex 84/160 total RSS now 4742 MB
+ex 85/160 total RSS now 4668 MB
+ex 86/160 total RSS now 4571 MB
+ex 87/160 total RSS now 4617 MB
+ex 88/160 total RSS now 4626 MB
+ex 89/160 total RSS now 4632 MB
+ex 90/160 total RSS now 4659 MB
+ex 91/160 total RSS now 4623 MB
+ex 92/160 total RSS now 4632 MB
+ex 93/160 total RSS now 4658 MB
+ex 94/160 total RSS now 4454 MB
+ex 95/160 total RSS now 4479 MB
+ex 96/160 total RSS now 4503 MB
+ex 97/160 total RSS now 4527 MB
+ex 98/160 total RSS now 4550 MB
+ex 99/160 total RSS now 4579 MB
+ex 100/160 total RSS now 4625 MB
+ex 101/160 total RSS now 4667 MB
+ex 102/160 total RSS now 4649 MB
+ex 103/160 total RSS now 4679 MB
+ex 104/160 total RSS now 4707 MB
+ex 105/160 total RSS now 4670 MB
+ex 106/160 total RSS now 4713 MB
+ex 107/160 total RSS now 4740 MB
+ex 108/160 total RSS now 4763 MB
+ex 109/160 total RSS now 4767 MB
+ex 110/160 total RSS now 4772 MB
+ex 111/160 total RSS now 4777 MB
+ex 112/160 total RSS now 4595 MB
+ex 113/160 total RSS now 4831 MB
+ex 114/160 total RSS now 5132 MB
+ex 115/160 total RSS now 4563 MB
+ex 116/160 total RSS now 4674 MB
+ex 117/160 total RSS now 4743 MB
+ex 118/160 total RSS now 4709 MB
+ex 119/160 total RSS now 4740 MB
+ex 120/160 total RSS now 4639 MB
+ex 121/160 total RSS now 4667 MB
+ex 122/160 total RSS now 4592 MB
+ex 123/160 total RSS now 4621 MB
+ex 124/160 total RSS now 4665 MB
+ex 125/160 total RSS now 4674 MB
+ex 126/160 total RSS now 4472 MB
+ex 127/160 total RSS now 4497 MB
+ex 128/160 total RSS now 4523 MB
+ex 129/160 total RSS now 4547 MB
+ex 130/160 total RSS now 4553 MB
+ex 131/160 total RSS now 4578 MB
+ex 132/160 total RSS now 4601 MB
+ex 133/160 total RSS now 4627 MB
+ex 134/160 total RSS now 4671 MB
+ex 135/160 total RSS now 4696 MB
+ex 136/160 total RSS now 4700 MB
+ex 137/160 total RSS now 4706 MB
+ex 138/160 total RSS now 4647 MB
+ex 139/160 total RSS now 4671 MB
+ex 140/160 total RSS now 4695 MB
+ex 141/160 total RSS now 4720 MB
+ex 142/160 total RSS now 4722 MB
+ex 143/160 total RSS now 4728 MB
+ex 144/160 total RSS now 4733 MB
+ex 145/160 total RSS now 4734 MB
+ex 146/160 total RSS now 4536 MB
+ex 147/160 total RSS now 4860 MB
+ex 148/160 total RSS now 5143 MB
+ex 149/160 total RSS now 4574 MB
+ex 150/160 total RSS now 4886 MB
+ex 151/160 total RSS now 4705 MB
+ex 152/160 total RSS now 4543 MB
+ex 153/160 total RSS now 4588 MB
+ex 154/160 total RSS now 4613 MB
+ex 155/160 total RSS now 4561 MB
+ex 156/160 total RSS now 4571 MB
+ex 157/160 total RSS now 4599 MB
+ex 158/160 total RSS now 4625 MB
+ex 159/160 total RSS now 4670 MB
+ex 160/160 total RSS now 4595 MB
+{
+ "ram": {
+  "total_rss": {
+   "peak_mb": 5264.2,
+   "mean_mb": 4595.5,
+   "peak_at_s": 896.77,
+   "peak_turn": 81
+  },
+  "total_private": {
+   "peak_mb": 9681.4,
+   "mean_mb": 8971.8,
+   "peak_at_s": 897.89,
+   "peak_turn": 81
+  },
+  "server_rss": {
+   "peak_mb": 5225.1,
+   "mean_mb": 4556.0,
+   "peak_at_s": 896.77,
+   "peak_turn": 81
+  },
+  "server_private": {
+   "peak_mb": 9655.3,
+   "mean_mb": 8946.0,
+   "peak_at_s": 897.89,
+   "peak_turn": 81
+  },
+  "python_rss": {
+   "peak_mb": 43.0,
+   "mean_mb": 39.5,
+   "peak_at_s": 1751.5,
+   "peak_turn": 158
+  },
+  "python_private": {
+   "peak_mb": 29.3,
+   "mean_mb": 25.8,
+   "peak_at_s": 1751.5,
+   "peak_turn": 158
+  },
+  "children_rss": {
+   "peak_mb": 0,
+   "mean_mb": 0,
+   "peak_at_s": 0.0,
+   "peak_turn": 0
+  },
+  "children_private": {
+   "peak_mb": 0,
+   "mean_mb": 0,
+   "peak_at_s": 0.0,
+   "peak_turn": 0
+  }
+ },
+ "vram": {
+  "gpu_used_mb": {
+   "peak_mb": 4999.0,
+   "mean_mb": 4868.7
+  }
+ },
+ "minutes": 29.7,
+ "system_available_min_mb": 3689.5,
+ "growth_mb_per_100_exchanges_second_half": {
+  "total_rss": -26.9,
+  "server_rss": -30.8,
+  "server_private": -26.6,
+  "python_rss": 3.9,
+  "python_private": 4.0
+ },
+ "first_line_s": {
+  "n": 159,
+  "median": 0.58,
+  "mean": 0.58,
+  "p90": 0.68,
+  "max": 0.91,
+  "min": 0.39
+ },
+ "first_line_s_trim_turns": null,
+ "tok_per_s": {
+  "n": 158,
+  "median": 44.5,
+  "mean": 44.62,
+  "p90": 45.9,
+  "max": 47.4,
+  "min": 42.1
+ }
+}

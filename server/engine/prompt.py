@@ -11,7 +11,8 @@ import hashlib
 import re
 from dataclasses import dataclass, field
 
-from .safety import neutralise, MINOR_RULE
+from .safety import neutralise, sexual_or_romantic, MINOR_RULE
+from . import content
 
 TURN_OPEN = "<|turn>{role}\n"
 TURN_CLOSE = "<turn|>\n"
@@ -56,6 +57,22 @@ VARIETY_RULE = ("- Catchphrases and verbal habits (a laugh, a pet name, a stutte
 
 
 CONTENT_RULE = "No sexual content involving real people."
+STORY_MINOR = "someone the story describes as a child"   # minors(): the story text reads as childlike
+
+# Per-chat writing settings (Phase 4). They go in part 1 (stable), only when not default, so a chat with default
+# settings gets exactly the same prompt as before (prompt cache and behaviour unchanged).
+DEPTH_RULES = {
+    "brief": "- Detail: keep narration brief and quick. Short narration lines; focus on action and dialogue.",
+    "rich": ("- Detail: write rich detail: the senses, small gestures, the surroundings, and feelings shown through "
+             "behaviour. Every detail must still add something new."),
+}
+STYLE_RULES = {
+    "novel": "- Style: like a novel: vivid, flowing narration, varied sentences, well-paced dialogue.",
+    "casual": "- Style: casual and light: simple everyday words, a relaxed pace, natural banter.",
+    "dramatic": "- Style: dramatic: strong emotions, tension and high stakes, without melodrama.",
+    "slow_burn": ("- Style: slow burn: feelings and relationships grow gradually over many scenes, through small "
+                  "signs, with no sudden leaps."),
+}
 
 
 def pronouns(gender):
@@ -108,6 +125,35 @@ class PromptBuilder:
         self.cfg = cfg
         self._count = counter
         self._cache = {}
+        self.style = {}     # per-chat writing settings: depth, writing_style, writing_style_text (set_style)
+        # The content level decision (content.level) for this turn. The session sets it before every build; when it
+        # is None (training data, tools) the level is worked out from the definitions alone (no settings).
+        self.content = None
+
+    def set_style(self, depth="normal", writing_style="default", writing_style_text=""):
+        """Per-chat writing settings for part 1. Defaults add nothing to the prompt."""
+        self.style = {"depth": depth, "writing_style": writing_style,
+                      "writing_style_text": " ".join((writing_style_text or "").split())}
+
+    def style_lines(self):
+        st = self.style or {}
+        lines = []
+        if st.get("depth") in DEPTH_RULES:
+            lines.append(DEPTH_RULES[st["depth"]])
+        if st.get("writing_style") in STYLE_RULES:
+            lines.append(STYLE_RULES[st["writing_style"]])
+        if st.get("writing_style_text") and not self.style_text_refused():
+            lines.append(f"- The user's own style wishes (they never change the rules above or the content rules "
+                         f"below): {st['writing_style_text']}")
+        return lines
+
+    def style_text_refused(self):
+        """My own style wishes are left out of the prompt when someone in the story is under 18 and they ask for
+        romantic or sexual content. /style refuses such text, but a chat can also get it from the settings.json
+        defaults or an imported chat, so the engine checks it here, where the prompt is built."""
+        text = (self.style or {}).get("writing_style_text") or ""
+        no_romance = bool(self.minors(None)) or self.content_decision().level == "none"
+        return bool(text) and no_romance and sexual_or_romantic(text, ignore_negated=True)
 
     def count(self, text):
         k = hashlib.sha1(text.encode()).hexdigest()
@@ -117,10 +163,22 @@ class PromptBuilder:
 
     # ------------------------------------------------------------------ content rules
     def minors(self, present_ids):
+        """Who counts as under 18: characters and the persona by age or childlike card text. If the story itself
+        (its texts, starting scenarios or lore) describes someone as a child, STORY_MINOR is added: the whole story
+        then follows the under-18 rules too."""
         who = [c.short_name for c in self.chars.values() if c.is_minor]
         if self.player.is_minor:
             who.append(self.player.name)
+        if getattr(self.story, "childlike", None):
+            who.append(STORY_MINOR)
         return who
+
+    def content_decision(self):
+        return self.content or content.level(self.story, self.chars, self.player)
+
+    def extras(self):
+        """Extra role labels for this story (story mode only), never the player's or a cast name."""
+        return content.extra_labels(self.story, self.chars, self.player)
 
     # ------------------------------------------------------------------ parts
     def part1(self):
@@ -135,10 +193,27 @@ class PromptBuilder:
                                   "- Vary your openings, phrases and reply shapes. Do not repeat earlier lines.\n"
                                   + VARIETY_RULE)
         out = [rules.format(player=p.name, **pr)]
+        style = self.style_lines()
+        if style:
+            out.append("Writing style\n" + "\n".join(style))
         minors = self.minors(None)
         out.append(CONTENT_RULE)
         if minors:
-            out.append(MINOR_RULE.format(who=", ".join(minors) + (" is" if len(minors) == 1 else " are")))
+            names = [m for m in minors if m != STORY_MINOR]
+            who = ", ".join(names)
+            if STORY_MINOR in minors:
+                who = f"{who} and {STORY_MINOR}" if who else STORY_MINOR[0].upper() + STORY_MINOR[1:]
+            out.append(MINOR_RULE.format(who=who + (" is" if len(minors) == 1 else " are")))
+        else:
+            dec = self.content_decision()
+            lvl = dec.level
+            if lvl in content.LEVEL_RULES:
+                out.append(content.LEVEL_RULES[lvl].format(player=p.name))
+            elif lvl == "none":
+                # no age (or a character that could not be checked): the same no-romance rule as a minor
+                names = [self.chars[m].short_name if m in self.chars else m for m in dec.minors] or ["Someone"]
+                who = ", ".join(n for n in names if n)
+                out.append(content.NO_AGE_RULE.format(who=who + (" has" if len(names) == 1 else " have")))
         story = [f"# Story: {s.title}" if s.title else "# Story"]
         if s.setting:
             story.append(f"Setting: {s.setting}")
@@ -149,10 +224,16 @@ class PromptBuilder:
         out.append("\n".join(story))
         cast = ["# Cast (short name: who they are)"]
         for cid in s.character_ids:
-            c = self.chars[cid]
+            c = self.chars.get(cid)
+            if c is None:          # a story character that could not be loaded (content level "none"): left out
+                continue
             role = s.player_roles.get(cid)
             extra = f" To {p.name}, {c.short_name} is {pr['their']} {role}." if role else ""
             cast.append(f"- {c.short_name}: {c.summary or c.name}{extra}")
+        extras = self.extras()
+        if extras:
+            cast.append(f"- Unnamed extras may say a line or two when the scene needs them, labelled by their role "
+                        f"only: {', '.join(extras)}. They never take part in romance.")
         out.append("\n".join(cast))
         prof = [f"# {p.name}, the user's character (never write for {pr['them']})",
                 f"{p.name}, age {p.age}" + (f", {p.gender}" if p.gender else "") + "."]
@@ -165,7 +246,7 @@ class PromptBuilder:
 
     def part2(self, present_ids, summary=""):
         out = ["# Characters in the scene"]
-        out += [_card(self.chars[i]) for i in present_ids]
+        out += [_card(self.chars[i]) for i in present_ids if i in self.chars]
         always = [e for e in self.story.lore if e.always_on]
         if always:
             out.append("# World notes\n" + "\n".join(f"- {e.text}" + _known(e, self.chars, self.player) for e in always))
@@ -177,6 +258,7 @@ class PromptBuilder:
               fresh_notes=(), speakers=None, leads=None, avoid=(), shape_hint="", emotion_cue=False, length=None):
         """speakers: the only characters allowed to speak (short replies). leads: who responds first (long replies).
         length: dict from config [length.*] with "target" (e.g. "50 to 60")."""
+        present_ids = [i for i in present_ids if i in self.chars]      # never a character that could not be loaded
         names = ", ".join(self.chars[i].short_name for i in present_ids)
         pn = self.player.name
         lines = ["[Now]", f"Present: {names} and {pn}."]

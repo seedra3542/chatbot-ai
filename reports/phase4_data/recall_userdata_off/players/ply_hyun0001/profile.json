@@ -1,0 +1,11 @@
+{
+ "schema_version": 1,
+ "id": "ply_hyun0001",
+ "name": "Hyun",
+ "age": 20,
+ "gender": "male",
+ "appearance": "lean, short black hair, faded blue training robe",
+ "abilities": "basic Namgung sword forms",
+ "skills": "quick tongue, stubborn endurance",
+ "background": "a new outer disciple from a poor merchant family"
+}

@@ -178,7 +178,7 @@ def main():
         r["after_edit_willow"] = has("willow smoke")
         r["message_versions"] = store.db.one("SELECT COUNT(*) FROM message_versions WHERE message_id=?",
                                              (user_plant,))[0]
-        s.delete_from(user_plant)
+        s.delete_from(user_plant, confirmed=True)
         r["after_delete"] = has("willow smoke") + has("plum rain")
         res["branches"] = r
         print("branches:", r, flush=True)

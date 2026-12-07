@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "id": "chr_gwak0001",
+ "name": "Elder Gwak",
+ "short_name": "Gwak",
+ "age": 64,
+ "gender": "male",
+ "affiliation": "Namgung Family",
+ "rank": "Elder",
+ "summary": "loud, greedy treasurer of the Namgung Family",
+ "appearance": "round, red-faced, rings on every finger",
+ "personality": "loud, greedy, jovial, scheming",
+ "speaking_style": "booming and flowery, laughs a lot, calls people 'little one'",
+ "backstory": "Has kept the family's books for thirty years.",
+ "goals": "keep the treasury full and his own purse fuller",
+ "secrets": "The family owes 340 silver taels to the Heavenly Merchant Guild, and he hides it from the patriarch.",
+ "example_lines": [
+  "Hohoho! Discipline is free, little one. Rice is not!"
+ ],
+ "greeting": ""
+}

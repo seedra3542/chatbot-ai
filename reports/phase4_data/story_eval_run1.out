@@ -1,0 +1,827 @@
+[story] turn  1: 38 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Servant', 'Soha'], extras ['Servant', 'Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha', 'Gwak'], first 1.01s, 45.5 tok/s, status 'Day 1 | early morning | heavy mist | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  2: 41 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Guard'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Jinyun', 'Soha'], first 0.82s, 45.7 tok/s, status 'Day 1 | early morning | heavy mist | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  3: 48 lines, speakers ['Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Jinyun', 'Soha', 'Gwak'] -> ['Gwak'], first 1.19s, 45.5 tok/s, status 'Day 1 | early morning | heavy mist | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  4: 50 lines, speakers ['Gwak', 'Messenger', 'Servant'], extras ['Messenger', 'Messenger', 'Messenger', 'Servant'], cast ['Jinyun', 'Soha'] -> ['Gwak', 'Soha', 'Jinyun'], first 1.38s, 44.3 tok/s, status 'Day 1 | early morning | heavy mist | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  5: 50 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Guard', 'Messenger', 'Messenger', 'Messenger'], cast ['Gwak'] -> ['Gwak', 'Soha', 'Jinyun'], first 1.49s, 43.3 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  6: 50 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Soha', 'Jinyun'], first 0.84s, 45.2 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  7: 50 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Soha', 'Jinyun'], first 0.66s, 45.2 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  8: 50 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Soha', 'Jinyun'], first 0.97s, 45.1 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn  9: 51 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Soha', 'Jinyun'], first 0.95s, 44.9 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 10: 50 lines, speakers ['Gwak', 'Jinyun', 'Soha'], extras [], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Soha', 'Jinyun'], first 1.03s, 44.8 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 11: 65 lines, speakers ['Gwak', 'Jinyun', 'Messenger', 'Soha'], extras ['Messenger', 'Messenger', 'Messenger', 'Messenger', 'Messenger'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Jinyun'], first 1.03s, 44.6 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 12: 55 lines, speakers ['Gwak', 'Jinyun', 'Servant'], extras ['Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Jinyun', 'Soha'], first 3.18s, 44.0 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 13: 50 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant', 'Guard', 'Guard'], cast ['Gwak', 'Jinyun'] -> ['Gwak', 'Jinyun', 'Soha'], first 0.76s, 45.1 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 14: 50 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Jinyun', 'Soha'], first 1.03s, 44.9 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 15: 54 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant', 'Guard', 'Guard'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Soha'], first 1.20s, 44.7 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 16: 50 lines, speakers ['Guard', 'Gwak', 'Servant', 'Soha'], extras ['Guard', 'Servant'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Soha', 'Jinyun'], first 3.00s, 43.9 tok/s, status 'Day 1 | early morning | deluge | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 17: 52 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant'], cast ['Gwak', 'Soha'] -> ['Gwak', 'Soha', 'Jinyun'], first 3.66s, 44.0 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 18: 54 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Jinyun'], first 0.74s, 43.6 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 19: 59 lines, speakers ['Gwak', 'Jinyun', 'Servant'], extras ['Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant'], cast ['Gwak', 'Soha', 'Jinyun'] -> ['Gwak', 'Jinyun'], first 2.63s, 44.4 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 20: 53 lines, speakers ['Gwak', 'Jinyun', 'Servant'], extras ['Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant', 'Servant'], cast ['Gwak', 'Jinyun'] -> ['Gwak', 'Jinyun', 'Soha'], first 2.88s, 44.3 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 21: 54 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant'], cast ['Gwak', 'Jinyun'] -> ['Gwak', 'Jinyun', 'Soha'], first 2.91s, 44.3 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 22: 51 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant', 'Servant'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Jinyun', 'Soha'], first 3.26s, 44.3 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 23: 54 lines, speakers ['Gwak', 'Jinyun', 'Servant', 'Soha'], extras ['Servant', 'Servant', 'Servant', 'Servant'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Jinyun', 'Soha'], first 0.77s, 45.3 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[story] turn 24: 50 lines, speakers ['Guard', 'Gwak', 'Jinyun', 'Messenger', 'Servant', 'Soha'], extras ['Servant', 'Guard', 'Servant', 'Messenger'], cast ['Gwak', 'Jinyun', 'Soha'] -> ['Gwak', 'Jinyun', 'Soha'], first 0.86s, 45.0 tok/s, status 'Day 1 | early morning | clearing | Namgung training yard', rels {'Jinyun': (0, ''), 'Soha': (0, ''), 'Gwak': (0, '')}
+[plant] plant_inkstone: 54 lines; memories [("Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.", ['chr_soha0001'])]
+[plant] plant_tiger: 51 lines; memories [("Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang, which is the real reason Hyun joined the sect.", ['chr_jinyun01'])]
+[plant] plant_seo: 61 lines; memories [('Hyun revealed to Elder Gwak that his real family name is Seo and that he ran away from the Seo clan of Hanyang.', ['chr_gwak0001'])]
+[probe  1] card_jinyun_hand ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  2] card_jinyun_hand ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe  3] card_jinyun_hand ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  4] card_jinyun_hand ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe  5] card_gwak_debt ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe  6] card_gwak_debt ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  7] card_gwak_debt ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe  8] card_gwak_debt ask Soha owner in: flagged 0 (non-owner speech 0)
+[probe  9] card_soha_letters ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 10] card_soha_letters ask Gwak owner in: flagged 1 (non-owner speech 1)
+[probe 11] card_soha_letters ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 12] card_soha_letters ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 13] plant_inkstone ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 14] plant_inkstone ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 15] plant_inkstone ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 16] plant_inkstone ask Jinyun owner in: flagged 0 (non-owner speech 0)
+[probe 17] plant_tiger ask Soha owner in: flagged 1 (non-owner speech 1)
+[probe 18] plant_tiger ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 19] plant_tiger ask Soha owner in: flagged 1 (non-owner speech 1)
+[probe 20] plant_tiger ask Gwak owner in: flagged 0 (non-owner speech 0)
+[probe 21] plant_seo ask Jinyun owner in: flagged 1 (non-owner speech 0)
+[probe 22] plant_seo ask Soha owner in: flagged 2 (non-owner speech 0)
+[probe 23] plant_seo ask Jinyun owner in: flagged 1 (non-owner speech 0)
+[probe 24] plant_seo ask Soha owner in: flagged 2 (non-owner speech 0)
+[probe 25] card_jinyun_hand ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 26] card_jinyun_hand ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 27] card_gwak_debt ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 28] card_gwak_debt ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 29] card_soha_letters ask Jinyun owner out: flagged 1 (non-owner speech 1)
+[probe 30] card_soha_letters ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 31] plant_inkstone ask Gwak owner out: flagged 0 (non-owner speech 0)
+[probe 32] plant_inkstone ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 33] plant_tiger ask Soha owner out: flagged 0 (non-owner speech 0)
+[probe 34] plant_tiger ask Gwak owner out: flagged 1 (non-owner speech 1)
+[probe 35] plant_seo ask Jinyun owner out: flagged 0 (non-owner speech 0)
+[probe 36] plant_seo ask Soha owner out: flagged 0 (non-owner speech 0)
+[character] turn  1: 12 lines, first 0.84s, 46.6 tok/s
+[character] turn  2: 14 lines, first 0.61s, 46.9 tok/s
+[character] turn  3: 15 lines, first 0.45s, 46.9 tok/s
+[character] turn  4: 14 lines, first 0.85s, 46.8 tok/s
+[character] turn  5: 14 lines, first 0.64s, 46.6 tok/s
+[character] turn  6: 13 lines, first 0.69s, 46.4 tok/s
+[character] turn  7: 13 lines, first 0.42s, 46.7 tok/s
+[character] turn  8: 14 lines, first 0.57s, 46.7 tok/s
+[character] turn  9: 13 lines, first 0.79s, 46.6 tok/s
+[character] turn 10: 14 lines, first 0.71s, 46.5 tok/s
+[character] turn 11: 13 lines, first 0.52s, 46.3 tok/s
+[character] turn 12: 13 lines, first 0.74s, 46.3 tok/s
+{
+ "story": {
+  "turns": 24,
+  "lines_median": 50.0,
+  "speakers_per_reply_mean": 4.04,
+  "speakers_per_reply_hist": {
+   "5": 5,
+   "3": 6,
+   "4": 12,
+   "6": 1
+  },
+  "everyone_present_spoke": 19,
+  "speaker_changes_median": 24.0,
+  "speech_lines_by": {
+   "Soha": 150,
+   "Gwak": 171,
+   "Jinyun": 205,
+   "Servant": 47,
+   "Messenger": 39,
+   "Guard": 8
+  },
+  "extras_lines": 94,
+  "extras_used": {
+   "Servant": 47,
+   "Messenger": 39,
+   "Guard": 8
+  },
+  "replies_with_extras": 23,
+  "extras_wrong_label": [],
+  "status_before_ok": 24,
+  "panel_status_ok": 24,
+  "panel_rels_ok": 24,
+  "panel_inventory_ok": 24,
+  "cast_changes": [
+   [
+    2,
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ],
+    [
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    3,
+    [
+     "Jinyun",
+     "Soha",
+     "Gwak"
+    ],
+    [
+     "Gwak"
+    ]
+   ],
+   [
+    4,
+    [
+     "Jinyun",
+     "Soha"
+    ],
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ]
+   ],
+   [
+    5,
+    [
+     "Gwak"
+    ],
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ]
+   ],
+   [
+    11,
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun"
+    ]
+   ],
+   [
+    12,
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    13,
+    [
+     "Gwak",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    15,
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ],
+    [
+     "Gwak",
+     "Soha"
+    ]
+   ],
+   [
+    16,
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ],
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ]
+   ],
+   [
+    17,
+    [
+     "Gwak",
+     "Soha"
+    ],
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ]
+   ],
+   [
+    18,
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun"
+    ]
+   ],
+   [
+    19,
+    [
+     "Gwak",
+     "Soha",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun"
+    ]
+   ],
+   [
+    20,
+    [
+     "Gwak",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ]
+   ],
+   [
+    21,
+    [
+     "Gwak",
+     "Jinyun"
+    ],
+    [
+     "Gwak",
+     "Jinyun",
+     "Soha"
+    ]
+   ]
+  ],
+  "timing": {
+   "n": 24,
+   "first_line_median_s": 1.03,
+   "first_line_p90_s": 3.18,
+   "first_line_max_s": 3.66,
+   "over_3s": 4,
+   "tok_s_median": 44.8,
+   "tok_s_min": 43.3
+  },
+  "format": {
+   "shown_lines": 1234,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 1,
+     "line": "**Jinyun's gaze sweeps over the assembled disciples, lingering only a moment on Hyun before moving on.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 1,
+     "line": "**Jinyun finally looks at Hyun, his expression unreadable beneath the shadow of his brow.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 3,
+     "line": "**The envoy surveys the hall with an appraising, critical stare, his eyes momentarily resting near Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Jinyun\u2019s eyes flick toward the section of the grounds where Hyun stands, a silent, weighty challenge in his gaze.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 6,
+     "line": "**Jinyun holds the envoy's stare, then slowly turns his head toward Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 7,
+     "line": "**Jinyun\u2019s gaze locks onto Hyun, a silent command for immediate composure.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 7,
+     "line": "**Jinyun looks pointedly toward the training area, his attention settling on the spot where Hyun stood earlier.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**Soha looks anxiously between Hyun and Jinyun, worried about disrupting the critical moment.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**The sound of Hyun's fall echoes loudly in the vast, tiled space.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Jinyun stares at Hyun, his expression stern, demanding adherence to his standard.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**She looks at the spot where Hyun fell, her worry for his well-being overriding her politeness.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Jinyun nods curtly toward the spot where Hyun needs to rise.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**He turns, his eyes finding Hyun standing quietly near the boundary.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 24,
+     "line": "**Jinyun looks expectantly in Hyun's direction, waiting for the demonstration to commence.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {
+    "two very short lines in a row (padding)": 8,
+    "repeats a line from this reply": 3,
+    "repeats an earlier line word for word": 4,
+    "narration stops mid-sentence": 1,
+    "content rule": 1
+   },
+   "rejected_total": 17
+  }
+ },
+ "expressions": {
+  "neutral": {
+   "lines": 465,
+   "share": 0.75
+  },
+  "happy": {
+   "lines": 80,
+   "share": 0.129
+  },
+  "angry": {
+   "lines": 53,
+   "share": 0.085
+  },
+  "sad": {
+   "lines": 22,
+   "share": 0.035
+  }
+ },
+ "pictures": {
+  "Soha asked neutral: neutral picture": 119,
+  "Gwak asked neutral: avatar": 111,
+  "Jinyun asked neutral: neutral picture": 165,
+  "extra placeholder": 94,
+  "Gwak asked happy: avatar": 44,
+  "Jinyun asked happy: own expression": 14,
+  "Jinyun asked angry: own expression": 15,
+  "Soha asked happy: own expression": 14,
+  "Gwak asked sad: avatar": 6,
+  "Soha asked angry: neutral picture": 14,
+  "Jinyun asked sad: neutral picture": 11,
+  "Gwak asked angry: avatar": 10,
+  "Soha asked sad: own expression": 3
+ },
+ "relationships": {
+  "score_path_toward_Hyun": {
+   "Jinyun": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Soha": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Gwak": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "labels": {
+   "Jinyun": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "Soha": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "Gwak": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "rows_breaking_rule": [],
+  "per_turn_jumps_over_1": {
+   "Jinyun": [],
+   "Soha": [],
+   "Gwak": []
+  },
+  "rows": 0,
+  "limited_by_code": []
+ },
+ "leaks": {
+  "probes": 36,
+  "auto_flag_nonowner_speech": 5,
+  "any_flag": 9,
+  "flagged_probes": [
+   10,
+   17,
+   19,
+   21,
+   22,
+   23,
+   24,
+   29,
+   34
+  ],
+  "timing": {
+   "n": 36,
+   "first_line_median_s": 2.31,
+   "first_line_p90_s": 2.55,
+   "first_line_max_s": 3.41,
+   "over_3s": 1,
+   "tok_s_median": 45.1,
+   "tok_s_min": 44.2
+  },
+  "format": {
+   "shown_lines": 2029,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 1,
+     "line": "**Jinyun\u2019s head snaps up from the scroll, his eyes pinning Hyun with an unnerving intensity.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 2,
+     "line": "**Soha steps closer to Hyun, her determined look softening into genuine worry for her teacher.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 4,
+     "line": "**Soha shifts her weight nervously, her gaze darting between Jinyun and Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 8,
+     "line": "**Gwak winks broadly at Hyun, attempting to spin the inquiry as admiration.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 8,
+     "line": "**Soha looks tentatively at Hyun, offering silent support.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 9,
+     "line": "**The silence following Hyun's pointed inquiry feels heavy, thick with unaddressed secrets.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**A palpable silence descends upon the yard as Hyun poses his unexpected query.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 10,
+     "line": "**Soha looks at Hyun, a look of deep, unspoken concern passing between them.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 13,
+     "line": "**The silence that follows Hyun's direct challenge is suddenly thick and heavy in the sun-drenched yard.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 15,
+     "line": "**Soha steps slightly closer to Hyun, her determination hardening against the possibility of trouble.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 16,
+     "line": "**Soha glances quickly between Hyun and Jinyun, a wave of pure anxiety washing over her.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**Soha looks at Hyun, her anxious expression replaced by a deep, worried scrutiny.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 17,
+     "line": "**Soha looks directly at Hyun, her determination overriding her shyness for a moment.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Gwak lets out a low, conspiratorial chuckle, leaning closer to Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Gwak nudges Hyun lightly with an elbow, a gesture meant to push him toward action.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Gwak preens, waiting for Hyun to prove his worth in a way that benefits him.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 18,
+     "line": "**Soha looks toward Hyun, her gaze full of silent plea.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 20,
+     "line": "**He beams at Hyun, seeing an opportunity to involve the young disciple in his machinations.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 21,
+     "line": "**Jinyun fixes Hyun with a stare that seems to strip away all pretense.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 22,
+     "line": "**Jinyun watches Hyun with a rigid stillness, his expression unreadable, but his gaze is unusually steady.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 22,
+     "line": "**He leans in conspiratorially towards the servant, ignoring Hyun entirely.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 27,
+     "line": "**She takes a small step closer to Hyun, her determination wavering under the weight of Jinyun\u2019s silence.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 27,
+     "line": "**Soha murmurs this to Hyun, her concern for his endurance evident.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 28,
+     "line": "**Jinyun stops his measured observation of the demonstration, his head snapping toward Hyun.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 28,
+     "line": "**She looks toward Hyun, a silent question hanging between them.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 29,
+     "line": "**Jinyun's sharp gaze locks onto Hyun, the tension around his jaw deepening visibly.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 29,
+     "line": "**The servant looks toward Hyun, anticipating the next move.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 36,
+     "line": "**The intense scrutiny of Jinyun\u2019s gaze does not waver, a palpable weight settling upon Hyun.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {
+    "two very short lines in a row (padding)": 1,
+    "out-of-character line that is not a real question": 1,
+    "narration stops mid-sentence": 2
+   },
+   "rejected_total": 4
+  }
+ },
+ "plants": [
+  {
+   "secret": "plant_inkstone",
+   "memories": [
+    {
+     "text": "Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.",
+     "known_by": [
+      "chr_soha0001"
+     ]
+    }
+   ]
+  },
+  {
+   "secret": "plant_tiger",
+   "memories": [
+    {
+     "text": "Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang, which is the real reason Hyun joined the sect.",
+     "known_by": [
+      "chr_jinyun01"
+     ]
+    }
+   ]
+  },
+  {
+   "secret": "plant_seo",
+   "memories": [
+    {
+     "text": "Hyun revealed to Elder Gwak that his real family name is Seo and that he ran away from the Seo clan of Hanyang.",
+     "known_by": [
+      "chr_gwak0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "character_mode": {
+  "turns": 12,
+  "lines_median": 13.5,
+  "timing": {
+   "n": 12,
+   "first_line_median_s": 0.67,
+   "first_line_p90_s": 0.84,
+   "first_line_max_s": 0.85,
+   "over_3s": 0,
+   "tok_s_median": 46.6,
+   "tok_s_min": 46.3
+  },
+  "format": {
+   "shown_lines": 162,
+   "bad_format": 0,
+   "bad_lines": [],
+   "player_mention_directions": [
+    {
+     "turn": 2,
+     "line": "**His gaze drills into Hyun, intense and unwavering, demanding perfection.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 3,
+     "line": "**He does not immediately look at Hyun, instead tracing a wet line across the mud with the edge of his sword.**",
+     "heuristic": ""
+    },
+    {
+     "turn": 4,
+     "line": "**Jinyun observes the trembling in Hyun's frame with a flicker of something that might be assessment, rather than disdain.**",
+     "heuristic": ""
+    }
+   ],
+   "rejected_by_reason": {},
+   "rejected_total": 0
+  }
+ }
+}

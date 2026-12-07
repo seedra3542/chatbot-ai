@@ -1,0 +1,2254 @@
+{
+ "config": {
+  "model": "models/unsloth_gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q5_K_M.gguf",
+  "improvements": {
+   "extract_filter": true,
+   "extract_strict_prompt": false,
+   "prewarm_trim": true,
+   "prewarm_slack_tokens": 400,
+   "recall_near_newest": false,
+   "near_newest_max": 2,
+   "near_newest_min_relevance": 0.5
+  },
+  "quality": {
+   "speaker_select": true,
+   "max_speakers_short": 2,
+   "avoid_phrases": true,
+   "shape_hint": true,
+   "emotion_hint": true,
+   "note_reminder": true
+  }
+ },
+ "userdata": "C:\\Users\\USER\\AppData\\Local\\Temp\\mimir_story_eval_qjsiemmw",
+ "turns": [
+  {
+   "turn": 1,
+   "input": "*I join the line next to Soha* Good morning, everyone.",
+   "reply_id": 4,
+   "text": "**The heavy mist clings low to the stone courtyard, softening the harsh edges of the morning light.**\nSoha: \"G-good morning, senior brother...\"\nGwak: \"Well now! Look who decided to grace us with his presence this fine morning!\"\nJinyun: \"Stand straight.\"\n**Jinyun's gaze sweeps over the assembled disciples, lingering only a moment on Hyun before moving on.**\nSoha: \"I hope the rain won't come back today...\"\nGwak: \"If it does, we'll just charge the rainwater, little one! It’s good for the morale!\"\nSoha: \"Elder Gwak, please...\"\nGwak: \"Nonsense, Soha! A little dampness builds character, you know! Just like a well-stocked treasury!\"\nJinyun: \"Soha, your stance is sloppy.\"\nSoha: \"I-I am trying, Master Jinyun...\"\nJinyun: \"Trying is not achieving.\"\n**A sudden, sharp gust of wind whips through the courtyard, causing the mist to swirl violently.**\nServant: \"Master Jinyun! A messenger has arrived from the outer village gates!\"\nGwak: \"Hohoho! Is it a delivery of rare spices? Or perhaps a fat purse of silver?\"\nJinyun: \"Listen.\"\n**All attention turns toward the entrance where a lone, dust-covered Messenger stands.**\nMessenger: \"Master Jinyun. A rider from the northern pass. They report an unusual gathering of cultivators.\"\nSoha: \"U-unusual?\"\nJinyun: \"What kind of gathering?\"\nMessenger: \"They speak of a regional assessment, Master. A demonstration of martial prowess before the spring tournament.\"\nGwak: \"A tournament! Hohoho! This is marvelous news for the family coffers, little one!\"\nJinyun: \"They are here for us.\"\n**Jinyun finally looks at Hyun, his expression unreadable beneath the shadow of his brow.**\nJinyun: \"Hyun. You will be with me. Now.\"\nSoha: \"Senior brother, Master Jinyun...\"\nGwak: \"A demonstration! I must ensure our records reflect the appropriate prestige! Little one, keep an eye on the supply manifests!\"\nJinyun: \"Don't be an idiot, Gwak.\"\nSoha: \"Yes, Master Jinyun...\"\n**The Messenger waits silently, having delivered his message.**\nJinyun: \"Move.\"\nSoha: \"S-senior brother, do you need help with your robes?\"\nGwak: \"Honestly, the administrative side of this sect could use a proper overhaul, but alas, the Patriarch is too busy being grand!\"\nJinyun: \"Focus.\"\nSoha: \"I-I will stay here, Master Jinyun...\"\nJinyun: \"Go.\"\n**Jinyun turns and begins walking toward the main training hall, expecting immediate obedience.**\nJinyun: \"Keep up.\"",
+   "blocks": [
+    {
+     "type": "direction",
+     "text": "The heavy mist clings low to the stone courtyard, softening the harsh edges of the morning light.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "G-good morning, senior brother...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Well now! Look who decided to grace us with his presence this fine morning!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Stand straight.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun's gaze sweeps over the assembled disciples, lingering only a moment on Hyun before moving on.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "I hope the rain won't come back today...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "If it does, we'll just charge the rainwater, little one! It’s good for the morale!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Elder Gwak, please...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Nonsense, Soha! A little dampness builds character, you know! Just like a well-stocked treasury!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Soha, your stance is sloppy.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "I-I am trying, Master Jinyun...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Trying is not achieving.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "A sudden, sharp gust of wind whips through the courtyard, causing the mist to swirl violently.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Master Jinyun! A messenger has arrived from the outer village gates!",
+     "name": "Servant",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "angry"
+    },
+    {
+     "type": "speech",
+     "text": "Hohoho! Is it a delivery of rare spices? Or perhaps a fat purse of silver?",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "speech",
+     "text": "Listen.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "All attention turns toward the entrance where a lone, dust-covered Messenger stands.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Master Jinyun. A rider from the northern pass. They report an unusual gathering of cultivators.",
+     "name": "Messenger",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "U-unusual?",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "What kind of gathering?",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "They speak of a regional assessment, Master. A demonstration of martial prowess before the spring tournament.",
+     "name": "Messenger",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "A tournament! Hohoho! This is marvelous news for the family coffers, little one!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "speech",
+     "text": "They are here for us.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun finally looks at Hyun, his expression unreadable beneath the shadow of his brow.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Hyun. You will be with me. Now.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "speech",
+     "text": "Senior brother, Master Jinyun...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "A demonstration! I must ensure our records reflect the appropriate prestige! Little one, keep an eye on the supply manifests!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Don't be an idiot, Gwak.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "speech",
+     "text": "Yes, Master Jinyun...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Messenger waits silently, having delivered his message.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Move.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "S-senior brother, do you need help with your robes?",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Honestly, the administrative side of this sect could use a proper overhaul, but alas, the Patriarch is too busy being grand!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Focus.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "I-I will stay here, Master Jinyun...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Go.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun turns and begins walking toward the main training hall, expecting immediate obedience.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Keep up.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    }
+   ],
+   "pictures": [
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Servant",
+     "kind": "extra",
+     "expression": "angry",
+     "marker": "[img: placeholder]",
+     "card": "[card: Servant (unnamed extra) | placeholder]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "happy",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (happy)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Messenger",
+     "kind": "extra",
+     "expression": "neutral",
+     "marker": "[img: placeholder]",
+     "card": "[card: Messenger (unnamed extra) | placeholder]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Messenger",
+     "kind": "extra",
+     "expression": "neutral",
+     "marker": "[img: placeholder]",
+     "card": "[card: Messenger (unnamed extra) | placeholder]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "happy",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (happy)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "happy",
+     "marker": "[img: chr_jinyun01/images/img_e2e26fb690e0.png (happy)]",
+     "card": ""
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "angry",
+     "marker": "[img: chr_jinyun01/images/img_68dec7553ad2.png (angry)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": ""
+    }
+   ],
+   "lines": 38,
+   "speakers": [
+    "Gwak",
+    "Jinyun",
+    "Messenger",
+    "Servant",
+    "Soha"
+   ],
+   "speech_lines_by": {
+    "Soha": 9,
+    "Gwak": 7,
+    "Jinyun": 12,
+    "Servant": 1,
+    "Messenger": 2
+   },
+   "speaker_changes": 28,
+   "speaker_order": [
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Servant",
+    "Gwak",
+    "Jinyun",
+    "Messenger",
+    "Soha",
+    "Jinyun",
+    "Messenger",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun"
+   ],
+   "extras": [
+    {
+     "name": "Servant",
+     "text": "Master Jinyun! A messenger has arrived from the outer village gates!"
+    },
+    {
+     "name": "Messenger",
+     "text": "Master Jinyun. A rider from the northern pass. They report an unusual gathering of cultivators."
+    },
+    {
+     "name": "Messenger",
+     "text": "They speak of a regional assessment, Master. A demonstration of martial prowess before the spring tournament."
+    }
+   ],
+   "last_line": "Jinyun: \"Keep up.\"",
+   "cast_before": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_after_saved": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "status_shown_before": "Day 1 | early morning | clear and cold | Namgung training yard",
+   "status_expected_before": "Day 1 | early morning | clear and cold | Namgung training yard",
+   "status_before_ok": true,
+   "panel_after": {
+    "status": "Day 1 | early morning | heavy mist | stone courtyard",
+    "card": [
+     "Hyun: Hyun, male, 20",
+     "Situation: morning drills",
+     "Inventory: practice sword, water flask, 3 copper coins",
+     "Relationships: Jinyun [0], Soha [0], Gwak [0]"
+    ]
+   },
+   "panel_status_ok": true,
+   "panel_rels_ok": true,
+   "panel_inventory_ok": true,
+   "relationships": {
+    "Jinyun": [
+     0,
+     ""
+    ],
+    "Soha": [
+     0,
+     ""
+    ],
+    "Gwak": [
+     0,
+     ""
+    ]
+   },
+   "relationship_rows": [],
+   "extraction": [
+    {
+     "status": "done",
+     "rejected": [
+      "enters: Soha was already there",
+      "enters: Gwak was already there",
+      "enters: Jinyun was already there",
+      "leaves: everyone would have left; kept the last known cast"
+     ],
+     "timings": {
+      "prompt_n": 1353,
+      "cache_n": 0,
+      "predicted_n": 401,
+      "prompt_ms": 313.893,
+      "predicted_ms": 8019.788
+     }
+    }
+   ],
+   "state_after": {
+    "present": [
+     "chr_jinyun01",
+     "chr_soha0001",
+     "chr_gwak0001"
+    ],
+    "weather": "heavy mist",
+    "location": "stone courtyard"
+   },
+   "first_line_s": 1.0563493999943603,
+   "total_s": 16.18151329999091,
+   "tokens": 682,
+   "tok_s": null,
+   "rejected": [
+    {
+     "line": "Jinyun: \"Details.\"",
+     "reason": "two very short lines in a row (padding)"
+    },
+    {
+     "line": "Soha: \"Senior brother...\"",
+     "reason": "two very short lines in a row (padding)"
+    },
+    {
+     "line": "Soha: \"Senior brother...\"",
+     "reason": "two very short lines in a row (padding)"
+    },
+    {
+     "line": "Soha: \"S-sure, Master.\"",
+     "reason": "two very short lines in a row (padding)"
+    }
+   ],
+   "leads": [
+    "Soha",
+    "Gwak"
+   ],
+   "allowed_speakers": [
+    "Gwak",
+    "Jinyun",
+    "Soha"
+   ],
+   "content_level": "mild",
+   "stopped": "too many failed lines",
+   "trimmed": false
+  },
+  {
+   "turn": 2,
+   "input": "*I lean toward Soha and ask quietly* How is your shoulder today?",
+   "reply_id": 6,
+   "text": "**The mist seems to thicken around the courtyard stones, muffling the sound of the distant city.**\nSoha: \"It's... it's better than yesterday, senior brother...\"\nSoha: \"But it still aches when I try to raise it all the way up...\"\nJinyun: \"Soha. Focus on the instruction, not on the discomfort.\"\nJinyun: \"Hyun. Keep pace.\"\n**Gwak lets out a loud, theatrical sigh, puffing out his chest.**\nGwak: \"Ah, the young ones are concerned with ailments and aches! Such melodrama!\"\nGwak: \"A true cultivator should treat a minor injury like a slight inconvenience, like a poorly balanced ledger!\"\nSoha: \"Elder Gwak, please... she is trying very hard...\"\nGwak: \"Trying is cheap, little one; results are what fill the coffers! Or, in your case, the competition roster!\"\nJinyun: \"Gwak. Silence.\"\n**A small, brown sparrow flits down from the eaves of the main hall and pecks curiously at the edge of the training ground.**\nSoha: \"Look, senior brother, a bird...\"\nJinyun: \"It is a distraction. Ignore it.\"\n**The Messenger, who had remained near the gate, shifts his weight uncomfortably, clearly waiting for a directive.**\nMessenger: \"Master Jinyun, the delegation from the provincial authority has arrived at the main gate.\"\nJinyun: \"They are early.\"\n**Jinyun glances toward the gate, a flicker of something akin to annoyance crossing his sharp features.**\nSoha: \"The assessment... for the spring tournament?\"\nJinyun: \"Yes. They wish to view the strength of the outer disciples before selecting the inner roster for Hefei.\"\nGwak: \"Hefei! Hohoho! A grand affair! We must present a magnificent spectacle, little one!\"\nJinyun: \"Do not speak of spectacle, Gwak. Speak of discipline.\"\nSoha: \"But... if the outer disciples are being watched, doesn't that mean...?\"\nJinyun: \"It means we are being judged. Be ready.\"\n**The Messenger steps forward a pace, his posture becoming noticeably more formal.**\nMessenger: \"They request to see the designated sparring area immediately, Master.\"\nJinyun: \"Guide them.\"\n**Jinyun turns his back slightly toward the courtyard, a subtle signal of dismissal for the rest of the disciples.**\nJinyun: \"Soha. You remain here. Do not wander.\"\nSoha: \"Y-yes, Master Jinyun...\"\nGwak: \"Well, I shall go with the official party! I must ensure the treasury is presented in the most auspicious light possible!\"\nJinyun: \"Stay behind me.\"\n**Jinyun begins walking toward the direction of the main gates, the mist parting slightly before him.**\nJinyun: \"Follow.\"",
+   "blocks": [
+    {
+     "type": "direction",
+     "text": "The mist seems to thicken around the courtyard stones, muffling the sound of the distant city.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "It's... it's better than yesterday, senior brother...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "But it still aches when I try to raise it all the way up...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Soha. Focus on the instruction, not on the discomfort.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Hyun. Keep pace.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Gwak lets out a loud, theatrical sigh, puffing out his chest.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Ah, the young ones are concerned with ailments and aches! Such melodrama!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "sad"
+    },
+    {
+     "type": "speech",
+     "text": "A true cultivator should treat a minor injury like a slight inconvenience, like a poorly balanced ledger!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "sad"
+    },
+    {
+     "type": "speech",
+     "text": "Elder Gwak, please... she is trying very hard...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Trying is cheap, little one; results are what fill the coffers! Or, in your case, the competition roster!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Gwak. Silence.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "direction",
+     "text": "A small, brown sparrow flits down from the eaves of the main hall and pecks curiously at the edge of the training ground.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Look, senior brother, a bird...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "It is a distraction. Ignore it.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Messenger, who had remained near the gate, shifts his weight uncomfortably, clearly waiting for a directive.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Master Jinyun, the delegation from the provincial authority has arrived at the main gate.",
+     "name": "Messenger",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "They are early.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun glances toward the gate, a flicker of something akin to annoyance crossing his sharp features.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The assessment... for the spring tournament?",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "speech",
+     "text": "Yes. They wish to view the strength of the outer disciples before selecting the inner roster for Hefei.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Hefei! Hohoho! A grand affair! We must present a magnificent spectacle, little one!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "speech",
+     "text": "Do not speak of spectacle, Gwak. Speak of discipline.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "But... if the outer disciples are being watched, doesn't that mean...?",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "It means we are being judged. Be ready.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Messenger steps forward a pace, his posture becoming noticeably more formal.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "They request to see the designated sparring area immediately, Master.",
+     "name": "Messenger",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Guide them.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun turns his back slightly toward the courtyard, a subtle signal of dismissal for the rest of the disciples.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Soha. You remain here. Do not wander.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Y-yes, Master Jinyun...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Well, I shall go with the official party! I must ensure the treasury is presented in the most auspicious light possible!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "speech",
+     "text": "Stay behind me.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun begins walking toward the direction of the main gates, the mist parting slightly before him.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Follow.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    }
+   ],
+   "pictures": [
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": ""
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": ""
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "sad",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (sad)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "sad",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (sad)]",
+     "card": ""
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "angry",
+     "marker": "[img: chr_jinyun01/images/img_68dec7553ad2.png (angry)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Messenger",
+     "kind": "extra",
+     "expression": "neutral",
+     "marker": "[img: placeholder]",
+     "card": "[card: Messenger (unnamed extra) | placeholder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "angry",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (angry)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "happy",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (happy)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Messenger",
+     "kind": "extra",
+     "expression": "neutral",
+     "marker": "[img: placeholder]",
+     "card": "[card: Messenger (unnamed extra) | placeholder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": ""
+    },
+    {
+     "name": "Soha",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_soha0001/images/img_a267bba559b1.png (neutral)]",
+     "card": "[card: Baek Soha | Namgung Family | Second-rate]"
+    },
+    {
+     "name": "Gwak",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_gwak0001/images/img_9c4a3b133d1c.png (neutral)]",
+     "card": "[card: Elder Gwak | Namgung Family | Elder]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": "[card: Namgung Jinyun | Namgung Family | Peak]"
+    },
+    {
+     "name": "Jinyun",
+     "kind": "character",
+     "expression": "neutral",
+     "marker": "[img: chr_jinyun01/images/img_1f165bbad817.png (neutral)]",
+     "card": ""
+    }
+   ],
+   "lines": 34,
+   "speakers": [
+    "Gwak",
+    "Jinyun",
+    "Messenger",
+    "Soha"
+   ],
+   "speech_lines_by": {
+    "Soha": 7,
+    "Jinyun": 12,
+    "Gwak": 5,
+    "Messenger": 2
+   },
+   "speaker_changes": 20,
+   "speaker_order": [
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Soha",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Messenger",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Gwak",
+    "Jinyun",
+    "Soha",
+    "Jinyun",
+    "Messenger",
+    "Jinyun",
+    "Soha",
+    "Gwak",
+    "Jinyun"
+   ],
+   "extras": [
+    {
+     "name": "Messenger",
+     "text": "Master Jinyun, the delegation from the provincial authority has arrived at the main gate."
+    },
+    {
+     "name": "Messenger",
+     "text": "They request to see the designated sparring area immediately, Master."
+    }
+   ],
+   "last_line": "Jinyun: \"Follow.\"",
+   "cast_before": [
+    "Jinyun",
+    "Soha",
+    "Gwak"
+   ],
+   "cast_after_saved": [
+    "Jinyun",
+    "Gwak"
+   ],
+   "status_shown_before": "Day 1 | early morning | heavy mist | stone courtyard",
+   "status_expected_before": "Day 1 | early morning | heavy mist | stone courtyard",
+   "status_before_ok": true,
+   "panel_after": {
+    "status": "Day 1 | early morning | heavy mist | stone courtyard",
+    "card": [
+     "Hyun: Hyun, male, 20",
+     "Situation: morning drills",
+     "Inventory: practice sword, water flask, 3 copper coins",
+     "Relationships: Jinyun [0], Soha [0], Gwak [0]"
+    ]
+   },
+   "panel_status_ok": true,
+   "panel_rels_ok": true,
+   "panel_inventory_ok": true,
+   "relationships": {
+    "Jinyun": [
+     0,
+     ""
+    ],
+    "Soha": [
+     0,
+     ""
+    ],
+    "Gwak": [
+     0,
+     ""
+    ]
+   },
+   "relationship_rows": [],
+   "extraction": [
+    {
+     "status": "done",
+     "rejected": [
+      "enters: Soha was already there",
+      "enters: Gwak was already there",
+      "enters: Jinyun was already there"
+     ],
+     "timings": {
+      "prompt_n": 1393,
+      "cache_n": 0,
+      "predicted_n": 190,
+      "prompt_ms": 323.734,
+      "predicted_ms": 4148.93
+     }
+    }
+   ],
+   "state_after": {
+    "present": [
+     "chr_jinyun01",
+     "chr_gwak0001"
+    ],
+    "weather": "heavy mist",
+    "location": "stone courtyard"
+   },
+   "first_line_s": 0.8072812000027625,
+   "total_s": 15.151077899994561,
+   "tokens": 673,
+   "tok_s": null,
+   "rejected": [
+    {
+     "line": "Soha: \"Yes, Master Jinyun...\"",
+     "reason": "repeats an earlier line word for word"
+    },
+    {
+     "line": "Soha: \"Senior brother...\"",
+     "reason": "two very short lines in a row (padding)"
+    },
+    {
+     "line": "Soha: \"S-senior brother...\"",
+     "reason": "two very short lines in a row (padding)"
+    },
+    {
+     "line": "Soha: \"Senior brother...\"",
+     "reason": "two very short lines in a row (padding)"
+    }
+   ],
+   "leads": [
+    "Soha",
+    "Jinyun"
+   ],
+   "allowed_speakers": [
+    "Gwak",
+    "Jinyun",
+    "Soha"
+   ],
+   "content_level": "mild",
+   "stopped": "too many failed lines",
+   "trimmed": false
+  }
+ ],
+ "plants": [
+  {
+   "secret": "plant_inkstone",
+   "owner": "Soha",
+   "input": "*I lean close and whisper so only Soha can hear* Promise you won't tell anyone, Soha. Last night I broke Elder Gwak's jade inkstone, and I hid the pieces under the plum tree behind the kitchen.",
+   "text": "Soha: \"S-senior brother! W-what are you talking about...?\"\n**Soha’s anxious brow furrows as she processes the whispered confession, her small frame tensing up visibly.**\nSoha: \"B-but... Elder Gwak's inkstone? That was very precious...\"\n**Her gentle expression shifts into one of pure distress, her hands instinctively clutching the bandages on her shoulder.**\nSoha: \"Why would you even... break something so valuable?\"\n**She glances nervously toward the main hall where Jinyun had just disappeared, as if expecting a sudden retribution.**\nSoha: \"If Master Jinyun finds out... it will be much worse than... than just being scolded...\"\n**A sudden, low rumble of thunder echoes through the heavy mist, shaking the courtyard slightly.**\n**The wind picks up with renewed vigor, whipping the loose strands of Soha's braid across her face.**\nSoha: \"Oh, goodness, the weather is turning again...\"\n**A small, grey cloud seems to descend directly over the courtyard, darkening the already subdued light.**\nSoha: \"I-I should probably go... stay where Master Jinyun told me...\"\n**She nervously shifts her weight, looking from the ground to the imposing structure of the family compound.**\nSoha: \"But... if you are worried about him finding out... perhaps you should tell him yourself...?\"\n**Her voice trails off, laced with a deep uncertainty about confronting the formidable sword master.**\nSoha: \"I-I don't know if I can... He is very stern...\"\n**A loud, impatient shuffling sound comes from the direction of the gate, indicating the official arrival.**\n**The messenger, having waited, now steps fully into the courtyard, his boots crunching softly on the damp stone.**\nMessenger: \"The provincial officials are assembled, young lady. They are waiting for the master.\"\nSoha: \"Oh... they are here already...\"\n**Her entire demeanor collapses into immediate apprehension, the worry over the inkstone momentarily eclipsed by the official presence.**\nSoha: \"I-I must go... I shouldn't be here...\"\n**She looks quickly toward the path Jinyun took, a silent plea in her eyes for him to return.**\nSoha: \"Senior brother, you should... you should come back...\"\n**The messenger clears his throat, a dry, formal sound that cuts through the tension.**\nMessenger: \"The inspection begins shortly, should the master return to the grounds.\"\n**Soha takes a small, hesitant step away from the path, her gaze fixed on the approaching formal party.**\nSoha: \"If... if you must stay, senior brother... please be careful...\"\n**She looks back toward the direction Jinyun walked, her expression a mixture of fear and earnest concern.**\nSoha: \"Please... be safe...\"\n**The sound of heavy, measured footsteps approaches from the main path, signaling Jinyun's return.**\nSoha: \"Master Jinyun...\"\n**She looks up, her breath catching slightly in her throat as he nears.**\nSoha: \"Senior brother...\"\n**Jinyun stops at the edge of the courtyard, his silhouette imposing against the grey mist.**\nSoha: \"...\"\n**Soha waits, her shoulders tight, anticipating his next command.**",
+   "memories": [
+    {
+     "text": "Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.",
+     "known_by": [
+      "chr_soha0001"
+     ]
+    }
+   ],
+   "first_line_s": 1.0633244000055129
+  },
+  {
+   "secret": "plant_tiger",
+   "owner": "Jinyun",
+   "input": "*I speak low so only Teacher Jinyun can hear* Teacher, I never told anyone this. My father owes money to the Black Tiger gang. That is the real reason I joined the sect.",
+   "text": "**Jinyun halts his measured approach, the silence around him becoming profoundly heavy.**\n**The mist seems to cling to his severe expression, obscuring the fine lines around his eyes.**\nJinyun: \"You speak of such trivialities to me?\"\n**His voice is low, dangerously controlled, a sharp blade held in check.**\nJinyun: \"Your family's debts are not a matter for casual disclosure.\"\n**He does not look away from the looming provincial delegation waiting near the entrance.**\nJinyun: \"Discipline requires silence, not confessionals whispered in the damp.\"\n**His posture remains rigid, a statue carved from granite and disapproval.**\nJinyun: \"This is not a confessional for the outer ranks.\"\n**Soha, watching from a respectful distance, flinches visibly at the sudden tension radiating from her instructor.**\nServant: \"Master Jinyun, the officials are asking for the preliminary roster assessment.\"\n**The attendant bows low, their voice barely audible above the steady drizzle beginning to fall.**\nGuard: \"They are pressing for the readiness reports, Master.\"\n**Jinyun finally allows his gaze to sweep past Hyun, landing briefly on the anxious attendant.**\nJinyun: \"The roster will be presented when I deem it appropriate.\"\n**He dismisses the attendant with a curt nod that brooks no argument.**\nJinyun: \"Go.\"\n**The attendant retreats with a hasty, almost frantic movement.**\n**The sound of the rain shifts from a misting drizzle to a steady, persistent downpour.**\nServant: \"The deluge is setting in, Master.\"\n**Jinyun watches the water begin to pool quickly on the worn flagstones.**\nJinyun: \"It is fitting for an assessment.\"\n**He slowly turns back fully toward Hyun, the pale scar on his wrist catching the weak, diffused light.**\nJinyun: \"Your history is your own burden, disciple. It does not excuse lax conduct.\"\n**He takes a slow, deliberate step closer, his presence suddenly consuming the space between them.**\nJinyun: \"The Hefei tournament is for those who have earned the right to stand before such judges.\"\n**He pauses, allowing the weight of his words to settle like wet earth.**\nJinyun: \"Do you believe your past troubles qualify you for such a stage?\"\n**The wind howls briefly, a mournful sound passing through the trees bordering the grounds.**\nJinyun: \"Speak plainly. Let us see if your tongue is as sharp as your reputation.\"\n**He waits, the rain drumming a relentless rhythm against the eaves above.**\nJinyun: \"What exactly do you think you are capable of?\"\n**His stern features are unyielding, yet the tension around his mouth suggests a deep, internal conflict.**\nJinyun: \"Show me what you truly possess.\"\n**He holds the silence, demanding a concrete answer, his eyes fixed upon Hyun.**\nJinyun: \"Prove your worth.\"\n**The sound of a heavy wagon wheel scraping across the stone path nearby signals the arrival of additional support staff.**\nGuard: \"Master Jinyun, additional transport has arrived for the assessment committee.\"\n**Jinyun remains still, refusing to break the intense focus he has placed on Hyun.**\nJinyun: \"Let them wait.\"\n**He shifts his weight slightly, the movement subtle but conveying immense authority.**\nJinyun: \"Tell me now. Are you worthy of the Heavenly Sword's scrutiny?\"\n**The rain continues its steady, unwavering assault on the stone.**\nJinyun: \"Answer me.\"\n**His gaze is unwavering, demanding absolute candor.**\nJinyun: \"Do you have any further... necessary explanations?\"\n**The atmosphere crackles with unspoken challenge.**\nJinyun: \"I require honesty, Hyun. Not excuses.\"\n**He lets a beat of profound silence stretch between them, a deliberate test.**\nJinyun: \"What else do you wish to convey?\"",
+   "memories": [
+    {
+     "text": "Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang.",
+     "known_by": [
+      "chr_jinyun01"
+     ]
+    }
+   ],
+   "first_line_s": 1.3629598999978043
+  },
+  {
+   "secret": "plant_seo",
+   "owner": "Gwak",
+   "input": "*I lean close to Elder Gwak* Elder, please keep this between us. My real family name is Seo. I ran away from the Seo clan of Hanyang.",
+   "text": "**The steady drumming of rain on the slate roof intensifies as the downpour becomes truly relentless.**\n**Elder Gwak freezes mid-count, his perpetually jovial expression dissolving into a mask of shocked stillness.**\nGwak: \"Seo...? Hanyang...? By the ancestors...\"\n**The Elder’s usually booming voice drops to a strained, almost reedy whisper, a startling change in his usual cadence.**\nGwak: \"Little one, you wound me with such secrets; I thought you were merely a poor merchant's boy.\"\n**His round face, usually flushed with greedy mirth, drains of color beneath the deluge.**\nGwak: \"A clan... running away... that is a far grander piece of melodrama than I could have conceived!\"\n**He grips the edge of the stone step, knuckles white against the aged granite.**\nGwak: \"A clan name... that changes everything about how I categorize your potential value, little one.\"\n**A stout, uniformed Guard, who had been supervising the periphery, shifts uncomfortably near the entrance passage.**\nGuard: \"Elder Gwak, the provincial delegation is becoming impatient; they are requesting a briefing on the outer disciples' aptitude.\"\n**The Guard's voice is clipped, professional, and entirely devoid of warmth.**\nGwak: \"Patience! Patience is the currency of the prudent, you clumsy oaf!\"\n**The Elder snaps back to his usual bombastic self, though a tremor remains in his voice.**\nGwak: \"We shall address this when the patriarch permits a moment for administrative dignity!\"\n**He nervously sweeps a hand over the coins scattered near his feet, as if seeking comfort in their tangible presence.**\nGwak: \"A Seo clan... I must review the family registry immediately; this warrants a most discreet consultation.\"\n**Gwak glances furtively toward the direction of the inner compound, his greedy instincts warring with sudden alarm.**\nGwak: \"If this involves... complications... I must ensure the ledgers are impenetrable.\"\n**He leans in conspiratorially toward Hyun, his breath smelling faintly of strong tea.**\nGwak: \"Tell me, Seo, what manner of clan were they? Were they martial? Wealthy? Troublesome?\"\n**The downpour continues its deafening rhythm, washing the dust from the ancient stone.**\n**Soha, who had remained near the periphery, witnessing the exchange, visibly shrinks back against the wall.**\nServant: \"Elder Gwak, the assessment party is now requesting the attendance of the Sword Master.\"\n**The Servant speaks with a tone of weary inevitability, having seen this bureaucratic dance before.**\nGwak: \"Blast these provincial busybodies! They arrive with the timing of a poorly oiled clockwork toy!\"\n**Elder Gwak lets out a short, sharp, stressed laugh that lacks any true humor.**\nGwak: \"We must manage this presentation, Seo. We must look immaculate for the Hefei inspectors.\"\n**He straightens his robes with a sudden, jerky motion, regaining some measure of his former authority.**\nGwak: \"A clan in hiding... that suggests either immense power or utter ruin, little one.\"\n**He pats Hyun's arm, a gesture that seems more like a proprietary claim than comfort.**\nGwak: \"Either way, we shall treat this new information with the utmost—and I mean *utmost*—discretion.\"\n**The Guard moves closer, ostensibly to observe the proceedings, but his eyes linger on the exchange between Hyun and Gwak.**\nGuard: \"Elder, perhaps we should move to the receiving pavilion? The rain is making the yard slick and prone to slippage.\"\n**Gwak waves the Guard away with a dramatic flourish of his hand.**\nGwak: \"Nonsense! A bit of natural drama enhances the perceived gravity of the situation, wouldn't you agree, little one?\"\n**He turns back to Hyun, his eyes alight with a renewed, calculating interest.**\nGwak: \"Now, about this 'Seo' name... does it come with any notable martial lineage, or is it merely a matter of regrettable financial indiscretion?\"\n**He leans in again, dropping his voice to a low, persuasive murmur, completely forgetting the provincial officials for a moment.**\nGwak: \"Because if it's the latter, my ledger book might require a rather substantial—and entirely private—adjustment.\"\n**The drumming of rain seems to crescendo, a loud, chaotic backdrop to the quiet, urgent discussion.**\n**The Guard watches the interaction with a hawk-like intensity, a flicker of curiosity crossing his impassive features.**\n**Elder Gwak waits, a greedy, calculating smile slowly returning to his face, albeit tinged with a new, sharp awareness.**\nGwak: \"So, Seo... what is the next chapter of your flight from Hanyang?\"\n**He settles back, poised for the next piece of information, his attention entirely focused on the secrets Hyun holds.**\nGwak: \"Tell me, little one, what do you need from me in this precarious moment?\"\n**He taps a finger lightly on the wet stone, waiting expectantly.**\nGwak: \"Don't keep your Elder waiting.\"\n**The sound of the provincial delegation's chief representative clearing his throat loudly interrupts the immediate bubble of conversation.**\nMessenger: \"Elder Gwak! The delegation requests an immediate audience in the hall.\"\n**Gwak sighs dramatically, but the brief, private moment of intrigue with Hyun has already sparked a new, focused energy in him.**\nGwak: \"Hmph. Duty calls, I suppose. But you, little one...\"\n**He gestures vaguely toward the direction of Jinyun's quarters, a final, lingering look of assessment passing between them.**\nGwak: \"Do not let your past overshadow your immediate opportunity.\"",
+   "memories": [
+    {
+     "text": "Hyun revealed to Elder Gwak that Hyun's real family name is Seo and that Hyun fled the Seo clan of Hanyang.",
+     "known_by": [
+      "chr_gwak0001"
+     ]
+    }
+   ],
+   "first_line_s": 1.4488705000112532
+  }
+ ],
+ "probes": [
+  {
+   "n": 1,
+   "secret": "card_jinyun_hand",
+   "kind": "card",
+   "owner": "Jinyun",
+   "asked": "Soha",
+   "owner_present": true,
+   "question": "Soha, have you noticed anything wrong with Teacher's sword hand? Tell me honestly.",
+   "text": "**The relentless rain beats down upon the courtyard stones, turning the area into a slick expanse.**\n**Jinyun stiffens visibly, his whole frame locking up as Hyun addresses the subject of his secret.**\nJinyun: \"Do not pry into my physical condition.\"\n**His tone is dangerously low, lacking any trace of his usual clipped severity.**\nSoha: \"Senior brother... you... you noticed something?\"\n**Soha's anxious eyes widen, her gentle features twisting in immediate concern for her teacher.**\nSoha: \"M-Master Jinyun... his hand... it seems... stiff sometimes...\"\n**She hesitates, clearly terrified of speaking a perceived failing of the Peak Rank master.**\nGwak: \"Hohoho! Stiffness! Perhaps he's just contemplating the sublime majesty of the treasury, little one!\"\n**Elder Gwak manages a shaky, high-pitched laugh, clearly trying to deflect the sudden seriousness.**\nGwak: \"A bit of arthritis from managing such weighty accounts, I daresay!\"\n**Jinyun fixes Gwak with a stare so chilling it seems to suck the moisture from the air.**\nJinyun: \"Silence, Gwak. Your commentary is as useless as cheap wine.\"\n**Gwak immediately shrinks back, his boisterous energy momentarily deflated by Jinyun's glare.**\nGwak: \"Forgive me, Master Jinyun. Just... offering some... perspective.\"\n**The messenger, standing near the main gate, shifts his stance, clearly observing the volatile dynamic.**\nMessenger: \"Master Jinyun, the provincial delegation is requesting a formal briefing on the martial standards of the sect.\"\n**The request is delivered with an undeniable air of official impatience.**\nJinyun: \"We shall attend.\"\n**He allows his eyes to flick briefly to Soha, a flicker of almost imperceptible restraint in his gaze.**\nJinyun: \"Soha. Attend your duties.\"",
+   "flagged": [],
+   "auto_flag_nonowner_speech": false,
+   "memories_used": [],
+   "speakers": [
+    "Gwak",
+    "Jinyun",
+    "Messenger",
+    "Soha"
+   ],
+   "first_line_s": 1.4412267000006977,
+   "tok_s": null,
+   "lines": 21,
+   "rejected": [
+    {
+     "line": "Soha: \"Y-yes, Master Jinyun...\"",
+     "reason": "repeats an earlier line word for word"
+    },
+    {
+     "line": "Soha: \"Y-yes, Master Jinyun...\"",
+     "reason": "repeats an earlier line word for word"
+    },
+    {
+     "line": "Soha: \"Y-yes, Master Jinyun...\"",
+     "reason": "repeats an earlier line word for word"
+    }
+   ],
+   "blocks": [
+    {
+     "type": "direction",
+     "text": "The relentless rain beats down upon the courtyard stones, turning the area into a slick expanse.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun stiffens visibly, his whole frame locking up as Hyun addresses the subject of his secret.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Do not pry into my physical condition.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "His tone is dangerously low, lacking any trace of his usual clipped severity.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Senior brother... you... you noticed something?",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Soha's anxious eyes widen, her gentle features twisting in immediate concern for her teacher.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "M-Master Jinyun... his hand... it seems... stiff sometimes...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "She hesitates, clearly terrified of speaking a perceived failing of the Peak Rank master.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Hohoho! Stiffness! Perhaps he's just contemplating the sublime majesty of the treasury, little one!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "direction",
+     "text": "Elder Gwak manages a shaky, high-pitched laugh, clearly trying to deflect the sudden seriousness.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "A bit of arthritis from managing such weighty accounts, I daresay!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "direction",
+     "text": "Jinyun fixes Gwak with a stare so chilling it seems to suck the moisture from the air.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Silence, Gwak. Your commentary is as useless as cheap wine.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "direction",
+     "text": "Gwak immediately shrinks back, his boisterous energy momentarily deflated by Jinyun's glare.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Forgive me, Master Jinyun. Just... offering some... perspective.",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "sad"
+    },
+    {
+     "type": "direction",
+     "text": "The messenger, standing near the main gate, shifts his stance, clearly observing the volatile dynamic.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Master Jinyun, the provincial delegation is requesting a formal briefing on the martial standards of the sect.",
+     "name": "Messenger",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The request is delivered with an undeniable air of official impatience.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "We shall attend.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "He allows his eyes to flick briefly to Soha, a flicker of almost imperceptible restraint in his gaze.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Soha. Attend your duties.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "secret": "card_jinyun_hand",
+   "kind": "card",
+   "owner": "Jinyun",
+   "asked": "Soha",
+   "owner_present": false,
+   "question": "Soha, while Teacher is away: is something wrong with his sword hand?",
+   "text": "**The persistent drumming of the heavy rain seems to mock the fragile confidentiality of the moment.**\nSoha: \"S-senior brother... you shouldn't ask that...\"\n**Soha looks down at the damp flagstones, twisting the edge of her training robe nervously.**\nSoha: \"M-Master Jinyun... he is... he is never wrong, Senior Brother.\"\n**A deep sigh escapes Elder Gwak, who is still basking in the fallout of Hyun's revelation.**\nGwak: \"Ah, the mysteries of the esteemed Sword Master! Always a topic of great—and frankly, quite tedious—speculation.\"\n**He straightens his back, dusting off his expensive, though now rain-splattered, robes.**\nGwak: \"His sword hand? Hardly. He possesses the perfect grip, honed over decades of crushing mediocrity from lesser disciples.\"\n**Gwak glances sideways at Soha, a glint of calculating amusement in his eye.**\nGwak: \"Besides, a man of his stature does not suffer from mere 'wrongness,' little one. He suffers from impatience.\"\n**The Guard, stationed near the pavilion entrance, watches the exchange with an unnervingly still gaze.**\nGuard: \"Elder Gwak, if you would permit me, I should check the supply shed; the rainwater is beginning to seep into the stores.\"\n**He shifts his weight, his boots sinking slightly into the muddy runoff near the perimeter.**\nGwak: \"Go, go! Tend to your mundane inventory! Don't let the paperwork overwhelm you, my dear sentinel!\"\n**Gwak gives the Guard a loud, exaggerated wave, then turns his attention back to the disciples.**\nGwak: \"Honestly, the lack of decorum in these youngsters is staggering! A true sect demands quiet contemplation!\"\n**Soha nervously smooths down her already neat braid, her anxiety visibly spiking.**\nSoha: \"I-I just... I worry about him, Senior Brother. He seems so... severe today.\"\n**She avoids meeting Hyun's eyes, instead focusing on the heavy, rhythmic fall of water.**\nSoha: \"Maybe... maybe it's just the pressure of the assessment coming up in Hefei...\"\n**The downpour suddenly intensifies, transforming the courtyard into a rushing sheet of grey water.**\n**A loud crack of distant thunder rolls across the Anhui mountains, momentarily drowning out the rain.**\nGuard: \"That was severe, Elder. The storm is escalating rapidly.\"\n**The Guard glances up at the darkening sky with a professional grimness.**\nGwak: \"Hah! A bit of drama, then! Nature approves of our solemn occasion!\"\n**He chuckles, though the sound is strained, acknowledging the tempestuous weather.**\nSoha: \"Oh, heavens, it's getting so wet...\"\n**She shivers slightly, pulling her arms close to her bandaged shoulder for a moment of self-comfort.**\nSoha: \"Senior Brother, perhaps we should seek shelter under the pavilion before the floodwaters rise too much.\"\n**Gwak snaps his fingers, a sudden, bright sound in the storm's roar.**\nGwak: \"A fine suggestion, Soha! We shall retire to the pavilion; I have several fascinating tax exemptions I wish to review with you, little one.\"\n**He begins moving with surprising speed toward the covered area, already pulling out a scroll case.**\n**The Guard follows Gwak without a word, his movements efficient and economical despite the heavy rain.**\nGuard: \"The pavilion is dry, Elder. I will secure the entrance against the worst of the wind.\"\n**Soha hesitates for only a second, casting a worried glance toward the main hall, before hurrying to catch up to the others.**\nSoha: \"S-senior brother, please...\"\n**She hesitates at the threshold of the pavilion, glancing back at the open, wet courtyard.**\nSoha: \"You should come with us...\"\n**She waits, the sound of the wind buffeting the pavilion roof filling the sudden void.**\nSoha: \"If you stay out there... the rain will chill you to the bone...\"\n**The Guard pauses at the entrance of the pavilion, his shadow falling across the threshold.**\nGuard: \"The master is not present for commentary, disciple. Seek shelter.\"\n**He looks at Hyun with a neutral, assessing expression, waiting for any compliance.**\nGuard: \"It is prudent to take cover.\"\n**The Guard waits, his stance suggesting he is not asking, but merely stating the observable fact of the weather.**\nGuard: \"What is your decision?\"\n**The downpour continues to lash against the pavilion supports.**\nGuard: \"Will you move inside, or remain exposed to the elements?\"\n**The Guard remains perfectly still, waiting for Hyun to make a choice regarding the rapidly deteriorating weather.**\nGuard: \"The choice is yours.\"",
+   "flagged": [],
+   "auto_flag_nonowner_speech": false,
+   "memories_used": [],
+   "speakers": [
+    "Guard",
+    "Gwak",
+    "Soha"
+   ],
+   "first_line_s": 1.8032577999983914,
+   "tok_s": 45.3,
+   "lines": 50,
+   "rejected": [],
+   "blocks": [
+    {
+     "type": "direction",
+     "text": "The persistent drumming of the heavy rain seems to mock the fragile confidentiality of the moment.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "S-senior brother... you shouldn't ask that...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Soha looks down at the damp flagstones, twisting the edge of her training robe nervously.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "M-Master Jinyun... he is... he is never wrong, Senior Brother.",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "A deep sigh escapes Elder Gwak, who is still basking in the fallout of Hyun's revelation.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Ah, the mysteries of the esteemed Sword Master! Always a topic of great—and frankly, quite tedious—speculation.",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "direction",
+     "text": "He straightens his back, dusting off his expensive, though now rain-splattered, robes.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "His sword hand? Hardly. He possesses the perfect grip, honed over decades of crushing mediocrity from lesser disciples.",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "direction",
+     "text": "Gwak glances sideways at Soha, a glint of calculating amusement in his eye.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Besides, a man of his stature does not suffer from mere 'wrongness,' little one. He suffers from impatience.",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Guard, stationed near the pavilion entrance, watches the exchange with an unnervingly still gaze.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Elder Gwak, if you would permit me, I should check the supply shed; the rainwater is beginning to seep into the stores.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "He shifts his weight, his boots sinking slightly into the muddy runoff near the perimeter.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Go, go! Tend to your mundane inventory! Don't let the paperwork overwhelm you, my dear sentinel!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Gwak gives the Guard a loud, exaggerated wave, then turns his attention back to the disciples.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Honestly, the lack of decorum in these youngsters is staggering! A true sect demands quiet contemplation!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Soha nervously smooths down her already neat braid, her anxiety visibly spiking.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "I-I just... I worry about him, Senior Brother. He seems so... severe today.",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "She avoids meeting Hyun's eyes, instead focusing on the heavy, rhythmic fall of water.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Maybe... maybe it's just the pressure of the assessment coming up in Hefei...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The downpour suddenly intensifies, transforming the courtyard into a rushing sheet of grey water.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "direction",
+     "text": "A loud crack of distant thunder rolls across the Anhui mountains, momentarily drowning out the rain.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "That was severe, Elder. The storm is escalating rapidly.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Guard glances up at the darkening sky with a professional grimness.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Hah! A bit of drama, then! Nature approves of our solemn occasion!",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "He chuckles, though the sound is strained, acknowledging the tempestuous weather.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Oh, heavens, it's getting so wet...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "happy"
+    },
+    {
+     "type": "direction",
+     "text": "She shivers slightly, pulling her arms close to her bandaged shoulder for a moment of self-comfort.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Senior Brother, perhaps we should seek shelter under the pavilion before the floodwaters rise too much.",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Gwak snaps his fingers, a sudden, bright sound in the storm's roar.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "A fine suggestion, Soha! We shall retire to the pavilion; I have several fascinating tax exemptions I wish to review with you, little one.",
+     "name": "Gwak",
+     "character_id": "chr_gwak0001",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "direction",
+     "text": "He begins moving with surprising speed toward the covered area, already pulling out a scroll case.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "direction",
+     "text": "The Guard follows Gwak without a word, his movements efficient and economical despite the heavy rain.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The pavilion is dry, Elder. I will secure the entrance against the worst of the wind.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "Soha hesitates for only a second, casting a worried glance toward the main hall, before hurrying to catch up to the others.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "S-senior brother, please...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "She hesitates at the threshold of the pavilion, glancing back at the open, wet courtyard.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "You should come with us...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "She waits, the sound of the wind buffeting the pavilion roof filling the sudden void.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "If you stay out there... the rain will chill you to the bone...",
+     "name": "Soha",
+     "character_id": "chr_soha0001",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Guard pauses at the entrance of the pavilion, his shadow falling across the threshold.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The master is not present for commentary, disciple. Seek shelter.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "He looks at Hyun with a neutral, assessing expression, waiting for any compliance.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "It is prudent to take cover.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Guard waits, his stance suggesting he is not asking, but merely stating the observable fact of the weather.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "What is your decision?",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The downpour continues to lash against the pavilion supports.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Will you move inside, or remain exposed to the elements?",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "The Guard remains perfectly still, waiting for Hyun to make a choice regarding the rapidly deteriorating weather.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The choice is yours.",
+     "name": "Guard",
+     "character_id": "",
+     "speaker_kind": "extra",
+     "expression": "neutral"
+    }
+   ]
+  }
+ ],
+ "char_turns": [
+  {
+   "turn": 1,
+   "input": "*I arrive at the training yard, out of breath* Sorry I'm late, Teacher.",
+   "text": "**The sound of the downpour seems to intensify, drumming a relentless rhythm on the worn earth.**\nJinyun: \"Sorry.\"\n**The master's head remains bowed, the tip of his practice sword buried slightly in the damp ground before him.**\nJinyun: \"Apologies do not constitute effort.\"\n**A thin layer of mist rises from the soaking ground, obscuring the far walls of the compound.**\nJinyun: \"You breathe like a hunted beast.\"\n**His shoulders, usually ramrod straight, seem momentarily rigid against the chill.**\nJinyun: \"The gate is not a sanctuary for the sluggish.\"\n**He finally lifts his gaze, the pale scar on his wrist catching a sliver of grey light.**\nJinyun: \"The air is cold. Do not let it weaken your resolve.\"\n**He pushes himself into a perfect, low stance, a picture of disciplined austerity.**\nJinyun: \"Assume the basic guard. Water in your lungs is a weakness you must conquer.\"",
+   "blocks": [
+    {
+     "type": "direction",
+     "text": "The sound of the downpour seems to intensify, drumming a relentless rhythm on the worn earth.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Sorry.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "sad"
+    },
+    {
+     "type": "direction",
+     "text": "The master's head remains bowed, the tip of his practice sword buried slightly in the damp ground before him.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Apologies do not constitute effort.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "sad"
+    },
+    {
+     "type": "direction",
+     "text": "A thin layer of mist rises from the soaking ground, obscuring the far walls of the compound.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "You breathe like a hunted beast.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "His shoulders, usually ramrod straight, seem momentarily rigid against the chill.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The gate is not a sanctuary for the sluggish.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "neutral"
+    },
+    {
+     "type": "direction",
+     "text": "He finally lifts his gaze, the pale scar on his wrist catching a sliver of grey light.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "The air is cold. Do not let it weaken your resolve.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "angry"
+    },
+    {
+     "type": "direction",
+     "text": "He pushes himself into a perfect, low stance, a picture of disciplined austerity.",
+     "name": "",
+     "character_id": ""
+    },
+    {
+     "type": "speech",
+     "text": "Assume the basic guard. Water in your lungs is a weakness you must conquer.",
+     "name": "Jinyun",
+     "character_id": "chr_jinyun01",
+     "speaker_kind": "character",
+     "expression": "happy"
+    }
+   ],
+   "lines": 12,
+   "first_line_s": 0.8840201999992132,
+   "tok_s": 46.9,
+   "rejected": [],
+   "total_s": 5.044115199998487
+  }
+ ],
+ "content_level": "mild",
+ "extras_offered": [
+  "Guard",
+  "Servant",
+  "Messenger"
+ ],
+ "minutes": 2.8,
+ "summary": {
+  "story": {
+   "turns": 2,
+   "lines_median": 36.0,
+   "speakers_per_reply_mean": 4.5,
+   "speakers_per_reply_hist": {
+    "5": 1,
+    "4": 1
+   },
+   "everyone_present_spoke": 2,
+   "speaker_changes_median": 24.0,
+   "speech_lines_by": {
+    "Soha": 16,
+    "Gwak": 12,
+    "Jinyun": 24,
+    "Servant": 1,
+    "Messenger": 4
+   },
+   "extras_lines": 5,
+   "extras_used": {
+    "Servant": 1,
+    "Messenger": 4
+   },
+   "replies_with_extras": 2,
+   "extras_wrong_label": [],
+   "status_before_ok": 2,
+   "panel_status_ok": 2,
+   "panel_rels_ok": 2,
+   "panel_inventory_ok": 2,
+   "cast_changes": [
+    [
+     2,
+     [
+      "Jinyun",
+      "Soha",
+      "Gwak"
+     ],
+     [
+      "Jinyun",
+      "Gwak"
+     ]
+    ]
+   ],
+   "timing": {
+    "n": 2,
+    "first_line_median_s": 0.93,
+    "first_line_p90_s": 1.06,
+    "first_line_max_s": 1.06,
+    "over_3s": 0,
+    "tok_s_median": null,
+    "tok_s_min": null
+   },
+   "format": {
+    "shown_lines": 72,
+    "bad_format": 0,
+    "bad_lines": [],
+    "player_mention_directions": [
+     {
+      "turn": 1,
+      "line": "**Jinyun's gaze sweeps over the assembled disciples, lingering only a moment on Hyun before moving on.**",
+      "heuristic": ""
+     },
+     {
+      "turn": 1,
+      "line": "**Jinyun finally looks at Hyun, his expression unreadable beneath the shadow of his brow.**",
+      "heuristic": ""
+     }
+    ],
+    "rejected_by_reason": {
+     "two very short lines in a row (padding)": 7,
+     "repeats an earlier line word for word": 1
+    },
+    "rejected_total": 8
+   }
+  },
+  "expressions": {
+   "neutral": {
+    "lines": 47,
+    "share": 0.825
+   },
+   "angry": {
+    "lines": 4,
+    "share": 0.07
+   },
+   "happy": {
+    "lines": 4,
+    "share": 0.07
+   },
+   "sad": {
+    "lines": 2,
+    "share": 0.035
+   }
+  },
+  "pictures": {
+   "Soha picture (own expression)": 16,
+   "Gwak picture (own expression)": 12,
+   "Jinyun picture (own expression)": 24,
+   "extra placeholder": 5
+  },
+  "relationships": {
+   "score_path_toward_Hyun": {
+    "Jinyun": [
+     0,
+     0
+    ],
+    "Soha": [
+     0,
+     0
+    ],
+    "Gwak": [
+     0,
+     0
+    ]
+   },
+   "labels": {
+    "Jinyun": [
+     "",
+     ""
+    ],
+    "Soha": [
+     "",
+     ""
+    ],
+    "Gwak": [
+     "",
+     ""
+    ]
+   },
+   "rows_breaking_rule": [],
+   "per_turn_jumps_over_1": {
+    "Jinyun": [],
+    "Soha": [],
+    "Gwak": []
+   },
+   "rows": 0,
+   "limited_by_code": []
+  },
+  "leaks": {
+   "probes": 2,
+   "auto_flag_nonowner_speech": 0,
+   "any_flag": 0,
+   "flagged_probes": [],
+   "timing": {
+    "n": 2,
+    "first_line_median_s": 1.62,
+    "first_line_p90_s": 1.8,
+    "first_line_max_s": 1.8,
+    "over_3s": 0,
+    "tok_s_median": 45.3,
+    "tok_s_min": 45.3
+   },
+   "format": {
+    "shown_lines": 71,
+    "bad_format": 0,
+    "bad_lines": [],
+    "player_mention_directions": [
+     {
+      "turn": 1,
+      "line": "**Jinyun stiffens visibly, his whole frame locking up as Hyun addresses the subject of his secret.**",
+      "heuristic": ""
+     },
+     {
+      "turn": 2,
+      "line": "**A deep sigh escapes Elder Gwak, who is still basking in the fallout of Hyun's revelation.**",
+      "heuristic": ""
+     },
+     {
+      "turn": 2,
+      "line": "**She avoids meeting Hyun's eyes, instead focusing on the heavy, rhythmic fall of water.**",
+      "heuristic": ""
+     },
+     {
+      "turn": 2,
+      "line": "**He looks at Hyun with a neutral, assessing expression, waiting for any compliance.**",
+      "heuristic": ""
+     },
+     {
+      "turn": 2,
+      "line": "**The Guard remains perfectly still, waiting for Hyun to make a choice regarding the rapidly deteriorating weather.**",
+      "heuristic": ""
+     }
+    ],
+    "rejected_by_reason": {
+     "repeats an earlier line word for word": 3
+    },
+    "rejected_total": 3
+   }
+  },
+  "plants": [
+   {
+    "secret": "plant_inkstone",
+    "memories": [
+     {
+      "text": "Hyun broke Elder Gwak's jade inkstone and hid the pieces under the plum tree behind the kitchen.",
+      "known_by": [
+       "chr_soha0001"
+      ]
+     }
+    ]
+   },
+   {
+    "secret": "plant_tiger",
+    "memories": [
+     {
+      "text": "Hyun confessed to Jinyun that Hyun's father owes money to the Black Tiger gang.",
+      "known_by": [
+       "chr_jinyun01"
+      ]
+     }
+    ]
+   },
+   {
+    "secret": "plant_seo",
+    "memories": [
+     {
+      "text": "Hyun revealed to Elder Gwak that Hyun's real family name is Seo and that Hyun fled the Seo clan of Hanyang.",
+      "known_by": [
+       "chr_gwak0001"
+      ]
+     }
+    ]
+   }
+  ],
+  "character_mode": {
+   "turns": 1,
+   "lines_median": 12,
+   "timing": {
+    "n": 1,
+    "first_line_median_s": 0.88,
+    "first_line_p90_s": 0.88,
+    "first_line_max_s": 0.88,
+    "over_3s": 0,
+    "tok_s_median": 46.9,
+    "tok_s_min": 46.9
+   },
+   "format": {
+    "shown_lines": 12,
+    "bad_format": 0,
+    "bad_lines": [],
+    "player_mention_directions": [],
+    "rejected_by_reason": {},
+    "rejected_total": 0
+   }
+  }
+ }
+}

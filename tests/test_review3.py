@@ -282,11 +282,11 @@ class TestSessionFixes(unittest.TestCase):
         run(s.turn("Hi again. (make it rain)"))
         u = [m for m in store.path(s.chat_id) if m["raw_text"] == "Hi again. (make it rain)"][0]["id"]
         self.assertEqual(s.side_notes, ["make it rain"])
-        s.delete_from(u)
+        s.delete_from(u, confirmed=True)
         self.assertEqual(s.side_notes, [])
         run(s.turn("Hi. (this time, make it snow)"))
         u2 = store.path(s.chat_id)[-2]["id"]
-        s.delete_from(u2)
+        s.delete_from(u2, confirmed=True)
         s._refresh()
         self.assertEqual(s.once_notes, [])
 

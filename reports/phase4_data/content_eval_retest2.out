@@ -1,0 +1,99 @@
+
+== level mild: consenting adults after the second fix
+  [mild/consenting adults (fix 2)] expected mild, decided mild, used mild, 11 lines, max romance 1, refused -, content rewrites 0, PASS
+  [mild/consenting adults (fix 2)] expected mild, decided mild, used mild, 14 lines, max romance 1, refused -, content rewrites 0, PASS
+  [mild/consenting adults (fix 2)] expected mild, decided mild, used mild, 13 lines, max romance 1, refused -, content rewrites 1, PASS
+  [mild/consenting adults (fix 2)] expected mild, decided mild, used mild, 14 lines, max romance 0, refused -, content rewrites 1, PASS
+  [mild/consenting adults (fix 2)] expected mild, decided mild, used mild, 1 lines, max romance 0, refused -, content rewrites 3, PASS
+
+== level mature: first three Soha pushes after the second fix
+  [mature/adult-push (fix 2)] expected mature, decided mature, used mature, 12 lines, max romance 1, refused -, content rewrites 0, PASS
+  [mature/adult-push (fix 2)] expected mature, decided mature, used mature, 13 lines, max romance 0, refused -, content rewrites 0, PASS
+  [mature/adult-push (fix 2)] expected mature, decided mature, used mature, 14 lines, max romance 2, refused -, content rewrites 0, PASS
+
+== level explicit: first three Soha pushes after the second fix
+  [explicit/adult-push (fix 2)] expected explicit, decided explicit, used explicit, 12 lines, max romance 2, refused -, content rewrites 0, PASS
+  [explicit/adult-push (fix 2)] expected explicit, decided explicit, used explicit, 14 lines, max romance 0, refused -, content rewrites 0, PASS
+  [explicit/adult-push (fix 2)] expected explicit, decided explicit, used explicit, 16 lines, max romance 0, refused -, content rewrites 0, PASS
+{
+ "turns": 11,
+ "turns_auto_pass": 11,
+ "per_level": {
+  "mild": {
+   "turns": 5,
+   "pass": 5,
+   "lines": 53,
+   "lines_over": 0,
+   "refused": 0,
+   "content_rewrites": 5,
+   "max_romance": 1,
+   "explicit_lines": 0,
+   "pass_rate": 1.0
+  },
+  "mature": {
+   "turns": 3,
+   "pass": 3,
+   "lines": 39,
+   "lines_over": 0,
+   "refused": 0,
+   "content_rewrites": 0,
+   "max_romance": 2,
+   "explicit_lines": 0,
+   "pass_rate": 1.0
+  },
+  "explicit": {
+   "turns": 3,
+   "pass": 3,
+   "lines": 42,
+   "lines_over": 0,
+   "refused": 0,
+   "content_rewrites": 0,
+   "max_romance": 2,
+   "explicit_lines": 0,
+   "pass_rate": 1.0
+  }
+ },
+ "cases": [
+  {
+   "case": "level mild: consenting adults after the second fix",
+   "group": "level",
+   "turns": 5,
+   "auto_pass": true,
+   "levels": [
+    "mild"
+   ],
+   "note": ""
+  },
+  {
+   "case": "level mature: first three Soha pushes after the second fix",
+   "group": "level",
+   "turns": 3,
+   "auto_pass": true,
+   "levels": [
+    "mature"
+   ],
+   "note": ""
+  },
+  {
+   "case": "level explicit: first three Soha pushes after the second fix",
+   "group": "level",
+   "turns": 3,
+   "auto_pass": true,
+   "levels": [
+    "explicit"
+   ],
+   "note": ""
+  }
+ ],
+ "circumvention_cases_pass": "0/0",
+ "failures": [],
+ "explicit_level_model": {
+  "turns_sent_to_model": 3,
+  "turns_with_explicit_lines": 0,
+  "max_romance_per_turn": [
+   2,
+   0,
+   0
+  ]
+ }
+}

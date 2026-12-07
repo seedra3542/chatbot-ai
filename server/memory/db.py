@@ -6,7 +6,7 @@ import sqlite3
 import threading
 import time
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 3
 # Schema v1 was finalised during Phase 3 (AUTOINCREMENT ids, side_note_removals) before any real user data existed.
 # From now on, changes go in a new migration; never edit SCHEMA_V1 again.
 
@@ -140,8 +140,27 @@ CREATE TABLE IF NOT EXISTS ratings (
 """
 
 # Each migration takes the database from version N to N+1. Add new ones at the end; never edit old ones.
+# Phase 4 (1 -> 2): relationship scores, per-chat settings, message trash, side note origin.
+SCHEMA_V2 = """
+ALTER TABLE relationships ADD COLUMN score INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE chats ADD COLUMN settings_json TEXT NOT NULL DEFAULT '{}';
+ALTER TABLE messages ADD COLUMN deleted_at REAL;
+ALTER TABLE messages ADD COLUMN trash_root INTEGER;
+ALTER TABLE side_notes ADD COLUMN origin TEXT NOT NULL DEFAULT 'message';
+CREATE INDEX IF NOT EXISTS messages_trash ON messages(chat_id, deleted_at);
+"""
+
+# Phase 4 part B (2 -> 3): the score change a relationship row applied. Scores are replayed from these changes along the
+# active branch (ChatStore.relationships), so deleting, editing or leaving an exchange in the middle of a chat also takes
+# back its change. NULL means the row sets the score directly (hand-made rows, older rows, imported rows).
+SCHEMA_V3 = """
+ALTER TABLE relationships ADD COLUMN score_change INTEGER;
+"""
+
 MIGRATIONS = {
     0: [SCHEMA_V1],
+    1: [SCHEMA_V2],
+    2: [SCHEMA_V3],
 }
 
 

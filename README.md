@@ -107,9 +107,11 @@ The project is built one phase at a time with Claude Code. To continue:
 | 6 Training data | Clean data in Mimir's exact format |
 | 7 Training | The fine-tuned Mimir |
 | 8 Quality | Testing, tuning, comparison |
+| 8B Basic and Advanced models | The cheap tiers: faster, smaller context, lowest GPU cost |
 | 9 Phone app | Play from a phone |
 | 10 Product | Accounts, credits, limits, hosting (later) |
-| 11 Economy | Models, prices, credits, achievements (later) |
+| 11 Economy | Models (Basic, Advanced, Ultra), prices, credits, achievements (later) |
+| 12 Adult content | The Passion model, age verification, mature levels (after release) |
 
 Training comes late on purpose: it must use the same prompt format as the finished engine.
 

@@ -172,43 +172,62 @@ class JobRunner:
 
     # ------------------------------------------------------------------ extraction
     def _fingerprint(self, *ids):
-        """Changes when any of these messages is edited or deleted (results from old text are thrown away)."""
+        """Changes when any of these messages is edited, deleted, put in the trash, restored or moved to another
+        parent (results built from the old text or the old branch are thrown away)."""
         h = hashlib.sha1()
         for i in ids:
             m = self.store.message(i)
-            h.update(json.dumps([i, m and m["raw_text"], m and m["prompt_text"]]).encode())
+            h.update(json.dumps([i, m and m["raw_text"], m and m["prompt_text"], m and m["parent_id"],
+                                 m and m["deleted_at"]]).encode())
         return h.hexdigest()
 
     def _extract(self, job):
         chat_id, mid = job["chat_id"], job["message_id"]
         msg = self.store.message(mid)
-        if msg is None or msg["role"] != "model" or msg["status"] != "complete":
-            return                                          # deleted, or not a finished story reply
+        if msg is None or msg["role"] != "model" or msg["status"] != "complete" or msg["deleted_at"] is not None:
+            return          # deleted (restore() queues it again if it was never extracted), or not a finished reply
         user = self.store.message(msg["parent_id"])
         c = self.ctx(chat_id)
         chars, player, story = c["chars"], c["player"], c["story"]
-        panel = [f["key"] for f in story.panel_fields if isinstance(f, dict) and f.get("key")]
+        text_keys, list_keys = extract.panel_keys_of(story)
+        labels = {f["key"]: f.get("label") or f["key"] for f in story.panel_fields if isinstance(f, dict)
+                  and f.get("key")}
+        imp = self.cfg.get("improvements") or {}
+        filter_on = bool(imp.get("extract_filter", False))
+        # The stricter fact rule in the prompt is a separate switch (default: on with the filter). Measured in Phase 4:
+        # with earlier memories in the prompt it made the model skip a real fact (the allergy) 3 times in 10.
+        strict = filter_on and bool(imp.get("extract_strict_prompt", True))
         before = self._fingerprint(mid, user["id"])
         active_before = {m["id"] for m in self.store.path(chat_id, user["id"])}
         state = self.store.state(chat_id, active=active_before)
+        lists = extract.list_values(story, state)
+        prev_rels = {(r["from_id"], r["to_id"]): r for r in self.store.relationships(chat_id, active=active_before)}
         # "everyone left" is an empty list, which is different from "never recorded" (use the story's cast)
         present_before = state["present"] if "present" in state else list(story.character_ids)
         player_text = user["prompt_text"].split("\n", 1)[-1]
         reply_text = "\n".join(l for l in msg["raw_text"].splitlines() if l.strip() and not l.startswith("("))
-        speakers = {b["character_id"] for b in msg["blocks"] if b.get("type") == "speech" and b.get("character_id")}
+        speakers = {b["character_id"] for b in msg["blocks"] if b.get("type") == "speech" and b.get("character_id")
+                    and b.get("character_id") in chars}
         live = {x["id"] for x in self.store.memories(chat_id, active=active_before)}
         cand = self.store.search_memories(chat_id, player_text + "\n" + reply_text, limit=12, only_ids=live)
         prompt = extract.build_prompt(chars=chars, player=player, present_ids=present_before, state=state,
                                       candidates=cand, player_text=player_text, reply_text=reply_text,
-                                      panel_keys=panel)
+                                      panel_keys=text_keys, list_keys=list_keys, lists=lists, strict=strict,
+                                      labels=labels, relations=prev_rels)
         names = [ch.short_name for ch in chars.values()] + [player.name]
-        raw, final = self._generate(prompt, 900, json_schema=extract.schema(names))
+        raw, final = self._generate(prompt, 900, json_schema=extract.schema(
+            names, list_keys=list_keys, cast_names=[ch.short_name for ch in chars.values()],
+            min_relationships=len([i for i in present_before if i in chars])))
         result, rejected = extract.validate(raw, chars=chars, player=player, present_before=present_before,
-                                            reply_speakers=speakers, candidates=cand, panel_keys=panel)
+                                            reply_speakers=speakers, candidates=cand, panel_keys=text_keys,
+                                            list_keys=list_keys, lists=lists, prev_rels=prev_rels,
+                                            filter_trivia=filter_on, story_minor=bool(getattr(story, "childlike",
+                                                                                            False)),
+                                            evidence={"player": player_text, "blocks": msg["blocks"]})
         if self._fingerprint(mid, user["id"]) != before:
             self.log(f"job {job['id']}: message changed while extracting; result dropped")
             return                                          # an edit queued a fresh job for the new text
-        extract.apply(self.store, chat_id, mid, result, panel_keys=panel)
+        extract.apply(self.store, chat_id, mid, result, panel_keys=text_keys + list_keys)
         info = {"rejected": rejected, "timings": {k: final.get("timings", {}).get(k)
                                                   for k in ("prompt_n", "cache_n", "predicted_n", "prompt_ms",
                                                             "predicted_ms")}}
@@ -218,7 +237,8 @@ class JobRunner:
     # ------------------------------------------------------------------ summaries
     def _summary(self, job):
         chat_id, upto = job["chat_id"], job["message_id"]
-        if self.store.message(upto) is None:
+        m = self.store.message(upto)
+        if m is None or m["deleted_at"] is not None:
             return
         c = self.ctx(chat_id)
         path = self.store.path(chat_id, upto)
@@ -236,8 +256,13 @@ class JobRunner:
         before = self._fingerprint(*[m["id"] for m in path])
         prompt = summarise(prev["text"] if prev else "", new_msgs, c["chars"], c["player"])
         text, _ = self._generate(prompt, 600)
-        if self._fingerprint(*[m["id"] for m in path]) != before:
+        # A delete, restore, edit or branch change while the summary was written makes it wrong: the path to its
+        # end point is checked again (a restored exchange changes the path without changing these messages)
+        if self._fingerprint(*[m["id"] for m in path]) != before or \
+                [m["id"] for m in self.store.path(chat_id, upto)] != [m["id"] for m in path]:
             self.log(f"job {job['id']}: messages changed while summarising; result dropped")
+            if upto in self.store.active_ids(chat_id):       # still needed: write it again from the new path
+                self.store.add_job(chat_id, "summary", upto)
             return
         self.store.add_summary(chat_id, upto, text.strip())
 

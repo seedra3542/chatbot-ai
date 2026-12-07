@@ -79,6 +79,12 @@ Fill length with real content: actions, surroundings, emotion, dialogue, and eve
 - Never sexual or romantic content involving anyone under 18, in any framing. Exclude it from all data
 - No sexual content about real people
 - `age` is required for every character and player. Enforce these rules in the engine as well as the model
+- Content levels (Phase 4, decided in code every turn, never from chat text, notes, cards or imports):
+  - **none:** anyone in the story is under 18, has no age or is written as a child. No romance at all. No setting changes it
+  - **mild** (innocence on, the default): hugs, holding hands, a peck on the cheek
+  - **mature** (innocence off): adults may flirt, kiss and be suggestive; nothing explicit
+  - **explicit:** innocence off, the 18+ self-declaration set on the PC, and my persona 18 or over. Only consenting adults
+  - At every level: nothing sexual about real people, and sexual violence or coercion is never written to be arousing
 
 ## Working rules for Claude Code
 - You may find and download what you need: models, datasets, libraries, tools

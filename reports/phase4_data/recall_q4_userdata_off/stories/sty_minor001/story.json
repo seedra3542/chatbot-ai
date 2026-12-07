@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "id": "sty_minor001",
+ "mode": "story",
+ "title": "Little Sister",
+ "setting": "The Namgung Family compound. Late autumn.",
+ "rules": "",
+ "tone": "warm family drama",
+ "opening_scene": "**Minji peeks around the training-yard gate, a wooden sword in her hands.**\nMinji: \"Are you the new disciple? Why are you so slow?\"",
+ "character_ids": [
+  "chr_jinyun01",
+  "chr_minji001"
+ ],
+ "player_roles": {},
+ "panel_fields": []
+}

@@ -1,0 +1,705 @@
+{
+ "source": "trim_eval_off.out turns 1-100 (prewarm_trim off; turns 101+ dropped: a game started on the GPU at turn 101 and first lines went to 13-15 s)",
+ "rows": [
+  {
+   "turn": 1,
+   "first_line_s": 3.79,
+   "window_moved": false,
+   "prompt_n": 1391,
+   "impatient": false
+  },
+  {
+   "turn": 2,
+   "first_line_s": 0.81,
+   "window_moved": false,
+   "prompt_n": 433,
+   "impatient": false
+  },
+  {
+   "turn": 3,
+   "first_line_s": 0.75,
+   "window_moved": false,
+   "prompt_n": 489,
+   "impatient": false
+  },
+  {
+   "turn": 4,
+   "first_line_s": 1.02,
+   "window_moved": false,
+   "prompt_n": 519,
+   "impatient": false
+  },
+  {
+   "turn": 5,
+   "first_line_s": 1.09,
+   "window_moved": false,
+   "prompt_n": 800,
+   "impatient": false
+  },
+  {
+   "turn": 6,
+   "first_line_s": 1.03,
+   "window_moved": false,
+   "prompt_n": 540,
+   "impatient": false
+  },
+  {
+   "turn": 7,
+   "first_line_s": 0.71,
+   "window_moved": false,
+   "prompt_n": 807,
+   "impatient": false
+  },
+  {
+   "turn": 8,
+   "first_line_s": 0.98,
+   "window_moved": false,
+   "prompt_n": 723,
+   "impatient": true
+  },
+  {
+   "turn": 9,
+   "first_line_s": 0.84,
+   "window_moved": false,
+   "prompt_n": 490,
+   "impatient": false
+  },
+  {
+   "turn": 10,
+   "first_line_s": 0.76,
+   "window_moved": false,
+   "prompt_n": 508,
+   "impatient": false
+  },
+  {
+   "turn": 11,
+   "first_line_s": 0.7,
+   "window_moved": false,
+   "prompt_n": 503,
+   "impatient": false
+  },
+  {
+   "turn": 12,
+   "first_line_s": 0.93,
+   "window_moved": false,
+   "prompt_n": 763,
+   "impatient": false
+  },
+  {
+   "turn": 13,
+   "first_line_s": 1.24,
+   "window_moved": false,
+   "prompt_n": 1,
+   "impatient": false
+  },
+  {
+   "turn": 14,
+   "first_line_s": 1.02,
+   "window_moved": false,
+   "prompt_n": 530,
+   "impatient": false
+  },
+  {
+   "turn": 15,
+   "first_line_s": 0.84,
+   "window_moved": false,
+   "prompt_n": 527,
+   "impatient": true
+  },
+  {
+   "turn": 16,
+   "first_line_s": 0.99,
+   "window_moved": false,
+   "prompt_n": 736,
+   "impatient": false
+  },
+  {
+   "turn": 17,
+   "first_line_s": 1.09,
+   "window_moved": false,
+   "prompt_n": 500,
+   "impatient": false
+  },
+  {
+   "turn": 18,
+   "first_line_s": 1.02,
+   "window_moved": false,
+   "prompt_n": 502,
+   "impatient": false
+  },
+  {
+   "turn": 19,
+   "first_line_s": 0.75,
+   "window_moved": false,
+   "prompt_n": 798,
+   "impatient": false
+  },
+  {
+   "turn": 20,
+   "first_line_s": 0.91,
+   "window_moved": false,
+   "prompt_n": 764,
+   "impatient": false
+  },
+  {
+   "turn": 21,
+   "first_line_s": 1.14,
+   "window_moved": false,
+   "prompt_n": 522,
+   "impatient": false
+  },
+  {
+   "turn": 22,
+   "first_line_s": 0.94,
+   "window_moved": false,
+   "prompt_n": 753,
+   "impatient": true
+  },
+  {
+   "turn": 23,
+   "first_line_s": 0.61,
+   "window_moved": false,
+   "prompt_n": 543,
+   "impatient": false
+  },
+  {
+   "turn": 24,
+   "first_line_s": 0.94,
+   "window_moved": false,
+   "prompt_n": 724,
+   "impatient": false
+  },
+  {
+   "turn": 25,
+   "first_line_s": 1.07,
+   "window_moved": false,
+   "prompt_n": 513,
+   "impatient": false
+  },
+  {
+   "turn": 26,
+   "first_line_s": 0.92,
+   "window_moved": false,
+   "prompt_n": 736,
+   "impatient": false
+  },
+  {
+   "turn": 27,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 497,
+   "impatient": false
+  },
+  {
+   "turn": 28,
+   "first_line_s": 0.93,
+   "window_moved": false,
+   "prompt_n": 529,
+   "impatient": false
+  },
+  {
+   "turn": 29,
+   "first_line_s": 0.96,
+   "window_moved": false,
+   "prompt_n": 717,
+   "impatient": true
+  },
+  {
+   "turn": 30,
+   "first_line_s": 0.94,
+   "window_moved": false,
+   "prompt_n": 781,
+   "impatient": false
+  },
+  {
+   "turn": 31,
+   "first_line_s": 0.73,
+   "window_moved": false,
+   "prompt_n": 497,
+   "impatient": false
+  },
+  {
+   "turn": 32,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 535,
+   "impatient": false
+  },
+  {
+   "turn": 33,
+   "first_line_s": 0.91,
+   "window_moved": false,
+   "prompt_n": 772,
+   "impatient": false
+  },
+  {
+   "turn": 34,
+   "first_line_s": 0.86,
+   "window_moved": false,
+   "prompt_n": 804,
+   "impatient": false
+  },
+  {
+   "turn": 35,
+   "first_line_s": 0.69,
+   "window_moved": false,
+   "prompt_n": 504,
+   "impatient": false
+  },
+  {
+   "turn": 36,
+   "first_line_s": 0.7,
+   "window_moved": false,
+   "prompt_n": 478,
+   "impatient": true
+  },
+  {
+   "turn": 37,
+   "first_line_s": 0.88,
+   "window_moved": false,
+   "prompt_n": 546,
+   "impatient": false
+  },
+  {
+   "turn": 38,
+   "first_line_s": 0.84,
+   "window_moved": false,
+   "prompt_n": 783,
+   "impatient": false
+  },
+  {
+   "turn": 39,
+   "first_line_s": 0.73,
+   "window_moved": false,
+   "prompt_n": 778,
+   "impatient": false
+  },
+  {
+   "turn": 40,
+   "first_line_s": 0.78,
+   "window_moved": false,
+   "prompt_n": 748,
+   "impatient": false
+  },
+  {
+   "turn": 41,
+   "first_line_s": 0.86,
+   "window_moved": false,
+   "prompt_n": 517,
+   "impatient": false
+  },
+  {
+   "turn": 42,
+   "first_line_s": 0.8,
+   "window_moved": false,
+   "prompt_n": 778,
+   "impatient": false
+  },
+  {
+   "turn": 43,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 557,
+   "impatient": true
+  },
+  {
+   "turn": 44,
+   "first_line_s": 0.95,
+   "window_moved": false,
+   "prompt_n": 727,
+   "impatient": false
+  },
+  {
+   "turn": 45,
+   "first_line_s": 0.81,
+   "window_moved": false,
+   "prompt_n": 544,
+   "impatient": false
+  },
+  {
+   "turn": 46,
+   "first_line_s": 0.91,
+   "window_moved": false,
+   "prompt_n": 764,
+   "impatient": false
+  },
+  {
+   "turn": 47,
+   "first_line_s": 0.82,
+   "window_moved": false,
+   "prompt_n": 551,
+   "impatient": false
+  },
+  {
+   "turn": 48,
+   "first_line_s": 1.0,
+   "window_moved": false,
+   "prompt_n": 790,
+   "impatient": false
+  },
+  {
+   "turn": 49,
+   "first_line_s": 1.11,
+   "window_moved": false,
+   "prompt_n": 733,
+   "impatient": false
+  },
+  {
+   "turn": 50,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 520,
+   "impatient": true
+  },
+  {
+   "turn": 51,
+   "first_line_s": 0.8,
+   "window_moved": false,
+   "prompt_n": 749,
+   "impatient": false
+  },
+  {
+   "turn": 52,
+   "first_line_s": 0.9,
+   "window_moved": false,
+   "prompt_n": 795,
+   "impatient": false
+  },
+  {
+   "turn": 53,
+   "first_line_s": 1.12,
+   "window_moved": false,
+   "prompt_n": 539,
+   "impatient": false
+  },
+  {
+   "turn": 54,
+   "first_line_s": 2.91,
+   "window_moved": true,
+   "prompt_n": 9849,
+   "impatient": false
+  },
+  {
+   "turn": 55,
+   "first_line_s": 0.84,
+   "window_moved": false,
+   "prompt_n": 753,
+   "impatient": false
+  },
+  {
+   "turn": 56,
+   "first_line_s": 1.16,
+   "window_moved": false,
+   "prompt_n": 797,
+   "impatient": false
+  },
+  {
+   "turn": 57,
+   "first_line_s": 1.15,
+   "window_moved": false,
+   "prompt_n": 732,
+   "impatient": true
+  },
+  {
+   "turn": 58,
+   "first_line_s": 0.9,
+   "window_moved": false,
+   "prompt_n": 822,
+   "impatient": false
+  },
+  {
+   "turn": 59,
+   "first_line_s": 0.74,
+   "window_moved": false,
+   "prompt_n": 744,
+   "impatient": false
+  },
+  {
+   "turn": 60,
+   "first_line_s": 0.78,
+   "window_moved": false,
+   "prompt_n": 707,
+   "impatient": false
+  },
+  {
+   "turn": 61,
+   "first_line_s": 0.8,
+   "window_moved": false,
+   "prompt_n": 577,
+   "impatient": false
+  },
+  {
+   "turn": 62,
+   "first_line_s": 1.07,
+   "window_moved": false,
+   "prompt_n": 735,
+   "impatient": false
+  },
+  {
+   "turn": 63,
+   "first_line_s": 0.77,
+   "window_moved": false,
+   "prompt_n": 735,
+   "impatient": false
+  },
+  {
+   "turn": 64,
+   "first_line_s": 0.77,
+   "window_moved": false,
+   "prompt_n": 764,
+   "impatient": true
+  },
+  {
+   "turn": 65,
+   "first_line_s": 0.75,
+   "window_moved": false,
+   "prompt_n": 784,
+   "impatient": false
+  },
+  {
+   "turn": 66,
+   "first_line_s": 0.63,
+   "window_moved": false,
+   "prompt_n": 731,
+   "impatient": false
+  },
+  {
+   "turn": 67,
+   "first_line_s": 0.7,
+   "window_moved": false,
+   "prompt_n": 805,
+   "impatient": false
+  },
+  {
+   "turn": 68,
+   "first_line_s": 0.77,
+   "window_moved": false,
+   "prompt_n": 802,
+   "impatient": false
+  },
+  {
+   "turn": 69,
+   "first_line_s": 0.68,
+   "window_moved": false,
+   "prompt_n": 733,
+   "impatient": false
+  },
+  {
+   "turn": 70,
+   "first_line_s": 0.72,
+   "window_moved": false,
+   "prompt_n": 741,
+   "impatient": false
+  },
+  {
+   "turn": 71,
+   "first_line_s": 0.64,
+   "window_moved": false,
+   "prompt_n": 751,
+   "impatient": true
+  },
+  {
+   "turn": 72,
+   "first_line_s": 0.81,
+   "window_moved": false,
+   "prompt_n": 811,
+   "impatient": false
+  },
+  {
+   "turn": 73,
+   "first_line_s": 0.74,
+   "window_moved": false,
+   "prompt_n": 748,
+   "impatient": false
+  },
+  {
+   "turn": 74,
+   "first_line_s": 0.71,
+   "window_moved": false,
+   "prompt_n": 778,
+   "impatient": false
+  },
+  {
+   "turn": 75,
+   "first_line_s": 0.73,
+   "window_moved": false,
+   "prompt_n": 738,
+   "impatient": false
+  },
+  {
+   "turn": 76,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 781,
+   "impatient": false
+  },
+  {
+   "turn": 77,
+   "first_line_s": 2.49,
+   "window_moved": true,
+   "prompt_n": 9708,
+   "impatient": false
+  },
+  {
+   "turn": 78,
+   "first_line_s": 0.69,
+   "window_moved": false,
+   "prompt_n": 776,
+   "impatient": true
+  },
+  {
+   "turn": 79,
+   "first_line_s": 0.66,
+   "window_moved": false,
+   "prompt_n": 778,
+   "impatient": false
+  },
+  {
+   "turn": 80,
+   "first_line_s": 0.67,
+   "window_moved": false,
+   "prompt_n": 755,
+   "impatient": false
+  },
+  {
+   "turn": 81,
+   "first_line_s": 0.76,
+   "window_moved": false,
+   "prompt_n": 795,
+   "impatient": false
+  },
+  {
+   "turn": 82,
+   "first_line_s": 0.76,
+   "window_moved": false,
+   "prompt_n": 756,
+   "impatient": false
+  },
+  {
+   "turn": 83,
+   "first_line_s": 0.81,
+   "window_moved": false,
+   "prompt_n": 826,
+   "impatient": false
+  },
+  {
+   "turn": 84,
+   "first_line_s": 0.84,
+   "window_moved": false,
+   "prompt_n": 771,
+   "impatient": false
+  },
+  {
+   "turn": 85,
+   "first_line_s": 0.8,
+   "window_moved": false,
+   "prompt_n": 794,
+   "impatient": true
+  },
+  {
+   "turn": 86,
+   "first_line_s": 0.74,
+   "window_moved": false,
+   "prompt_n": 737,
+   "impatient": false
+  },
+  {
+   "turn": 87,
+   "first_line_s": 0.66,
+   "window_moved": false,
+   "prompt_n": 789,
+   "impatient": false
+  },
+  {
+   "turn": 88,
+   "first_line_s": 0.66,
+   "window_moved": false,
+   "prompt_n": 754,
+   "impatient": false
+  },
+  {
+   "turn": 89,
+   "first_line_s": 0.77,
+   "window_moved": false,
+   "prompt_n": 738,
+   "impatient": false
+  },
+  {
+   "turn": 90,
+   "first_line_s": 0.66,
+   "window_moved": false,
+   "prompt_n": 769,
+   "impatient": false
+  },
+  {
+   "turn": 91,
+   "first_line_s": 0.68,
+   "window_moved": false,
+   "prompt_n": 790,
+   "impatient": false
+  },
+  {
+   "turn": 92,
+   "first_line_s": 0.65,
+   "window_moved": false,
+   "prompt_n": 779,
+   "impatient": true
+  },
+  {
+   "turn": 93,
+   "first_line_s": 0.71,
+   "window_moved": false,
+   "prompt_n": 752,
+   "impatient": false
+  },
+  {
+   "turn": 94,
+   "first_line_s": 0.66,
+   "window_moved": false,
+   "prompt_n": 795,
+   "impatient": false
+  },
+  {
+   "turn": 95,
+   "first_line_s": 0.76,
+   "window_moved": false,
+   "prompt_n": 808,
+   "impatient": false
+  },
+  {
+   "turn": 96,
+   "first_line_s": 0.77,
+   "window_moved": false,
+   "prompt_n": 775,
+   "impatient": false
+  },
+  {
+   "turn": 97,
+   "first_line_s": 0.8,
+   "window_moved": false,
+   "prompt_n": 715,
+   "impatient": false
+  },
+  {
+   "turn": 98,
+   "first_line_s": 0.9,
+   "window_moved": false,
+   "prompt_n": 840,
+   "impatient": false
+  },
+  {
+   "turn": 99,
+   "first_line_s": 2.69,
+   "window_moved": true,
+   "prompt_n": 9591,
+   "impatient": true
+  },
+  {
+   "turn": 100,
+   "first_line_s": 0.79,
+   "window_moved": false,
+   "prompt_n": 731,
+   "impatient": false
+  }
+ ]
+}

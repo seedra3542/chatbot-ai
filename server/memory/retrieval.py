@@ -14,12 +14,14 @@ def knowers(m, present_ids):
 
 
 def retrieve(store, chat_id, query, *, present_ids, visible_message_ids=(), limit=6, token_budget=450,
-             count=lambda t: len(t) // 4, context="", names=()):
+             count=lambda t: len(t) // 4, context="", names=(), details=None):
     """Returns a list of (memory, knower_ids) for the prompt, best first.
     query: the player's newest message (it drives the search). context: recent story text (half weight).
     names: character and player names, left out of the search (they match almost every memory).
     visible_message_ids: messages still in the prompt history; their memories are skipped unless clearly relevant
-    or a changed fact (the model does not reliably read old history)."""
+    or a changed fact (the model does not reliably read old history).
+    details: an optional list; it is filled with {"memory", "who", "score", "relevance"} for every candidate, best
+    first (relevance: to the player's message only, 0..1 where 1 is this turn's best match)."""
     live = {m["id"]: m for m in store.memories(chat_id)}
     if not live:
         return []
@@ -46,7 +48,11 @@ def retrieve(store, chat_id, query, *, present_ids, visible_message_ids=(), limi
         score = rel * (0.6 + 0.1 * m["importance"]) + 0.05 * m["importance"] + 0.1 * recency + \
             (1.0 if m["pinned"] else 0.0)
         scored.append((score, m, who))
+        if details is not None:
+            details.append({"memory": m, "who": who, "score": score, "relevance": main.get(mid, 0.0) / top_main})
     scored.sort(key=lambda x: -x[0])
+    if details is not None:
+        details.sort(key=lambda d: -d["score"])
     out, used = [], 0
     for score, m, who in scored:
         if len(out) >= limit:

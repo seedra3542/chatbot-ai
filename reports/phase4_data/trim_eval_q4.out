@@ -1,0 +1,258 @@
+llama-server (Q4_K_M) pid 14572
+[prewarm off] turn   1 first 3.54s moved False prompt_n 1391 prewarm None
+[prewarm off] turn   2 first 0.76s moved False prompt_n 400 prewarm None
+[prewarm off] turn   3 first 0.52s moved False prompt_n 1 prewarm None
+[prewarm off] turn   4 first 0.68s moved False prompt_n 501 prewarm None
+[prewarm off] turn   5 first 0.65s moved False prompt_n 818 prewarm None
+[prewarm off] turn   6 first 0.60s moved False prompt_n 1 prewarm None
+[prewarm off] turn   7 first 0.62s moved False prompt_n 524 prewarm None
+[prewarm off] turn   8 first 0.72s moved False prompt_n 490 prewarm None
+[prewarm off] turn   9 first 0.78s moved False prompt_n 776 prewarm None
+[prewarm off] turn  10 first 0.58s moved False prompt_n 508 prewarm None
+[prewarm off] turn  11 first 0.55s moved False prompt_n 510 prewarm None
+[prewarm off] turn  12 first 0.61s moved False prompt_n 510 prewarm None
+[prewarm off] turn  13 first 0.78s moved False prompt_n 781 prewarm None
+[prewarm off] turn  14 first 0.73s moved False prompt_n 1 prewarm None
+[prewarm off] turn  15 first 0.58s moved False prompt_n 503 prewarm None
+[prewarm off] turn  16 first 0.67s moved False prompt_n 473 prewarm None
+[prewarm off] turn  17 first 0.83s moved False prompt_n 479 prewarm None
+[prewarm off] turn  18 first 0.77s moved False prompt_n 754 prewarm None
+[prewarm off] turn  19 first 0.69s moved False prompt_n 524 prewarm None
+[prewarm off] turn  20 first 0.80s moved False prompt_n 795 prewarm None
+[prewarm off] turn  21 first 0.68s moved False prompt_n 560 prewarm None
+[prewarm off] turn  22 first 0.73s moved False prompt_n 736 prewarm None
+[prewarm off] turn  23 first 0.66s moved False prompt_n 853 prewarm None
+[prewarm off] turn  24 first 0.79s moved False prompt_n 675 prewarm None
+[prewarm off] turn  25 first 0.54s moved False prompt_n 478 prewarm None
+[prewarm off] turn  26 first 0.73s moved False prompt_n 728 prewarm None
+[prewarm off] turn  27 first 0.51s moved False prompt_n 502 prewarm None
+[prewarm off] turn  28 first 0.56s moved False prompt_n 1 prewarm None
+[prewarm off] turn  29 first 0.78s moved False prompt_n 463 prewarm None
+[prewarm off] turn  30 first 0.59s moved False prompt_n 496 prewarm None
+[prewarm off] turn  31 first 0.74s moved False prompt_n 755 prewarm None
+[prewarm off] turn  32 first 0.61s moved False prompt_n 546 prewarm None
+[prewarm off] turn  33 first 0.79s moved False prompt_n 476 prewarm None
+[prewarm off] turn  34 first 0.71s moved False prompt_n 528 prewarm None
+[prewarm off] turn  35 first 0.67s moved False prompt_n 794 prewarm None
+[prewarm off] turn  36 first 0.64s moved False prompt_n 522 prewarm None
+[prewarm off] turn  37 first 0.62s moved False prompt_n 741 prewarm None
+[prewarm off] turn  38 first 0.76s moved False prompt_n 822 prewarm None
+[prewarm off] turn  39 first 0.65s moved False prompt_n 547 prewarm None
+[prewarm off] turn  40 first 0.61s moved False prompt_n 693 prewarm None
+[prewarm off] turn  41 first 0.81s moved False prompt_n 864 prewarm None
+[prewarm off] turn  42 first 0.70s moved False prompt_n 649 prewarm None
+[prewarm off] turn  43 first 0.75s moved False prompt_n 606 prewarm None
+[prewarm off] turn  44 first 0.80s moved False prompt_n 650 prewarm None
+[prewarm off] turn  45 first 0.73s moved False prompt_n 496 prewarm None
+[prewarm off] turn  46 first 0.71s moved False prompt_n 1 prewarm None
+[prewarm off] turn  47 first 0.58s moved False prompt_n 487 prewarm None
+[prewarm off] turn  48 first 0.65s moved False prompt_n 451 prewarm None
+[prewarm off] turn  49 first 0.77s moved False prompt_n 487 prewarm None
+[prewarm off] turn  50 first 0.74s moved False prompt_n 477 prewarm None
+[prewarm off] turn  51 first 0.80s moved False prompt_n 724 prewarm None
+[prewarm off] turn  52 first 0.69s moved False prompt_n 562 prewarm None
+[prewarm off] turn  53 first 0.67s moved False prompt_n 691 prewarm None
+[prewarm off] turn  54 first 2.66s moved True prompt_n 9780 prewarm None
+[prewarm off] turn  55 first 0.66s moved False prompt_n 772 prewarm None
+[prewarm off] turn  56 first 0.72s moved False prompt_n 739 prewarm None
+[prewarm off] turn  57 first 0.71s moved False prompt_n 752 prewarm None
+[prewarm off] turn  58 first 0.58s moved False prompt_n 567 prewarm None
+[prewarm off] turn  59 first 0.70s moved False prompt_n 769 prewarm None
+[prewarm off] turn  60 first 0.71s moved False prompt_n 696 prewarm None
+[prewarm off] turn  61 first 0.73s moved False prompt_n 796 prewarm None
+[prewarm off] turn  62 first 0.70s moved False prompt_n 693 prewarm None
+[prewarm off] turn  63 first 0.60s moved False prompt_n 585 prewarm None
+[prewarm off] turn  64 first 0.82s moved False prompt_n 747 prewarm None
+[prewarm off] turn  65 first 0.76s moved False prompt_n 690 prewarm None
+[prewarm off] turn  66 first 0.72s moved False prompt_n 813 prewarm None
+[prewarm off] turn  67 first 0.69s moved False prompt_n 793 prewarm None
+[prewarm off] turn  68 first 0.67s moved False prompt_n 734 prewarm None
+[prewarm off] turn  69 first 0.68s moved False prompt_n 522 prewarm None
+[prewarm off] turn  70 first 0.76s moved False prompt_n 770 prewarm None
+[prewarm off] turn  71 first 0.76s moved False prompt_n 793 prewarm None
+[prewarm off] turn  72 first 0.72s moved False prompt_n 797 prewarm None
+[prewarm off] turn  73 first 0.71s moved False prompt_n 691 prewarm None
+[prewarm off] turn  74 first 0.78s moved False prompt_n 852 prewarm None
+[prewarm off] turn  75 first 0.73s moved False prompt_n 769 prewarm None
+[prewarm off] turn  76 first 0.83s moved False prompt_n 721 prewarm None
+[prewarm off] turn  77 first 2.70s moved True prompt_n 9857 prewarm None
+[prewarm off] turn  78 first 0.67s moved False prompt_n 791 prewarm None
+[prewarm off] turn  79 first 0.72s moved False prompt_n 804 prewarm None
+[prewarm off] turn  80 first 0.59s moved False prompt_n 733 prewarm None
+[prewarm off] turn  81 first 0.75s moved False prompt_n 811 prewarm None
+[prewarm off] turn  82 first 0.70s moved False prompt_n 741 prewarm None
+[prewarm off] turn  83 first 0.70s moved False prompt_n 788 prewarm None
+[prewarm off] turn  84 first 0.65s moved False prompt_n 780 prewarm None
+[prewarm off] turn  85 first 0.76s moved False prompt_n 744 prewarm None
+[prewarm off] turn  86 first 0.74s moved False prompt_n 779 prewarm None
+[prewarm off] turn  87 first 0.66s moved False prompt_n 795 prewarm None
+[prewarm off] turn  88 first 0.63s moved False prompt_n 731 prewarm None
+[prewarm off] turn  89 first 0.68s moved False prompt_n 724 prewarm None
+[prewarm off] turn  90 first 0.75s moved False prompt_n 764 prewarm None
+[prewarm off] turn  91 first 0.79s moved False prompt_n 773 prewarm None
+[prewarm off] turn  92 first 0.82s moved False prompt_n 786 prewarm None
+[prewarm off] turn  93 first 0.80s moved False prompt_n 754 prewarm None
+[prewarm off] turn  94 first 0.67s moved False prompt_n 808 prewarm None
+[prewarm off] turn  95 first 0.69s moved False prompt_n 777 prewarm None
+[prewarm off] turn  96 first 0.87s moved False prompt_n 790 prewarm None
+[prewarm off] turn  97 first 0.71s moved False prompt_n 747 prewarm None
+[prewarm off] turn  98 first 0.72s moved False prompt_n 799 prewarm None
+[prewarm off] turn  99 first 2.71s moved True prompt_n 9661 prewarm None
+[prewarm off] turn 100 first 0.64s moved False prompt_n 695 prewarm None
+[prewarm off] turn 101 first 0.74s moved False prompt_n 799 prewarm None
+[prewarm off] turn 102 first 0.67s moved False prompt_n 754 prewarm None
+[prewarm off] turn 103 first 0.69s moved False prompt_n 784 prewarm None
+[prewarm off] turn 104 first 0.64s moved False prompt_n 754 prewarm None
+[prewarm off] turn 105 first 0.65s moved False prompt_n 736 prewarm None
+[prewarm on] turn   1 first 0.87s moved False prompt_n 1391 prewarm None
+[prewarm on] turn   2 first 0.75s moved False prompt_n 400 prewarm None
+[prewarm on] turn   3 first 0.52s moved False prompt_n 1 prewarm None
+[prewarm on] turn   4 first 0.62s moved False prompt_n 493 prewarm None
+[prewarm on] turn   5 first 0.62s moved False prompt_n 825 prewarm None
+[prewarm on] turn   6 first 0.75s moved False prompt_n 805 prewarm None
+[prewarm on] turn   7 first 0.56s moved False prompt_n 525 prewarm None
+[prewarm on] turn   8 first 0.68s moved False prompt_n 516 prewarm None
+[prewarm on] turn   9 first 0.86s moved False prompt_n 1 prewarm None
+[prewarm on] turn  10 first 0.72s moved False prompt_n 792 prewarm None
+[prewarm on] turn  11 first 0.56s moved False prompt_n 506 prewarm None
+[prewarm on] turn  12 first 0.79s moved False prompt_n 737 prewarm None
+[prewarm on] turn  13 first 0.72s moved False prompt_n 792 prewarm None
+[prewarm on] turn  14 first 0.72s moved False prompt_n 478 prewarm None
+[prewarm on] turn  15 first 0.67s moved False prompt_n 787 prewarm None
+[prewarm on] turn  16 first 0.75s moved False prompt_n 768 prewarm None
+[prewarm on] turn  17 first 0.66s moved False prompt_n 498 prewarm None
+[prewarm on] turn  18 first 0.64s moved False prompt_n 500 prewarm None
+[prewarm on] turn  19 first 0.42s moved False prompt_n 510 prewarm None
+[prewarm on] turn  20 first 0.76s moved False prompt_n 757 prewarm None
+[prewarm on] turn  21 first 0.77s moved False prompt_n 508 prewarm None
+[prewarm on] turn  22 first 0.54s moved False prompt_n 502 prewarm None
+[prewarm on] turn  23 first 0.55s moved False prompt_n 551 prewarm None
+[prewarm on] turn  24 first 0.69s moved False prompt_n 719 prewarm None
+[prewarm on] turn  25 first 0.58s moved False prompt_n 499 prewarm None
+[prewarm on] turn  26 first 0.80s moved False prompt_n 742 prewarm None
+[prewarm on] turn  27 first 0.49s moved False prompt_n 490 prewarm None
+[prewarm on] turn  28 first 0.60s moved False prompt_n 472 prewarm None
+[prewarm on] turn  29 first 0.70s moved False prompt_n 476 prewarm None
+[prewarm on] turn  30 first 0.65s moved False prompt_n 475 prewarm None
+[prewarm on] turn  31 first 0.71s moved False prompt_n 756 prewarm None
+[prewarm on] turn  32 first 0.65s moved False prompt_n 480 prewarm None
+[prewarm on] turn  33 first 0.68s moved False prompt_n 518 prewarm None
+[prewarm on] turn  34 first 0.77s moved False prompt_n 742 prewarm None
+[prewarm on] turn  35 first 0.64s moved False prompt_n 788 prewarm None
+[prewarm on] turn  36 first 0.73s moved False prompt_n 515 prewarm None
+[prewarm on] turn  37 first 0.79s moved False prompt_n 490 prewarm None
+[prewarm on] turn  38 first 0.77s moved False prompt_n 522 prewarm None
+[prewarm on] turn  39 first 0.61s moved False prompt_n 774 prewarm None
+[prewarm on] turn  40 first 0.71s moved False prompt_n 467 prewarm None
+[prewarm on] turn  41 first 0.78s moved False prompt_n 528 prewarm None
+[prewarm on] turn  42 first 0.73s moved False prompt_n 713 prewarm None
+[prewarm on] turn  43 first 0.79s moved False prompt_n 824 prewarm None
+[prewarm on] turn  44 first 0.77s moved False prompt_n 691 prewarm None
+[prewarm on] turn  45 first 0.57s moved False prompt_n 503 prewarm None
+[prewarm on] turn  46 first 0.87s moved False prompt_n 691 prewarm None
+[prewarm on] turn  47 first 0.61s moved False prompt_n 532 prewarm None
+[prewarm on] turn  48 first 0.84s moved False prompt_n 745 prewarm None
+[prewarm on] turn  49 first 0.65s moved False prompt_n 478 prewarm None
+[prewarm on] turn  50 first 0.77s moved False prompt_n 475 prewarm None
+[prewarm on] turn  51 first 0.77s moved False prompt_n 731 prewarm None
+[prewarm on] turn  52 first 0.79s moved False prompt_n 743 prewarm None
+[prewarm on] turn  53 first 0.75s moved False prompt_n 772 prewarm None
+[prewarm on] turn  54 first 0.69s moved False prompt_n 467 prewarm None
+[prewarm on] turn  55 first 0.53s moved True prompt_n 375 prewarm {'status': 'done', 'applied': True, 'start': 42, 'seconds': 2.252, 'timings': {'cache_n': 0, 'prompt_n': 9634, 'prompt_ms': 2185.26, 'prompt_per_token_ms': 0.22682790118330914, 'prompt_per_second': 4408.628721525127, 'predicted_n': 1, 'predicted_ms': 0.001, 'predicted_per_token_ms': 0.0, 'predicted_per_second': 0.0}}
+[prewarm on] turn  56 first 0.71s moved False prompt_n 621 prewarm None
+[prewarm on] turn  57 first 0.85s moved False prompt_n 748 prewarm None
+[prewarm on] turn  58 first 0.75s moved False prompt_n 784 prewarm None
+[prewarm on] turn  59 first 0.60s moved False prompt_n 787 prewarm None
+[prewarm on] turn  60 first 0.83s moved False prompt_n 751 prewarm None
+[prewarm on] turn  61 first 0.83s moved False prompt_n 766 prewarm None
+[prewarm on] turn  62 first 0.86s moved False prompt_n 1 prewarm None
+[prewarm on] turn  63 first 0.72s moved False prompt_n 804 prewarm None
+[prewarm on] turn  64 first 0.76s moved False prompt_n 684 prewarm None
+[prewarm on] turn  65 first 0.79s moved False prompt_n 577 prewarm None
+[prewarm on] turn  66 first 0.79s moved False prompt_n 745 prewarm None
+[prewarm on] turn  67 first 0.67s moved False prompt_n 798 prewarm None
+[prewarm on] turn  68 first 0.72s moved False prompt_n 719 prewarm None
+[prewarm on] turn  69 first 0.88s moved False prompt_n 764 prewarm None
+[prewarm on] turn  70 first 0.79s moved False prompt_n 753 prewarm None
+[prewarm on] turn  71 first 0.85s moved False prompt_n 799 prewarm None
+[prewarm on] turn  72 first 0.71s moved False prompt_n 747 prewarm None
+[prewarm on] turn  73 first 0.66s moved False prompt_n 672 prewarm None
+[prewarm on] turn  74 first 0.75s moved False prompt_n 588 prewarm None
+[prewarm on] turn  75 first 0.73s moved True prompt_n 376 prewarm {'status': 'done', 'applied': True, 'start': 84, 'seconds': 2.157, 'timings': {'cache_n': 0, 'prompt_n': 9340, 'prompt_ms': 2107.674, 'prompt_per_token_ms': 0.2256610278372591, 'prompt_per_second': 4431.425353256718, 'predicted_n': 1, 'predicted_ms': 0.001, 'predicted_per_token_ms': 0.0, 'predicted_per_second': 0.0}}
+[prewarm on] turn  76 first 0.64s moved False prompt_n 615 prewarm None
+[prewarm on] turn  77 first 0.73s moved False prompt_n 1 prewarm None
+[prewarm on] turn  78 first 0.90s moved False prompt_n 791 prewarm None
+[prewarm on] turn  79 first 0.60s moved False prompt_n 777 prewarm None
+[prewarm on] turn  80 first 0.68s moved False prompt_n 746 prewarm None
+[prewarm on] turn  81 first 0.70s moved False prompt_n 771 prewarm None
+[prewarm on] turn  82 first 0.77s moved False prompt_n 755 prewarm None
+[prewarm on] turn  83 first 0.70s moved False prompt_n 807 prewarm None
+[prewarm on] turn  84 first 0.78s moved False prompt_n 702 prewarm None
+[prewarm on] turn  85 first 0.79s moved False prompt_n 753 prewarm None
+[prewarm on] turn  86 first 0.77s moved False prompt_n 763 prewarm None
+[prewarm on] turn  87 first 0.66s moved False prompt_n 781 prewarm None
+[prewarm on] turn  88 first 0.82s moved False prompt_n 737 prewarm None
+[prewarm on] turn  89 first 0.76s moved False prompt_n 758 prewarm None
+[prewarm on] turn  90 first 0.72s moved False prompt_n 776 prewarm None
+[prewarm on] turn  91 first 0.78s moved False prompt_n 771 prewarm None
+[prewarm on] turn  92 first 0.67s moved False prompt_n 743 prewarm None
+[prewarm on] turn  93 first 0.77s moved False prompt_n 731 prewarm None
+[prewarm on] turn  94 first 0.78s moved False prompt_n 794 prewarm None
+[prewarm on] turn  95 first 0.75s moved False prompt_n 790 prewarm None
+[prewarm on] turn  96 first 0.66s moved True prompt_n 351 prewarm {'status': 'done', 'applied': True, 'start': 126, 'seconds': 2.177, 'timings': {'cache_n': 0, 'prompt_n': 9370, 'prompt_ms': 2117.158, 'prompt_per_token_ms': 0.22595069370330842, 'prompt_per_second': 4425.744323286217, 'predicted_n': 1, 'predicted_ms': 0.001, 'predicted_per_token_ms': 0.0, 'predicted_per_second': 0.0}}
+[prewarm on] turn  97 first 0.75s moved False prompt_n 607 prewarm None
+[prewarm on] turn  98 first 0.68s moved False prompt_n 754 prewarm None
+[prewarm on] turn  99 first 0.68s moved False prompt_n 815 prewarm None
+[prewarm on] turn 100 first 0.67s moved False prompt_n 737 prewarm None
+[prewarm on] turn 101 first 0.79s moved False prompt_n 784 prewarm None
+[prewarm on] turn 102 first 0.68s moved False prompt_n 754 prewarm None
+[prewarm on] turn 103 first 0.69s moved False prompt_n 838 prewarm None
+[prewarm on] turn 104 first 0.80s moved False prompt_n 709 prewarm None
+[prewarm on] turn 105 first 0.70s moved False prompt_n 792 prewarm None
+{
+ "off": {
+  "trim_turns": {
+   "n": 2,
+   "median": 2.679348649995518,
+   "p90": 2.6977717999980086,
+   "max": 2.6977717999980086
+  },
+  "normal_turns": {
+   "n": 89,
+   "median": 0.6964918000012403,
+   "p90": 0.7932303999987198,
+   "max": 3.538617800004431
+  },
+  "impatient_turns": {
+   "n": 14,
+   "median": 0.7468933999989531,
+   "p90": 0.8230628000019351,
+   "max": 2.7124449999973876
+  },
+  "prewarms_used": 0,
+  "prewarms_cancelled": 0
+ },
+ "on": {
+  "trim_turns": {
+   "n": 3,
+   "median": 0.6562198000028729,
+   "p90": 0.7299308999936329,
+   "max": 0.7299308999936329
+  },
+  "normal_turns": {
+   "n": 88,
+   "median": 0.721062049997272,
+   "p90": 0.7987897000130033,
+   "max": 0.8789107999909902
+  },
+  "impatient_turns": {
+   "n": 14,
+   "median": 0.7476036000007298,
+   "p90": 0.849046699993778,
+   "max": 0.899034500005655
+  },
+  "prewarms_used": 3,
+  "prewarms_cancelled": 0
+ }
+}
+exit 0
