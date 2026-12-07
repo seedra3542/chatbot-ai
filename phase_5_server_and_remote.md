@@ -31,5 +31,16 @@ Read `reference/OOC_REFERENCE.md`. The phone app (Phase 9) is built only from th
 - Optionally unload the model when idle. Say how long reloading takes
 - My PC can't answer while asleep: explain the power settings, and ask before changing them
 
+## Test chat page (temporary)
+Also build a small test chat page, served by the same server at `/test`: a single static HTML page, no framework, no build step, works on a phone browser.
+- It asks for the access token once and keeps it in the browser's local storage on that phone
+- It lists my chats, lets me open one or start a new one (pick a story or character and a persona), shows the history, and has a text box to send a message
+- The reply streams in as it is written, with a Stop button and a Regenerate button
+- It uses only the public API, nothing special, so it also tests the API the Phase 9 app will use
+- It never shows or sets the 18+ flag or the content level
+- It is only a test tool. Keep it simple and mark it clearly as temporary in the code and in `STRUCTURE.md`. Phase 9 replaces it
+
 ## Done when
-From my phone on mobile data, a test request streams a reply. Give me step-by-step setup instructions.
+From my phone on mobile data, a test request streams a reply, and the `/test` page can open a chat and stream a reply. Give me step-by-step setup instructions.
+
+In `reports/phase_5.md`, give the exact steps for opening the test page on my phone over Tailscale: install, sign in, the URL to open, and where the token comes from.
