@@ -1,0 +1,623 @@
+<!doctype html>
+<!--
+  TEMPORARY TEST PAGE (Phase 5). Phase 9 replaces it with the phone app. Owner: OPS.
+
+  A small chat page for testing the Mimir API from a phone browser. It uses only the public API (API.md) with the
+  Bearer token, exactly as the Phase 9 app will: no endpoints were made for it.
+  - The token is asked for once and kept in this browser's localStorage.
+  - Chat text is only ever put on the page with textContent (never as HTML).
+  - Replies are read from the event stream with fetch() and a stream reader (EventSource cannot send the token);
+    a dropped connection resumes with Last-Event-ID.
+  No framework, no build step, nothing loaded from other sites.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Mimir test chat (temporary)</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --text: #1d1d1f; --muted: #6b6b70; --line: #e2e0db;
+    --accent: #3b5bdb; --accent-text: #ffffff; --you: #e7ecff; --warn: #fff4d6; --warn-text: #6b4e00;
+    --error: #b3261e; --note: #f0efe9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141416; --panel: #1e1e22; --text: #ececf0; --muted: #9a9aa3; --line: #2e2e34;
+      --accent: #7c93ff; --accent-text: #0d0d10; --you: #232a45; --warn: #3a3014; --warn-text: #f3d98a;
+      --error: #ff8a80; --note: #26262b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+  body { font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px 16px; min-height: 100vh; display: flex;
+          flex-direction: column; }
+  .temp { background: var(--warn); color: var(--warn-text); font-size: 13px; padding: 6px 16px; text-align: center; }
+  header { display: flex; align-items: center; gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 18px; margin: 0; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+              white-space: nowrap; }
+  .status { font-size: 13px; color: var(--muted); padding: 6px 0; min-height: 1.5em; }
+  .status.err { color: var(--error); }
+  button, select, input, textarea { font: inherit; color: inherit; }
+  button { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px;
+           cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  button:disabled { opacity: 0.45; cursor: default; }
+  input, select, textarea { width: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+                            padding: 8px 10px; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 4px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px;
+          margin-top: 12px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .hidden { display: none !important; }
+  ul.list { list-style: none; margin: 12px 0 0; padding: 0; }
+  ul.list li { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+               margin-bottom: 8px; cursor: pointer; }
+  ul.list .t { font-weight: 600; }
+  ul.list .p { color: var(--muted); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  ul.list .m { color: var(--muted); font-size: 12px; }
+  #messages { flex: 1; padding: 8px 0; }
+  .msg { padding: 8px 10px; border-radius: 10px; margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .msg.user { background: var(--you); margin-left: 15%; }
+  .msg.model { background: var(--panel); border: 1px solid var(--line); }
+  .msg.side { background: var(--note); color: var(--muted); font-size: 14px; }
+  .msg .who { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+  .blk { margin: 4px 0; }
+  .blk.direction { font-style: italic; }
+  .blk.note { color: var(--muted); }
+  .blk .nm { font-weight: 600; }
+  .tag { font-size: 12px; color: var(--muted); }
+  .composer { position: sticky; bottom: 0; background: var(--bg); padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+              border-top: 1px solid var(--line); }
+  .composer textarea { min-height: 64px; resize: vertical; }
+  .help { font-size: 12px; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="temp">TEMPORARY test page. Phase 9 replaces it with the phone app.</div>
+<div class="wrap">
+  <header>
+    <button id="backBtn" class="hidden" type="button">Back</button>
+    <h1 id="title">Mimir test chat</h1>
+    <button id="tokenBtn" type="button">Token</button>
+  </header>
+  <div id="status" class="status"></div>
+
+  <!-- token: asked once, kept in localStorage -->
+  <section id="tokenView" class="hidden">
+    <div class="card">
+      <label for="tokenInput">Access token</label>
+      <input id="tokenInput" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div class="help">On the PC: .venv/Scripts/python -m server.api.admin token --show. It is kept in this
+        browser only.</div>
+      <div class="row">
+        <button id="tokenSave" class="primary" type="button">Save</button>
+        <button id="tokenForget" type="button">Forget token</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- chat list and new chat -->
+  <section id="listView" class="hidden">
+    <div class="row">
+      <button id="newChatBtn" class="primary" type="button">New chat</button>
+      <button id="refreshBtn" type="button">Refresh</button>
+    </div>
+    <div id="newChat" class="card hidden">
+      <label for="storySel">Story or character</label>
+      <select id="storySel"></select>
+      <label for="personaSel">Persona (you)</label>
+      <select id="personaSel"></select>
+      <label for="chatTitle">Chat title (optional)</label>
+      <input id="chatTitle" type="text" maxlength="200">
+      <div class="row">
+        <button id="startBtn" class="primary" type="button">Start</button>
+        <button id="cancelNewBtn" type="button">Cancel</button>
+      </div>
+    </div>
+    <ul id="chatList" class="list"></ul>
+    <div class="row"><button id="moreChats" class="hidden" type="button">More chats</button></div>
+  </section>
+
+  <!-- one chat -->
+  <section id="chatView" class="hidden" style="display:flex;flex-direction:column;flex:1">
+    <div class="row"><button id="olderBtn" class="hidden" type="button">Load older messages</button></div>
+    <div id="messages"></div>
+    <div class="composer">
+      <textarea id="input" placeholder="*I lower the sword* I'm done for today. (keep her strict)"></textarea>
+      <div class="help">*action*, plain speech, (side note to Mimir)</div>
+      <div class="row">
+        <button id="sendBtn" class="primary" type="button">Send</button>
+        <button id="stopBtn" type="button" disabled>Stop</button>
+        <button id="regenBtn" type="button">Regenerate</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+"use strict";
+// TEMPORARY (Phase 5): replaced by the Phase 9 phone app.
+
+var TOKEN_KEY = "mimir_test_token";
+var memoryToken = null;          // used when localStorage is blocked (private mode)
+var $ = function (id) { return document.getElementById(id); };
+
+var state = {
+  chatId: null,
+  chatTitle: "",
+  olderCursor: null,
+  chatsCursor: null,
+  stream: null,                  // {id, url, lastId, liveEl, lines, stopped}
+  pendingSend: null              // {text, cmid}: re-sent with the same id after a network error
+};
+
+// ------------------------------------------------------------------ token
+function getToken() {
+  try { var t = window.localStorage.getItem(TOKEN_KEY); if (t) return t; } catch (e) { /* blocked */ }
+  return memoryToken;
+}
+function setToken(t) {
+  memoryToken = t;
+  try { window.localStorage.setItem(TOKEN_KEY, t); } catch (e) { /* blocked: keep it for this visit */ }
+}
+function forgetToken() {
+  memoryToken = null;
+  try { window.localStorage.removeItem(TOKEN_KEY); } catch (e) { /* blocked */ }
+}
+
+// ------------------------------------------------------------------ helpers
+function newId() {
+  if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+  var b = new Uint8Array(16);
+  window.crypto.getRandomValues(b);
+  var s = "";
+  for (var i = 0; i < b.length; i++) s += ("0" + b[i].toString(16)).slice(-2);
+  return s;
+}
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined && text !== null) e.textContent = String(text);
+  return e;
+}
+function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+function setStatus(text, isError) {
+  var s = $("status");
+  s.textContent = text || "";
+  s.className = "status" + (isError ? " err" : "");
+}
+function show(view) {
+  ["tokenView", "listView", "chatView"].forEach(function (v) { $(v).classList.toggle("hidden", v !== view); });
+  $("backBtn").classList.toggle("hidden", view !== "chatView");
+}
+function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+function shortTime(iso) {
+  if (!iso) return "";
+  var d = new Date(iso);
+  return isNaN(d) ? "" : d.toLocaleString();
+}
+
+function ApiFailure(status, code, message) {
+  this.status = status; this.code = code; this.message = message;
+}
+
+// Every call goes through here: only /v1/ paths on this server, always with the Bearer token.
+function api(method, path, body) {
+  if (path.indexOf("/v1/") !== 0) return Promise.reject(new ApiFailure(0, "bad_path", "Not an API path."));
+  var headers = { "Authorization": "Bearer " + (getToken() || "") };
+  var opts = { method: method, headers: headers, cache: "no-store" };
+  if (body !== undefined) {
+    headers["Content-Type"] = "application/json";
+    opts.body = JSON.stringify(body);
+  }
+  return fetch(path, opts).then(function (r) {
+    if (r.status === 204) return { status: 204, data: null };
+    return r.text().then(function (t) {
+      var data = null;
+      try { data = t ? JSON.parse(t) : null; } catch (e) { data = null; }
+      if (!r.ok) {
+        var err = (data && data.error) || {};
+        if (r.status === 401) askToken("The token was not accepted. Enter it again.");
+        throw new ApiFailure(r.status, err.code || "http_" + r.status, err.message || "The server answered " + r.status + ".");
+      }
+      return { status: r.status, data: data };
+    });
+  }, function () {
+    throw new ApiFailure(0, "network", "No connection to the PC. Check Tailscale and that Mimir is running.");
+  });
+}
+function q(params) {
+  var parts = [];
+  Object.keys(params).forEach(function (k) {
+    if (params[k] !== null && params[k] !== undefined && params[k] !== "")
+      parts.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
+  });
+  return parts.length ? "?" + parts.join("&") : "";
+}
+function fail(e) { setStatus((e && e.message) || "Something went wrong.", true); }
+
+// ------------------------------------------------------------------ token view
+function askToken(message) {
+  show("tokenView");
+  $("tokenInput").value = "";
+  setStatus(message || "Enter the access token from the PC.", !!message);
+}
+$("tokenSave").addEventListener("click", function () {
+  var t = $("tokenInput").value.trim();
+  if (!t) { setStatus("Enter the token first.", true); return; }
+  setToken(t);
+  $("tokenInput").value = "";
+  openList();
+});
+$("tokenForget").addEventListener("click", function () {
+  forgetToken();
+  askToken("The token was removed from this browser.");
+});
+$("tokenBtn").addEventListener("click", function () { askToken(); });
+
+// ------------------------------------------------------------------ chat list
+function openList() {
+  state.chatId = null;
+  closeStream();
+  show("listView");
+  $("title").textContent = "Mimir test chat";
+  $("newChat").classList.add("hidden");
+  loadStatus();
+  loadChats(false);
+}
+function loadStatus() {
+  api("GET", "/v1/status").then(function (r) {
+    var s = r.data || {};
+    var words = { loading: "The model is loading.", ready: "Ready.", busy: "Writing a reply.", error: "Error: " };
+    setStatus(s.state === "error" ? words.error + (s.error || "") : (words[s.state] || ""), s.state === "error");
+  }, fail);
+}
+function loadChats(more) {
+  var path = "/v1/chats" + q({ limit: 30, cursor: more ? state.chatsCursor : null });
+  api("GET", path).then(function (r) {
+    var list = $("chatList");
+    if (!more) clear(list);
+    var items = (r.data && r.data.items) || [];
+    if (!more && !items.length) list.appendChild(el("li", "m", "No chats yet. Tap New chat."));
+    items.forEach(function (c) {
+      var li = el("li");
+      li.appendChild(el("div", "t", c.title || ("Chat " + c.id)));
+      var prev = c.last_message ? c.last_message.preview : "";
+      li.appendChild(el("div", "p", prev || ""));
+      var meta = (c.mode === "story" ? "Story" : "Character") + " | " + shortTime(c.updated) +
+        (c.playable === false ? " | cannot be played now" : "") + (c.stream ? " | reply " + c.stream.status : "");
+      li.appendChild(el("div", "m", meta));
+      li.addEventListener("click", function () { openChat(c.id, c.title); });
+      list.appendChild(li);
+    });
+    state.chatsCursor = r.data ? r.data.next_cursor : null;
+    $("moreChats").classList.toggle("hidden", !state.chatsCursor);
+  }, fail);
+}
+$("moreChats").addEventListener("click", function () { loadChats(true); });
+$("refreshBtn").addEventListener("click", function () { openList(); });
+
+// all pages of a title list
+function allTitles(kind) {
+  var out = [];
+  function next(cursor) {
+    return api("GET", "/v1/titles" + q({ kind: kind, status: "ready", sort: "name", limit: 100, cursor: cursor }))
+      .then(function (r) {
+        out = out.concat((r.data && r.data.items) || []);
+        var c = r.data && r.data.next_cursor;
+        return c ? next(c) : out;
+      });
+  }
+  return next(null);
+}
+function fillSelect(sel, items, label) {
+  clear(sel);
+  items.forEach(function (t) {
+    var o = el("option", null, label(t));
+    o.value = t.id;
+    sel.appendChild(o);
+  });
+}
+$("newChatBtn").addEventListener("click", function () {
+  $("newChat").classList.remove("hidden");
+  setStatus("Loading stories and personas...");
+  Promise.all([allTitles("story"), allTitles("persona")]).then(function (res) {
+    fillSelect($("storySel"), res[0], function (t) {
+      return t.name + (t.mode === "story" ? "  (story)" : "  (character)");
+    });
+    fillSelect($("personaSel"), res[1], function (t) { return t.name; });
+    setStatus(res[0].length ? "" : "There are no ready stories. Make one on the PC first.", !res[0].length);
+  }, fail);
+});
+$("cancelNewBtn").addEventListener("click", function () { $("newChat").classList.add("hidden"); });
+$("startBtn").addEventListener("click", function () {
+  var story = $("storySel").value, persona = $("personaSel").value;
+  if (!story) { setStatus("Pick a story first.", true); return; }
+  var body = { story_id: story, client_message_id: newId() };
+  if (persona) body.persona_id = persona;
+  var t = $("chatTitle").value.trim();
+  if (t) body.title = t;
+  $("startBtn").disabled = true;
+  api("POST", "/v1/chats", body).then(function (r) {
+    $("startBtn").disabled = false;
+    $("chatTitle").value = "";
+    var c = r.data.chat;
+    openChat(c.id, c.title);
+  }, function (e) { $("startBtn").disabled = false; fail(e); });
+});
+
+// ------------------------------------------------------------------ one chat
+function openChat(id, title) {
+  closeStream();
+  state.chatId = id;
+  state.chatTitle = title || ("Chat " + id);
+  state.pendingSend = null;
+  $("title").textContent = state.chatTitle;
+  show("chatView");
+  setStatus("");
+  loadMessages(false);
+}
+$("backBtn").addEventListener("click", openList);
+
+function renderMessage(m) {
+  var side = m.role === "note_user" || m.role === "note_reply";
+  var box = el("div", "msg " + (side ? "side" : (m.role === "user" ? "user" : "model")));
+  box.dataset.id = m.id;
+  if (m.role === "user" || m.role === "note_user") {
+    box.appendChild(el("div", "who", "You"));
+    box.appendChild(el("div", null, m.text));
+  } else if (m.blocks && m.blocks.length) {
+    m.blocks.forEach(function (b) { box.appendChild(renderBlock(b)); });
+  } else {
+    box.appendChild(el("div", null, m.text));
+  }
+  var tags = [];
+  if (m.status === "partial") tags.push("unfinished");
+  if (m.status === "pending") tags.push("being written");
+  if (m.flags && m.flags.stopped) tags.push("stopped");
+  if (m.versions && m.versions.count > 1) tags.push("version " + (m.versions.index + 1) + " of " + m.versions.count);
+  if (tags.length) box.appendChild(el("div", "tag", tags.join(" | ")));
+  return box;
+}
+function renderBlock(b) {
+  var d = el("div", "blk " + (b.type || ""));
+  if (b.type === "speech") {
+    d.appendChild(el("span", "nm", (b.name || "") + ": "));
+    d.appendChild(el("span", null, "“" + (b.text || "") + "”"));
+  } else if (b.type === "note") {
+    d.textContent = "(" + (b.text || "") + ")";
+  } else {
+    d.textContent = b.text || "";
+  }
+  return d;
+}
+
+function loadMessages(older) {
+  var id = state.chatId;
+  var path = "/v1/chats/" + id + "/messages" + q({ limit: 30, cursor: older ? state.olderCursor : null });
+  return api("GET", path).then(function (r) {
+    if (state.chatId !== id) return;
+    var box = $("messages");
+    var items = (r.data && r.data.items) || [];
+    var s = r.data && r.data.stream;
+    // a reply being written is shown from its event stream instead (it replays from the first line)
+    if (!older && s) items = items.filter(function (m) { return m.status !== "pending"; });
+    if (older) {
+      var first = box.firstChild;
+      items.forEach(function (m) { box.insertBefore(renderMessage(m), first); });
+    } else {
+      clear(box);
+      items.forEach(function (m) { box.appendChild(renderMessage(m)); });
+      window.scrollTo(0, document.body.scrollHeight);
+    }
+    state.olderCursor = r.data ? r.data.next_cursor : null;
+    $("olderBtn").classList.toggle("hidden", !state.olderCursor);
+    // a reply still queued or being written (for example after reloading the page): follow it
+    if (!older && s && s.stream_id && !state.stream) {
+      followStream({ stream_id: s.stream_id, events_url: "/v1/streams/" + s.stream_id + "/events" });
+    }
+    setButtons();
+  }, fail);
+}
+$("olderBtn").addEventListener("click", function () { loadMessages(true); });
+
+function setButtons() {
+  var busy = !!state.stream;
+  $("sendBtn").disabled = busy;
+  $("regenBtn").disabled = busy;
+  $("stopBtn").disabled = !busy;
+}
+
+$("sendBtn").addEventListener("click", function () {
+  var text = $("input").value.trim();
+  if (!text || !state.chatId) return;
+  // the same text after a network error is sent again with the same id, so the server handles it once
+  var p = state.pendingSend;
+  var cmid = p && p.text === text && p.chatId === state.chatId ? p.cmid : newId();
+  state.pendingSend = { text: text, cmid: cmid, chatId: state.chatId };
+  $("sendBtn").disabled = true;
+  setStatus("Sending...");
+  api("POST", "/v1/chats/" + state.chatId + "/messages", { text: text, client_message_id: cmid }).then(function (r) {
+    state.pendingSend = null;
+    $("input").value = "";
+    var box = $("messages");
+    box.appendChild(renderMessage({ id: "", role: "user", text: text }));
+    followStream(r.data.stream);
+  }, function (e) {
+    if (e.code !== "network") state.pendingSend = null;
+    setButtons();
+    fail(e.code === "network" ? new ApiFailure(0, "network", e.message + " Tap Send again to retry.") : e);
+  });
+});
+
+$("regenBtn").addEventListener("click", function () {
+  if (!state.chatId) return;
+  $("regenBtn").disabled = true;
+  api("POST", "/v1/chats/" + state.chatId + "/regenerate", { client_message_id: newId() }).then(function (r) {
+    followStream(r.data.stream, true);
+  }, function (e) { setButtons(); fail(e); });
+});
+
+$("stopBtn").addEventListener("click", function () {
+  var s = state.stream;
+  if (!s) return;
+  s.stopped = true;
+  setStatus("Stopping...");
+  api("POST", "/v1/streams/" + s.id + "/stop").then(function () { /* the done event follows */ }, fail);
+});
+
+// ------------------------------------------------------------------ streamed reply
+function closeStream() {
+  var s = state.stream;
+  if (s) {
+    s.closed = true;
+    if (s.controller) { try { s.controller.abort(); } catch (e) { /* already closed */ } }
+  }
+  state.stream = null;
+  setButtons();
+}
+
+function followStream(info, replacing) {
+  if (!info || !info.stream_id) return;
+  closeStream();
+  var url = info.events_url || ("/v1/streams/" + info.stream_id + "/events");
+  if (url.indexOf("/v1/") !== 0) return;
+  var live = el("div", "msg model");
+  live.appendChild(el("div", "who", replacing ? "New version" : "Reply"));
+  $("messages").appendChild(live);
+  state.stream = { id: info.stream_id, url: url, lastId: null, liveEl: live, chatId: state.chatId,
+                   stopped: false, closed: false, controller: null };
+  setButtons();
+  setStatus(info.status === "queued" && info.position ? "Waiting (" + info.position + " ahead)..." : "Waiting...");
+  readStream(state.stream);
+}
+
+// Reads the event stream; on a dropped connection, reconnects with Last-Event-ID and carries on.
+function readStream(s) {
+  var tries = 0;
+  function attempt() {
+    if (s.closed) return Promise.resolve();
+    var headers = { "Authorization": "Bearer " + (getToken() || ""), "Accept": "text/event-stream" };
+    if (s.lastId !== null) headers["Last-Event-ID"] = String(s.lastId);
+    s.controller = typeof AbortController === "function" ? new AbortController() : null;
+    var opts = { method: "GET", headers: headers, cache: "no-store" };
+    if (s.controller) opts.signal = s.controller.signal;
+    return fetch(s.url, opts).then(function (r) {
+      if (r.status === 410 || r.status === 404) { finish(s, null); return "end"; }
+      if (r.status === 401) { askToken("The token was not accepted. Enter it again."); finish(s, null); return "end"; }
+      if (!r.ok || !r.body) throw new Error("stream " + r.status);
+      tries = 0;
+      return pump(s, r.body.getReader());
+    }).then(function (result) {
+      if (result === "end" || s.closed) return;
+      return retry();
+    }, function () {
+      if (s.closed) return;
+      return retry();
+    });
+  }
+  function retry() {
+    tries += 1;
+    if (tries > 30) {
+      setStatus("Lost the connection. Open the chat again to see the reply (it is still being saved).", true);
+      finish(s, null, true);
+      return;
+    }
+    setStatus("Connection dropped. Reconnecting (" + tries + ")...");
+    return sleep(Math.min(1000 * tries, 5000)).then(attempt);
+  }
+  return attempt();
+}
+
+// Parses Server-Sent Events from the reader. Resolves "end" after the done event, or undefined if the stream
+// closed before it (then the caller reconnects).
+function pump(s, reader) {
+  var decoder = new TextDecoder();
+  var buf = "";
+  var ev = { id: null, name: "message", data: [] };
+  function handleLine(line) {
+    if (line === "") {
+      if (ev.data.length) {
+        var data = null;
+        try { data = JSON.parse(ev.data.join("\n")); } catch (e) { data = null; }
+        if (ev.id !== null) s.lastId = ev.id;
+        if (data && onEvent(s, ev.name, data)) return true;
+      }
+      ev = { id: null, name: "message", data: [] };
+      return false;
+    }
+    if (line.charAt(0) === ":") return false;          // ping comment
+    var i = line.indexOf(":");
+    var field = i < 0 ? line : line.slice(0, i);
+    var value = i < 0 ? "" : line.slice(i + 1);
+    if (value.charAt(0) === " ") value = value.slice(1);
+    if (field === "id") ev.id = value;
+    else if (field === "event") ev.name = value;
+    else if (field === "data") ev.data.push(value);
+    return false;
+  }
+  function read() {
+    return reader.read().then(function (chunk) {
+      if (s.closed) { try { reader.cancel(); } catch (e) { /* gone */ } return "end"; }
+      if (chunk.done) return undefined;
+      buf += decoder.decode(chunk.value, { stream: true });
+      var m;
+      while ((m = /\r\n|\r|\n/.exec(buf)) !== null) {
+        var line = buf.slice(0, m.index);
+        buf = buf.slice(m.index + m[0].length);
+        if (handleLine(line)) { try { reader.cancel(); } catch (e) { /* gone */ } return "end"; }
+      }
+      return read();
+    });
+  }
+  return read();
+}
+
+// Returns true when the stream is over.
+function onEvent(s, name, d) {
+  if (s.closed) return true;
+  if (name === "queued") {
+    setStatus("Waiting (" + d.position + " ahead)...");
+  } else if (name === "loading") {
+    setStatus("The model is loading" + (d.expected_seconds ? " (about " + Math.round(d.expected_seconds) + " s)" : "") + "...");
+  } else if (name === "started") {
+    setStatus("Writing...");
+  } else if (name === "line") {
+    if (d.block) s.liveEl.appendChild(renderBlock(d.block));
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 200)
+      window.scrollTo(0, document.body.scrollHeight);
+  } else if (name === "notice") {
+    s.liveEl.appendChild(el("div", "blk note", d.message || ""));
+  } else if (name === "done") {
+    finish(s, d);
+    return true;
+  }
+  return false;
+}
+
+function finish(s, done, keepStatus) {
+  if (state.stream === s) {
+    state.stream = null;
+    setButtons();
+  }
+  s.closed = true;
+  if (!keepStatus) {
+    if (!done) setStatus("");
+    else if (done.status === "failed") setStatus((done.error && done.error.message) || "The reply failed.", true);
+    else if (done.status === "stopped") setStatus("Stopped. The lines so far are kept.");
+    else if (done.status === "cancelled") setStatus("Cancelled before it started.");
+    else if (done.status === "interrupted") setStatus("The PC stopped while writing. The lines so far are kept.", true);
+    else setStatus("");
+  }
+  // reload the saved history: it has the final message ids and versions
+  if (state.chatId === s.chatId) loadMessages(false);
+}
+
+// ------------------------------------------------------------------ start
+if (getToken()) openList(); else askToken();
+</script>
+</body>
+</html>

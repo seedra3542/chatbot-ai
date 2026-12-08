@@ -1,0 +1,17 @@
+ready in 42.29 s
+test page done
+turn 1: first words 0.73 s, 10 lines, 38.1 tok/s, bad 0
+turn 2: first words 1.066 s, 13 lines, 34.6 tok/s, bad 0
+turn 3: first words 0.766 s, 15 lines, 34.5 tok/s, bad 0
+turn 4: first words 0.906 s, 14 lines, 34.4 tok/s, bad 0
+turn 5: first words 0.791 s, 14 lines, 36.9 tok/s, bad 0
+turn 6: first words 0.971 s, 14 lines, 36.5 tok/s, bad 0
+turn 7: first words 0.783 s, 12 lines, 29.8 tok/s, bad 0
+turn 8: first words 0.945 s, 15 lines, 36.9 tok/s, bad 0
+turn 9: first words 0.928 s, 14 lines, 36.6 tok/s, bad 0
+turn 10: first words 0.989 s, 12 lines, 36.0 tok/s, bad 0
+disconnect done
+queue done
+stop/regen done
+kill done
+saved D:\_mainProjects\_mimir\reports\phase5_data\live_main.json

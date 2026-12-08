@@ -1,5 +1,7 @@
 # Phase 7: Train Mimir
 
+> **Depends on Phase 5B.** Do not start until the Phase 5B bake-off report is done and I have decided whether training is still needed. If hosted models meet the targets, this phase may be skipped, shrunk to a cheap local model, or used only for a tier that is cheaper to run than a hosted one. Never train on OOC text.
+
 ## Tasks
 1. QLoRA/LoRA fine-tune with Unsloth or the best current tool for the chosen model.
 2. Tiny trial first: train, export to GGUF, run in llama-server.

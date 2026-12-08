@@ -133,6 +133,26 @@ class ChatStore:
     def chats(self):
         return [dict(r) for r in self.db.query("SELECT * FROM chats ORDER BY updated DESC")]
 
+    def rename_chat(self, chat_id, title):
+        """Give a chat a new title (Phase 5, the phone API). The caller checks the text."""
+        with self.db.transaction() as c:
+            n = c.execute("UPDATE chats SET title=?, updated=? WHERE id=?", (title, now(), chat_id)).rowcount
+        if not n:
+            raise KeyError(f"chat {chat_id} does not exist")
+
+    def delete_chat(self, chat_id):
+        """Delete a chat and everything in it for good (Phase 5: there is no chat trash). Messages go newest first,
+        so no delete cascades through a long chain (SQLite limits nested cascades to 1000); the rest goes with the
+        chat via ON DELETE CASCADE. Returns how many messages were deleted."""
+        with self.db.transaction() as c:
+            if c.execute("SELECT 1 FROM chats WHERE id=?", (chat_id,)).fetchone() is None:
+                raise KeyError(f"chat {chat_id} does not exist")
+            ids = [r[0] for r in c.execute("SELECT id FROM messages WHERE chat_id=? ORDER BY id DESC", (chat_id,))]
+            for i in ids:
+                c.execute("DELETE FROM messages WHERE id=?", (i,))
+            c.execute("DELETE FROM chats WHERE id=?", (chat_id,))
+        return len(ids)
+
     def chat_settings(self, chat_id):
         """This chat's settings merged over the defaults (a bad stored value falls back to its default)."""
         r = self.db.one("SELECT settings_json FROM chats WHERE id=?", (chat_id,))

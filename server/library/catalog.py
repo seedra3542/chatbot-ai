@@ -287,6 +287,9 @@ class Catalog:
         self.root = os.path.abspath(userdata_root)
         self.chats_using = chats_using or db_chats_using(self.root)
         self.avatars_using = avatars_using or db_avatars_using(self.root)
+        # Phase 5: uploads and imported pictures are scaled down to at most this many px on the longest side
+        # (the API sets [api] max_stored_px). None keeps the size (Phase 4 behaviour, the library CLI).
+        self.max_stored_px = None
 
     # ------------------------------------------------------------ paths
     def _kind(self, kind):
@@ -634,6 +637,25 @@ class Catalog:
         os.replace(d, trash)
         shutil.rmtree(trash, ignore_errors=True)
 
+    def definitions(self, kind):
+        """[(id, dict or None, error text or None)] for every character, persona or story (drafts and archived
+        included), in id order. A file that cannot be read gives (id, None, error)."""
+        self._kind(kind)
+        if kind == "lore":
+            raise DefinitionError("lore entries are listed per story")
+        out = []
+        for i in self._ids(kind):
+            try:
+                out.append((i, self._read(kind, i), None))
+            except (OSError, ValueError) as e:
+                out.append((i, None, str(e)))
+        return out
+
+    def lore_entries(self, story_id):
+        """Every lore entry of a story (archived included), as dicts with story_id."""
+        self._check_id("story", story_id)
+        return [{**e, "story_id": story_id} for e in self._read_lorebook(story_id)["entries"]]
+
     # ------------------------------------------------------------ list / search
     def _summary(self, kind, d, story_id=None):
         if kind == "lore":
@@ -774,7 +796,7 @@ class Catalog:
             raise DefinitionError(f"a {kind} has no pictures")
         imgs.check_slot(kind, slot)
         d = self._read(kind, i)
-        png = imgs.decode(src)
+        png = imgs.decode(src, max_side=self.max_stored_px)
         idir = os.path.join(self.dir(kind, i), "images")
         name = imgs.save_png(png, idir)
         try:
@@ -1097,7 +1119,8 @@ class _ImportPlan:
                 if folder.startswith("characters/") and folder.split("/")[1] not in bundled:
                     raise ImportRejected(f"{n} belongs to no bundled character")
                 try:
-                    self.pics.setdefault(folder + "/", {})[base] = imgs.decode(entries[n])
+                    self.pics.setdefault(folder + "/", {})[base] = imgs.decode(
+                        entries[n], max_side=cat.max_stored_px)
                 except imgs.ImageError as e:
                     raise ImportRejected(f"picture {n} was refused: {e}") from e
         k, d = main

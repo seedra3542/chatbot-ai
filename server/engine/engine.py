@@ -117,6 +117,15 @@ class Session:
             return True
         return self.content_decision().level == "none"
 
+    def _prompt_notes(self, notes):
+        """The stored side notes that may go into the prompt. Under the under-18 rules (content level "none"), a
+        romantic or sexual note is never sent to the model, however it was stored (an imported chat, a note saved
+        before an age was edited). The note stays in the list, so "(remove note N)" numbers do not change."""
+        notes = list(notes or [])
+        if not notes or not self.minors_present():
+            return notes
+        return [n for n in notes if not safety.sexual_or_romantic(n, ignore_negated=True)]
+
     def input_refusal(self, story_text, side_note_texts):
         """The content rules for a player message, before anything is stored or sent to the model. Returns the
         engine's refusal note, or "" when the message may go on. Used by turn() and by editing an older message
@@ -379,7 +388,8 @@ class Session:
         avoid = (variety.overused_phrases(model_texts, names=[c.short_name for c in self.chars.values()])
                  if q.get("avoid_phrases") else [])
         context = self._context_lines(newest)
-        part4 = self.builder.part4(present_ids=self.present, side_notes=self.side_notes, once_notes=meta["once"],
+        notes, once = self._prompt_notes(self.side_notes), self._prompt_notes(meta["once"])
+        part4 = self.builder.part4(present_ids=self.present, side_notes=notes, once_notes=once,
                                    retrieved_lore=lore, cut_off=meta["cut_off"],
                                    extra=context + meta["extra"] + self._content_lines(newest, meta, dec),
                                    fresh_notes=self.fresh_notes if q.get("note_reminder") else (),
@@ -390,8 +400,8 @@ class Session:
         near = self._near_newest(newest)
         if near:
             prompt_newest += "\n\n" + (near if near.startswith("[") else f"[Remember: {near}]")
-        if q.get("note_reminder") and (self.side_notes or meta["once"]):
-            prompt_newest += "\n\n[Reminder: follow the side notes: " + "; ".join(self.side_notes + meta["once"]) + "]"
+        if q.get("note_reminder") and (notes or once):
+            prompt_newest += "\n\n[Reminder: follow the side notes: " + "; ".join(notes + once) + "]"
         bp = self.builder.build(history=self.history, history_start=self.history_start, present_ids=self.present,
                                 part4=part4, newest=prompt_newest, summary=self.summary, keep_state=self.keep_state,
                                 reply_budget=length["max_reply_tokens"])
@@ -535,7 +545,8 @@ class Session:
     def _side_note_reply(self, new_notes, questions, command_msgs):
         """The message was only side notes: acknowledge or answer in one () line, do not move the story."""
         dec = self.content_decision()
-        part4 = self.builder.part4(present_ids=self.present, side_notes=self.side_notes, once_notes=self.once_notes)
+        part4 = self.builder.part4(present_ids=self.present, side_notes=self._prompt_notes(self.side_notes),
+                                   once_notes=self._prompt_notes(self.once_notes))
         if questions:
             ask = ("[The user asks you, out of character: " + " / ".join(questions) + "]\n"
                    "Do not continue the story. Answer the question directly and briefly in exactly one line in round "

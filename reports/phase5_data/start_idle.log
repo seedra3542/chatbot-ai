@@ -1,0 +1,5 @@
+A new access token was created in C:\Users\USER\AppData\Local\Temp\claude\28faf950519db410\15ee3e85-ad38-4ea4-b5ad-ccc5a46cfec6\scratchpad\mimir_root\.env.
+Show it with: .venv/Scripts/python -m server.api.admin token --show
+Mimir is running on http://127.0.0.1:8780/ (test page: /test). The model is loading.
+Stop it with Ctrl+C here, or scripts/stop_mimir.bat.
+Mimir stopped.

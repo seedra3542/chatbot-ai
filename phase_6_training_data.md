@@ -1,5 +1,7 @@
 # Phase 6: Training data
 
+> **Depends on Phase 5B.** Do not start until the Phase 5B bake-off report is done and I have decided whether training is still needed. If hosted models meet the targets, this phase may be skipped, shrunk to a cheap local model, or used only for a tier that is cheaper to run than a hosted one. Text from OOC is a style reference only and is never training data.
+
 First use the finished engine to find where the base model actually fails. Aim the data at those failures.
 
 ## Sources

@@ -65,8 +65,10 @@ def _read_source(src):
     return data
 
 
-def decode(src):
-    """Check a picture (a path or bytes) and return clean PNG bytes. Raises ImageError."""
+def decode(src, max_side=None):
+    """Check a picture (a path or bytes) and return clean PNG bytes. Raises ImageError.
+    max_side: when given, a picture larger than that on its longest side is scaled down to it (aspect ratio
+    kept). Phase 5 API uploads and imports use [api] max_stored_px (2048); None keeps the size."""
     data = _read_source(src)
     with warnings.catch_warnings():
         warnings.simplefilter("error", Image.DecompressionBombWarning)
@@ -91,6 +93,8 @@ def decode(src):
                 mode = "RGBA" if alpha else "RGB"
                 im = im.convert(mode)
                 clean = Image.frombytes(mode, im.size, im.tobytes())      # pixels only: no metadata carried over
+                if max_side and max(clean.size) > int(max_side):
+                    clean.thumbnail((int(max_side), int(max_side)), Image.Resampling.LANCZOS)
         except ImageError:
             raise
         except (Image.DecompressionBombError, Image.DecompressionBombWarning) as e:

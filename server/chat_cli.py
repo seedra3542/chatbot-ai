@@ -222,15 +222,43 @@ class App:
     def model_version(self):
         return os.path.basename(self.cfg["server"]["model"])
 
+    def _new_chat_defaults(self, story, player):
+        """settings.json chat_defaults for a new chat: default avatars keep only pictures that this chat's persona or
+        this story's characters really have (a default picture of another persona or a character not in the story is
+        left out, so the chat shows the normal picture instead of a placeholder)."""
+        cd = dict((self.settings or {}).get("chat_defaults") or {}) if isinstance(self.settings, dict) else {}
+        av = cd.get("avatars")
+        if isinstance(av, dict):
+            keep = {}
+            for who, name in av.items():
+                if not name:
+                    continue
+                if who == "player":
+                    folder = os.path.join(self.userdata, "players", player.id, "images")
+                elif who in story.character_ids:
+                    folder = os.path.join(self.userdata, "characters", who, "images")
+                else:
+                    continue
+                if os.path.isfile(os.path.join(folder, os.path.basename(name))):
+                    keep[who] = name
+            cd["avatars"] = keep
+        return cd
+
     def open_session(self, chat_id=None, story_id=None, player_id=None, scenario_id=None):
         if chat_id is None:
             st = self.playable("story", story_id)       # refuses drafts and archived titles, listing missing fields
             chars = {c: self.playable("character", c) for c in st.character_ids}
             player = self.playable("persona", player_id)
+            defaults = self._new_chat_defaults(st, player)
             s = PersistentSession.create(self.llm, self.cfg, st, chars, player, self.store, runner=self.runner,
                                          model_version=self.model_version(), scenario_id=scenario_id,
-                                         settings=self.settings)
+                                         settings=defaults)
             self.defs[s.chat_id] = {"story": st, "chars": chars, "player": player}
+            for note in defaults.get("user_notes") or []:
+                try:
+                    s.add_user_note(note)
+                except ValueError:       # e.g. a romantic note in a story with someone under 18: not added
+                    pass
         else:
             c = self.context(chat_id)
             s = PersistentSession(self.llm, self.cfg, c["story"], c["chars"], c["player"], self.store, chat_id,

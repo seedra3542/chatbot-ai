@@ -36,6 +36,9 @@ Pick the lightest option and say why. Default to a **web app (PWA) served by the
 - Scroll to top and bottom buttons, auto progress, and a line at the start saying the session is fiction
 - Keep my draft if the connection drops. Show clearly when my PC is offline or asleep, and fetch the finished reply when it is back
 
+## Keys and providers
+- The app talks only to the Mimir server. It never calls a model provider directly and never holds a provider key or the 18+ flag
+
 ## Tests
 - On my real phone over Tailscale, on mobile data and on Wi-Fi
 - Create a character, story and persona with pictures, play both modes, use every message action, and cut the connection mid-reply

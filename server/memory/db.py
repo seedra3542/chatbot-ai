@@ -6,7 +6,7 @@ import sqlite3
 import threading
 import time
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 # Schema v1 was finalised during Phase 3 (AUTOINCREMENT ids, side_note_removals) before any real user data existed.
 # From now on, changes go in a new migration; never edit SCHEMA_V1 again.
 
@@ -157,10 +157,50 @@ SCHEMA_V3 = """
 ALTER TABLE relationships ADD COLUMN score_change INTEGER;
 """
 
+# Phase 5 (3 -> 4): the phone API (API.md).
+# - api_requests: one row per client_message_id the API has seen, per chat, so a request sent twice is handled once
+#   (also across a restart). action is send | regenerate | continue | resume | resend | auto | edit | create_chat.
+#   request_hash tells a true retry from a reused id. status: queued | running | done | stopped | cancelled | failed |
+#   interrupted (the server stopped before it finished). error never holds chat text.
+# - favorites: titles I starred (kind story | character | persona). A missing title is skipped when read.
+# - recent_searches: my recent library searches (the same text again moves it to the top; the API keeps 20).
+SCHEMA_V4 = """
+CREATE TABLE IF NOT EXISTS api_requests (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  chat_id INTEGER NOT NULL REFERENCES chats(id) ON DELETE CASCADE,
+  client_message_id TEXT NOT NULL,
+  action TEXT NOT NULL,
+  request_hash TEXT NOT NULL,
+  stream_id TEXT,
+  status TEXT NOT NULL DEFAULT 'queued',
+  user_message_id INTEGER REFERENCES messages(id) ON DELETE SET NULL,
+  reply_message_id INTEGER REFERENCES messages(id) ON DELETE SET NULL,
+  error TEXT NOT NULL DEFAULT '',
+  created REAL NOT NULL,
+  finished REAL
+);
+CREATE UNIQUE INDEX IF NOT EXISTS api_requests_client ON api_requests(chat_id, client_message_id);
+CREATE INDEX IF NOT EXISTS api_requests_cmid ON api_requests(client_message_id);
+CREATE INDEX IF NOT EXISTS api_requests_stream ON api_requests(stream_id);
+CREATE INDEX IF NOT EXISTS api_requests_status ON api_requests(status);
+CREATE TABLE IF NOT EXISTS favorites (
+  kind TEXT NOT NULL,
+  title_id TEXT NOT NULL,
+  created REAL NOT NULL,
+  PRIMARY KEY (kind, title_id)
+);
+CREATE TABLE IF NOT EXISTS recent_searches (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  query TEXT NOT NULL UNIQUE,
+  created REAL NOT NULL
+);
+"""
+
 MIGRATIONS = {
     0: [SCHEMA_V1],
     1: [SCHEMA_V2],
     2: [SCHEMA_V3],
+    3: [SCHEMA_V4],
 }
 
 

@@ -1,0 +1,12 @@
+{
+  "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+  "loads_s": [
+    36.09,
+    35.66,
+    36.31
+  ],
+  "first_s": 36.09,
+  "later_median_s": 36.31,
+  "measured": "2026-12-07 21:18:37",
+  "machine": "Windows-11-10.0.26300-SP0"
+}

@@ -3,6 +3,11 @@ userdata/
 models/
 datasets/
 .env
+# temporary files left by an interrupted token write (they hold the token), and llama-server's key file
+.env.*
+.env*.tmp
+.llama-server.key
+.llama-server.key*
 # Local tools and environments
 .venv/
 tools/

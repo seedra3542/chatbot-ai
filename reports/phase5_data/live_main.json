@@ -1,0 +1,1135 @@
+{
+  "run": "main",
+  "date": "2026-12-07 21:04:00",
+  "model": "config.toml [server] model",
+  "before": {
+    "vram_mb": 3115,
+    "top_processes": [
+      {
+        "name": "Discord.exe",
+        "pid": 19784,
+        "rss_mb": 1000
+      },
+      {
+        "name": "MemCompression",
+        "pid": 2576,
+        "rss_mb": 903
+      },
+      {
+        "name": "TheChoicerVoicer-Multiplayer-1.1.9.exe",
+        "pid": 6624,
+        "rss_mb": 609
+      },
+      {
+        "name": "explorer.exe",
+        "pid": 8092,
+        "rss_mb": 486
+      },
+      {
+        "name": "claude.exe",
+        "pid": 18128,
+        "rss_mb": 412
+      },
+      {
+        "name": "MsMpEng.exe",
+        "pid": 3996,
+        "rss_mb": 360
+      },
+      {
+        "name": "ProtonVPN.Client.exe",
+        "pid": 16000,
+        "rss_mb": 331
+      },
+      {
+        "name": "brave.exe",
+        "pid": 18980,
+        "rss_mb": 313
+      }
+    ],
+    "listening_before": []
+  },
+  "start": {
+    "script": "scripts/start_mimir.bat",
+    "api_answering_s": 2.28,
+    "ready_s": 42.29,
+    "states": [
+      {
+        "t": 2.64,
+        "state": "loading",
+        "model": "starting"
+      },
+      {
+        "t": 42.29,
+        "state": "ready",
+        "model": "ready"
+      }
+    ],
+    "status_at_ready": {
+      "state": "ready",
+      "api_version": 1,
+      "error": null,
+      "uptime_s": 40.5,
+      "model": {
+        "state": "ready",
+        "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+        "since": "2026-12-07T21:04:42+00:00",
+        "restarts": 0,
+        "last_load_s": 40.2
+      },
+      "queue": {
+        "running": null,
+        "running_chat_id": null,
+        "waiting": 0
+      }
+    }
+  },
+  "after_ready_vram_mb": 7303,
+  "netstat": [
+    {
+      "proto": "TCP",
+      "local": "127.0.0.1:8080",
+      "pid": 16396,
+      "name": "llama-server.exe",
+      "line": "TCP    127.0.0.1:8080         0.0.0.0:0              LISTENING       16396"
+    },
+    {
+      "proto": "TCP",
+      "local": "127.0.0.1:8780",
+      "pid": 1716,
+      "name": "python.exe",
+      "line": "TCP    127.0.0.1:8780         0.0.0.0:0              LISTENING       1716"
+    }
+  ],
+  "host_auth": {
+    "127.0.0.1:8780": {
+      "http": 200,
+      "code": null
+    },
+    "localhost:8780": {
+      "http": 200,
+      "code": null
+    },
+    "mypc.tail1234.ts.net": {
+      "http": 200,
+      "code": null
+    },
+    "evil.example.com": {
+      "http": 421,
+      "code": "wrong_host"
+    },
+    "mypc": {
+      "http": 421,
+      "code": "wrong_host"
+    },
+    "no_token": 401,
+    "settings_keys": [
+      "auto_progress",
+      "chat_defaults",
+      "show_speaker_images",
+      "slash_commands"
+    ],
+    "settings_has_adult": false,
+    "patch_adult": {
+      "http": 403,
+      "code": "forbidden_setting"
+    }
+  },
+  "test_page": {
+    "static": {
+      "http": 200,
+      "http_slash": 200,
+      "content_type": "text/html; charset=utf-8",
+      "csp": "default-src 'self'; script-src 'unsafe-inline' 'self'; style-src 'unsafe-inline' 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+      "bytes": 26839,
+      "temporary_marked": true,
+      "string_paths": [
+        "/events",
+        "/messages",
+        "/regenerate",
+        "/stop",
+        "/v1/",
+        "/v1/chats",
+        "/v1/chats/",
+        "/v1/status",
+        "/v1/streams/",
+        "/v1/titles"
+      ],
+      "all_paths_v1": false,
+      "fetch_calls": [
+        "path",
+        "s.url"
+      ],
+      "inner_html": false,
+      "event_source": false,
+      "outside_urls": [],
+      "forbidden_words": {}
+    },
+    "headless": {
+      "fetches": [
+        {
+          "at": 0.017,
+          "method": "GET",
+          "path": "/v1/status"
+        },
+        {
+          "at": 0.129,
+          "method": "GET",
+          "path": "/v1/chats"
+        },
+        {
+          "at": 0.195,
+          "method": "GET",
+          "path": "/v1/titles"
+        },
+        {
+          "at": 0.195,
+          "method": "GET",
+          "path": "/v1/titles"
+        },
+        {
+          "at": 0.256,
+          "method": "POST",
+          "path": "/v1/chats"
+        },
+        {
+          "at": 0.282,
+          "method": "GET",
+          "path": "/v1/chats/1/messages"
+        },
+        {
+          "at": 0.316,
+          "method": "POST",
+          "path": "/v1/chats/1/messages"
+        },
+        {
+          "at": 0.318,
+          "method": "GET",
+          "path": "/v1/streams/s_a1db17a820ed638d/events"
+        },
+        {
+          "at": 9.615,
+          "method": "GET",
+          "path": "/v1/chats/1/messages"
+        },
+        {
+          "at": 11.134,
+          "method": "POST",
+          "path": "/v1/chats/1/regenerate"
+        },
+        {
+          "at": 11.137,
+          "method": "GET",
+          "path": "/v1/streams/s_a57df70e576ca627/events"
+        },
+        {
+          "at": 12.112,
+          "method": "POST",
+          "path": "/v1/streams/s_a57df70e576ca627/stop"
+        },
+        {
+          "at": 12.143,
+          "method": "GET",
+          "path": "/v1/chats/1/messages"
+        },
+        {
+          "at": 13.686,
+          "method": "GET",
+          "path": "/v1/status"
+        },
+        {
+          "at": 13.686,
+          "method": "GET",
+          "path": "/v1/chats"
+        }
+      ],
+      "errors": [],
+      "steps": [
+        {
+          "at": 0.194,
+          "name": "list",
+          "status": "Ready.",
+          "chats": 0
+        },
+        {
+          "at": 0.254,
+          "name": "new chat form",
+          "stories": [
+            "sty_namgung1",
+            "sty_minor001",
+            "sty_jinyun01"
+          ],
+          "personas": [
+            "ply_hyun0001"
+          ]
+        },
+        {
+          "at": 0.316,
+          "name": "chat opened",
+          "chat_id": 1,
+          "messages": 2,
+          "title": "page check"
+        },
+        {
+          "at": 9.626,
+          "name": "reply streamed",
+          "growth": [
+            {
+              "at": 4.379,
+              "blocks": 1
+            },
+            {
+              "at": 4.816,
+              "blocks": 2
+            },
+            {
+              "at": 5.336,
+              "blocks": 3
+            },
+            {
+              "at": 5.806,
+              "blocks": 4
+            },
+            {
+              "at": 6.274,
+              "blocks": 5
+            },
+            {
+              "at": 6.797,
+              "blocks": 6
+            },
+            {
+              "at": 7.542,
+              "blocks": 7
+            },
+            {
+              "at": 8.01,
+              "blocks": 8
+            },
+            {
+              "at": 8.476,
+              "blocks": 9
+            },
+            {
+              "at": 8.878,
+              "blocks": 10
+            },
+            {
+              "at": 9.281,
+              "blocks": 11
+            },
+            {
+              "at": 9.626,
+              "blocks": 12,
+              "final": true
+            }
+          ],
+          "status": "",
+          "stop_disabled": true
+        },
+        {
+          "at": 11.134,
+          "name": "history after reply",
+          "messages": 4,
+          "last_kind": "msg model",
+          "last_blocks": 12
+        },
+        {
+          "at": 12.172,
+          "name": "regenerate + stop",
+          "lines_before_stop": 2,
+          "lines_shown": 2,
+          "status": "Stopped. The lines so far are kept."
+        },
+        {
+          "at": 13.685,
+          "name": "history after stop",
+          "messages": 4,
+          "last_tags": [
+            "stopped | version 2 of 2"
+          ]
+        },
+        {
+          "at": 15.196,
+          "name": "back to list",
+          "chats": 1
+        }
+      ],
+      "ok": true,
+      "non_v1_fetches": 0,
+      "paths": [
+        "GET /v1/chats",
+        "GET /v1/chats/{id}/messages",
+        "GET /v1/status",
+        "GET /v1/streams/{stream_id}/events",
+        "GET /v1/titles",
+        "POST /v1/chats",
+        "POST /v1/chats/{id}/messages",
+        "POST /v1/chats/{id}/regenerate",
+        "POST /v1/streams/{stream_id}/stop"
+      ]
+    }
+  },
+  "chat_create": {
+    "chat_id": 2,
+    "client_message_id_repeat": {
+      "first": 201,
+      "repeat": 200,
+      "same_chat": true
+    }
+  },
+  "chat": {
+    "chat_id": 2,
+    "turns": [
+      {
+        "turn": 1,
+        "player": "*I hurry into the yard, breath steaming* Sorry, Master. The well rope froze and I had to break the ice.",
+        "waited_for_jobs_s": 6.7,
+        "http": 202,
+        "post_s": 0.041,
+        "first_event_s": 0.056,
+        "started_s": 0.057,
+        "first_words_s": 0.73,
+        "done_s": 4.996,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 40.2,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 10,
+          "kinds": {
+            "direction": 5,
+            "speech": 5,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 10,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 188,
+        "tok_per_s_wall": 38.1,
+        "tok_per_s_after_first_line": 39.8,
+        "reply": "**The cold wind whips around the training grounds, carrying the scent of damp earth.**\nJinyun: \"Excuses do not fuel the sword.\"\n**His gaze finally lifts, sharp as chipped flint, sweeping over Hyun.**\nJinyun: \"Frozen ropes. A disciple's first concern is his own failing, not the well.\"\n**A muscle tightens beneath Jinyun's jawline, a flicker of impatience crossing his features.**\nJinyun: \"The Namgung way demands punctuality. It demands vigilance.\"\n**He shifts his weight, the sound of his worn boots crunching on the frozen gravel echoing in the quiet yard.**\nJinyun: \"Take your position.\"\n**Jinyun slowly raises his own sword, the steel catching the weak, grey light of the late autumn sky.**\nJinyun: \"We begin with the Iron Guard form. Move.\""
+      },
+      {
+        "turn": 2,
+        "player": "*I take the first stance and hold it, arms trembling* How long do I hold this?",
+        "waited_for_jobs_s": 6.9,
+        "http": 202,
+        "post_s": 0.002,
+        "first_event_s": 0.004,
+        "started_s": 0.004,
+        "first_words_s": 1.066,
+        "done_s": 7.483,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.9,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 13,
+          "kinds": {
+            "direction": 8,
+            "speech": 5,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 13,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 259,
+        "tok_per_s_wall": 34.6,
+        "tok_per_s_after_first_line": 36.3,
+        "reply": "**Jinyun watches the trembling in Hyun's arms, the severity in his expression momentarily softening at the visible strain.**\nJinyun: \"Until the tremor ceases, and then another ten counts.\"\n**He doesn't lower his own guard, maintaining a perfect, unyielding posture.**\n**The biting wind seems to press down on the training yard, a physical weight mirroring the tension between them.**\n**Jinyun’s knuckles are white where he grips the hilt of his sword.**\nJinyun: \"Do not seek permission for endurance.\"\n**His tone is rough, betraying no warmth, yet his eyes track the slight hitch in Hyun's breathing with unsettling focus.**\n**The frost on the outer walls seems to deepen its grip, undisturbed by the human struggle below.**\nJinyun: \"Your focus wavers. It is a weakness I do not tolerate.\"\n**He takes one slow, deliberate step closer, closing the small distance between them.**\nJinyun: \"If you cannot steady yourself against the cold, how will you withstand a true blow?\"\n**The grey robes of the Master seem to absorb the scant light, making him appear monolithic against the bleak backdrop.**\nJinyun: \"Hold.\""
+      },
+      {
+        "turn": 3,
+        "player": "*My left foot slips on the frost and I catch myself* ...I'm fine. Again?",
+        "waited_for_jobs_s": 7.3,
+        "http": 202,
+        "post_s": 0.016,
+        "first_event_s": 0.018,
+        "started_s": 0.019,
+        "first_words_s": 0.766,
+        "done_s": 7.347,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 40.4,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 15,
+          "kinds": {
+            "direction": 9,
+            "speech": 6,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 15,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 253,
+        "tok_per_s_wall": 34.5,
+        "tok_per_s_after_first_line": 36.6,
+        "reply": "Jinyun: \"That was not 'fine'.\"\n**The abrupt slip on the icy ground causes Jinyun to inhale sharply, his perfect composure momentarily fractured.**\n**He does not move to catch Hyun, remaining rigidly still despite the near-fall.**\n**A faint, almost imperceptible tightening around his eyes speaks of suppressed irritation.**\nJinyun: \"Control the foundation. The blade is only as stable as the earth beneath your feet.\"\n**The wind picks up, howling briefly around the eaves of the compound buildings.**\n**Jinyun shifts his stance, adopting an even more grounded posture, as if to anchor himself against the instability he witnesses.**\nJinyun: \"Again, yes.\"\n**He lets the word hang in the frigid air, heavy and absolute.**\n**The pale scar on his wrist seems more pronounced in the harsh light.**\nJinyun: \"Until the discipline becomes instinct, you repeat.\"\n**He lowers his sword point slightly, a barely measurable concession in his rigidity.**\nJinyun: \"Focus on the weight, not the count.\"\n**His voice remains low, a grating monotone against the rising whine of the wind.**\nJinyun: \"Move.\""
+      },
+      {
+        "turn": 4,
+        "player": "I saw a cobaltfinch on the east wall this morning. Is that a good omen?",
+        "waited_for_jobs_s": 7.3,
+        "http": 202,
+        "post_s": 0.002,
+        "first_event_s": 0.003,
+        "started_s": 0.003,
+        "first_words_s": 0.906,
+        "done_s": 7.598,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.2,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 14,
+          "kinds": {
+            "direction": 9,
+            "speech": 5,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 14,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 261,
+        "tok_per_s_wall": 34.4,
+        "tok_per_s_after_first_line": 35.9,
+        "reply": "**Jinyun freezes, the subtle shift in his breathing the only outward sign of his reaction.**\n**The mention of something unrelated, a bird, seems to jar him from the intense focus of the exercise.**\n**His rigid posture wavers, ever so slightly, before snapping back into place.**\nJinyun: \"Omens are for superstitious peasants, not for disciples of the Namgung.\"\n**He keeps his gaze fixed forward, refusing to acknowledge the sight of the bird or the question itself.**\n**A sharp exhale escapes his lips, sounding like a dismissive gust of air.**\n**The biting cold seems to intensify around him, a palpable aura of disapproval.**\nJinyun: \"Your mind wanders as easily as dust in a gale.\"\n**He slowly rotates his head, his sharp features momentarily fixed on Hyun.**\nJinyun: \"Concentration is the only true prediction one requires.\"\n**His voice drops to a lower, rasping register, devoid of any humour.**\nJinyun: \"We are here to hone the body, not to catalogue fauna.\"\n**He taps the flat of his weapon against the frozen ground once, a sharp, decisive report.**\nJinyun: \"Assume the posture again. Do not speak.\""
+      },
+      {
+        "turn": 5,
+        "player": "*I notice him flexing his sword hand* Master, is your hand cold? You keep rubbing it.",
+        "waited_for_jobs_s": 6.7,
+        "http": 202,
+        "post_s": 0.002,
+        "first_event_s": 0.004,
+        "started_s": 0.004,
+        "first_words_s": 0.791,
+        "done_s": 6.923,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.4,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 14,
+          "kinds": {
+            "direction": 9,
+            "speech": 5,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 14,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 255,
+        "tok_per_s_wall": 36.9,
+        "tok_per_s_after_first_line": 39.0,
+        "reply": "**Jinyun stops mid-movement, his breathing becoming noticeably shallower.**\n**His knuckles, visible where he grips his weapon, turn an unnatural shade of white.**\n**He ignores the question, instead shifting his stance so that his left hand rests near his inner forearm, a subtle gesture.**\n**The silence that follows is thick, broken only by the persistent, whistling sound of the northern wind.**\nJinyun: \"My body is adequate.\"\n**His eyes dart down to his gripping hand, a flicker of acute discomfort crossing his otherwise impassive face.**\n**He immediately snaps his attention back to Hyun, his expression hardening into a mask of pure severity.**\nJinyun: \"Do not presume to assess my physical state.\"\n**He pushes off his supporting leg, straightening to his full height, a gesture of deliberate dominance.**\nJinyun: \"Focus on your own discipline, disciple.\"\n**The air seems to cool further as he allows a fractional pause, a deliberate test of Hyun's resolve.**\nJinyun: \"Your observation is irrelevant noise.\"\n**He begins a slow, controlled sequence of drills, his movements suddenly stiff, almost brittle.**\nJinyun: \"The Iron Guard. Now.\""
+      },
+      {
+        "turn": 6,
+        "player": "*I lower the practice sword* Why did you choose to teach me? I'm the weakest disciple here.",
+        "waited_for_jobs_s": 7.3,
+        "http": 202,
+        "post_s": 0.015,
+        "first_event_s": 0.017,
+        "started_s": 0.017,
+        "first_words_s": 0.971,
+        "done_s": 7.003,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.7,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 14,
+          "kinds": {
+            "direction": 9,
+            "speech": 5,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 14,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 255,
+        "tok_per_s_wall": 36.5,
+        "tok_per_s_after_first_line": 39.3,
+        "reply": "**Jinyun halts his measured movements instantly, the blade pausing mid-swing.**\n**The controlled tension in his frame momentarily dissolves into a rigid stillness.**\n**A deep scowl settles over his sharp features, a rare crack in his usual armor.**\nJinyun: \"Such unproductive inquiry.\"\n**He takes a single, heavy stride toward Hyun, closing the gap that had been established.**\n**The pale scar on his left wrist catches the dim light as he clenches his fist tight.**\nJinyun: \"Weakness is a variable, not a permanent label.\"\n**His voice drops, losing its sharp edge but gaining a dangerous, grounded weight.**\nJinyun: \"I teach those who possess the will to endure the friction.\"\n**He stares down at the disciple, an unreadable, profound intensity burning in his gaze.**\n**The chill in the air seems to drop several degrees further, mirroring the sudden gravity of the moment.**\nJinyun: \"Your spirit, despite your clumsy footing, possesses a stubbornness I recognize.\"\n**He lets out a short, dry puff of breath that might be a laugh or a sigh.**\nJinyun: \"That, for now, is sufficient reason.\""
+      },
+      {
+        "turn": 7,
+        "player": "*I attack with the second form, aiming at his shoulder*",
+        "waited_for_jobs_s": 7.3,
+        "http": 202,
+        "post_s": 0.016,
+        "first_event_s": 0.018,
+        "started_s": 0.018,
+        "first_words_s": 0.783,
+        "done_s": 6.801,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.6,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 12,
+          "kinds": {
+            "direction": 10,
+            "speech": 2,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 12,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 202,
+        "tok_per_s_wall": 29.8,
+        "tok_per_s_after_first_line": 32.1,
+        "reply": "Jinyun: \"Predictable.\"\n**The admission is delivered with a curtness that barely masks a hint of assessment.**\n**His body moves with sudden, liquid grace, a stark contrast to the previous tension.**\n**The practiced swiftness of the strike deflects Hyun's blade with minimal effort.**\n**The impact sends a faint, ringing sound across the frozen yard.**\n**Jinyun pivots immediately, using the momentum to counter-attack, a blur of grey fabric.**\n**A low, guttural sound escapes him as the blade arcs toward Hyun’s flank.**\n**His concentration is absolute, every muscle coiled tight, the effort barely visible.**\n**The air crackles faintly with the controlled energy of the clash.**\n**He holds the attack for a breath longer than necessary, pressing the advantage.**\n**The frost beneath their feet seems to momentarily recoil from the sudden violence.**\nJinyun: \"Commit fully, or do not move at all.\""
+      },
+      {
+        "turn": 8,
+        "player": "Elder Gwak said the Black Cliff ambush was the worst day of the sect. Were you there?",
+        "waited_for_jobs_s": 6.8,
+        "http": 202,
+        "post_s": 0.002,
+        "first_event_s": 0.016,
+        "started_s": 0.016,
+        "first_words_s": 0.945,
+        "done_s": 6.825,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.4,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 15,
+          "kinds": {
+            "direction": 11,
+            "speech": 4,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 15,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 251,
+        "tok_per_s_wall": 36.9,
+        "tok_per_s_after_first_line": 39.1,
+        "reply": "**Jinyun presses the offense, driving the point of his weapon toward Hyun's guard.**\n**The Master’s breathing is measured, each inhalation a controlled expulsion of effort.**\n**The sheer force behind the thrust is formidable, demanding immediate reaction.**\n**The cold mist rising from the ground swirls around the combatants like phantom onlookers.**\nJinyun: \"Do not speak of history during practice.\"\n**He forces the point past the defense, not seeking to cripple, but to force a reaction.**\n**The scar on Jinyun's wrist twitches almost imperceptibly as he maintains the pressure.**\n**The abrupt shift in subject matter causes Jinyun’s entire bearing to stiffen further.**\nJinyun: \"That matter is closed.\"\n**His grip tightens on the weapon, a silent declaration of boundaries.**\n**The intense pressure exerted by the master suddenly seems less about technique, and more about silencing.**\nJinyun: \"Your attention belongs here.\"\n**He pulls back sharply, creating a sudden vacuum of space between them.**\n**The move leaves him momentarily unbalanced, a tiny hitch in his rhythm.**\nJinyun: \"Focus, Hyun.\""
+      },
+      {
+        "turn": 9,
+        "player": "*I set two cups of hot tea on the bench* Drink something warm before we continue. (keep Jinyun strict but not cruel)",
+        "waited_for_jobs_s": 6.2,
+        "http": 202,
+        "post_s": 0.015,
+        "first_event_s": 0.017,
+        "started_s": 0.017,
+        "first_words_s": 0.928,
+        "done_s": 6.774,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.2,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 14,
+          "kinds": {
+            "direction": 10,
+            "speech": 4,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 14,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 247,
+        "tok_per_s_wall": 36.6,
+        "tok_per_s_after_first_line": 38.7,
+        "reply": "**Jinyun regards the offered cups, his posture rigid, betraying a profound internal conflict.**\n**The offered warmth seems to strike a nerve he desperately attempts to ignore.**\n**He does not look at the tea, keeping his eyes locked on the still, cold expanse of the yard.**\nJinyun: \"I do not require comforts.\"\n**Yet, he does not immediately dismiss the offering entirely, a hesitation that speaks volumes.**\n**A flicker of something akin to reluctant acknowledgment crosses his stern features.**\n**He remains motionless, a statue carved from discipline and winter chill.**\nJinyun: \"However, if it does not impede the lesson...\"\n**He lets the statement trail off, a concession so small it is almost swallowed by the wind's cry.**\n**He glances sideways toward the bench, a swift, assessing look.**\nJinyun: \"Place it aside. Do not let it become a distraction.\"\n**The intense concentration he maintains does not lessen, but a minute softening around his shoulders suggests a slight yielding.**\nJinyun: \"We resume the Iron Guard.\"\n**He motions with a slight tilt of his head toward the center of the yard.**"
+      },
+      {
+        "turn": 10,
+        "player": "*I bow low* Thank you for today, Master. Same time tomorrow?",
+        "waited_for_jobs_s": 7.2,
+        "http": 202,
+        "post_s": 0.002,
+        "first_event_s": 0.003,
+        "started_s": 0.003,
+        "first_words_s": 0.989,
+        "done_s": 6.206,
+        "ids_ok": true,
+        "stream_id_on_every_event": true,
+        "llama_tok_per_s": 39.7,
+        "retry_ms": 3000,
+        "status": "done",
+        "saved_status": "complete",
+        "streamed_equals_saved": true,
+        "format": {
+          "lines": 12,
+          "kinds": {
+            "direction": 8,
+            "speech": 4,
+            "note": 0
+          },
+          "bad_lines": [],
+          "bad_blocks": 0,
+          "player_speech": [],
+          "blocks": 12,
+          "blocks_match_lines": true
+        },
+        "reply_tokens": 223,
+        "tok_per_s_wall": 36.0,
+        "tok_per_s_after_first_line": 39.1,
+        "reply": "**Jinyun observes the deep bow, the gesture seeming overly earnest after the sparring.**\n**His expression remains stern, yet the hard line of his jaw lessens just a fraction.**\n**He watches the dust settle from the recent exertion, a sign of the effort expended.**\nJinyun: \"Tomorrow, the sun rises before you arrive.\"\n**The Master does not soften his gaze, but the reprimand lacks its previous bite.**\n**He taps his sword point lightly on the stone, a sharp, rhythmic sound.**\nJinyun: \"Discipline is not a favour granted; it is a requirement met.\"\n**He steps away from the center point, resuming a watchful stance at the edge of the yard.**\n**The grey robes seem to settle around him, absorbing the last vestiges of the weak sunlight.**\nJinyun: \"If you waste the day with idle words, you waste the opportunity for mastery.\"\n**He turns slightly, giving Hyun a final, assessing sweep with his eyes.**\nJinyun: \"See that you do not waste it.\""
+      }
+    ],
+    "summary": {
+      "first_event_s_median": 0.0165,
+      "first_words_s_median": 0.917,
+      "first_words_s_max": 1.066,
+      "first_words_over_3s": 0,
+      "tok_per_s_wall_median": 36.25,
+      "llama_gen_tok_per_s_median": 39.650000000000006,
+      "lines_total": 133,
+      "bad_lines": 0,
+      "format_correct_pct": 100.0,
+      "lines_per_reply": [
+        10,
+        13,
+        15,
+        14,
+        14,
+        14,
+        12,
+        15,
+        14,
+        12
+      ],
+      "player_speech_lines": 0,
+      "all_done": true,
+      "all_saved_complete": true,
+      "streamed_equals_saved": true,
+      "ids_ok": true
+    }
+  },
+  "disconnect": {
+    "resume_last_event_id": {
+      "dropped_after_event_id": 4,
+      "lines_before_drop": 2,
+      "reconnect_after_s": 5.0,
+      "events_after_resume": 12,
+      "first_id_after_resume": 5,
+      "ids_continuous_no_repeat": true,
+      "done_status": "done",
+      "received_lines_equal_saved": true,
+      "saved_status": "complete",
+      "lines": 13,
+      "after_query_same_as_header": true,
+      "full_replay_ids": true
+    },
+    "drop_never_return": {
+      "lines_seen_before_drop": 1,
+      "stream_status": "done",
+      "finished_s_after_drop": 6.2,
+      "saved_status": "complete",
+      "saved_lines": 14,
+      "is_active_leaf": true
+    }
+  },
+  "duplicates_queue": {
+    "same_id_twice": {
+      "first_http": 202,
+      "second_http": 200,
+      "second_duplicate": true,
+      "same_stream": true,
+      "different_body_same_id": {
+        "http": 409,
+        "code": "client_message_id_reused"
+      },
+      "messages_added": 2,
+      "user_messages_with_text": 1,
+      "done": "done"
+    },
+    "resend_after_lost_answer": {
+      "http": 200,
+      "duplicate": true,
+      "done": "done",
+      "user_messages_with_text": 1
+    },
+    "two_at_once": {
+      "A": {
+        "http": 202,
+        "position_at_post": 1,
+        "status_at_post": "queued",
+        "queued_events": [
+          1
+        ],
+        "status": "done",
+        "lines": 13,
+        "last_two_roles": [
+          "user",
+          "model"
+        ]
+      },
+      "B": {
+        "http": 202,
+        "position_at_post": 2,
+        "status_at_post": "queued",
+        "queued_events": [
+          2,
+          1
+        ],
+        "status": "done",
+        "lines": 12,
+        "last_two_roles": [
+          "user",
+          "model"
+        ]
+      },
+      "ran_first": "A",
+      "queued_one_was_second": true,
+      "no_overlap": true,
+      "gap_s": 0.001,
+      "queue_during": {
+        "running": true,
+        "waiting": 1
+      },
+      "status_during": "busy",
+      "same_chat_while_busy": {
+        "http": 409,
+        "code": "chat_busy"
+      },
+      "both_done": true
+    }
+  },
+  "stop_regen": {
+    "stop": {
+      "http": 200,
+      "done_status": "stopped",
+      "stop_to_done_s": 0.05,
+      "lines_before_stop": 2,
+      "lines_shown": 2,
+      "lines_saved": 2,
+      "shown_equals_saved": true,
+      "flags": {
+        "opening": false,
+        "stopped": true,
+        "continued": 0,
+        "auto": false,
+        "edited": false
+      },
+      "saved_status": "complete"
+    },
+    "regenerate": {
+      "status": "done",
+      "first_words_s": 0.807,
+      "done_s": 6.705,
+      "new_reply_id": 44,
+      "old_reply_id": 43,
+      "versions": {
+        "index": 1,
+        "count": 2
+      },
+      "format": {
+        "lines": 14,
+        "kinds": {
+          "direction": 11,
+          "speech": 3,
+          "note": 0
+        },
+        "bad_lines": [],
+        "bad_blocks": 0,
+        "player_speech": [],
+        "blocks": 14,
+        "blocks_match_lines": true
+      },
+      "swipe_prev": {
+        "http": 200,
+        "index": 0,
+        "count": 2,
+        "message_id": 43
+      },
+      "swipe_next": {
+        "http": 200,
+        "index": 1,
+        "message_id": 44
+      }
+    },
+    "stop_queued": {
+      "queued_position_at_post": 1,
+      "stop_http": 200,
+      "queued_done_status": "cancelled",
+      "queued_started": false,
+      "other_chat_done": "done",
+      "last_role_in_chat": "model",
+      "dangling_user_message_id": null
+    }
+  },
+  "kill": {
+    "idle_kill": {
+      "killed_pid": 16396,
+      "new_pid": 23948,
+      "ready_again_s": 42.36,
+      "status_seen": [
+        {
+          "t": 0.15,
+          "key": [
+            "ready",
+            "ready",
+            0
+          ],
+          "error": null
+        },
+        {
+          "t": 0.81,
+          "key": [
+            "loading",
+            "starting",
+            1
+          ],
+          "error": null
+        },
+        {
+          "t": 42.34,
+          "key": [
+            "ready",
+            "ready",
+            1
+          ],
+          "error": null
+        }
+      ],
+      "next_message": {
+        "status": "done",
+        "first_words_s": 4.499,
+        "done_s": 9.647
+      }
+    },
+    "mid_reply_kill": {
+      "lines_before_kill": 2,
+      "events_after_kill": [
+        {
+          "name": "done",
+          "data": {
+            "stream_id": "s_92438bdb8262aecb",
+            "status": "failed",
+            "user_message_id": 49,
+            "reply_message_id": 50,
+            "lines": 2,
+            "error": {
+              "code": "internal_error",
+              "message": "Something went wrong on the PC. The server log has the error type."
+            },
+            "result": null
+          }
+        }
+      ],
+      "done_after_s": 0.23,
+      "ready_again_s": 39.72,
+      "status_seen": [
+        {
+          "t": 0.24,
+          "key": [
+            "ready",
+            "ready",
+            1
+          ],
+          "error": null
+        },
+        {
+          "t": 0.69,
+          "key": [
+            "loading",
+            "starting",
+            2
+          ],
+          "error": null
+        },
+        {
+          "t": 39.67,
+          "key": [
+            "ready",
+            "ready",
+            2
+          ],
+          "error": null
+        }
+      ],
+      "saved_status": "partial",
+      "saved_lines": 2,
+      "dangling_user_message_id": null,
+      "regenerate_after": {
+        "status": "done",
+        "first_words_s": 4.432,
+        "done_s": 9.359
+      }
+    }
+  },
+  "netstat_end": [
+    {
+      "proto": "TCP",
+      "local": "127.0.0.1:8080",
+      "pid": 19188,
+      "name": "llama-server.exe",
+      "line": "TCP    127.0.0.1:8080         0.0.0.0:0              LISTENING       19188"
+    },
+    {
+      "proto": "TCP",
+      "local": "127.0.0.1:8780",
+      "pid": 1716,
+      "name": "python.exe",
+      "line": "TCP    127.0.0.1:8780         0.0.0.0:0              LISTENING       1716"
+    }
+  ],
+  "stop": {
+    "script": "scripts/stop_mimir.bat",
+    "stop_script_s": 1.3,
+    "stop_script_exit": 0,
+    "stop_script_output": "Asked Mimir to stop. Waiting...\nMimir stopped.",
+    "start_script_exit": 0,
+    "all_exited_s": 1.31,
+    "processes_seen": [
+      "cmd.exe",
+      "llama-server.exe",
+      "python.exe"
+    ],
+    "still_running": [],
+    "listening_after": []
+  },
+  "memory": {
+    "rss_peak_mb": 4832.8,
+    "rss_peak_at_s": 155.89,
+    "rss_peak_procs": {
+      "cmd.exe:4492": {
+        "rss": 8.6,
+        "private": 4.1
+      },
+      "python.exe:27132": {
+        "rss": 4.5,
+        "private": 0.8
+      },
+      "python.exe:1716": {
+        "rss": 41.0,
+        "private": 27.8
+      },
+      "llama-server.exe:16396": {
+        "rss": 4778.6,
+        "private": 9127.9
+      }
+    },
+    "private_peak_mb": 9160.5,
+    "private_peak_at_s": 155.89,
+    "rss_mean_mb": 3721.2,
+    "min_available_system_mb": 1392,
+    "per_process_name": {
+      "cmd.exe": {
+        "rss_peak_mb": 8.8,
+        "private_peak_mb": 7.1
+      },
+      "python.exe": {
+        "rss_peak_mb": 42.3,
+        "private_peak_mb": 28.6
+      },
+      "llama-server.exe": {
+        "rss_peak_mb": 4778.6,
+        "private_peak_mb": 9127.9
+      }
+    },
+    "samples": 849,
+    "vram_peak_mb": 7329,
+    "vram_min_mb": 3111,
+    "marks": [
+      {
+        "t": 42.42,
+        "label": "ready"
+      },
+      {
+        "t": 323.67,
+        "label": "kill llama-server (idle)"
+      },
+      {
+        "t": 384.37,
+        "label": "kill llama-server (mid-reply)"
+      },
+      {
+        "t": 433.55,
+        "label": "stopping"
+      }
+    ],
+    "vram_baseline_before_start_mb": 3115
+  },
+  "log_scan": {
+    "files": [
+      "logs\\api.log",
+      "logs\\jobs.log",
+      "logs\\llama-server.log",
+      "logs\\llama-server.log.prev"
+    ],
+    "chat_text_found": {}
+  },
+  "backups": [
+    {
+      "name": "20261207-210402-348",
+      "files": [
+        "definitions.zip",
+        "mimir.db"
+      ]
+    },
+    {
+      "name": "20261207-211114-813-exit",
+      "files": [
+        "definitions.zip",
+        "mimir.db"
+      ]
+    }
+  ],
+  "start_script_output": "A new access token was created in C:\\Users\\USER\\AppData\\Local\\Temp\\claude\\28faf950519db410\\15ee3e85-ad38-4ea4-b5ad-ccc5a46cfec6\\scratchpad\\mimir_root\\.env.\nShow it with: .venv/Scripts/python -m server.api.admin token --show\nMimir is running on http://127.0.0.1:8780/ (test page: /test). The model is loading.\nStop it with Ctrl+C here, or scripts/stop_mimir.bat.\nMimir stopped.\n"
+}

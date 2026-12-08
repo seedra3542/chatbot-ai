@@ -120,3 +120,36 @@ Report: `reports/phase_4.md`. Raw data: `reports/phase4_data/`. Smoke test (part
 ### Next
 - Before Phase 5: re-run `content_eval`, `story_eval` and `trivia_eval` on the final code (one at a time); decide whether to build the cheap secret-leak line check now; decide how to handle the childlike phrase-list gap; optionally lower `cache_ram_mib`
 - Then Phase 5: server API
+
+## Phase 5: Server and phone access (done 2026-12-08 on the PC; phone test still to do)
+Report: `reports/phase_5.md`. API spec: `API.md`. Raw data: `reports/phase5_data/`. Running it: `scripts/README.md`.
+
+### Done
+- HTTP API in `server/api/` (standard library `http.server`, no new dependencies): `/v1/` paths, one error shape, paging; titles, pictures (checked, metadata removed, max 2048 px, WebP thumbnails, signed links), library (recent, my titles, search, recent searches, favorites, drafts), history, every Phase 4 message action, settings (only `innocence` can change; the 18+ flag and content level are never in the API), status endpoint
+- Streamed replies (SSE) with event ids and resume, reply finished and saved when the phone drops, `client_message_id` dedupe, one reply at a time with a queue; database schema 4
+- Model supervisor: restart on crash (max 5 an hour), optional idle unload and reload; llama-server now needs a key, CORS limited, `/slots` and `/metrics` off
+- 127.0.0.1 only, long random token in `.env` (`python -m server.api.admin token --show | --rotate`), Host check, wrong-token limit, no chat text in logs, no telemetry
+- One-click `scripts/start_mimir.bat` / `stop_mimir.bat`, optional autostart script (user runs it)
+- TEMPORARY `/test` page (`server/api/static/test.html`), replaced in Phase 9
+- Live run (Q5, before the review fixes): first words median 0.92 s, 36 tokens/s, 100% format, RAM peak 4.83 GB working set / 9.16 GB committed, VRAM about 4.2 GB Mimir (0.86 GB GPU headroom), reload 36 s, crash restart 42 s, stop 1.1-1.3 s
+- Adversarial review: 22 of 24 confirmed, all fixed with regression tests. 771 unit tests pass
+
+### Decisions
+- No content level in the API at all (an "explicit" level would reveal the 18+ flag); chat settings only say `romance_locked`
+- No chat trash: deleting a chat is permanent and needs `confirm=true`; edits always go through the queue
+- Phone access only through Tailscale Serve (never Funnel, no router ports); Tailscale is installed by the user
+- Idle unload off by default (reload costs about 40 s from the hard disk)
+- The command-line chat and the server must not run at the same time
+
+### Known problems
+- **Phone test on mobile data not done yet** (needs the user; steps in the report)
+- **Live results are stale**: streaming, supervisor and llama-server flags changed in the review fixes; the crash-mid-reply fix and the new llama-server key/CORS flags are untested live
+- Model load 36-42 s every time (model on a hard disk); first reply after any model start 3.7-4.5 s (target under 3 s)
+- Committed memory 9.16 GB (close to 10 GB); VRAM headroom 0.86 GB with the usual desktop load
+- `tests/phase2/long_eval.py` reads `/slots`, now off
+- `jobs.log` may hold traceback text in rare errors and its handle is not closed; a failed backup leaves a broken folder (both pre-Phase 5)
+- Phase 4 misses unchanged: recall 67%, secret leaks 11-17%, childlike phrase-list gap, long-reply repetition and padding
+
+### Next
+- Before Phase 6: user does the phone test; re-run the Phase 5 live suite on the final code; consider moving the model to the C: SSD; optionally lower `cache_ram_mib`
+- Then Phase 6: training data (`phase_6_training_data.md`)

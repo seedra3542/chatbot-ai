@@ -1,0 +1,204 @@
+{
+  "fetches": [
+    {
+      "at": 0.017,
+      "method": "GET",
+      "path": "/v1/status"
+    },
+    {
+      "at": 0.129,
+      "method": "GET",
+      "path": "/v1/chats"
+    },
+    {
+      "at": 0.195,
+      "method": "GET",
+      "path": "/v1/titles"
+    },
+    {
+      "at": 0.195,
+      "method": "GET",
+      "path": "/v1/titles"
+    },
+    {
+      "at": 0.256,
+      "method": "POST",
+      "path": "/v1/chats"
+    },
+    {
+      "at": 0.282,
+      "method": "GET",
+      "path": "/v1/chats/1/messages"
+    },
+    {
+      "at": 0.316,
+      "method": "POST",
+      "path": "/v1/chats/1/messages"
+    },
+    {
+      "at": 0.318,
+      "method": "GET",
+      "path": "/v1/streams/s_a1db17a820ed638d/events"
+    },
+    {
+      "at": 9.615,
+      "method": "GET",
+      "path": "/v1/chats/1/messages"
+    },
+    {
+      "at": 11.134,
+      "method": "POST",
+      "path": "/v1/chats/1/regenerate"
+    },
+    {
+      "at": 11.137,
+      "method": "GET",
+      "path": "/v1/streams/s_a57df70e576ca627/events"
+    },
+    {
+      "at": 12.112,
+      "method": "POST",
+      "path": "/v1/streams/s_a57df70e576ca627/stop"
+    },
+    {
+      "at": 12.143,
+      "method": "GET",
+      "path": "/v1/chats/1/messages"
+    },
+    {
+      "at": 13.686,
+      "method": "GET",
+      "path": "/v1/status"
+    },
+    {
+      "at": 13.686,
+      "method": "GET",
+      "path": "/v1/chats"
+    }
+  ],
+  "errors": [],
+  "steps": [
+    {
+      "at": 0.194,
+      "name": "list",
+      "status": "Ready.",
+      "chats": 0
+    },
+    {
+      "at": 0.254,
+      "name": "new chat form",
+      "stories": [
+        "sty_namgung1",
+        "sty_minor001",
+        "sty_jinyun01"
+      ],
+      "personas": [
+        "ply_hyun0001"
+      ]
+    },
+    {
+      "at": 0.316,
+      "name": "chat opened",
+      "chat_id": 1,
+      "messages": 2,
+      "title": "page check"
+    },
+    {
+      "at": 9.626,
+      "name": "reply streamed",
+      "growth": [
+        {
+          "at": 4.379,
+          "blocks": 1
+        },
+        {
+          "at": 4.816,
+          "blocks": 2
+        },
+        {
+          "at": 5.336,
+          "blocks": 3
+        },
+        {
+          "at": 5.806,
+          "blocks": 4
+        },
+        {
+          "at": 6.274,
+          "blocks": 5
+        },
+        {
+          "at": 6.797,
+          "blocks": 6
+        },
+        {
+          "at": 7.542,
+          "blocks": 7
+        },
+        {
+          "at": 8.01,
+          "blocks": 8
+        },
+        {
+          "at": 8.476,
+          "blocks": 9
+        },
+        {
+          "at": 8.878,
+          "blocks": 10
+        },
+        {
+          "at": 9.281,
+          "blocks": 11
+        },
+        {
+          "at": 9.626,
+          "blocks": 12,
+          "final": true
+        }
+      ],
+      "status": "",
+      "stop_disabled": true
+    },
+    {
+      "at": 11.134,
+      "name": "history after reply",
+      "messages": 4,
+      "last_kind": "msg model",
+      "last_blocks": 12
+    },
+    {
+      "at": 12.172,
+      "name": "regenerate + stop",
+      "lines_before_stop": 2,
+      "lines_shown": 2,
+      "status": "Stopped. The lines so far are kept."
+    },
+    {
+      "at": 13.685,
+      "name": "history after stop",
+      "messages": 4,
+      "last_tags": [
+        "stopped | version 2 of 2"
+      ]
+    },
+    {
+      "at": 15.196,
+      "name": "back to list",
+      "chats": 1
+    }
+  ],
+  "ok": true,
+  "non_v1_fetches": 0,
+  "paths": [
+    "GET /v1/chats",
+    "GET /v1/chats/{id}/messages",
+    "GET /v1/status",
+    "GET /v1/streams/{stream_id}/events",
+    "GET /v1/titles",
+    "POST /v1/chats",
+    "POST /v1/chats/{id}/messages",
+    "POST /v1/chats/{id}/regenerate",
+    "POST /v1/streams/{stream_id}/stop"
+  ]
+}

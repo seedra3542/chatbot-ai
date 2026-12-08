@@ -1,0 +1,294 @@
+{
+  "run": "idle",
+  "date": "2026-12-07 21:11:24",
+  "model": "config.toml [server] model",
+  "before": {
+    "vram_mb": 3111,
+    "top_processes": [
+      {
+        "name": "MemCompression",
+        "pid": 2576,
+        "rss_mb": 981
+      },
+      {
+        "name": "Discord.exe",
+        "pid": 19784,
+        "rss_mb": 928
+      },
+      {
+        "name": "TheChoicerVoicer-Multiplayer-1.1.9.exe",
+        "pid": 6624,
+        "rss_mb": 480
+      },
+      {
+        "name": "claude.exe",
+        "pid": 18128,
+        "rss_mb": 394
+      },
+      {
+        "name": "explorer.exe",
+        "pid": 8092,
+        "rss_mb": 380
+      },
+      {
+        "name": "MsMpEng.exe",
+        "pid": 3996,
+        "rss_mb": 355
+      },
+      {
+        "name": "brave.exe",
+        "pid": 22464,
+        "rss_mb": 340
+      },
+      {
+        "name": "brave.exe",
+        "pid": 18980,
+        "rss_mb": 313
+      }
+    ]
+  },
+  "start": {
+    "script": "scripts/start_mimir.bat",
+    "api_answering_s": 2.24,
+    "ready_s": 40.29,
+    "states": [
+      {
+        "t": 2.59,
+        "state": "loading",
+        "model": "starting"
+      },
+      {
+        "t": 40.29,
+        "state": "ready",
+        "model": "ready"
+      }
+    ],
+    "status_at_ready": {
+      "state": "ready",
+      "api_version": 1,
+      "error": null,
+      "uptime_s": 38.6,
+      "model": {
+        "state": "ready",
+        "model": "gemma-4-E4B-it-Q5_K_M.gguf",
+        "since": "2026-12-07T21:12:04+00:00",
+        "restarts": 0,
+        "last_load_s": 38.3
+      },
+      "queue": {
+        "running": null,
+        "running_chat_id": null,
+        "waiting": 0
+      }
+    }
+  },
+  "warm_turn": {
+    "first_words_s": 3.689,
+    "done_s": 8.768,
+    "status": "done"
+  },
+  "idle_cycles": [
+    {
+      "cycle": 1,
+      "unloaded_after_s": 30.6,
+      "status_seen": [
+        {
+          "t": 0.1,
+          "state": "ready",
+          "model": "ready"
+        },
+        {
+          "t": 30.6,
+          "state": "ready",
+          "model": "unloaded"
+        }
+      ],
+      "vram_loaded_mb": 7361,
+      "vram_unloaded_mb": 3148,
+      "llama_server_running_while_unloaded": false,
+      "loading_events": [
+        {
+          "stream_id": "s_a8e7e593d514df03",
+          "expected_seconds": 38.27
+        }
+      ],
+      "started_s": 37.33,
+      "first_event_s": 0.019,
+      "first_words_s": 41.281,
+      "done_s": 46.822,
+      "status": "done",
+      "last_load_s_after": 37.3
+    },
+    {
+      "cycle": 2,
+      "unloaded_after_s": 31.6,
+      "status_seen": [
+        {
+          "t": 0.1,
+          "state": "ready",
+          "model": "ready"
+        },
+        {
+          "t": 31.6,
+          "state": "ready",
+          "model": "unloaded"
+        }
+      ],
+      "vram_loaded_mb": 7361,
+      "vram_unloaded_mb": 3148,
+      "llama_server_running_while_unloaded": false,
+      "loading_events": [
+        {
+          "stream_id": "s_87fe4af04ce27aee",
+          "expected_seconds": 37.31
+        }
+      ],
+      "started_s": 37.314,
+      "first_event_s": 0.019,
+      "first_words_s": 41.912,
+      "done_s": 48.224,
+      "status": "done",
+      "last_load_s_after": 37.3
+    },
+    {
+      "cycle": 3,
+      "unloaded_after_s": 31.6,
+      "status_seen": [
+        {
+          "t": 0.0,
+          "state": "ready",
+          "model": "ready"
+        },
+        {
+          "t": 31.6,
+          "state": "ready",
+          "model": "unloaded"
+        }
+      ],
+      "vram_loaded_mb": 7396,
+      "vram_unloaded_mb": 3201,
+      "llama_server_running_while_unloaded": false,
+      "loading_events": [
+        {
+          "stream_id": "s_90b0a9e53d4e8244",
+          "expected_seconds": 37.29
+        }
+      ],
+      "started_s": 37.112,
+      "first_event_s": 0.031,
+      "first_words_s": 41.214,
+      "done_s": 48.147,
+      "status": "done",
+      "last_load_s_after": 37.1
+    }
+  ],
+  "stop": {
+    "script": "scripts/stop_mimir.bat",
+    "stop_script_s": 1.28,
+    "stop_script_exit": 0,
+    "stop_script_output": "Asked Mimir to stop. Waiting...\nMimir stopped.",
+    "start_script_exit": 0,
+    "all_exited_s": 1.28,
+    "processes_seen": [
+      "cmd.exe",
+      "llama-server.exe",
+      "python.exe"
+    ],
+    "still_running": [],
+    "listening_after": []
+  },
+  "memory": {
+    "rss_peak_mb": 3473.7,
+    "rss_peak_at_s": 52.69,
+    "rss_peak_procs": {
+      "cmd.exe:26608": {
+        "rss": 8.5,
+        "private": 3.9
+      },
+      "python.exe:27352": {
+        "rss": 4.5,
+        "private": 0.7
+      },
+      "python.exe:16052": {
+        "rss": 40.7,
+        "private": 27.2
+      },
+      "llama-server.exe:20956": {
+        "rss": 3420.0,
+        "private": 7775.2
+      }
+    },
+    "private_peak_mb": 7811.0,
+    "private_peak_at_s": 302.12,
+    "rss_mean_mb": 2771.9,
+    "min_available_system_mb": 1589,
+    "per_process_name": {
+      "cmd.exe": {
+        "rss_peak_mb": 8.6,
+        "private_peak_mb": 6.9
+      },
+      "python.exe": {
+        "rss_peak_mb": 41.1,
+        "private_peak_mb": 27.9
+      },
+      "llama-server.exe": {
+        "rss_peak_mb": 3420.0,
+        "private_peak_mb": 7776.5
+      }
+    },
+    "samples": 590,
+    "vram_peak_mb": 7447,
+    "vram_min_mb": 3036,
+    "marks": [
+      {
+        "t": 82.9,
+        "label": "unloaded 1"
+      },
+      {
+        "t": 131.75,
+        "label": "reloaded 1"
+      },
+      {
+        "t": 166.41,
+        "label": "unloaded 2"
+      },
+      {
+        "t": 216.66,
+        "label": "reloaded 2"
+      },
+      {
+        "t": 251.33,
+        "label": "unloaded 3"
+      },
+      {
+        "t": 301.51,
+        "label": "reloaded 3"
+      }
+    ]
+  },
+  "log_scan": {
+    "files": [
+      "logs\\api.log",
+      "logs\\jobs.log",
+      "logs\\llama-server.log",
+      "logs\\llama-server.log.prev"
+    ],
+    "chat_text_found": {}
+  },
+  "backups": [
+    {
+      "name": "20261207-211126-667",
+      "files": [
+        "definitions.zip",
+        "mimir.db"
+      ]
+    },
+    {
+      "name": "20261207-211627-128-exit",
+      "files": [
+        "definitions.zip",
+        "mimir.db"
+      ]
+    }
+  ]
+}

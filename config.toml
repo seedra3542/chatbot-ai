@@ -12,6 +12,8 @@ cache_ram_mib = 2048
 checkpoint_min_step = 256
 chat_slot = 0
 background_slot = 1
+# llama-server needs this key for every request (Mimir makes it on first start; never commit it, .gitignore has it).
+api_key_file = ".llama-server.key"
 
 [prompt]
 # The live prompt uses the whole 16k chat slot. Prompt + reply must fit in it.
@@ -154,3 +156,32 @@ recall_near_newest = false
 near_newest_max = 2
 # Relevance to the player's message, 0..1 (1 = the best match this turn), a memory needs to be put there.
 near_newest_min_relevance = 0.5
+
+[api]
+# Phase 5 server (API.md). The API and llama-server listen on this PC only; the phone reaches the API through
+# Tailscale Serve (private HTTPS). Never use Tailscale Funnel and never open router ports.
+host = "127.0.0.1"                 # must stay a loopback address: the server refuses anything else (also [server] host)
+port = 8780
+token_file = ".env"                # MIMIR_API_TOKEN=... (not in git). Change it: python -m server.api.admin token --rotate
+max_json_bytes = 1048576           # 1 MB JSON bodies
+max_image_bytes = 10485760         # 10 MB picture uploads (the same limit as server/library/images.py)
+max_import_bytes = 52428800        # 50 MB import files
+page_size = 30                     # default items per page (lists and chat history)
+max_page_size = 100
+max_queue = 8                      # replies waiting behind the one being written
+stream_keep_minutes = 30           # how long a finished stream can still be replayed (resume)
+ping_seconds = 15                  # keep-alive comment on open event streams
+picture_url_hours = 24             # signed picture links stop working after this
+socket_timeout_seconds = 60
+session_cache = 8                  # open chats kept in memory
+idle_unload_minutes = 0            # unload the model after this long without work; 0 = never (see scripts/README.md)
+restart_on_crash = true            # restart llama-server if it stops by itself
+max_restarts_per_hour = 5          # then give up and report "error"
+model_load_timeout_seconds = 300
+test_page = true                   # serve the TEMPORARY /test page (Phase 9 replaces it)
+thumb_px = 256                     # picture sizes: thumb and medium (longest side); full is the stored picture
+medium_px = 768
+max_stored_px = 2048               # new uploads are scaled down to this longest side before saving
+recent_searches_kept = 20
+# allowed_hosts = ["mypc"]         # optional: extra Host names to answer to (localhost, IP addresses and *.ts.net
+#                                  # always work). Only needed when the phone uses a MagicDNS short name like http://mypc

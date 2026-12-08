@@ -11,15 +11,18 @@ mimir/
   PROMPT_FORMAT.md         # written in Phase 2
   API.md                   # written in Phase 5
   config.toml              # model, context, ports, limits (no secrets)
-  .env                     # login token
+  .env                     # login token: MIMIR_API_TOKEN=... (Phase 5; never in git)
   reference/               # OOC_REFERENCE.md (in git); ooc/ screenshots (NOT in git: other people's art)
   server/
-    api/                   # endpoints
+    api/                   # Phase 5 HTTP server (API.md); layout under "Phase 5 details" below
+      static/test.html     #   TEMPORARY test chat page served at /test (Phase 9's phone app replaces it)
     engine/                # parser, prompt builder, output checks
     memory/                # storage, search, summaries, state, jobs
     library/               # Phase 4: characters, stories, personas, lore, pictures, import/export
+  scripts/                 # Phase 5: start_mimir.bat, stop_mimir.bat, optional autostart .ps1 (I run it myself),
+                           #   measure_reload.py, README.md (running the server, Tailscale Serve, power settings)
   training/
-  tests/
+  tests/                   # unit tests (fake model, no GPU); Phase 5 API tests are tests/test_api_*.py
   reports/
   models/                  # versioned .gguf files
   datasets/                # raw/ cleaned/ splits/
@@ -30,7 +33,10 @@ mimir/
     stories/<id>/          # story.json, lorebook.json, images/
     mimir.db
     backups/
-    logs/
+    logs/                  # Phase 5 adds api.log (time, method, route, status, ms, model events; never chat text)
+                           #   and llama-server.log (+ .prev, the run before) when the server runs llama-server
+    run/                   # Phase 5 server: mimir.lock (one server at a time), mimir.pid, stop.request (stop command)
+    cache/thumbs/<definition id>/<picture stem>_<px>.webp   # Phase 5 picture thumbnails; safe to delete
 ```
 
 ## Rules
@@ -142,14 +148,19 @@ mimir/
   "slash_commands": {"/night": "(the next scene should be at night)"},
   "show_speaker_images": true,
   "auto_progress": false,
+  "clean_font": false,
   "chat_defaults": {"length": "normal", "depth": "normal", "writing_style": "default", "writing_style_text": "",
-                    "speaker_images": true, "innocence": null, "persona_id": null}
+                    "speaker_images": true, "innocence": null, "persona_id": null, "avatars": {}, "user_notes": []}
 }
 ```
 - `adult_confirmed` is a **self-declaration on my own PC**, not real age verification. It defaults to `false`. It can only be set from the PC command line (`python -m server.library.admin adult --confirm`, which asks me to type a sentence confirming I am 18 or over) or by editing this file. It is never read from or changed by a chat message, side note, card, story or the phone app
-- `chat_defaults` are copied into a new chat's settings. `innocence: null` means "use the story's value"
+- `chat_defaults` are copied into a new chat's settings. `innocence: null` means "use the story's value". `avatars` keeps only pictures the new chat's persona or story characters have; `user_notes` (at most 20) become the new chat's user notes (a romantic note is not added when someone in the story is under 18)
+- `show_speaker_images` and `clean_font` are account-wide display switches (OOC screen 01). `show_speaker_images` off also hides speaker pictures in every chat
 
-## Database (schema 3)
+## Database (schema 4)
+Schema 4 adds `api_requests`, `favorites` and `recent_searches` (Phase 5, see "Phase 5 details" below). The tables
+below are unchanged since schema 3.
+
 | Table | Columns |
 |---|---|
 | `chats` | id, story_id, player_id, title, active_message_id, created, updated, **settings_json** |
@@ -195,7 +206,7 @@ mimir/
 These refine the formats above; nothing above changed.
 
 **settings.json values**
-- `chat_defaults`: `length` short | normal (`medium` is stored as normal); `depth` brief | normal | rich; `writing_style` default | novel | casual | dramatic | slow_burn; `writing_style_text` at most 600 characters (stored on one line); `speaker_images` true | false; `innocence` null | true | false; `persona_id` null | a persona id. `chats.settings_json` holds the same keys plus `scenario_id` and `avatars` (`{"player" or a character id: "img_<12 hex>.png" or ""}`)
+- `chat_defaults`: `length` short | normal (`medium` is stored as normal); `depth` brief | normal | rich; `writing_style` default | novel | casual | dramatic | slow_burn; `writing_style_text` at most 600 characters (stored on one line); `speaker_images` true | false; `innocence` null | true | false; `persona_id` null | a persona id; `avatars` (as below); `user_notes` a list of notes. `chats.settings_json` holds the same keys plus `scenario_id` and `avatars` (`{"player" or a character id: "img_<12 hex>.png" or ""}`)
 - `slash_commands`: names are `/` plus a lowercase letter and up to 20 lowercase letters, digits, `-` or `_`; never a built-in name (`settings.BUILTIN_COMMANDS`); text up to 500 characters; at most 100. If one entry in a hand-edited file is invalid, the whole set is ignored until it is fixed
 - Only an exact `true` counts as `adult_confirmed`. Saving other settings never changes it
 
@@ -273,3 +284,49 @@ These refine the formats above; nothing above changed.
 **config.toml**
 - `[content] real_people`: full names that must never appear in sexual or romantic content (matched as whole words, any case), on top of cue words like "celebrity" or "real person". It is a list, not full coverage
 - `[improvements]`: `extract_filter`, `prewarm_trim` (+ `prewarm_slack_tokens`), `recall_near_newest` (+ `near_newest_max`, `near_newest_min_relevance`). A missing key means off, which is the Phase 3 behaviour
+
+## Phase 5 details (server and phone access)
+
+**Server layout** (`server/api/`, standard library `http.server` only, listens on 127.0.0.1):
+| File | What |
+|---|---|
+| `app.py` | the Api object (config, database, sessions, stream manager, token, log), request dispatch, `build_app()`, `make_server()` (refuses any host but 127.0.0.1) |
+| `http.py` | errors, requests and responses, router, Server-Sent Events writer, paging cursors, ISO times |
+| `auth.py` | the token in `.env`, Bearer check, signed picture links, wrong-token limit |
+| `admin.py` | `python -m server.api.admin token --show / --rotate` |
+| `routes_core.py` | `/v1/ping`, `/v1/status`, `/test` |
+| `routes_library.py` | titles, lore, pictures and thumbnails, library lists, search, favorites |
+| `routes_chats.py` | history, chats, messages and every message action, scene, settings, notes, memories |
+| `sessions.py` | one chat session per chat (cached), behind a per-chat lock, opened as in the command-line chat |
+| `stream.py` | the reply queue (one reply at a time), event streams with ids and resume, `client_message_id`, stop |
+| `run.py` | the entry point: `python -m server.api.run [stop] [--fallback]`; starts and watches llama-server (restart after a crash, optional idle unload), one instance only, clean stop |
+| `static/test.html` | the **TEMPORARY** test chat page at `/test` (see below) |
+
+Running the command-line chat and the server on the same `userdata/` at the same time is not supported (both would
+write the same chats). Stop the server first.
+
+**Database schema 4** (migration 3 to 4, `server/memory/db.py`), and why:
+| Table | Columns | Why |
+|---|---|---|
+| `api_requests` | id, chat_id, client_message_id, action, request_hash, stream_id, status, user_message_id, reply_message_id, error, created, finished | a request the phone sends twice (same `client_message_id`) is handled once, also across a restart. Unique per (chat_id, client_message_id). `status`: queued, running, done, stopped, cancelled, failed, interrupted. `error` never holds chat text |
+| `favorites` | kind, title_id, created | titles I starred (Library: Favorites). Primary key (kind, title_id). A title that no longer exists is skipped |
+| `recent_searches` | id, query (unique), created | my recent library searches; the same search again moves to the top; 20 kept |
+
+**Access token:** `.env` holds `MIMIR_API_TOKEN=<43 random URL-safe characters>`. `python -m server.api.admin token
+--rotate` changes it (the running server picks it up at once); `--show` prints it. Picture links are signed with it
+(`?exp=&sig=`, 24 hours).
+
+**Pictures (change from Phase 4):** new uploads through the API are also scaled down to at most 2048 px on the
+longest side (`[api] max_stored_px`) before being saved as PNG; so are the pictures in a title imported through the
+API. The library command line (`server.library.cli`) does not scale pictures down. Older pictures are not changed.
+Thumbnails (256 and 768 px, WebP) are made on first request and kept in `userdata/cache/thumbs/`; deleting that
+folder only costs time.
+
+**TEMPORARY test page:** `server/api/static/test.html`, served at `/test` (no login to load it; it asks for the token
+once and keeps it in the phone browser's local storage). It is a test tool only, marked TEMPORARY in its code and on
+the page, uses only the public `/v1/` API, never shows or sets the 18+ flag or the content level, and is **replaced
+by the phone app in Phase 9** (delete it then). `[api] test_page = false` turns it off.
+
+**Never in the API:** the 18+ flag (`adult_confirmed`, `adult_confirmed_at`) and the content level. Only `innocence`
+can be changed from the phone. Chat text, request bodies, query strings and the token never go into a log.
+

@@ -339,7 +339,7 @@ class Migration(unittest.TestCase):
         conn.close()
         db = Database(path)
         self.assertEqual(db.version(), SCHEMA_VERSION)
-        self.assertEqual(SCHEMA_VERSION, 3)
+        self.assertGreaterEqual(SCHEMA_VERSION, 3)      # later migrations (schema 4: Phase 5 API) run too
         st = ChatStore(db)
         r = st.relationships(1, active={1})[0]
         self.assertEqual((r["score"], r["label"], r["score_change"]), (-2, "Wary", None))

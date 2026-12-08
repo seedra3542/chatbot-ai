@@ -45,9 +45,16 @@ DEFAULTS = {
     "slash_commands": {},
     "show_speaker_images": True,
     "auto_progress": False,
+    "clean_font": False,
     "chat_defaults": {"length": "normal", "depth": "normal", "writing_style": "default", "writing_style_text": "",
-                      "speaker_images": True, "innocence": None, "persona_id": None},
+                      "speaker_images": True, "innocence": None, "persona_id": None, "avatars": {},
+                      "user_notes": []},
 }
+BOOL_KEYS = ("show_speaker_images", "auto_progress", "clean_font")
+MAX_DEFAULT_NOTES = 20
+NOTE_MAX = 1000                                # the same limit as a note in a chat (session.MAX_NOTE_CHARS)
+_IMAGE_RE = re.compile(r"^img_[0-9a-f]{12}\.png$")
+_CHR_RE = re.compile(r"^chr_[a-z0-9]{4,32}$")
 PROTECTED = ("adult_confirmed", "adult_confirmed_at")
 
 
@@ -109,7 +116,44 @@ def check_chat_defaults(v, base=None):
         if k == "persona_id" and x is not None and (not isinstance(x, str) or not ID_RE.match(x)
                                                     or not x.startswith("ply_")):
             raise SettingsError("persona_id must be a persona id (ply_...) or null")
+        if k == "avatars":
+            x = _check_default_avatars(x)
+        if k == "user_notes":
+            x = _check_default_notes(x)
         out[k] = x
+    return out
+
+
+def _check_default_avatars(v):
+    """{"player" or a character id: "img_<12 hex>.png" or ""}: the pictures new chats start with. A picture that the
+    new chat's persona or character does not have is left out when the chat is made."""
+    if not isinstance(v, dict):
+        raise SettingsError("avatars must map player or a character id to a picture name")
+    out = {}
+    for who, name in v.items():
+        if not isinstance(who, str) or not (who == "player" or _CHR_RE.match(who)):
+            raise SettingsError(f"avatars: {who!r} is not player or a character id")
+        name = "" if name is None else name
+        if not isinstance(name, str) or (name and not _IMAGE_RE.match(name)):
+            raise SettingsError(f"avatars: {name!r} is not a picture name like img_0123456789ab.png")
+        out[who] = name
+    return out
+
+
+def _check_default_notes(v):
+    """A list of standing notes every new chat starts with (like user notes added in a chat's settings)."""
+    if not isinstance(v, list):
+        raise SettingsError("user_notes must be a list of notes")
+    if len(v) > MAX_DEFAULT_NOTES:
+        raise SettingsError(f"at most {MAX_DEFAULT_NOTES} default user notes")
+    out = []
+    for n in v:
+        if not isinstance(n, str) or not n.strip():
+            raise SettingsError("each user note needs some text")
+        n = " ".join(n.split())
+        if len(n) > NOTE_MAX:
+            raise SettingsError(f"a user note can be at most {NOTE_MAX} characters")
+        out.append(n)
     return out
 
 
@@ -131,7 +175,7 @@ def load_settings(userdata):
         out["slash_commands"] = check_slash_commands(raw.get("slash_commands", {}))
     except SettingsError:
         pass
-    for k in ("show_speaker_images", "auto_progress"):
+    for k in BOOL_KEYS:
         if isinstance(raw.get(k), bool):
             out[k] = raw[k]
     cd = raw.get("chat_defaults")
@@ -174,12 +218,12 @@ def save_settings(userdata, changes):
             continue
         if k == "slash_commands":
             new[k] = check_slash_commands(v)
-        elif k in ("show_speaker_images", "auto_progress"):
+        elif k in BOOL_KEYS:
             new[k] = _check_bool(k, v)
         elif k == "chat_defaults":
-            check_chat_defaults(v, cur["chat_defaults"])
+            checked = check_chat_defaults(v, cur["chat_defaults"])
             cd = copy.deepcopy(raw.get("chat_defaults")) if isinstance(raw.get("chat_defaults"), dict) else {}
-            cd.update(v)                  # only the keys being saved; the others stay as they are in the file
+            cd.update({x: checked[x] for x in v})   # only the keys being saved; the others stay as in the file
             new[k] = cd
         else:
             raise SettingsError(f"unknown setting {k!r}")

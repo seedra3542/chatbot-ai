@@ -1,9 +1,13 @@
 # Phase 8B: The Basic and Advanced models
 
+> **Depends on Phase 5B.** Read `reports/phase_5b.md` first. If Basic runs on a hosted model, use the section "If Basic runs on a hosted model" below; the GPU-only levers (quantization, batching, speculative decoding) then do not apply.
+
 Read `CLAUDE.md`, `PROGRESS.md`, `reports/phase_8.md` and `phase_11_economy.md` first. Phase 8B starts after Phase 8, with the main fine-tuned Mimir finished and measured. That main model is **Mimir Ultra**, the best and most expensive model. Basic and Advanced are cheaper versions of it.
 
 ## Goal
 Make **Mimir Basic**: the free, weakest and cheapest model. It is built from the Ultra model (or the best small model that does the job) and tuned to be **much faster, with a much smaller context, and with the lowest GPU use per message**, but still good enough to be enjoyable. Then set up **Mimir Advanced**, a step between Basic and Ultra (see the end). Free users will be most of the traffic, so every GPU-second it uses comes straight out of profit. The aim is the lowest cost per message that stays above the quality floor below.
+
+**Detail target (my wish):** Basic should still write with the scene detail of the style reference in `phase_8_quality.md`: place, light, sound, smell, what other people do and feel, small movements, and what the player's character notices. Do not cut that to save cost without telling me. First measure the cost of Basic at the full detail and length, show it to me, then show what each shorter or plainer setting would save and what it would lose, and let me choose. Prefer replies that are dense over replies that are long.
 
 ## The quality floor (set first, in numbers)
 Don't tune anything until this is written down and agreed with me.
@@ -32,6 +36,12 @@ Don't tune anything until this is written down and agreed with me.
 - **GPU cost per message**: GPU-seconds (or tokens) used per message including the background memory jobs, then turned into a money figure from the hosting prices in `phase_10_product.md`. This is the number to push down
 - Memory and RAM, and how many chats one GPU can hold at once
 - Recall at 300 messages, with the cheaper memory settings
+
+## If Basic runs on a hosted model (Phase 5B)
+- The levers that still apply: a smaller context (less history and fewer memories sent), shorter replies, cheaper memory (extraction less often, on a cheaper model), a shorter prompt, and keeping the start of the prompt stable so the provider's cache hits
+- Measure cost per message in dollars from the API's own usage numbers, including retries and the background calls. Compare with the cheapest option that meets the floor
+- Pick a fallback model, and say what happens if the model is removed or its price doubles
+- The quality floor, the blind A/B and the safety checks are the same as for a local model
 
 ## Fit with the credit system
 - Put the measured cost of one Basic message in the cost table (Phase 10, `models_pricing.toml`), and say what a free user costs per day at the check-in allowance (Phase 11)

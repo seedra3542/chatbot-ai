@@ -1,0 +1,4 @@
+cycle 1: unloaded after 30.6s, first words 41.281s, load 37.3s
+cycle 2: unloaded after 31.6s, first words 41.912s, load 37.3s
+cycle 3: unloaded after 31.6s, first words 41.214s, load 37.1s
+saved D:\_mainProjects\_mimir\reports\phase5_data\live_idle.json
